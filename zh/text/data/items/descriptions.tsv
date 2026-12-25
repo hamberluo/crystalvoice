@@ -1,0 +1,58 @@
+key	en_hash	en	zh	note
+data/items/descriptions.asm:PokeBallDesc#1	7f42c078e6	An item for catch-{NEXT}ing #mon.	用来捕捉宝可梦的球。	
+data/items/descriptions.asm:GreatBallDesc#1	afef9c5a5d	A Ball with a de-{NEXT}cent success rate.	成功率还不错的球。	
+data/items/descriptions.asm:MasterBallDesc#1	58a7f6f05e	The best Ball. It{NEXT}never misses.	性能最好的球，绝不会失手。	
+data/items/descriptions.asm:LureBallDesc#1	303a32829f	A Ball for #mon{NEXT}hooked by a Rod.	适合捕捉用钓竿钓上来的宝可梦的球。	
+data/items/descriptions.asm:RepeatBallDesc#1	8b0a1c63e4	A Ball for #mon{NEXT}caught before.	适合捕捉以前捉到过的宝可梦的球。	
+data/items/descriptions.asm:HealBallDesc#1	50f14b80ea	A remedial Ball to{NEXT}heal #mon.	能治疗宝可梦的温和的球。	
+data/items/descriptions.asm:PremierBallDesc#1	71b782b5e1	A rare commemor-{NEXT}ative Ball.	有点稀有的纪念球。	
+data/items/descriptions.asm:PotionDesc#1	8e47d787ae	Restores #mon{NEXT}HP by 20.	让宝可梦回复20点HP。	
+data/items/descriptions.asm:SuperPotionDesc#1	567666cca3	Restores #mon{NEXT}HP by 60.	让宝可梦回复60点HP。	
+data/items/descriptions.asm:HyperPotionDesc#1	a1104b99b0	Restores #mon{NEXT}HP by 120.	让宝可梦回复120点HP。	
+data/items/descriptions.asm:AntidoteDesc#1	fe4cca011e	Cures poisoned{NEXT}#mon.	治好宝可梦的中毒。	
+data/items/descriptions.asm:ParalyzeHealDesc#1	3bb44ab356	Heals paralyzed{NEXT}#mon.	治好宝可梦的麻痹。	
+data/items/descriptions.asm:AwakeningDesc#1	1e89c8710e	Awakens sleeping{NEXT}#mon.	叫醒睡着的宝可梦。	
+data/items/descriptions.asm:EtherDesc#1	868e22f639	Restores PP of one{NEXT}move by 10.	让1个招式回复10点PP。	
+data/items/descriptions.asm:ElixirDesc#1	7cae596905	Restores PP of all{NEXT}moves by 10.	让所有招式回复10点PP。	
+data/items/descriptions.asm:HPUpDesc#1	96d130dfa1	Raises the HP of{NEXT}one #mon.	提高1只宝可梦的HP。	
+data/items/descriptions.asm:CalciumDesc#1	26af4ac314	Raises Sp.Atk of{NEXT}one #mon.	提高1只宝可梦的特攻。	
+data/items/descriptions.asm:RareCandyDesc#1	aae9c48304	Raises level of a{NEXT}#mon by one.	让宝可梦升1级。	
+data/items/descriptions.asm:PPUpDesc#1	bd2cc8d23b	Raises max PP of{NEXT}a selected move.	提高1个招式的PP最大值。	
+data/items/descriptions.asm:XAttackDesc#1	b161404ac3	Raises Attack.{NEXT}(1 battle)	提高攻击。（限本场对战）	
+data/items/descriptions.asm:XDefendDesc#1	b34fcf5942	Raises Defense.{NEXT}(1 battle)	提高防御。（限本场对战）	
+data/items/descriptions.asm:XSpeedDesc#1	03a2021e72	Raises Speed.{NEXT}(1 battle)	提高速度。（限本场对战）	
+data/items/descriptions.asm:DireHitDesc#1	072211130e	Ups critical hit{NEXT}ratio. (1 battle)	更容易击中要害。（限本场对战）	
+data/items/descriptions.asm:XAccuracyDesc#1	8a56d08051	Raises accuracy.{NEXT}(1 battle)	提高命中率。（限本场对战）	
+data/items/descriptions.asm:RepelDesc#1	f0c9f24680	Repels weak #-{NEXT}mon for 100 steps.	走100步之内，弱小的宝可梦不会靠近。	
+data/items/descriptions.asm:EscapeRopeDesc#1	1f40f048bc	Use for escaping{NEXT}from caves, etc.	用来从洞窟之类的地方逃出去。	
+data/items/descriptions.asm:LinkingCordDesc#1	3f31e62ebd	Evolves certain{NEXT}kinds of #mon.	让某些宝可梦进化。	
+data/items/descriptions.asm:CheriBerryDesc#1	f5f3519721	A self-cure for{NEXT}paralysis. (Hold)	自己治好麻痹。（携带）	
+data/items/descriptions.asm:ChestoBerryDesc#1	ce5aa560ca	A self-awakening{NEXT}for sleep. (Hold)	自己从睡眠中醒来。（携带）	
+data/items/descriptions.asm:PechaBerryDesc#1	540565fa5f	A self-cure for{NEXT}poison. (Hold)	自己治好中毒。（携带）	
+data/items/descriptions.asm:RawstBerryDesc#1	bd15cf8d91	A self-heal for a{NEXT}burn. (Hold)	自己治好灼伤。（携带）	
+data/items/descriptions.asm:LeppaBerryDesc#1	4aa9239bc5	A self-restore{NEXT}item. (10{BOLDP}{BOLDP}, Hold)	自己回复10点PP。（携带）	
+data/items/descriptions.asm:OranBerryDesc#1	c7f5a124d0	A self-restore{NEXT}item. (10HP, Hold)	自己回复10点HP。（携带）	
+data/items/descriptions.asm:PersimBerryDesc#1	0b6e590d78	A self-cure for{NEXT}confusion. (Hold)	自己治好混乱。（携带）	
+data/items/descriptions.asm:SitrusBerryDesc#1	add9797da1	Self-restore item.{NEXT}(1/4 max HP, Hold)	自己回复最大HP的1/4。（携带）	
+data/items/descriptions.asm:PomegBerryDesc#1	89b2c52914	Raises friendship{NEXT}but lowers HP.	变得更亲密，但HP会降低。	
+data/items/descriptions.asm:KelpsyBerryDesc#1	c7e588e6e1	Raises friendship{NEXT}but lowers Attack.	变得更亲密，但攻击会降低。	
+data/items/descriptions.asm:QualotBerryDesc#1	386a8fe6b4	Raises friendship,{NEXT}lowers Defense.	变得更亲密，但防御会降低。	
+data/items/descriptions.asm:HondewBerryDesc#1	2dbc4932cf	Raises friendship{NEXT}but lowers Sp.Atk.	变得更亲密，但特攻会降低。	
+data/items/descriptions.asm:GrepaBerryDesc#1	eb47591416	Raises friendship{NEXT}but lowers Sp.Def.	变得更亲密，但特防会降低。	
+data/items/descriptions.asm:TamatoBerryDesc#1	64e78da372	Raises friendship{NEXT}but lowers Speed.	变得更亲密，但速度会降低。	
+data/items/descriptions.asm:SilkScarfDesc#1	efc0f7cf02	Powers up Normal-{NEXT}type moves. (Hold)	提高一般属性招式的威力。（携带）	
+data/items/descriptions.asm:PoisonBarbDesc#1	551feb2097	Powers up Poison-{NEXT}type moves. (Hold)	提高毒属性招式的威力。（携带）	
+data/items/descriptions.asm:HardStoneDesc#1	6b66d78d3d	Powers up Rock-{NEXT}type moves. (Hold)	提高岩石属性招式的威力。（携带）	
+data/items/descriptions.asm:MysticWaterDesc#1	f2e77eed4a	Powers up Water-{NEXT}type moves. (Hold)	提高水属性招式的威力。（携带）	
+data/items/descriptions.asm:MiracleSeedDesc#1	12e6d64061	Powers up Grass-{NEXT}type moves. (Hold)	提高草属性招式的威力。（携带）	
+data/items/descriptions.asm:AirBalloonDesc#1	9fd6a57b56	Avoids Ground att-{NEXT}acks until popped.	不会受到地面属性的攻击，直到气球破掉。	
+data/items/descriptions.asm:BindingBandDesc#1	8a0cc4a935	Powers up trapping{NEXT}moves. (Hold)	提高束缚类招式的威力。（携带）	
+data/items/descriptions.asm:MulchDesc#1	60c6ce9ecb	Plant fertilizer{NEXT}for Berry trees.	给树果树用的肥料。	
+data/items/descriptions.asm:OddSouvenirDesc#1	c3f7c0bc33	An ornament from{NEXT}a far-away place.	来自远方的装饰品。	
+data/items/descriptions.asm:NuggetDesc#1	35948be24f	Made of pure gold.{NEXT}Sell high.	纯金做的，能卖个好价钱。	
+data/items/descriptions.asm:GoldLeafDesc#1	31463dacda	A strange, gold-{NEXT}colored leaf.	奇妙的金色叶子。	
+data/items/descriptions.asm:FlowerMailDesc#1	e7d238305a	Flower-print Mail.{NEXT}(Hold)	有花朵图案的邮件。（携带）	
+data/items/descriptions.asm:MysteryEggDesc#1	1d10d33724	An Egg obtained{NEXT}from Mr.#mon.	从宝可梦爷爷那里拿到的蛋。	
+data/items/descriptions.asm:SquirtBottleDesc#1	b1741c1227	A bottle used for{NEXT}watering plants.	用来给植物浇水的瓶子。	
+data/items/descriptions.asm:SSTicketDesc#1	c0985a6507	A ticket for the{NEXT}S.S.Aqua.	水流号的船票。	
+data/items/descriptions.asm:TypeChartDesc#1	dd82ba7f78	Summarizes all{NEXT}type advantages.	归纳了所有属性的相克关系。	

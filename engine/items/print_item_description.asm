@@ -13,6 +13,12 @@ PrintDescription:
 	ld b, 0
 	add hl, bc
 	add hl, bc
+if DEF(ZH)
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	jmp PrintTextboxText
+else
 	push de
 	ld a, [hli]
 	ld d, [hl]
@@ -20,6 +26,7 @@ PrintDescription:
 	pop hl
 	rst PlaceString
 	ret
+endc
 
 PrintExpCandyDescription:
 	ld hl, ExpCandyDescriptions

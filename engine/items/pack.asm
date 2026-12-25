@@ -227,12 +227,20 @@ PackScrollingMenu:
 
 MenuDataHeader_SortTMs:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 8, 3, 19, 10
+else
 	menu_coords 8, 5, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 3 ; items
 	db "By Number@"
 	db "By Name@"
@@ -240,12 +248,20 @@ MenuDataHeader_SortTMs:
 
 MenuDataHeader_SortItems:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 10, 3, 19, 10
+else
 	menu_coords 10, 5, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 3 ; items
 	db "By Type@"
 	db "By Name@"
@@ -282,12 +298,20 @@ SortItemsName:
 
 MenuDataHeader_UseGiveToss:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 13, 1, 19, 10
+else
 	menu_coords 13, 3, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 4 ; items
 	db "Use@"
 	db "Give@"
@@ -302,24 +326,40 @@ Jumptable_UseGiveTossQuit:
 
 MenuDataHeader_Use:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 13, 5, 19, 10
+else
 	menu_coords 13, 7, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 2 ; items
 	db "Use@"
 	db "Quit@"
 
 MenuDataHeader_Quit:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 13, 7, 19, 10
+else
 	menu_coords 13, 9, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 1 ; items
 	db "Quit@"
 
@@ -333,12 +373,20 @@ Jumptable_KeyItem_UseQuit:
 
 MenuDataHeader_UseSel:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 13, 3, 19, 10
+else
 	menu_coords 13, 5, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 3 ; items
 	db "Use@"
 	db "Sel@"
@@ -351,12 +399,20 @@ Jumptable_KeyItem_UseRegisterQuit:
 
 MenuDataHeader_GiveToss:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 13, 3, 19, 10
+else
 	menu_coords 13, 5, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 3 ; items
 	db "Give@"
 	db "Toss@"
@@ -1099,6 +1155,11 @@ Pack_InitGFX:
 	ld de, vTiles2 tile $01
 	lb bc, BANK(PackInterfaceGFX), 39
 	call DecompressRequest2bpp
+if DEF(ZH)
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+endc
 ; This is where the items themselves will be listed.
 	hlcoord 5, 1
 	lb bc, 11, 15
@@ -1154,8 +1215,13 @@ Pack_GetKeyItemName:
 	jmp CopyName1
 
 ClearPocketList:
+if DEF(ZH)
+	hlcoord 5, 1
+	lb bc, 11, SCREEN_WIDTH - 5
+else
 	hlcoord 5, 2
 	lb bc, 10, SCREEN_WIDTH - 5
+endc
 	jmp ClearBox
 
 Pack_InitColors:
@@ -1170,7 +1236,11 @@ PocketMenuDataHeaders:
 
 ItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1185,7 +1255,11 @@ ItemsPocketMenuDataHeader:
 
 MedicinePocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1200,7 +1274,11 @@ MedicinePocketMenuDataHeader:
 
 BallsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1215,7 +1293,11 @@ BallsPocketMenuDataHeader:
 
 BerriesPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1230,7 +1312,11 @@ BerriesPocketMenuDataHeader:
 
 KeyItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1251,7 +1337,11 @@ PC_Mart_PocketMenuDataHeaders:
 
 PC_Mart_ItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1266,7 +1356,11 @@ PC_Mart_ItemsPocketMenuDataHeader:
 
 PC_Mart_MedicinePocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1281,7 +1375,11 @@ PC_Mart_MedicinePocketMenuDataHeader:
 
 PC_Mart_BallsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1296,7 +1394,11 @@ PC_Mart_BallsPocketMenuDataHeader:
 
 PC_Mart_BerriesPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1311,7 +1413,11 @@ PC_Mart_BerriesPocketMenuDataHeader:
 
 PC_Mart_KeyItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1332,7 +1438,11 @@ Tutorial_PocketMenuDataHeaders:
 
 Tutorial_ItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1347,7 +1457,11 @@ Tutorial_ItemsPocketMenuDataHeader:
 
 Tutorial_MedicinePocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -1362,7 +1476,11 @@ Tutorial_MedicinePocketMenuDataHeader:
 
 Tutorial_BallsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 1, 19, 11
+else
 	menu_coords 7, 1, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 

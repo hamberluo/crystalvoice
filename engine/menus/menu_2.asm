@@ -100,7 +100,11 @@ PlaceMenuItemQuantity:
 	push de
 	pop hl
 _PlaceMenuQuantity:
+if DEF(ZH)
+	ld de, 2 ; the name takes both rows
+else
 	ld de, SCREEN_WIDTH + 1
+endc
 	add hl, de
 	ld a, '×'
 	ld [hli], a

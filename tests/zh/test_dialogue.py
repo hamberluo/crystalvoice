@@ -21,7 +21,7 @@ def translated():
         rows = {r["key"]: r for r in text.read_table(text.table_path(ROOT, path))}
         for t in found:
             zh = rows[t.key]["zh"]
-            yield t.key, text.layout(zh, words) if text.in_box(t.en) else zh
+            yield t.key, text.layout(zh, words) if text.in_box(t) else zh
 
 
 def value(name, args):

@@ -17,7 +17,11 @@ TMHM_PocketLoop:
 	call TMHM_DisplayPocketItems
 	ld a, 2
 	ld [w2DMenuCursorInitY], a
+if DEF(ZH)
+	ld a, 6
+else
 	ld a, 7
+endc
 	ld [w2DMenuCursorInitX], a
 	ld a, 1
 	ld [w2DMenuNumCols], a
@@ -174,8 +178,13 @@ TMHM_DisplayPocketItems:
 	cp BATTLETYPE_TUTORIAL
 	jmp z, Tutorial_TMHMPocket
 
+if DEF(ZH)
+	hlcoord 5, 1
+	lb bc, 11, 15
+else
 	hlcoord 5, 2
 	lb bc, 10, 15
+endc
 	call ClearBox
 	call TMHM_GetCurrentPocketPosition
 	ld d, $5
@@ -234,9 +243,11 @@ TMHM_DisplayPocketItems:
 
 .NotTMHM:
 	call TMHMPocket_GetCurrentLineCoord
+if !DEF(ZH)
 	inc hl
 	inc hl
 	inc hl
+endc
 	push de
 	ld de, TMHM_String_Cancel
 	rst PlaceString
@@ -244,7 +255,11 @@ TMHM_DisplayPocketItems:
 	ret
 
 TMHMPocket_GetCurrentLineCoord:
+if DEF(ZH)
+	hlcoord 7, 0
+else
 	hlcoord 5, 0
+endc
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, 6
 	sub d
@@ -278,7 +293,11 @@ TMHM_GetCurrentPocketPosition:
 	ret
 
 Tutorial_TMHMPocket:
+if DEF(ZH)
+	hlcoord 7, 2
+else
 	hlcoord 9, 3
+endc
 	push de
 	ld de, TMHM_String_Cancel
 	rst PlaceString
@@ -338,6 +357,13 @@ InnerCheckTMHM:
 	and a
 	ret
 
+if DEF(ZH)
+PrintMoveDesc:
+; In the box at the bottom, as speech.
+	ld a, [wCurSpecies]
+	call GetMoveDesc
+	jmp PrintTextboxText
+else
 PrintMoveDesc:
 	push hl
 	ld a, [wCurSpecies]
@@ -347,6 +373,7 @@ PrintMoveDesc:
 	pop hl
 	rst PlaceString
 	ret
+endc
 
 ; input: a = move ID
 PrintMoveDescInBattle:

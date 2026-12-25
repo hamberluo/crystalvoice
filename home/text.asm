@@ -908,6 +908,15 @@ DecompressStringToRAM::
 ; To maintain generic usage, this function will return on
 ; any terminator encountered. It is up to the caller to decide
 ; what to do with the given terminator returned in a.
+if DEF(ZH)
+	ld a, [hl]
+	cp '<FAR>'
+	jr nz, .copy_loop
+	; a translation elsewhere: its address may look like a terminator
+	ld bc, 4
+	rst CopyBytes
+	ret
+endc
 .copy_loop
 	ld a, [hli]
 	cp '<CTXT>'

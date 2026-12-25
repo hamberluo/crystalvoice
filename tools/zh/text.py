@@ -43,6 +43,7 @@ BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
 COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10, "CALC": 3}
 NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『("
+DESCRIPTIONS = ("data/items/descriptions.asm:", "data/moves/descriptions.asm:")  # one page of two lines
 PARTICLES = set("的地得了着过们吗呢吧啊呀啦嘛哦")
 LAYOUT = {*BREAK_BYTES, "PLURAL"}
 
@@ -271,9 +272,9 @@ def layout(zh, words):
     return "{PARA}".join(pages)
 
 
-def in_box(en):
+def in_box(text):
     """Whether a text is for the speech box, not a layout of its own."""
-    return "{NEXT}" not in en and "{NEXT1}" not in en
+    return text.key.startswith(DESCRIPTIONS) or "{NEXT}" not in text.en and "{NEXT1}" not in text.en
 
 
 def glossary(root):
@@ -302,10 +303,13 @@ def problems(text, row, terms, words, has_glyph):
     if row["en_hash"] != text.hash:
         yield f"stale, the English is now {text.en!r} ({text.hash})"
     missing, added = markers(text.en) - markers(zh), markers(zh) - markers(text.en)
-    del missing["PK"], missing["MN"]  # written out in Chinese
+    for written_out in ("PK", "MN", "BOLDP"):
+        del missing[written_out]
     if missing or added:
         yield f"markers differ: {sorted(missing.elements())} missing, {sorted(added.elements())} added"
-    box = in_box(text.en)
+    box = in_box(text)
+    if text.key.startswith(DESCRIPTIONS) and re.search(r"\{(PARA|CONT)\}", layout(zh, words)):
+        yield "more than two lines"
     for page in zh.split("{PARA}"):
         used = 1
         for mark in re.findall(r"\{(BR|CONT)\}", page):
@@ -422,7 +426,7 @@ def inject(root, glyphs):
             row = rows.get(t.key)
             if not row or not row["zh"] or row["en_hash"] != t.hash:
                 continue
-            zh = layout(row["zh"], words) if in_box(t.en) else row["zh"]
+            zh = layout(row["zh"], words) if in_box(t) else row["zh"]
             body, size = assemble(zh, t.end, glyphs)
             if size > room:
                 bank, room = bank + 1, BANK_SIZE

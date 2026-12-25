@@ -846,12 +846,17 @@ endr
 	ld [hli], a
 	ld [hl], a
 
+if DEF(ZH)
+DEF PACK_CURSOR_X EQU 6
+else
+DEF PACK_CURSOR_X EQU 7
+endc
 	ld a, $1
-	ldcoord_a 7, 2, wAttrmap
-	ldcoord_a 7, 4, wAttrmap
-	ldcoord_a 7, 6, wAttrmap
-	ldcoord_a 7, 8, wAttrmap
-	ldcoord_a 7, 10, wAttrmap
+	ldcoord_a PACK_CURSOR_X, 2, wAttrmap
+	ldcoord_a PACK_CURSOR_X, 4, wAttrmap
+	ldcoord_a PACK_CURSOR_X, 6, wAttrmap
+	ldcoord_a PACK_CURSOR_X, 8, wAttrmap
+	ldcoord_a PACK_CURSOR_X, 10, wAttrmap
 	hlcoord 0, 2, wAttrmap
 	lb bc, 5, 5
 	call FillBoxWithByte
@@ -861,6 +866,14 @@ endr
 	ld a, $7
 	call FillBoxWithByte
 
+if DEF(ZH)
+	hlcoord 5, 1, wAttrmap
+	lb bc, 11, 15
+	farcall ZhBank1Area
+	hlcoord 0, 12, wAttrmap
+	lb bc, 6, SCREEN_WIDTH
+	farcall ZhBank1Area
+endc
 	jmp _CGB_FinishLayout
 
 INCLUDE "data/player/pack_pals.asm"
