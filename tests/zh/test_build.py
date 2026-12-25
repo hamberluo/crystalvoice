@@ -39,28 +39,33 @@ def test_sram_layout_same(rom_en, rom_zh):
 
 
 def test_overlay(tmp_path):
-    def overlay(check=True):
-        return subprocess.run([sys.executable, ROOT / "tools/zh/overlay.py", "--out", tmp_path / "o"], check=check,
+    source = tmp_path / "source"
+    (source / "zh/text").mkdir(parents=True)
+    (source / "main.asm").write_text("first")
+    (source / "docs").mkdir()
+    (source / "docs/a.md").write_text("not for the build")
+    subprocess.run(["git", "init", "-q", source], check=True)
+
+    def overlay():
+        return subprocess.run([sys.executable, ROOT / "tools/zh/overlay.py", "--root", source, "--out", tmp_path / "o"],
                               capture_output=True, text=True)
 
-    overlay()
+    assert overlay().returncode == 0
     copy, built = tmp_path / "o/main.asm", tmp_path / "o/main.o"
-    assert copy.read_bytes() == (ROOT / "main.asm").read_bytes()
+    assert copy.read_text() == "first" and not (tmp_path / "o/docs").exists()
     mtime = copy.stat().st_mtime_ns
     built.write_text("kept")
-    overlay()
+    assert overlay().returncode == 0
     assert copy.stat().st_mtime_ns == mtime
     assert built.exists()
-    copy.write_text("edited")
-    overlay()
-    assert copy.read_bytes() == (ROOT / "main.asm").read_bytes()
+    (source / "main.asm").write_text("second")
+    assert overlay().returncode == 0
+    assert copy.read_text() == "second"
 
     # a file the source no longer has must stop the build, not be used silently
-    (tmp_path / "o/gone.asm").write_text("")
-    manifest = tmp_path / "o/.overlay"
-    manifest.write_text(manifest.read_text() + "gone.asm\n")
-    result = overlay(check=False)
-    assert result.returncode != 0 and "gone.asm" in result.stderr
+    (source / "main.asm").rename(source / "other.asm")
+    result = overlay()
+    assert result.returncode != 0 and "main.asm" in result.stderr
 
 
 def test_failed_bank_check_fails_again(rom_zh, tmp_path):
