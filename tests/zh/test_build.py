@@ -58,3 +58,17 @@ def test_overlay(tmp_path):
     manifest.write_text(manifest.read_text() + "gone.asm\n")
     result = overlay(check=False)
     assert result.returncode != 0 and "gone.asm" in result.stderr
+
+
+def test_failed_bank_check_fails_again(rom_zh, tmp_path):
+    # with 129 banks allowed, bank $ff is out of range; the first failure must not leave a ROM that looks finished
+    for _ in range(2):
+        result = subprocess.run(["make", "-C", ROOT / "build/zh", "zh-rom", "BANKS=129", f"ROM_NAME={tmp_path}/x"],
+                                capture_output=True, text=True)
+        assert result.returncode != 0
+        assert "unknown ROM bank" in result.stderr
+
+
+def test_zh_goal_stands_alone():
+    result = subprocess.run(["make", "-n", "crystal", "zh"], cwd=ROOT, capture_output=True, text=True)
+    assert result.returncode != 0 and "on its own" in result.stderr

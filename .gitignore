@@ -72,6 +72,8 @@ deploy.sh
 /build/
 /.venv/
 /tools/parsemap.h.pch
+*.gbc.tmp
+*.pocket.tmp
 /tools/zh/runner/gbrun
 /tools/zh/runner/obj/
 __pycache__/

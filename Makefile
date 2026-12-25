@@ -70,6 +70,11 @@ EXTENSION := pocket
 RGBASMFLAGS += -DANALOGUE_POCKET -DNO_RTC
 RGBFIXFLAGS = -Weverything -csjv -t $(TITLE) -i $(MCODE) -n $(ROMVERSION) -p $(FILLER) -k 01 -l 0x33 -m MBC5+RAM+BATTERY -r 3 -L $(POCKET_LOGO)
 endif
+ifneq ($(filter zh,$(MAKECMDGOALS)),)
+ifneq ($(words $(MAKECMDGOALS)),1)
+$(error run "make zh" on its own)
+endif
+endif
 # Run by the zh target inside build/zh
 ifeq ($(filter zh-rom,$(MAKECMDGOALS)),zh-rom)
 MODIFIERS := $(MODIFIERS)-zh
@@ -184,14 +189,16 @@ $(ROM_NAME).patch: $(ROM_NAME)_vc.gbc $(ROM_NAME).$(EXTENSION) vc.patch.template
 
 .$(EXTENSION): tools/bankends
 $(ROM_NAME).$(EXTENSION): $(crystal_obj) layout.link $(LAYOUT)
-	$Q$(RGBLINK) $(RGBLINKFLAGS) -l $(LAYOUT) -o $@ $(filter %.o,$^)
-	$Q$(RGBFIX) $(RGBFIXFLAGS) $@
+	$Q$(RGBLINK) $(RGBLINKFLAGS) -l $(LAYOUT) -o $@.tmp $(filter %.o,$^)
+	$Q$(RGBFIX) $(RGBFIXFLAGS) $@.tmp
 	$Qtools/bankends -q $(ROM_NAME).map --banks $(BANKS) >&2
+	$Qmv $@.tmp $@
 
 $(ROM_NAME)_vc.gbc: $(crystal_vc_obj) layout.link
-	$Q$(RGBLINK) $(RGBLINKVCFLAGS) -l layout.link -o $@ $(filter %.o,$^)
-	$Q$(RGBFIX) $(RGBFIXFLAGS) $@
+	$Q$(RGBLINK) $(RGBLINKVCFLAGS) -l layout.link -o $@.tmp $(filter %.o,$^)
+	$Q$(RGBFIX) $(RGBFIXFLAGS) $@.tmp
 	$Qtools/bankends -q $(ROM_NAME)_vc.map >&2
+	$Qmv $@.tmp $@
 
 .bsp: tools/bspcomp
 %.bsp: $(wildcard bsp/*.txt)
