@@ -346,8 +346,12 @@ ExchangeBytes:
 	ret
 
 String_PleaseWait:
+if DEF(ZH)
+	db "Please wait!@"
+else
 	text "Please wait!"
 	done
+endc
 
 ClearLinkData:
 	ld hl, wLinkData
@@ -654,8 +658,12 @@ InitTradeSpeciesList:
 INCBIN "gfx/trade/border.tilemap.lzp"
 
 .Cancel:
+if DEF(ZH)
+	db "Cancel@"
+else
 	text "Cancel"
 	done
+endc
 
 PlaceTradePartnerNamesAndParty:
 	hlcoord 4, 0
@@ -711,7 +719,11 @@ PlaceTradePartnerNamesAndParty:
 	ldh [hProduct], a
 	call GetPokemonName
 	pop hl
+if DEF(ZH)
+	farcall ZhPlaceLetters ; one row each
+else
 	rst PlaceString
+endc
 	pop de
 	pop hl
 	ld bc, SCREEN_WIDTH
@@ -1192,8 +1204,12 @@ LinkTrade_TradeSummaryMenu:
 	; If you trade that #MON, you won't be able to battle.
 	text_farend _LinkTradeCantBattleText
 .String_Summary_Trade:
+if DEF(ZH)
+	db "Summary   Trade@"
+else
 	text "Summary   Trade"
 	done
+endc
 
 .Text_Abnormal:
 	; Your friend's @  appears to be abnormal!
@@ -1685,21 +1701,33 @@ LinkTrade:
 	jmp Gen2ToGen2LinkComms
 
 .TradeCancel:
+if DEF(ZH)
+	db "Trade<NEXT>Cancel@"
+else
 	text "Trade"
 	next "Cancel"
 	done
+endc
 
 .TradeThisForThat:
 	; Trade @ for @ ?
 	text_farend _LinkAskTradeForText
 .TradeCompleted:
+if DEF(ZH)
+	db "Trade completed!@"
+else
 	text "Trade completed!"
 	done
+endc
 
 String_TooBadTheTradeWasCanceled:
+if DEF(ZH)
+	db "Too bad! The trade@"
+else
 	text "Too bad! The trade"
 	next "was canceled!"
 	done
+endc
 
 LinkTextbox::
 	push bc
@@ -1785,8 +1813,12 @@ PlaceWaitingTextAndSyncAndExchangeNybble:
 	jmp ApplyAttrAndTilemapInVBlank
 
 .Waiting:
+if DEF(ZH)
+	db "Waiting…!@"
+else
 	text "Waiting…!"
 	done
+endc
 
 LoadTradeScreenGFX:
 	ld hl, TradeScreenGFX

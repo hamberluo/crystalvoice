@@ -103,6 +103,10 @@ _PrepareFrontpic:
 	ret
 
 GetAnimatedFrontpic:
+if DEF(ZH)
+	xor a
+	ld [wZhLongAnim], a
+endc
 	push hl
 	call GetPaddedFrontpicAddress
 	ld c, 7 * 7
@@ -145,8 +149,21 @@ GetAnimatedFrontpic:
 	jr c, .no_overflow
 	; Otherwise, we load the first part...
 if DEF(ZH)
-	; ... unless the rest would go where the summary screen has its text
+	; ... unless the rest would go where the summary screen has its text, or a battle the names
 	ld b, a
+	inc a
+	cp ZH_BATTLE_FRAMES + 1
+	ld a, 0
+	jr c, .got_length
+	inc a
+.got_length
+	ld [wZhLongAnim], a
+	and a
+	jr z, .not_long
+	ld a, [wZhHudShown]
+	and a
+	ret nz
+.not_long
 	ld a, [wZhSummary]
 	and a
 	ld a, b

@@ -28,11 +28,17 @@ InitName::
 	ret
 
 FarCopyRadioText::
+if !DEF(ZH)
 	inc hl ; skip '<FAR>'
+endc
 
 	ldh a, [hROMBank]
 	push af
 
+if DEF(ZH)
+.follow
+	inc hl ; skip '<FAR>'
+endc
 	ld a, [hli]
 	ld d, a
 	res 7, d
@@ -43,6 +49,11 @@ FarCopyRadioText::
 
 	ld l, e
 	ld h, d
+if DEF(ZH)
+	ld a, [hl]
+	cp '<FAR>' ; to the translation
+	jr z, .follow
+endc
 	call PrepareToDecompressRadioText
 
 .loop

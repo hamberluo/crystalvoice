@@ -75,6 +75,9 @@ Textbox::
 	inc c
 	inc c
 if DEF(ZH)
+	ld a, [wZhHudShown]
+	and a
+	jr nz, .battle
 	ld a, [wZhBank1]
 	and a
 	ld a, PAL_BG_TEXT
@@ -84,10 +87,16 @@ if DEF(ZH)
 	ld a, BG_BANK1
 	jr nz, FillBoxWithByte
 	ld a, PAL_BG_TEXT | BG_BANK1
+	jr FillBoxWithByte
+
+.battle
+	ld a, PAL_BG_TEXT
+	call FillBoxWithByte
+	farjp ZhSyncHud
 else
 	ld a, PAL_BG_TEXT
-endc
 	jr FillBoxWithByte
+endc
 
 TextBoxCharacters:
 	rawchar "┌─┐" ; top

@@ -232,6 +232,13 @@ LoadMapNameSignGFX:
 	ld de, vTiles0 tile POPUP_MAP_FRAME_START
 	lb bc, BANK("Map Name Sign Graphics"), 8
 	call DecompressRequest2bpp
+if DEF(ZH)
+	ld a, [wCurLandmark]
+	ld e, a
+	farcall GetLandmarkName
+	farcall ZhLoadSign
+	jr .load_palette
+endc
 	; clear landmark name area
 	ld hl, vTiles0 tile POPUP_MAP_NAME_START
 	ld e, POPUP_MAP_NAME_SIZE
@@ -282,6 +289,7 @@ LoadMapNameSignGFX:
 	cp '@'
 	jr nz, .continue
 
+.load_palette
 	; copy sign palette for PAL_BG_TEXT
 	ld hl, SignPals
 	ld bc, 1 palettes
@@ -375,10 +383,17 @@ InitMapNameFrame:
 	ld a, POPUP_MAP_FRAME_START ; $f3
 	ld [hli], a
 	; top row
+if DEF(ZH)
+	assert POPUP_MAP_NAME_START == ZH_SIGN_MIDDLE
+	ld a, ZH_SIGN_TOP
+	call .FillWithName
+	ld a, POPUP_MAP_FRAME_START
+else
 	inc a ; $f4
 	call .FillTopBottom
 	; top right
 	dec a ; $f3
+endc
 	ld [hli], a
 	; middle left
 	ld a, POPUP_MAP_FRAME_START + 3 ; $f6
@@ -398,12 +413,29 @@ InitMapNameFrame:
 	inc a ; $f8
 	ld [hli], a
 	; bottom
+if DEF(ZH)
+	ld a, ZH_SIGN_BOTTOM
+	call .FillWithName
+	ld a, POPUP_MAP_FRAME_START + 5
+else
 	inc a ; $f9
 	call .FillTopBottom
 	; bottom right
 	dec a ; $f8
+endc
 	ld [hl], a
 	ret
+
+if DEF(ZH)
+.FillWithName:
+	ld c, SCREEN_WIDTH - 2
+.name_loop
+	ld [hli], a
+	inc a
+	dec c
+	jr nz, .name_loop
+	ret
+endc
 
 .FillTopBottom:
 	ld c, 5

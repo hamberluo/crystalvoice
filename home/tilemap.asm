@@ -30,6 +30,8 @@ endc
 	ld a, 1
 	ldh [hCGBPalUpdate], a
 if DEF(ZH)
+	xor a
+	ld [wZhHudShown], a
 	ld a, [wZhBank1]
 	and a
 	ret z

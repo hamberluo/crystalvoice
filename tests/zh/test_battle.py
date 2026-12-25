@@ -1,11 +1,12 @@
 import pytest
 
 from gbrun import Runner
-from oracle import assert_text, codes, render, same
+from oracle import assert_text, codes, encode, render, same
 from talk import END, Talk, command
 from test_menus import fill_bag, item, tile, until
+from test_pool import CHARS
 
-CYNDAQUIL, RATTATA, PIDGEY, EKANS = 155, 19, 16, 23
+CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON = 155, 19, 16, 23, 214, 82
 TACKLE, LEER, SMOKESCREEN, EMBER = 33, 43, 108, 52
 YOUNGSTER, TUTORIAL = 33, 2
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
@@ -154,7 +155,8 @@ def test_level_and_new_move(battle):
     until(r, box(r, "火球鼠想学习", "电光一闪！"), "a")
     names(r)  # it was under the box
     until(r, box(r, "要忘记哪个招式？"), "a")
-    until(r, lambda: same(r, 1, LINE_1, "用整个身体撞向对手。", 17), "a")
+    r.press("a")
+    until(r, lambda: same(r, 1, LINE_1, "用整个身体撞向对手。", 17))
     r.press("a")
     until(r, box(r, "火球鼠忘记了", "撞击。"), "a")
     names(r)
@@ -228,3 +230,25 @@ def test_catching_lesson(battle):
     until(r, lambda: r.read("wBattleMode")[0] and same(r, *FOE_NAME, "波波", 6))
     until(r, box(r, "太好了！捉到了", "波波！"))
     assert_text(r, *FOE_NAME, "波波", 6)
+
+
+def test_two_long_names_and_a_full_box(battle):
+    """The text of Leer replaced by two lines of 24 different characters."""
+    r = battle.r
+    battle.give(HERACROSS, 40)
+    r.write("wPartyMon1Moves", [LEER, 0, 0, 0])
+    r.write("wPartyMon1Speed", [0, 99])
+    battle.wild(MAGNETON, 5)
+    menu(r)
+    assert_text(r, 8, 8, "赫拉克罗斯", 8)
+    assert_text(r, *FOE_NAME, "三合一磁怪", 8)
+    lines = CHARS[:12], CHARS[12:24]
+    bank, far = r.symbols["StatFellText"]
+    pointer = [r.rom_byte(bank, far + i) for i in range(1, 4)]
+    r.write_at(pointer[2], (pointer[0] & 0x7F) << 8 | pointer[1], encode("\n".join(lines)) + b"\x54")
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    until(r, lambda: same(r, 1, LINE_1, lines[0], 18) and same(r, 1, LINE_2, lines[1], 18), "a")
+    assert_text(r, 8, 8, "赫拉克罗斯", 8)
+    assert_text(r, *FOE_NAME, "三合一磁怪", 8)

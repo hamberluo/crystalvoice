@@ -355,7 +355,11 @@ endc
 	farcall SetAbilityOverlayAttributes
 
 .apply_attr_map
+if DEF(ZH)
+	farjp ZhFinishBattleLayout
+else
 	jmp ApplyAttrMap
+endc
 
 GenderAndExpBarPals:
 INCLUDE "gfx/battle/exp_bar.pal"

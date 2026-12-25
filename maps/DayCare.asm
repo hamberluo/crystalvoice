@@ -100,8 +100,13 @@ DayCare_MeetGrandma:
 
 .boy:  db "boy@"
 .girl: db "girl@"
+if DEF(ZH)
+.she:  db "she@"
+.he:   db "he@"
+else
 .she:  db "s" ; fallthrough
 .he:   db "he@"
+endc
 
 DayCareManScript_Inside:
 	faceplayer

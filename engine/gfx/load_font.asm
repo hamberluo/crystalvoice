@@ -137,6 +137,17 @@ endc
 	jmp Get1bpp
 
 LoadBattleFontsHPBar:
+if DEF(ZH)
+	; for ZhHudAttributes
+	ld a, 1
+	ldh [rVBK], a
+	ld hl, vTiles2 tile ' '
+	ld de, TextboxSpaceGFX
+	lb bc, BANK(TextboxSpaceGFX), 1
+	call Get1bpp
+	xor a
+	ldh [rVBK], a
+endc
 	call _LoadFontsBattleExtra
 	; fallthrough
 

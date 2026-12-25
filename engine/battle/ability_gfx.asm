@@ -339,6 +339,10 @@ DismissAbilityOverlays:
 	pop af
 	ldh [rWBK], a
 
+if DEF(ZH)
+	farcall ZhHudAttributes
+endc
+
 	; Reload the graphics
 	ld b, MAPS_COPY_SET_DEFAULT_PALS
 	call SafeCopyTilemapAtOnce

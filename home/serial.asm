@@ -85,6 +85,9 @@ SafeLoadTempTileMapToTileMap::
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	call LoadTempTileMapToTileMap
+if DEF(ZH)
+	farcall ZhUncoverHud
+endc
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret

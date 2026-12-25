@@ -466,11 +466,18 @@ DisplayHOFMon:
 	ld a, '№'
 	ld [hli], a
 	ld a, '.'
+if DEF(ZH)
+	farcall ZhLetterTile
+endc
 	ld [hli], a
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 3
 	call PrintNumFromReg
 	call GetBasePokemonName
+if DEF(ZH)
+	hlcoord 10, 14
+else
 	hlcoord 7, 13
+endc
 	rst PlaceString
 	ld a, TEMPMON
 	ld [wMonType], a
@@ -482,24 +489,46 @@ DisplayHOFMon:
 	ld a, '♀'
 
 .got_gender
+if DEF(ZH)
+	farcall ZhLetterTile
+	hlcoord 18, 14
+	ld [hli], a
+	hlcoord 10, 16
+else
 	hlcoord 18, 13
 	ld [hli], a
 	hlcoord 8, 14
+endc
 	ld a, '/'
 	ld [hli], a
 	ld de, wStringBuffer2
 	rst PlaceString
+if DEF(ZH)
+	hlcoord 1, 14
+else
 	hlcoord 1, 16
+endc
 	call PrintLevel
 
 .print_id_no
+if DEF(ZH)
+	hlcoord 1, 16
+else
 	hlcoord 7, 16
+endc
 	ld a, '<ID>'
 	ld [hli], a
 	ld a, '№'
 	ld [hli], a
+if DEF(ZH)
+	ld a, '.'
+	farcall ZhLetterTile
+	ld [hl], a
+	hlcoord 4, 16
+else
 	ld [hl], '.'
 	hlcoord 10, 16
+endc
 	ld de, wTempMonID
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
 	jmp PrintNum
@@ -566,7 +595,13 @@ HOF_AnimatePlayerPic:
 	ld [hli], a
 	ld a, '№'
 	ld [hli], a
+if DEF(ZH)
+	ld a, '.'
+	farcall ZhLetterTile
+	ld [hl], a
+else
 	ld [hl], '.'
+endc
 	hlcoord 4, 6
 	ld de, wPlayerID
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5

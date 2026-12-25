@@ -3039,6 +3039,11 @@ BattleAnimateFrontpic:
 	jr nz, .cry_no_anim
 
 .no_substitute
+if DEF(ZH)
+	ld a, [wZhLongAnim]
+	and a
+	jr nz, .cry_no_anim
+endc
 	hlcoord 12, 0
 	lb de, $0, ANIM_MON_SLOW
 	farjp AnimateFrontpic ; also plays cry
@@ -4063,7 +4068,14 @@ endc
 	jr z, .short_name
 	dec hl ; hlcoord 10, 7
 .short_name
+if DEF(ZH)
+	ld b, ZH_HUD_PLAYER
+	farcall ZhBeginHudName
 	rst PlaceString
+	farcall ZhEndHudName
+else
+	rst PlaceString
+endc
 
 	push bc
 
@@ -4170,10 +4182,14 @@ DrawEnemyHUD:
 .got_nickname
 if DEF(ZH)
 	hlcoord 0, 1
+	ld b, ZH_HUD_ENEMY
+	farcall ZhBeginHudName
+	rst PlaceString
+	farcall ZhEndHudName
 else
 	hlcoord 1, 0
-endc
 	rst PlaceString
+endc
 	ld h, b
 	ld l, c
 	dec hl
@@ -8574,7 +8590,11 @@ ReadAndPrintLinkBattleRecord:
 	ret
 
 .PrintBattleRecord:
+if DEF(ZH)
+	hlcoord 1, 1
+else
 	hlcoord 1, 0
+endc
 	ld de, .Record
 	rst PlaceString
 
@@ -8582,7 +8602,11 @@ ReadAndPrintLinkBattleRecord:
 	ld de, .Result
 	rst PlaceString
 
+if DEF(ZH)
+	hlcoord 0, 3
+else
 	hlcoord 0, 2
+endc
 	ld de, .Total
 	rst PlaceString
 
@@ -8626,6 +8650,13 @@ ReadAndPrintLinkBattleRecord:
 	next1 "         -    -    -"
 	done
 .Record:
+if DEF(ZH)
+	db "<PLAYER>", "'s Record@"
+.Result:
+	db "Result Win Lose Draw@"
+.Total:
+	db "Total  Win Lose Draw@"
+else
 	text "<PLAYER>'s Record"
 	done
 .Result:
@@ -8634,6 +8665,7 @@ ReadAndPrintLinkBattleRecord:
 .Total:
 	text "Total  Win Lose Draw"
 	done
+endc
 
 BattleEnd_HandleRoamMons:
 	ld a, [wBattleType]

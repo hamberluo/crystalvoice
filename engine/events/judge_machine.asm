@@ -160,7 +160,11 @@ JudgeSystem::
 	ld d, h
 	ld e, l
 	hlcoord 1, 0
+if DEF(ZH)
+	farcall ZhPlaceLetters
+else
 	rst PlaceString
+endc
 
 ; Place the frontpic graphics
 	hlcoord 0, 6
@@ -178,7 +182,14 @@ JudgeSystem::
 	dec de
 	ld a, b
 	ld [de], a
+if DEF(ZH)
+	ld a, '.'
+	farcall ZhLetterTile
+	hlcoord 2, 14
+	ld [hli], a
+else
 	hlcoord 3, 14
+endc
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 3
 	call PrintNum
 

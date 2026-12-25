@@ -1,16 +1,19 @@
 import re
 
 import pytest
+from PIL import ImageChops
 
 import dex
+import scan_latin
 import text
 from conftest import ROOT
-from oracle import assert_line, assert_text, line_at, same
-from talk import END, Talk, command
+from oracle import assert_line, assert_text, encode, line_at, render, same
+from talk import END, WAITBUTTON, WARP, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
-from test_menus import fill_bag, item, until
+from test_menus import constant, fill_bag, item, until
+from tour import map_ids
 
-HERACROSS, MAGNETON, BULBASAUR, MOLTRES = 214, 82, 1, 146
+HERACROSS, MAGNETON, BULBASAUR, MOLTRES, WEEDLE = 214, 82, 1, 146, 13
 ADAMANT = 3
 
 
@@ -117,6 +120,7 @@ def test_next_after_fainting(talk):
     r.press("a")
     r.wait(90)
     until(r, box(r, "要派出下一只宝可梦吗？"), "a")
+    r.wait(40)
     r.press("a")
     r.wait(150)
     assert_party(r, ["火球鼠", "小拉达"])
@@ -499,6 +503,64 @@ def open_menu(r, down):
     r.wait(200)
 
 
+def sign(r):
+    """The ink on the sign with the place's name, cut out."""
+    ink = r.image().crop((8, 125, 152, 139)).convert("L").point(lambda v: 255 * (v < 60), "1")
+    return ink.crop(ink.getbbox())
+
+
+@pytest.mark.parametrize("place, x, y, name", [
+    ("CHERRYGROVE_CITY", 29, 6, "吉花市"), ("ROUTE_35_COAST_NORTH", 5, 10, "35号道路海岸"), ("SPROUT_TOWER_1F", 7, 14, "喇叭芽之塔")])
+def test_sign_with_the_place(talk, place, x, y, name):
+    r = talk.r
+    group, number = map_ids()[place]
+    talk.script(WARP, group, number, x, y, END)
+    r.press("a")
+    expected = render(name, 18)
+    expected = expected.crop(expected.getbbox())
+    until(r, lambda: r.read("hWY")[0] == 120)
+    r.wait(10)
+    r.shot("build/shots/sign.png")
+    assert ImageChops.logical_xor(sign(r), expected).getbbox() is None
+    r.wait(160)
+    r.press("start")  # the text's tiles are drawn again
+    r.wait(60)
+    assert_text(r, 12, 2, "包包\nAa\n记录\n设置\n关闭", 7)
+
+
+def test_all_have_fainted(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    r.write("wPartyCount", [1])
+    r.write("wPartyMon1HP", [0, 1])
+    r.write("wPartyMon1Speed", [0, 1])
+    talk.wild(EKANS, 20)
+    until(r, lambda: same(r, 1, LINE_1, "Aa眼前一黑！"), "a", 200)
+    assert_text(r, 0, 1, "阿柏蛇", 6)
+
+
+def test_save_with_everything_in_the_menu(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    r.write("wPokegearFlags", [0xFF])
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1])
+    r.write("wPlayerName", encode("Kris") + b"\x53")
+    items = "图鉴\n宝可梦\n包包\n宝可装置\n克丽丝\n记录\n设置\n关闭"
+    r.press("start")
+    r.wait(60)
+    assert_text(r, 12, 2, items, 7)
+    r.press("down", 5)
+    for _ in range(2):  # the second time after a no
+        r.press("a")
+        until(r, box(r, "要记录游戏吗？"))
+        r.wait(30)
+        assert_text(r, 1, 2, "主角    克丽丝\n徽章", 12)
+        assert_text(r, 16, 8, "是\n否", 3)
+        r.press("b")
+        r.wait(60)
+        assert_text(r, 12, 2, items, 7)
+
+
 def test_pokegear(talk):
     r = talk.r
     r.write("wPokegearFlags", [0xFF])
@@ -536,15 +598,31 @@ def test_pokegear(talk):
     assert_text(r, 12, 4, "宝可装置", 7)
 
 
-def test_radio_text(talk):
+@pytest.mark.parametrize("station, landmark, line", [
+    (16, None, "由我胡桃主持！"), (28, None, None), (32, None, None), (40, None, None),
+    (64, "PALLET_TOWN", None), (72, "PALLET_TOWN", None), (78, "PALLET_TOWN", None), (80, "MAHOGANY_TOWN", None)])
+def test_radio(talk, station, landmark, line):
+    """The shows go on for a while."""
     r = talk.r
     r.write("wPokegearFlags", [0xFF])
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1 << 4])
     open_menu(r, 1)
     dex_press(r, "right", "right", "right")
-    r.write("wRadioTuningKnob", [14])
+    if landmark:
+        r.write("wPokegearMapPlayerIconLandmark", [constant("constants/landmark_constants.asm", landmark)])
+    r.write("wRadioTuningKnob", [station - 2])
     r.press("up")
-    until(r, lambda: bytes(r.read("wRadioText", 2)) == bytes([0x57, 0x8C]))  # <LINE>M, not compressed
-    r.wait(60)
+    if line:
+        until(r, lambda: same(r, 1, 16, line), tries=100)
+    pages = set()
+    for _ in range(150):
+        r.wait(30)
+        pages.add(r.image().crop((0, 104, 160, 144)).tobytes())
+        assert r.read("hCrashCode")[0] == 0
+        assert r.read("wZhPoolFail")[0] == 0
+        assert not [w for w in scan_latin.words(r.image()) if w[2] > 11]
+    r.shot(f"build/shots/radio{station}.png")
+    assert len(pages) > 5 or station > 72  # only music
     dex_press(r, "b")
     assert_text(r, 12, 4, "宝可装置", 7)
 
@@ -640,3 +718,75 @@ def test_every_pokemon_of_the_first_stage_has_an_entry():
     assert len(names) > 20
     missing = [n for n in names if not (rows.get(n.title()) or rows.get(n.title() + "Plain"))]
     assert not missing
+
+
+def call_and_stay(talk, routine):
+    """The same for a routine that draws and returns."""
+    bank, address = talk.r.symbols[routine]
+    talk.script(command("reanchormap"), command("callasm"), bank, address & 0xFF, address >> 8, WAITBUTTON, END)
+    talk.r.press("a")
+    talk.r.wait(200)
+
+
+def test_link_record(talk):
+    call(talk, "DisplayLinkRecord")
+    talk.r.wait(200)
+    for column, text in ((0, "总计"), (8, "胜"), (13, "负"), (18, "平")):
+        assert_text(talk.r, column, 3, text, 2 if len(text) == 1 else 3)
+
+
+def test_contest_choice(talk):
+    r = talk.r
+    r.write("wContestMonSpecies", [WEEDLE, 1])
+    r.write("wContestMonMaxHP", [0, 35])
+    r.write("wEnemyMonMaxHP", [0, 40])
+    call(talk, "DisplayCaughtContestMonStats")
+    r.wait(200)
+    assert_text(r, 1, 2, "独角虫", 5)
+    assert_text(r, 1, 4, "原有", 3)
+    assert_text(r, 1, 10, "这次", 3)
+
+
+def test_safari_menu(talk):
+    r = talk.r
+    r.write("wSafariBallsRemaining", [30])
+    call(talk, "SafariBattleMenu")
+    r.wait(100)
+    for column, row, text in ((6, 14, "球"), (14, 14, "诱饵"), (6, 16, "石头"), (14, 16, "逃走")):
+        assert_text(r, column, row, text, 3)
+
+
+def test_trade_list_is_in_letters(talk):
+    """Six names in six rows: no room for characters."""
+    give_six(talk)
+    call_and_stay(talk, "InitTradeSpeciesList")
+    tiles = talk.r.read("wTilemap", 7 * 20)
+    for row, name in ((1, "Cyndaquil"), (3, "Magneton"), (6, "Bulbasaur")):
+        assert [0x80 <= t < 0xD4 for t in tiles[row * 20 + 7:row * 20 + 17]] == [i < len(name) for i in range(10)]
+
+
+def test_lift(talk):
+    call_and_stay(talk, "Elevator_GetCurrentFloorText")
+    assert_text(talk.r, 1, 2, "现在楼层", 6)
+
+
+def test_hall_of_fame(talk):
+    """A Heracross whose data stands before the routine, with code that points hl at it."""
+    r = talk.r
+    bank, address = r.symbols["DisplayHOFMon"]
+    data = bytes([HERACROSS, 1, 2, 0xFF, 1, 45]) + encode("Heracross") + b"\x53"
+    r.write_at(bank, address - 19, data + bytes([0x21, (address - 19) & 0xFF, address - 19 >> 8]))
+    r.symbols["stub"] = bank, address - 3
+    call_and_stay(talk, "stub")
+    assert_text(r, 10, 14, "赫拉克罗斯", 8)
+    assert_text(r, 11, 16, "赫拉克罗斯", 8)
+
+
+def test_apricorn_box(talk):
+    r = talk.r
+    r.write("wApricorns", [1, 2, 3, 40, 5, 6, 99])
+    call(talk, "ApricornBox")
+    r.wait(100)
+    assert_text(r, 7, 4, "红\n黄\n白\n粉", 2)
+    assert_text(r, 13, 4, "蓝\n绿\n黑", 2)
+    assert_text(r, 16, 6, "40", 2)

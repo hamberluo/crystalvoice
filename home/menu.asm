@@ -6,6 +6,9 @@ MenuTextboxBackup::
 CloseWindow::
 	push af
 	call ExitMenu
+if DEF(ZH)
+	farcall ZhSyncHud
+endc
 	call ApplyTilemap
 	call UpdateSprites
 	pop af

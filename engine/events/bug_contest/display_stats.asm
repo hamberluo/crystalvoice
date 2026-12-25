@@ -17,11 +17,19 @@ DisplayCaughtContestMonStats:
 	lb bc, 4, 13
 	call Textbox
 
+if DEF(ZH)
+	hlcoord 1, 4
+else
 	hlcoord 2, 0
+endc
 	ld de, .Stock
 	rst PlaceString
 
+if DEF(ZH)
+	hlcoord 1, 10
+else
 	hlcoord 2, 6
+endc
 	ld de, .This
 	rst PlaceString
 

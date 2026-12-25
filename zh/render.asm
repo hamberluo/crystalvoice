@@ -396,9 +396,10 @@ ZhCollect:
 	jr z, .no_copy
 	ld a, BANK(wTempTileMap)
 	ldh [rWBK], a
-	ld de, wTempTileMap
+	ld hl, wTempTileMap
+	ld de, wAttrmap ; for the names, which have bank 1's tiles
 	ld bc, SCREEN_AREA
-	call .Mark
+	call .MarkBank0
 .no_copy
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
@@ -511,26 +512,6 @@ ZhCollect:
 	jr nz, .bank_0_loop
 	dec b
 	jr nz, .bank_0_loop
-	ret
-
-.Mark:
-; Mark the bc tiles from de on.
-	ld h, HIGH(wZhMark)
-	inc c
-	inc b
-	jr .next
-.loop
-	ld a, [de]
-	inc de
-	sub $80
-	jr c, .next
-	ld l, a
-	ld [hl], h ; not 0
-.next
-	dec c
-	jr nz, .loop
-	dec b
-	jr nz, .loop
 	ret
 
 .summary
@@ -941,7 +922,7 @@ ZhAbilityCharacter::
 	pop bc
 	ret
 
-ZhGlyphRows:
+ZhGlyphRows::
 ; in: b = first byte | row, c = second byte, bit 7 ignored
 ; out: hl = the rows of the character that the row's tile shows, a = how many
 ; Preserves bc and de.

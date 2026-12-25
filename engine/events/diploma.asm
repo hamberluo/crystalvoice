@@ -32,16 +32,26 @@ PlaceDiplomaPage1OnScreen:
 	jmp DelayFrame
 
 .PlayerString:
+if DEF(ZH)
+	db "Player@"
+else
 	text "Player"
 	done
+endc
 
 .DiplomaString:
+if DEF(ZH)
+	db "This certifies<NEXT>"
+	db "National #dex.<NEXT>"
+	db "Congratulations!@"
+else
 	text "This certifies"
 	next "that you have"
 	next "completed the"
 	next "National #dex."
 	next "Congratulations!"
 	done
+endc
 
 PlaceDiplomaPage2OnScreen:
 	hlcoord 0, 0
@@ -69,8 +79,12 @@ PlaceDiplomaPage2OnScreen:
 	jmp PrintNum
 
 .PlayTime:
+if DEF(ZH)
+	db "Play Time@"
+else
 	text "Play Time"
 	done
+endc
 
 .PolishedCrystal:
 	text "Polished Crystal"

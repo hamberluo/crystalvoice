@@ -47,6 +47,7 @@ TreeItemEncounter:
 	call GetWingName
 
 	ld hl, wStringBuffer1
+if !DEF(ZH)
 	ld a, [wCurWingQuantity]
 	dec a
 	jr z, .no_plural
@@ -61,6 +62,7 @@ TreeItemEncounter:
 	ld [hl], '@'
 	pop hl
 .no_plural
+endc
 	ld de, wStringBuffer4
 	ld bc, ITEM_NAME_LENGTH
 	rst CopyBytes

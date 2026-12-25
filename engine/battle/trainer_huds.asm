@@ -226,9 +226,18 @@ _ShowLinkBattleParticipants:
 	ld de, wOTPlayerName
 	rst PlaceString
 	hlcoord 9, 8
+if DEF(ZH)
+	ld a, 'V'
+	farcall ZhLetterTile
+	ld [hli], a
+	ld a, 'S'
+	farcall ZhLetterTile
+	ld [hl], a
+else
 	ld a, 'V'
 	ld [hli], a
 	ld [hl], 'S'
+endc
 	call LinkBattle_TrainerHuds
 	ld a, CGB_PLAIN
 	call GetCGBLayout

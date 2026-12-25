@@ -886,6 +886,9 @@ ChooseMoveToForget:
 	call UpdateSprites
 	farcall FinishBattleAnim
 	farcall _LoadBattleFontsHPBar
+if DEF(ZH)
+	farcall ZhRedrawHudNames
+endc
 	farcall GetMonBackpic
 	call LoadTempTileMapToTileMap
 	jr .done

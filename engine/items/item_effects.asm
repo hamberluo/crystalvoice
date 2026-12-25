@@ -2306,7 +2306,11 @@ ApricornBox:
 	lb bc, 8, 13
 	call ClearBox
 	ld hl, .Text
+if DEF(ZH)
+	bccoord 6, 4
+else
 	bccoord 6, 3
+endc
 	call PlaceWholeStringInBoxAtOnce
 	call PrintAprValues
 	call WaitButton

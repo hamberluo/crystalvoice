@@ -26,7 +26,9 @@ ENDR
 
 INCLUDE "zh/render.asm"
 INCLUDE "zh/names.asm"
+INCLUDE "zh/battle.asm"
 INCLUDE "zh/dex.asm"
+INCLUDE "zh/sign.asm"
 INCLUDE "zh/zh_text.asm"
 
 SECTION "Zh Probe High", ROMX

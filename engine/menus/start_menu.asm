@@ -322,6 +322,9 @@ StartMenu_Quit:
 StartMenu_Save:
 	call ClearSprites
 	call BufferScreen
+if DEF(ZH)
+	call ClearMenuBoxInterior ; the pool cannot hold all its items and the questions
+endc
 	farcall SaveMenu
 	jr nc, .saved
 	xor a

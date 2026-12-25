@@ -14,6 +14,8 @@ wZhReuse:: db ; the tile to draw over instead of taking a new one, or 0
 wZhFresh:: db ; the tile ZhGetTile drew, or 0 if it was there already
 wZhOpaque:: db ; as hRequestOpaque1bpp when the font was loaded
 wZhName:: ds 2 * 5 + 1 ; what ZhFindName found
+wZhHudShown:: db ; on the battle screen: 1 + the cells of the names that no box covers. See zh/battle.asm
+wZhLongAnim:: db ; whether the last picture's animation needs the tiles of the names in battle
 wZhPoolFail:: db ; how often the pool had no tile left
 
 ; See ZhEnterBank1.
@@ -57,5 +59,6 @@ wZhGlyphs:: ; the two characters read last
 	ds 24
 wZhGlyphSlot:: db ; which of them was used last
 wZhPoolNext:: db
+wZhHudNext:: db ; wZhPoolNext while a name in battle is drawn
 
 endc
