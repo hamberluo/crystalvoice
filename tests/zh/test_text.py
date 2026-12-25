@@ -131,6 +131,19 @@ def test_break_with_room_left_is_found(tree):
     assert run(tree, "check").returncode == 0
 
 
+def test_names_are_terms_too(tree):
+    (tree / "maps/A.asm").write_text('Sign:\n\ttext "To Violet"\n\tline "City"\n\tdone\n', encoding="utf-8")
+    (tree / "zh/text/names.tsv").write_text("kind\ten\tzh\tsource\tnote\nplace\tViolet City\t桔梗市\tx\t\n",
+                                            encoding="utf-8")
+    assert run(tree, "extract").returncode == 0
+    rows = text.read_table(table(tree))
+    row = next(r for r in rows if "Sign" in r["key"])
+    for zh, found in ("去紫色市", True), ("去桔梗市", False):
+        row["zh"] = zh
+        text.write_table(table(tree), rows)
+        assert ("Violet City is 桔梗市" in run(tree, "check").stdout) == found
+
+
 def test_changed_source_is_stale(tree):
     translate(tree, *GOOD)
     source = tree / "maps/A.asm"

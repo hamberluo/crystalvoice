@@ -247,9 +247,18 @@ def in_box(en):
     return "{NEXT}" not in en and "{NEXT1}" not in en
 
 
-def glossary_words(root):
+def glossary(root):
+    """[(English, its Chinese names)], from the glossary and from the names that texts mention."""
     path = root / "zh/glossary.tsv"
-    return tuple(n for r in read_table(path) for n in r["zh"].split("/")) if path.exists() else ()
+    terms = {r["en"]: r["zh"].split("/") for r in read_table(path)} if path.exists() else {}
+    for r in name_tables.read(root):
+        if r["kind"] in ("mon", "item", "place", "person") and r["zh"]:
+            terms.setdefault(r["en"], [r["zh"]])
+    return list(terms.items())
+
+
+def glossary_words(root):
+    return tuple(name for _, names in glossary(root) for name in names)
 
 
 def markers(value):
@@ -294,8 +303,7 @@ def problems(text, row, terms, words, has_glyph):
 
 
 def check(root, scope):
-    glossary = root / "zh/glossary.tsv"
-    terms = [(r["en"], r["zh"].split("/")) for r in read_table(glossary)] if glossary.exists() else []
+    terms = glossary(root)
     words, has_glyph, bad = glossary_words(root), font.glyph_test(), 0
     for path, texts in in_scope(root, scope):
         file = table_path(root, path)

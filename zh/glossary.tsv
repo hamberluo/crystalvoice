@@ -1,7 +1,61 @@
 en	zh	source	note
-Falkner	阿速		
-Violet City	桔梗市		
-Zephyr Badge	飞翼徽章		
-#mon League	宝可梦联盟		
-#mon	宝可梦		
-#mon Gym	宝可梦道馆/道馆		
+#mon	宝可梦	待核	
+#mon Gym	宝可梦道馆/道馆	待核	
+Gym Leader	道馆馆主/馆主	待核	
+#mon League	宝可梦联盟	待核	
+Elite Four	四天王	待核	
+Champion	冠军	待核	
+Badge	徽章	待核	
+Zephyr Badge	飞翼徽章	待核	
+#mon Center	宝可梦中心	待核	
+#mon Mart	友好商店	待核	
+#mon Trainer	宝可梦训练家	待核	
+#mon Prof	宝可梦博士	待核	
+Prof.Elm	空木博士	待核	
+Prof.Oak	大木博士	待核	
+Mr.#mon	宝可梦爷爷	待核	
+Guide Gent	向导爷爷	自译	吉花市教你新手知识的老人
+Mom	妈妈	-	
+Lyra	琴音	待核	
+Silver	小银	待核	劲敌；改名请改 names.tsv
+Falkner	阿速	待核	
+Walker	阿翔	待核	阿速的父亲
+Bill	正辉	待核	
+Kurt	钢铁	待核	做精灵球的老人
+Earl	聪明	自译	补习班老师
+Buena	葵妍	待核	电台主持人
+DJ Mary	久留美	待核	电台主持人
+Giovanni	坂木	待核	
+Trainer Red	赤红	待核	
+Monica	小月	自译	星期一
+Tuscany	小火	自译	星期二
+Wesley	阿水	自译	星期三
+Arthur	阿木	自译	星期四
+Frieda	阿金	自译	星期五
+Team Rocket	火箭队	待核	
+Elder	长老	待核	
+Kimono Girl	舞妓	待核	
+Day-Care	培育屋	待核	
+Johto	城都	待核	
+Kanto	关都	待核	
+Orange Islands	橘子群岛	待核	
+Exp.Points	经验值	待核	
+TM	招式学习器	待核	
+HM	秘传学习器	待核	
+Trainer Card	训练家卡片	待核	
+Trainer Tips	训练家小知识	自译	路牌
+Advanced Tips	进阶小知识	自译	路牌
+#mon Journal	宝可梦日志	自译	
+#dex	宝可梦图鉴/图鉴	待核	
+#gear	宝可装置	待核	
+Town Map	城镇地图	待核	
+Running Shoes	跑步鞋	待核	
+Name Rater	取名鉴定师	待核	
+Move Deleter	招式遗忘师	自译	
+Mystery Egg	神奇蛋	PokéAPI	
+Egg	蛋	待核	
+Hidden Grotto	隐藏洞穴	待核	本作原文写作 grotto
+Lure	诱饵	自译	本作原创道具
+Daylight Saving Time	夏令时	-	
+Bug Catching Contest	捕虫大赛	待核	
+Coin Case	代币盒	PokéAPI	

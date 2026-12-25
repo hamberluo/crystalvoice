@@ -68,10 +68,10 @@ def tables(root, glyphs):
     """{source file: its text with Chinese names}"""
     changed = {}
     zh = {(r["kind"], r["en"]): r["zh"] for r in read(root)}
+    if not zh:
+        return changed
     for kind, (files, _) in KINDS.items():
         for path in files:
-            if not (root / path).exists():
-                continue
             source = (root / path).read_text(encoding="utf-8")
             lines = source.split("\n")
             for i, m in entries(source):
@@ -145,9 +145,15 @@ def problems(root, has_glyph):
             yield f"{where}: no source"
     for kind, files in [(k, f) for k, (f, _) in KINDS.items()] + [("mon", [SPECIES])]:
         for path in files:
+            if not (root / path).exists():
+                yield f"names: {path} is gone"
+                continue
             for _, m in entries((root / path).read_text(encoding="utf-8")):
                 if (kind, plain(m[3])) not in seen:
                     yield f"names: {kind} {plain(m[3])}: missing"
+    if not (root / TRAINERS).exists():
+        yield f"names: {TRAINERS} is gone"
+        return
     trainers = set(re.findall(r'def_trainer \w+, "([^"]*)"', (root / TRAINERS).read_text(encoding="utf-8")))
     for r in rows:
         if r["kind"] == "player" and r["en"] in trainers:
