@@ -598,6 +598,21 @@ def test_incoming_call(talk, caller, name, job):
     assert_text(r, 10, 2, job, 9)
 
 
+def test_mail(talk):
+    r = talk.r
+    talk.give(CYNDAQUIL, 12)
+    bank, routine = r.symbols["ReadPartyMonMail"]
+    _, data = r.symbols["OaksPkmnTalk1"]  # in the same bank, and not needed here; the runner cannot write to locked SRAM
+    letters = lambda s: bytes(0x80 + ord(c) - ord("A") if c.isupper() else 0xA0 + ord(c) - ord("a") for c in s)
+    message = letters("ABCDEFGHIJKLMNOP") + b"\x56" + letters("abcdefghijklmno") + b"\x53"
+    r.write_at(bank, data, message + letters("Chris").ljust(8, b"\x53") + bytes([0, 0, 0, 0, 155, item("FLOWER_MAIL")]))
+    skip = r.symbols["ReadAnyMail"][1] - routine - 5
+    r.write_at(bank, routine, bytes([0x11, data & 0xFF, data >> 8, 0x18, skip]))  # ld de, data / jr ReadAnyMail
+    call(talk, "ReadPartyMonMail")
+    r.wait(200)
+    assert_line(r, 5, 13 * 8 + 4, "克里斯", 6)
+
+
 def test_trainer_card(talk):
     r = talk.r
     r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1])
