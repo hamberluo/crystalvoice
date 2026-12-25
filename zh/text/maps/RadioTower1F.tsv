@@ -1,0 +1,37 @@
+key	en_hash	en	zh	note
+maps/RadioTower1F.asm:RadioTower1FReceptionistScript#1	9974252691	Welcome!	欢迎光临！	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManScript.skip#1	428b6f3b1f	Nope, none of your{BR}ID numbers match.	哎呀，你的ID号码都没有对上。	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManComeAgainText#1	dee29f672e	Please come back{BR}tomorrow for the{CONT}next Lucky Number.	明天还会有新的幸运数字，请再来吧。	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanScript.WrongAnswer#1	86f4d2a64f	Oh, dear.{BR}Sorry, but you{PARA}got it wrong.{BR}Please try again!	哎呀，真可惜，答错了。{PARA}请再挑战一次吧！	
+maps/RadioTower1F.asm:GenericTrainerGruntM3#1	dbc359bf91	You're too strong.{PARA}Our plan could be{BR}ruined. I must{CONT}warn the others…	你太强了。{PARA}我们的计划会被毁掉的。得赶快通知其他人……	
+maps/RadioTower1F.asm:RadioTower1FReceptionistNoToursText#1	0618dff4e6	Hello. I'm sorry,{BR}but we're not{CONT}offering any tours{CONT}today.	你好。很抱歉，今天不能参观。	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManAskToPlayText#1	1103822eac	Hi, are you here{BR}for the Lucky Num-{CONT}ber Show?	你好，你是来参加幸运数字秀的吗？	
+maps/RadioTower1F.asm:IntroduceFelicityText#1	d50042cb73	I'm Felicity,{BR}your attendant{CONT}today.	我是菲莉，今天由我来为你服务。	
+maps/RadioTower1F.asm:ExplainLuckyNumberShowText#1	dc79531e1e	Want me to check{BR}the ID numbers of{CONT}your #mon?{PARA}If you get lucky,{BR}you win a prize.	要我核对一下你宝可梦的ID号码吗？{PARA}运气好的话，就能得奖。	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManTodayIdIsText#1	f5bbec815f	Today's lucky ID{BR}number is {RAM:wStringBuffer3}.	今天的幸运ID号码是{RAM:wStringBuffer3}。	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManCheckIfMatchText#1	a27852fc72	Let's see if you{BR}have a match.	来看看有没有对上的吧。	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManDotDotDotText#1	f66ff78219	……{BR}……	…… ……	
+maps/RadioTower1F.asm:WonFirstPlaceText#1	4db2c0d720	Wow! You have a{BR}perfect match of{CONT}all five numbers!{PARA}We have a grand{BR}prize winner!{PARA}You have won a{BR}Master Ball!	哇！五个数字全都对上了！{PARA}头奖诞生了！{PARA}你赢得了大师球！	
+maps/RadioTower1F.asm:WonSecondPlaceText#1	b14750bd56	Hey! You've{BR}matched the last{CONT}four numbers!{PARA}You've won second{BR}prize, a rare{CONT}Bottle Cap!	哦！最后四个数字对上了！{PARA}你中了二等奖，稀有的银色王冠！	
+maps/RadioTower1F.asm:WonThirdPlaceText#1	6dfd407382	Hey! You've{BR}matched the last{CONT}three numbers!{PARA}You've won third{BR}prize, a PP Max!	哦！最后三个数字对上了！{PARA}你中了三等奖，PP极限提升剂！	
+maps/RadioTower1F.asm:WonFourthPlaceText#1	8a4f1a6923	Ooh, you've{BR}matched the last{CONT}two numbers.{PARA}You've won{BR}fourth prize,{CONT}a PP Up.	哦，最后两个数字对上了。{PARA}你中了四等奖，PP提升剂。	
+maps/RadioTower1F.asm:WonFifthPlaceText#1	5b138977ef	Ooh, you've{BR}matched the last{CONT}number.{PARA}You've won fifth{BR}prize, a{CONT}Rare Candy.	哦，最后一个数字对上了。{PARA}你中了五等奖，神奇糖果。	
+maps/RadioTower1F.asm:RadioTower1FLuckyNumberManNoRoomForYourPrizeText#1	067bde3e0f	You've got no room{BR}for your prize.{PARA}Make room and come{BR}back right away.	你没有地方放奖品了。{PARA}请先腾出位置，再马上回来。	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanOfferQuizText#1	a1897fef9d	We have a special{BR}quiz campaign on{CONT}right now.{PARA}Answer five ques-{BR}tions correctly to{CONT}win a Radio Card.{PARA}Slide it into your{BR}#gear to play{PARA}the radio anytime,{BR}anywhere.{PARA}Would you like to{BR}take the quiz?	现在正在举行特别的问答活动。{PARA}答对五道题，就能赢得收音机卡。{PARA}把它插进宝可装置，随时随地都能听广播。{PARA}要来参加问答吗？	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanQuestion1Text#1	e9fb835d90	Question 1:{PARA}Is there a #mon{BR}that appears only{CONT}in the morning?	第1题：{PARA}有没有只在早上出现的宝可梦？	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanQuestion2Text#1	d823062726	Correct!{BR}Question 2:{PARA}Nidorina can only{BR}be female. True?	答对了！第2题：{PARA}尼多娜只有雌性。对吗？	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanQuestion3Text#1	9bd0367e7c	Bull's-eye!{BR}Question 3:{PARA}Can Magikarp learn{BR}any moves via TM?	正中靶心！第3题：{PARA}鲤鱼王能用招式学习器学会招式吗？	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanQuestion4Text#1	8446bee7f9	So far so good!{BR}Question 4:{PARA}Does Kurt, the{BR}# Ball creator,{PARA}use apricots as{BR}ingredients?	到目前为止都很顺利！第4题：{PARA}制作精灵球的钢铁师傅，用的材料是杏子吗？	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanQuestion5Text#1	93a7f21a98	Wow! Right again!{BR}Here's the final{CONT}question:{PARA}Do Goldenrod Game{BR}Corner's slots{PARA}have Charmander{BR}on their reels?	哇！又答对了！最后一题来了：{PARA}满金市游戏城的老虎机，转轮上有小火龙吗？	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanYouWinText#1	dd2eeb1c51	Bingo! You got it!{BR}Congratulations!{PARA}Here's your prize,{BR}a Radio Card!	答对啦！全部正确！恭喜你！{PARA}这是你的奖品，收音机卡！	
+maps/RadioTower1F.asm:RadioTower1FPokegearIsARadioText#1	d0f558aa90	{PLAYER}'s #gear{BR}can now double as{CONT}a radio!	{PLAYER}的宝可装置，现在也能当收音机用了！	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanTuneInText#1	8e6b25df87	Please tune in to{BR}our radio shows.	请多多收听我们的广播节目。	
+maps/RadioTower1F.asm:RadioTower1FRadioCardWomanNotTakingQuizText#1	03f22f19d4	Oh. I see. Please{BR}see me if you{CONT}change your mind.	哦，这样啊。要是改变主意了，再来找我吧。	
+maps/RadioTower1F.asm:RadioTower1FLassText#1	e4bf044390	Ben is a fabulous{BR}DJ.{PARA}His sweet voice{BR}makes me melt!	阿本是个超棒的DJ。{PARA}他那甜美的嗓音，把我的心都融化了！	
+maps/RadioTower1F.asm:RadioTower1FYoungsterText#1	a2f54fd1c9	I love Mary, from{BR}#mon Talk.{PARA}I only know what{BR}she sounds like,{CONT}though.	我最喜欢《宝可梦讲座》的胡桃了。{PARA}不过，我只听过她的声音。	ok DJ Mary is 胡桃
+maps/RadioTower1F.asm:GruntM3SeenText#1	9dbb240235	We've finally{BR}taken over the{CONT}Radio Tower!{PARA}Now everyone will{BR}get to experience{PARA}the true terror of{BR}Team Rocket!{PARA}We'll show you{BR}how scary we are!	我们终于占领了广播塔！{PARA}这下，所有人都要尝到火箭队真正的恐怖了！{PARA}让你看看我们有多可怕！	
+maps/RadioTower1F.asm:GruntM3BeatenText#1	a298cf87f5	Too strong! We{BR}must watch you…	太强了！得好好提防你才行……	
+maps/RadioTower1F.asm:RadioTower1FWhitney1Text#1	5c8f2e1b2f	Hi! I'm Whitney!{PARA}I heard about the{BR}quiz to win a{CONT}Radio Card,{PARA}so I came here{BR}to get one…{PARA}But this quiz is{BR}so hard!	嗨！我是小茜！{PARA}听说答对问题就能赢收音机卡，我就跑来了……{PARA}可是题目好难哦！	
+maps/RadioTower1F.asm:RadioTower1FWhitney2Text#1	eb2257f33a	Whitney: Wow, you{BR}did it!{PARA}I thought the{BR}fourth answer{CONT}was apricots…{PARA}Oops! I should get{BR}back to the Gym!	小茜：哇，你好厉害！{PARA}我还以为第四题的答案是杏子呢……{PARA}哎呀！我该回道馆了！	
+maps/RadioTower1F.asm:RadioTower1FDirectoryText#1	021347bc71	1F Reception{BR}2F Sales{PARA}3F Personnel{BR}4F Production{PARA}5F Director's{BR}   Office	1F 接待处{BR}2F 营业部{PARA}3F 人事部{BR}4F 制作部{PARA}5F 台长室	break: a list of floors
+maps/RadioTower1F.asm:RadioTower1FLuckyChannelSignText#1	db2b1ce4d3	Lucky Channel!{PARA}Win with #mon{BR}ID numbers!{PARA}Trade your #mon{BR}to collect differ-{CONT}ent ID numbers!	幸运频道！{PARA}用宝可梦的ID号码赢大奖！{PARA}交换宝可梦，收集不同的ID号码吧！	

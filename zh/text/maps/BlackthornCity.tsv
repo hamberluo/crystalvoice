@@ -1,0 +1,24 @@
+key	en_hash	en	zh	note
+maps/BlackthornCity.asm:BlackthornCitySignText#1	ae0592e5e7	Blackthorn City{PARA}A Quiet Mountain{BR}Retreat	烟墨市{PARA}群山环抱的幽静之乡	
+maps/BlackthornCity.asm:BlackthornGymSignText#1	dadb419703	Blackthorn City{BR}#mon Gym{CONT}Leader: Clair{PARA}The Blessed User{BR}of Dragon #mon	烟墨市宝可梦道馆{PARA}馆主：小椿{PARA}受神龙眷顾的龙使者	
+maps/BlackthornCity.asm:MoveDeletersHouseSignText#1	ff6b64621d	Move Deleter's{BR}House	招式遗忘师的家	
+maps/BlackthornCity.asm:DragonDensSignText#1	7fd377cbc6	Dragon's Den{BR}Ahead	前方是龙穴	
+maps/BlackthornCity.asm:BlackthornCityTrainerTipsText#1	17c119bd35	Trainer Tips{PARA}A #mon holding{BR}a Lum Berry{PARA}will cure itself{BR}of any status{CONT}problem.	训练家小知识{PARA}带着木子果的宝可梦，能自己治好任何异常状态。	
+maps/BlackthornCity.asm:SantosScript.MetSantos#1	48b1d060b3	Santos: …{PARA}Spell Tag…{PARA}Ghost-type moves{BR}get stronger…{PARA}It will frighten{BR}you…	星琪柳：……{PARA}咒术之符……{PARA}幽灵属性的招式……会变强……{PARA}会把你吓坏的……	
+maps/BlackthornCity.asm:SantosScript.NotSaturday#1	b594f80eb7	Santos: Today's{BR}not Saturday…	星琪柳：今天不是星期六……	
+maps/BlackthornCity.asm:SantosScript.MeetText#1	3c36cfc324	Santos: …{PARA}It's Saturday…{PARA}I'm Santos of{BR}Saturday…	星琪柳：……{PARA}今天是星期六……{PARA}我是星期六的……星琪柳……	
+maps/BlackthornCity.asm:SantosScript.GivesGiftText#1	a9eb3eca59	You can have this…	这个……给你……	
+maps/BlackthornCity.asm:SantosScript.SaturdayText#1	77f903fd6a	Santos: …{PARA}See you again on{BR}another Saturday…{PARA}I won't have any{BR}more gifts…	星琪柳：……{PARA}下次再在星期六见吧……{PARA}礼物已经没有了……	
+maps/BlackthornCity.asm:BlackthornDragonTamer1Script#1	886fdce65e	I am sorry.{PARA}Clair, our Gym{BR}Leader, entered{PARA}the Dragon's Den{BR}behind the Gym.{PARA}I have no idea{BR}when our Leader{CONT}will return.	非常抱歉。{PARA}我们的馆主小椿，去了道馆后面的龙穴。{PARA}我也不知道馆主什么时候回来。	
+maps/BlackthornCity.asm:BlackthornDragonTamer1Script.ClairIsInText#1	cb50adf99d	Clair, our Gym{BR}Leader, is waiting{CONT}for you.{PARA}However, it would{BR}be impossible for{PARA}a run-of-the-mill{BR}trainer to win.	我们的馆主小椿正在等着你。{PARA}不过，普通的训练家是不可能赢她的。	
+maps/BlackthornCity.asm:BlackthornDragonTamer1Script.ClairIsBeatenText#1	79c6a8ef8c	You defeated{BR}Clair?{PARA}That's amazing!{PARA}I've never heard{BR}of her losing to{PARA}anyone other than{BR}her cousin Lance.	你打败了小椿？{PARA}太厉害了！{PARA}除了她的表哥阿渡，我从没听说她输给过谁。	
+maps/BlackthornCity.asm:BlackthornBlackbeltScript#1	261da51c06	My radio's busted?{BR}Lately, I only get{CONT}this weird signal.	是我的收音机坏了吗？最近只能收到这种奇怪的信号。	
+maps/BlackthornCity.asm:BlackthornBlackbeltScript.Text2#1	ea9d9ec02d	Arooo! Voices in{BR}my head!{PARA}Huh? I'm listening{BR}to my radio!	呜哦哦！脑子里有声音在说话！{PARA}嗯？我在听收音机啊！	
+maps/BlackthornCity.asm:BlackthornGramps1Text#1	278eee3d45	No. Only chosen{BR}trainers may train{CONT}here.{PARA}Please leave.	不行。只有被选中的训练家，才能在这里修炼。{PARA}请回吧。	
+maps/BlackthornCity.asm:BlackthornGramps2Text#1	1c51995ccf	If Clair allows{BR}it, her grand-{CONT}father--our Master{CONT}--will also.{PARA}You may enter.	既然小椿同意了，{PARA}那么她的祖父——也就是我们的师父，也会同意的。{PARA}你可以进去了。	
+maps/BlackthornCity.asm:BlackthornLassText#1	afa1b7751f	Are you going to{BR}make your #mon{CONT}forget some moves?	你是来让宝可梦忘掉招式的吗？	
+maps/BlackthornCity.asm:BlackthornYoungsterText#1	3e761788ad	Dragon masters all{BR}come from the city{CONT}of Blackthorn.	驯龙高手全都出自这座烟墨市。	
+maps/BlackthornCity.asm:BlackthornCooltrainerF1Text#1	731e1e7e31	Wow, you came{BR}through the Ice{CONT}Path?{PARA}You must be a real{BR}hotshot trainer!	哇，你是穿过冰雪小径来的？{PARA}你一定是个很厉害的训练家！	
+maps/BlackthornCity.asm:BlackthornCooltrainerF2Text#1	b45ffe3dca	The Fairy type was{BR}discovered only{CONT}recently.{PARA}It totally shuts{BR}down Dragon types.	妖精属性是最近才被发现的。{PARA}它能完全克制龙属性。	
+maps/BlackthornCity.asm:BlackthornDragonTamer2Text#1	5606d1d0c1	When our Gym Lead-{BR}er was a young{PARA}girl, she used to{BR}train in the{PARA}Dragon's Den non-{BR}stop.	我们的道馆馆主小时候，整天都在龙穴里不停地修炼。	
+maps/BlackthornCity.asm:BlackthornDragonTamer3Text#1	bda4b853b1	Blackthorn City is{BR}the home of many{PARA}famous dragon{BR}tamers, including{CONT}Lance.{PARA}He's our Gym Lead-{BR}er's cousin, you{CONT}know!	烟墨市出过很多有名的驯龙师，阿渡就是其中一位。{PARA}告诉你，他还是我们道馆馆主的表哥呢！	

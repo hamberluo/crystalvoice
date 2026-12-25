@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/RuggedRoadSouth.asm:TrainerBird_keeperSalim.Script#1	9fee1939bc	Weather conditions{BR}can change the{PARA}entire course of{BR}a battle.	天气的变化，能左右整场对战的走向。	
+maps/RuggedRoadSouth.asm:TrainerBird_keeperSalim.SeenText#1	f2261f595d	My birds flew us{BR}here…{PARA}…but in this sand-{BR}storm, we're stuck!	是我的鸟宝可梦带我飞到这里的……{PARA}……可是碰上这场沙暴，我们走不了了！	
+maps/RuggedRoadSouth.asm:TrainerBird_keeperSalim.BeatenText#1	3e218e53ef	I'll stick to clear{BR}skies from now on.	以后我还是只在晴天飞吧。	
+maps/RuggedRoadSouth.asm:GenericTrainerHikerMaynard#1	41761f8205	Every neatly num-{BR}bered route got{PARA}its start as un-{BR}tamed wilderness.	每一条整整齐齐编了号的道路，{PARA}最初都是无人踏足的荒野。	
+maps/RuggedRoadSouth.asm:GenericTrainerHikerMaynard.SeenText#1	4831c63ff0	I'm taking the road{BR}less traveled by!	我要走的，是少有人走的路！	
+maps/RuggedRoadSouth.asm:GenericTrainerHikerMaynard.BeatenText#1	868a58173d	Defeat is a well-{BR}trodden path.	失败这条路，倒是有很多人走过。	
+maps/RuggedRoadSouth.asm:GenericTrainerFisherCarlos#1	26a8354f75	I'm sure my catch{BR}will be powerful{CONT}once it's trained.{PARA}It might even{BR}evolve!	我刚捉到的宝可梦，只要好好培养，一定会很强。{PARA}说不定还会进化呢！	
+maps/RuggedRoadSouth.asm:GenericTrainerFisherCarlos.SeenText#1	07958aa40b	I trekked up here{BR}searching for a{CONT}new catch…{PARA}And it paid off!	我一路爬到这里，就是为了找新的宝可梦……{PARA}总算没有白跑一趟！	
+maps/RuggedRoadSouth.asm:GenericTrainerFisherCarlos.BeatenText#1	91e226bd35	My new catch was{BR}inexperienced…	我刚捉到的宝可梦，经验还不够啊……	
+maps/RuggedRoadSouth.asm:GenericTrainerHikerElijah#1	f978347423	I didn't choose to{BR}be a Hiker.{PARA}Being a Hiker{BR}chose me.	不是我选择了当登山男，{PARA}是登山男这条路选择了我。	
+maps/RuggedRoadSouth.asm:GenericTrainerHikerElijah.SeenText#1	363fed2e13	The mountains are{BR}calling, and I{CONT}must go!	群山在呼唤我，我非去不可！	
+maps/RuggedRoadSouth.asm:GenericTrainerHikerElijah.BeatenText#1	2f8f9483c6	I won't bail just{BR}from this!	这点小事，才不会让我打退堂鼓！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthBlackBeltScript.GotPunchinGloveText#1	e36ed77bbf	With that Glove,{BR}your #mon will{CONT}punch even harder!	戴上那副手套，你的宝可梦出拳会更有力！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthBlackBeltScript.IntroText#1	a1f0ce1296	Hi-YAH!{PARA}With my powerful{BR}punches, I can{CONT}smash these rocks!{PARA}Huh? Your #mon{BR}can too?{PARA}Prove it! Bring me{BR}a Brick Piece from{CONT}a broken rock!	喝——呀！{PARA}靠我这强力的拳头，这些岩石一打就碎！{PARA}嗯？你的宝可梦也行？{PARA}那就证明给我看！{PARA}从打碎的岩石里，拿一块砖瓦碎片来！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthBlackBeltScript.RefusedText#1	7188e1c28c	Hah! I knew it!	哈！我就知道！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthBlackBeltScript.NoBrickPieceText#1	89f87e6d22	Hah! You don't{BR}have any!	哈！你根本就没有嘛！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthBlackBeltScript.GaveBrickPieceText#1	b6007df5bd	Huh! That's a real{BR}Brick Piece!{PARA}Your Pokemon must{BR}be seriously{CONT}tough. Like me!{PARA}Here--this padded{BR}Glove will help{CONT}them out!	哦！这是货真价实的砖瓦碎片！{PARA}你的宝可梦一定相当厉害。跟我一样！{PARA}来，这副加了衬垫的手套，会对它们有帮助的！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthBlackBeltScript.NoRoomForPunchinGlove#1	aad5b9e5e6	Humph! You don't{BR}have room for it!	哼！你的包包都装不下了！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthCamperText#1	d6039b3ae2	Why did I think{BR}this would be a{PARA}fun new place to{BR}camp out?{PARA}I can barely see{BR}the path!	我当初怎么会觉得，来这种新地方露营会很好玩呢？{PARA}连路都快看不清了！	
+maps/RuggedRoadSouth.asm:RuggedRoadSouthAdvancedTipsSignText#1	b1801421fc	Advanced Tips!{PARA}If your #mon{BR}KOs its opponent,{PARA}and it's holding a{BR}Power item that{CONT}ups effort gain,{PARA}every #mon that{BR}participated in{PARA}the battle or{BR}that's holding an{PARA}Exp.Share will{BR}gain from it!	进阶小知识！{PARA}宝可梦打倒对手时，{PARA}要是带着能多得努力值的力量系列道具，{PARA}那么所有参加了对战的宝可梦，{PARA}还有带着学习装置的宝可梦，都能从中受益！	

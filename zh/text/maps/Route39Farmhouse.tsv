@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.Cancel#1	42b141ef69	You don't want it?{BR}Come again, hear?	不要啊？那下回再来哈！	
+maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.NotEnoughMoney#1	49129dc563	Sorry, there.{BR}No cash, no sale!	对不住啊，没钱可不卖！	
+maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.BagFull#1	242bcab13a	I reckon yer{BR}Bag's full.	我看你的包包都装满啦。	
+maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.Milking#1	91956597aa	I best go do my{BR}milkin'.	俺得去挤奶喽。	
+maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer#1	8063d35680	Our milk even goes{BR}out to Kanto.{PARA}So if our own{BR}Miltank won't give{PARA}us any milk, we're{BR}in trouble.	我们家的牛奶，连关都都有人买。{PARA}要是自家的大奶罐不产奶，那可就麻烦了。	
+maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer.GotAcrobatics#1	7e97e12967	That there's{BR}Acrobatics.{PARA}It's a move that{BR}hurts more if'n{PARA}your #mon ain't{BR}holdin' an item.{PARA}You best think how{BR}you ought to use{CONT}it, hon.	那个是杂技。{PARA}宝可梦身上要是没带道具，这招打起来就更疼。{PARA}该怎么用，你可得好好琢磨琢磨，孩子。	
+maps/Route39Farmhouse.asm:FarmerMText_SickCow#1	85ab7ceb33	My Miltank ain't{BR}givin' me milk{CONT}n'more.{PARA}This here Farm's{BR}got famous milk.{PARA}Most everyone{BR}wants a drink.{PARA}It'll give me lots{BR}o' milk if'n I{PARA}feed it lots o'{BR}Berries, I reckon.	俺家的大奶罐不肯产奶了。{PARA}俺们牧场的牛奶可有名啦，谁都想喝上一口。{PARA}俺寻思着，只要喂它好多好多树果，{PARA}它就会产好多好多奶。	
+maps/Route39Farmhouse.asm:FarmerMText_BuyMilk#1	0d062dc79a	How'd you like my{BR}Moomoo Milk?{PARA}It's my pride and{BR}joy, there.{PARA}Give it to #mon{BR}to restore HP!{PARA}I'll give it to ya{BR}fer just ¥500.	来点俺家的哞哞鲜奶咋样？{PARA}这可是俺的骄傲。{PARA}给宝可梦喝了，能回复HP！{PARA}只收你¥500就行。	
+maps/Route39Farmhouse.asm:FarmerMText_GotMilk#1	614abd4efb	Here ya go!{BR}Drink up'n enjoy!	给你！敞开了喝吧！	
+maps/Route39Farmhouse.asm:FarmerFText_HealedMiltank#1	2d8574b83d	You fixed our{BR}Miltank, hon. Now{PARA}it gives Moomoo{BR}Milk again.{PARA}Here's somethin'{BR}fer your trouble.	是你治好了我们家的大奶罐啊，孩子。{PARA}现在又能挤出哞哞鲜奶了。{PARA}辛苦你了，这个拿着吧。	

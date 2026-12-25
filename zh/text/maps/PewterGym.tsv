@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/PewterGym.asm:PewterGymBrockScript.FightDone#1	cc3fa4bf2e	It can sometimes{BR}cause your foe to{CONT}flinch.	有时会让对手畏缩。	
+maps/PewterGym.asm:GenericTrainerCamperJerry#1	ae498bbec2	Hey, you! Trainer{BR}from Johto! Brock{PARA}is tough. He'll{BR}punish you if you{PARA}don't take him{BR}seriously.	喂，你！城都来的训练家！{PARA}小刚很厉害。不认真对待，你会吃苦头的。	
+maps/PewterGym.asm:GenericTrainerHikerEdwin#1	e21e9b300f	Phew… Broken{BR}in pieces.	呼……碎成一块块了。	
+maps/PewterGym.asm:PewterGymGuyScript#1	91f9722ca3	Yo! Champ in{BR}making! You're{PARA}really rocking.{BR}Are you battling{PARA}the Gym Leaders of{BR}Kanto?{PARA}They're strong and{BR}dedicated people,{PARA}just like Johto's{BR}Gym Leaders.	哟！未来的冠军！你真是势如破竹啊。{PARA}你在挑战关都的道馆馆主吗？{PARA}他们跟城都的馆主一样，都是又强又努力的人。	
+maps/PewterGym.asm:BrockIntroText#1	0e2eb2e740	Brock: Wow, it's{BR}not often that we{PARA}get a challenger{BR}from Johto.{PARA}I'm Brock, the{BR}Pewter Gym Leader.{PARA}I'm an expert on{BR}Rock-type #mon.{PARA}My #mon are im-{BR}pervious to most{PARA}physical attacks.{BR}You'll have a hard{PARA}time inflicting{BR}any damage.{PARA}Come on!	小刚：哦，城都来的挑战者可不多见。{PARA}我是小刚，深灰道馆的馆主。{PARA}我是岩石属性宝可梦的专家。{PARA}大部分物理攻击，对我的宝可梦都不管用。{PARA}想伤到它们，可没那么容易。{PARA}来吧！	
+maps/PewterGym.asm:BrockWinLossText#1	4757b0da0e	Brock: Your #-{BR}mon's powerful at-{CONT}tacks overcame my{CONT}rock-hard defense…{PARA}You're stronger{BR}than I expected…{PARA}Go ahead--take{BR}this Badge.	小刚：你的宝可梦用强大的攻击，{PARA}打破了我坚如磐石的防御……{PARA}你比我想的还要强……{PARA}来，收下这枚徽章吧。	
+maps/PewterGym.asm:BrockBoulderBadgeText#1	f9d31d908f	Brock: {PLAYER},{BR}thanks. I enjoyed{PARA}battling you, even{BR}though I am a bit{CONT}upset.{PARA}I'll give you the{BR}TM for Rock Slide,{CONT}too.	小刚：{PLAYER}，谢谢你。{PARA}虽然有点不甘心，但跟你对战很愉快。{PARA}岩崩的招式学习器，也一起给你。	
+maps/PewterGym.asm:BrockFightDoneText#1	4ba30e66e2	Brock: The world{BR}is huge. There are{PARA}still many strong{BR}trainers like you.{PARA}Just wait and see.{BR}I'm going to be-{CONT}come a lot strong-{CONT}er too.	小刚：世界很大。像你这样强的训练家，还有很多。{PARA}等着瞧吧。我也会变得更强的。	
+maps/PewterGym.asm:CamperJerrySeenText#1	855749b3d6	The trainers of{BR}this Gym use Rock-{CONT}type #mon.{PARA}The Rock-type has{BR}high Defense.{PARA}Battles could end{BR}up going a long{PARA}time. Are you{BR}ready for this?	这个道馆的训练家，用的是岩石属性的宝可梦。{PARA}岩石属性的防御很高。{PARA}对战可能会拖得很久。你准备好了吗？	
+maps/PewterGym.asm:CamperJerryBeatenText#1	0b9c91e175	I have to win{BR}these battles…	这些对战，我非赢不可啊……	
+maps/PewterGym.asm:HikerEdwinSeenText#1	0f45c2be5a	R-r-r-R-R--CRASH!	轰隆隆隆……哗啦！	
+maps/PewterGym.asm:HikerEdwinBeatenText#1	3353eb308f	BOOM!	轰！	
+maps/PewterGym.asm:PewterGymGuyWinText#1	d21342403b	Yo! Champ in{BR}making! That Gym{PARA}didn't give you{BR}much trouble.{PARA}The way you took{BR}charge was really{PARA}inspiring. I mean{BR}that seriously.	哟！未来的冠军！那个道馆没怎么难倒你嘛。{PARA}你掌控全场的样子，真的很振奋人心。我是认真的。	

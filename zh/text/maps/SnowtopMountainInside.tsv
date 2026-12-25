@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+maps/SnowtopMountainInside.asm:KimonoGirlAmiScript.OutroText#1	0f247cddd1	My cousins and I{BR}dance in Ecruteak{CONT}City, but we are{PARA}known to travel{BR}as well.	我和表姐妹们在缘朱市跳舞，不过也常常四处旅行呢。	
+maps/SnowtopMountainInside.asm:KimonoGirlAmiScript.IntroText#1	37b6aa39ed	I am a Kimono{BR}Girl.{PARA}Haven't you met my{BR}five dancing cou-{CONT}sins in Ecruteak?{PARA}Let me know if{BR}you do.	我是和服女孩。{PARA}你见过我在缘朱市跳舞的五位表姐妹了吗？{PARA}要是见过了，就告诉我一声哦。	
+maps/SnowtopMountainInside.asm:KimonoGirlAmiScript.SeenText#1	eb2844ec37	If I were to dance{BR}here, my sandals{PARA}would slip, or{BR}stick to the ice.{PARA}Therefore let us{BR}battle instead!	在这里跳舞的话，木屐会打滑，要不就是粘在冰上。{PARA}所以，还是来对战吧！	
+maps/SnowtopMountainInside.asm:KimonoGirlAmiScript.BeatenText#1	99eb1cba6e	Oh, you are{BR}fearsome…	哎呀，你可真厉害……	
+maps/SnowtopMountainInside.asm:KimonoGirlAmiScript.AfterText#1	d19dbedda3	You are a well-{BR}balanced Trainer.{PARA}Please, make use{BR}of this item!	你是个各方面都很均衡的训练家呢。{PARA}这个道具，请拿去用吧！	
+maps/SnowtopMountainInside.asm:SnowtopMountainInsideTutorIcyWindScript.NoSilverLeaf#1	a1ea44ddbf	Oh, but you don't{BR}have a Silver{CONT}Leaf.	哦，可是你没有银色叶子啊。	
+maps/SnowtopMountainInside.asm:SnowtopMountainInsideTutorIcyWindScript.TeachMove#1	0cc71aa241	OK! Now your{BR}#mon knows{CONT}Icy Wind!	好了！你的宝可梦学会冰冻之风了！	
+maps/SnowtopMountainInside.asm:SnowtopMountainInsideSkierText#1	cbba542fa0	The wind and hail{BR}in this canyon{PARA}can hurt if you're{BR}not equipped for{CONT}icy weather.{PARA}It could be a{BR}good technique{CONT}for a #mon!	这个峡谷里又是狂风又是冰雹，{PARA}没做好防寒准备的话，会受伤的。{PARA}说不定能变成宝可梦的好招式呢！	
+maps/SnowtopMountainInside.asm:Text_SnowtopMountainInsideTutorIcyWind#1	324f37a316	I'll teach a #-{BR}mon of yours to{PARA}use Icy Wind if{BR}you trade me a{CONT}Silver Leaf.	用银色叶子来换，我就教你的宝可梦学会冰冻之风。	
+maps/SnowtopMountainInside.asm:Text_SnowtopMountainInsideTutorQuestion#1	05544bacb6	Should I teach{BR}your #mon{CONT}Icy Wind?	要让我教你的宝可梦冰冻之风吗？	
+maps/SnowtopMountainInside.asm:Text_SnowtopMountainInsideTutorRefused#1	a957c386b3	Brr…	好冷……	

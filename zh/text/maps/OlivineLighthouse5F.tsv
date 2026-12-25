@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/OlivineLighthouse5F.asm:GenericTrainerBird_keeperDenis#1	2c28060436	My #mon learned{BR}how to use Fly in{CONT}the Yellow Forest.{PARA}Well, since I'm a{BR}loser, I'll Fly{CONT}across the sea…	我的宝可梦在黄色森林里学会了飞翔。{PARA}唉，反正我输了，就飞到海对面去吧……	
+maps/OlivineLighthouse5F.asm:GenericTrainerSailorErnest#1	1d595b9535	A Gym Leader isn't{BR}just about being{PARA}strong. A Leader{BR}also needs to be{CONT}compassionate.	馆主不是光有实力就行，还必须有一颗体贴的心。	
+maps/OlivineLighthouse5F.asm:SailorErnestSeenText#1	49d6fa281d	I wanted to battle{BR}Jasmine, but she's{PARA}not up to it now.{BR}So, how about you?	我本来想跟阿蜜对战，可她现在没有那个心情。{PARA}要不，你来陪我打一场？	
+maps/OlivineLighthouse5F.asm:SailorErnestBeatenText#1	91bb5cc52f	Whoa, whoa. You're{BR}overwhelming!	哇，哇。你的气势太惊人了！	
+maps/OlivineLighthouse5F.asm:Bird_keeperDenisSeenText#1	c145661051	We're pretty high{BR}up here. My bird{PARA}#mon are in{BR}prime form.	这里相当高。我的鸟宝可梦正处在最佳状态。	
+maps/OlivineLighthouse5F.asm:Bird_keeperDenisBeatenText#1	385305af0e	Oops…They crashed…	哎呀……它们坠落了……	

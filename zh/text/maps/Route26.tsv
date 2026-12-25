@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/Route26.asm:GenericTrainerDragonTamerKazu#1	7447962f5c	It's going to be{BR}tough to win at{CONT}the League.{PARA}I need to do some{BR}more training.{PARA}I hear that the{BR}League's Elite{PARA}Four are tougher{BR}than Gym Leaders.	要在联盟获胜，可没那么容易。{PARA}我还得再多修炼修炼。{PARA}听说联盟的四天王，比道馆的馆主还要厉害。	
+maps/Route26.asm:GenericTrainerCooltrainerfJoyce#1	c45c0d23c2	I've defeated{BR}eight Gym Leaders,{PARA}so I was feeling{BR}confident.{PARA}I'll have to try{BR}harder next time.	我打败了八位道馆馆主，本来还很有信心的。{PARA}下次得更加努力才行。	
+maps/Route26.asm:GenericTrainerPsychicRichard#1	c17f36c6b3	People and #mon{BR}grow from their{CONT}experiences.{PARA}Don't get lazy and{BR}complacent.	人和宝可梦，都会从经验中成长。{PARA}不要偷懒，也不要自满。	
+maps/Route26.asm:GenericTrainerBattleGirlRonda#1	b44c0c40da	You see some of{BR}the world's str-{PARA}ongest trainers{BR}come through here.{PARA}And I get to fight{BR}them all!	世界上最强的一些训练家，都会从这里经过。{PARA}而我可以跟他们一个个对战！	
+maps/Route26.asm:GenericTrainerFisherScott#1	405bc6e360	Just like in fish-{BR}ing, it's all over{PARA}in #mon if you{BR}give up.	宝可梦跟钓鱼一样，一旦放弃，就全完了。	
+maps/Route26.asm:GenericTrainerDragonTamerErick#1	72ef11fc86	Victory Road is{BR}harsh.{PARA}Every trainer must{BR}forge their own{CONT}way through it.	冠军之路十分险峻。{PARA}每个训练家，都必须闯出自己的路。	
+maps/Route26.asm:DragonTamerKazuSeenText#1	d370f9cc17	I'm making my{BR}final preparations{PARA}for the #mon{BR}League.	为了宝可梦联盟，我正在做最后的准备。	
+maps/Route26.asm:DragonTamerKazuBeatenText#1	f438c25cad	I blew it!	我搞砸了！	
+maps/Route26.asm:CooltrainermGaven1SeenText#1	c85c13b093	By experiencing{BR}tough battles, you{CONT}gain power.	经历过艰苦的对战，就会获得力量。	
+maps/Route26.asm:CooltrainermGaven1BeatenText#1	b23a6d73b4	Gaah! Life is even{BR}tougher!	呜哇！人生还要更艰苦！	
+maps/Route26.asm:CooltrainermGavenAfterText#1	45793b63ab	To get to the{BR}#mon League,{PARA}you have to get{BR}through Victory{CONT}Road.{PARA}But Victory Road{BR}is tough.{PARA}Practically nobody{BR}goes there!	想去宝可梦联盟，就得穿过冠军之路。{PARA}可是冠军之路很难走，几乎没有人去那里！	
+maps/Route26.asm:CooltrainerfJoyceSeenText#1	7b6841b492	Since you've come{BR}this far, you must{CONT}be good.{PARA}I'm going to give{BR}this battle every-{CONT}thing I've got!	既然你能走到这里，一定很厉害。{PARA}这场对战，我要使出全力！	
+maps/Route26.asm:CooltrainerfJoyceBeatenText#1	42e398ea8f	No! I don't{BR}believe this!	不！我不敢相信！	
+maps/Route26.asm:CooltrainerfBeth1SeenText#1	b4172dfeb4	I lost to a train-{BR}er named {RIVAL}.{PARA}He was really{BR}strong, but…{PARA}It was as if he{BR}absolutely had to{CONT}win at any cost.{PARA}I felt sorry for{BR}his #mon.	我输给了一个叫{RIVAL}的训练家。{PARA}他真的很强，可是……{PARA}就好像不惜一切代价，也非赢不可。{PARA}我真替他的宝可梦难过。	
+maps/Route26.asm:CooltrainerfBeth1BeatenText#1	93e1f4370a	#mon aren't{BR}tools of war.	宝可梦不是战斗的工具。	
+maps/Route26.asm:CooltrainerfBethAfterText#1	be6c02379b	#mon are in-{BR}valuable, lifelong{CONT}partners.	宝可梦是无价的、一生的伙伴。	
+maps/Route26.asm:PsychicRichardSeenText#1	849c8493cf	Wow, look at all{BR}those Badges!{CONT}I'm impressed.{PARA}But you're not{BR}satisfied by just{PARA}collecting them,{BR}right?	哇，好多徽章啊！真了不起。{PARA}不过，你不会只满足于收集它们吧？	
+maps/Route26.asm:PsychicRichardBeatenText#1	a8a8208443	Good battle!	打得好！	
+maps/Route26.asm:BattleGirlRondaSeenText#1	24ec2c1799	Stop! I challenge{BR}you to a duel!	站住！我要向你发起决斗！	
+maps/Route26.asm:BattleGirlRondaBeatenText#1	06a872ddbb	Victory is yours!	胜利属于你！	
+maps/Route26.asm:FisherScottSeenText#1	493890c81b	I'm feeling great{BR}today!{PARA}I feel like I{BR}could boot even{CONT}the League Champ!	我今天感觉棒极了！{PARA}就算是联盟冠军，好像也能一脚踢飞！	
+maps/Route26.asm:FisherScottBeatenText#1	c96f1ac8f2	No! Not in this{BR}battle!	不！怎么偏偏这一场不行！	
+maps/Route26.asm:DragonTamerErickSeenText#1	63813b3a63	Here be dragons!	前方有龙出没！	
+maps/Route26.asm:DragonTamerErickBeatenText#1	2a54e6f1b4	My dragons were{BR}conquered…	我的龙被征服了……	
+maps/Route26.asm:Route26SignText#1	0d3fc2048f	Route 26{PARA}#mon League{BR}Reception Gate	26号道路{PARA}宝可梦联盟接待处大门	

@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/CeruleanCity.asm:CeruleanCityCooltrainerMScript#1	21f5387a41	Kanto's Power{BR}Plant?{PARA}It's near the end{BR}of Route 9, the{PARA}road that heads{BR}east from here.{PARA}I think there was{BR}an accident of{CONT}some sort there.	关都的无人发电厂？{PARA}从这里往东走是9号道路，{PARA}发电厂就在路的尽头附近。{PARA}那里好像出了什么事故。	
+maps/CeruleanCity.asm:CeruleanCityYoungsterScript#1	aaed665440	Ayuh?{PARA}My Itemfinder is{BR}responding…	咦？{PARA}我的探宝器有反应了……	
+maps/CeruleanCity.asm:CeruleanCityCooltrainerMText2#1	0ca2164147	You're collecting{BR}every single kind{CONT}of #mon?{PARA}That must be quite{BR}a challenge, but{CONT}it sounds fun too.	你在收集所有种类的宝可梦？{PARA}一定很不容易，不过听起来也很有意思。	
+maps/CeruleanCity.asm:CeruleanCitySuperNerdText#1	f7804a9681	The Cape in the{BR}north is a good{PARA}place for dates.{BR}Girls like it!	北边的海岬很适合约会。女孩子都喜欢那里！	
+maps/CeruleanCity.asm:CeruleanCitySlowbroText#1	561a9bab09	Slowbro: Yarah?	呆壳兽：呀啦？	
+maps/CeruleanCity.asm:CeruleanCityCooltrainerFText1#1	82e85f0745	My Slowbro and I{BR}make an awesome{CONT}combination!	我和呆壳兽是最棒的组合！	
+maps/CeruleanCity.asm:CeruleanCityCooltrainerFText2#1	0444e8e67b	Slowbro, show me{BR}your Confusion!	呆壳兽，用念力给我看看！	
+maps/CeruleanCity.asm:CeruleanCityCooltrainerFText3#1	6f60aa8fc5	…	……	
+maps/CeruleanCity.asm:CeruleanCityFisherText#1	a56b1b479e	I'm a huge fan of{BR}Cerulean Gym's{CONT}Misty.	我是华蓝道馆小霞的超级粉丝。	
+maps/CeruleanCity.asm:CeruleanCityFisherRocketTipText#1	e5f0340403	I saw this shady{BR}guy go off toward{CONT}Cerulean Cape.	我看到一个鬼鬼祟祟的家伙，往华蓝岬那边去了。	
+maps/CeruleanCity.asm:CeruleanCityYoungsterText1#1	88802f4bac	There's a cave{BR}here with scary-{CONT}powerful #mon{CONT}in it.	这里有个洞窟，里面的宝可梦强得可怕。	
+maps/CeruleanCity.asm:CeruleanCityYoungsterText#1	dbd52fa5d1	My Itemfinder{BR}stopped respond-{CONT}ing…{PARA}Someone must have{BR}beat me to it.	我的探宝器没反应了……{PARA}一定是有人抢先一步了。	
+maps/CeruleanCity.asm:CeruleanCaveGuardText#1	26be077d27	This is…{PARA}The notorious{BR}Cerulean Cave!{PARA}Horribly powerful{BR}#mon live here.{PARA}Only those who{BR}have defeated all{PARA}eight Kanto Gym{BR}Leaders are allow-{CONT}ed inside.	这里就是……{PARA}大名鼎鼎的华蓝洞窟！{PARA}里面住着强得可怕的宝可梦。{PARA}只有打败关都全部八位道馆馆主的人，才能进去。	
+maps/CeruleanCity.asm:CeruleanCitySignText#1	124dbbf14e	Cerulean City{PARA}A Mysterious Blue{BR}Aura Surrounds It	华蓝市{PARA}笼罩着神秘蓝色的城市	ok the color
+maps/CeruleanCity.asm:CeruleanGymSignText#1	78ee73d112	Cerulean City{BR}#mon Gym{CONT}Leader: Misty{PARA}The Tomboyish{BR}Mermaid	华蓝市宝可梦道馆{BR}馆主：小霞{PARA}顽皮的美人鱼	break: sign, two lines
+maps/CeruleanCity.asm:CeruleanBikeShopSignText#1	fc9df70098	Trendsetter of{BR}the Bicycle Boom{PARA}Miracle Cycle	掀起自行车热潮的先锋{PARA}奇迹自行车店	
+maps/CeruleanCity.asm:CeruleanPoliceSignText#1	427f51c27b	There's a notice{BR}here…{PARA}Stamp out thievery{BR}and make the city{PARA}a friendlier, more{BR}cheerful place!{PARA}Cerulean Police	这里贴着告示……{PARA}杜绝偷盗，让城市更友善，更欢乐！{PARA}华蓝警察局	
+maps/CeruleanCity.asm:CeruleanCapeSignText#1	c88e9647dc	Cerulean Cape{BR}Ahead	前方是华蓝岬	
+maps/CeruleanCity.asm:CeruleanBubblerText#1	6e013545ab	The water{BR}tastes good!	水真好喝！	
+maps/CeruleanCity.asm:CeruleanTrainerTipsText#1	f3192dfeca	Trainer Tips{PARA}Even without an{BR}Itemfinder, you{PARA}can find useful{BR}items in trees,{PARA}beneath rocks,{BR}or under water.	训练家小知识{PARA}就算没有探宝器，也能找到有用的道具。{PARA}树上、岩石下、水底，都找找看吧。	

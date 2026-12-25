@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextComeBackAnytime#1	4feb4a3a19	Come back anytime!{BR}Mr. Hyper will{CONT}always be hyped up{CONT}to see you!	随时欢迎再来！极限先生见到你，永远都是极限兴奋！	
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextIntro#1	6b0c21b926	I'm Mr. Hyper!{BR}Want to know why?{PARA}Because I can help{BR}#mon perform{CONT}Hyper Training!{PARA}It lets a #mon{BR}that has maxed out{CONT}its effort become{CONT}even stronger!{PARA}This training will{BR}help them increase{CONT}their stats.{PARA}If you want me to{BR}train up your{CONT}#mon, bring me{CONT}some Bottle Caps.	我是极限先生！想知道为什么吗？{PARA}因为我能帮宝可梦做极限特训！{PARA}就算努力值已经练满的宝可梦，也能变得更强！{PARA}特训能帮助它们提高能力。{PARA}想让我锻炼你的宝可梦，就带些王冠来吧。	
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextAskTrain#1	8922f46bfd	What do you say?{BR}Want to try my{CONT}Hyper Training?	怎么样？要试试我的极限特训吗？	
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextNoBottleCaps#1	1a69ec1ec3	You don't have any{BR}Bottle Caps?{PARA}I know Fishermen{BR}snag them some-{CONT}times…	你一个王冠都没有？{PARA}听说垂钓者有时会钓到……	
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextTrainWho#1	a2acb7fdd5	Hyper Train which{BR}#mon?	要让哪只宝可梦做极限特训？	
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextGotStronger#1	087cffa2d7	All done! My Hyper{BR}training improved{CONT}{RAM:wStringBuffer1}'s stats!	完成了！我的极限特训，提高了{RAM:wStringBuffer1}的能力！	
+maps/CeladonHotelRoom2.asm:MrHyperScript.TextTrainSomeMore#1	89089d53c9	Hyper Train more{BR}#mon?	还要让别的宝可梦做极限特训吗？	

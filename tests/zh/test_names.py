@@ -41,7 +41,7 @@ def tree(tmp_path):
     ("player\tChris\t克里斯\t", "player\tChris\t克里斯斯\t", "names: player Chris: too long, 8 bytes of 6"),
     ("player\tChris\t", "player\tChristos\t", "names: player Christos: more than 7 letters"),
     ("player\tChris\t", "player\tFalkner\t", "names: player Falkner: also a name shown as 阿速"),
-    ("player\tChris\t", "player\tEthan\t", None),
+    ("player\tChris\t", "player\tQuill\t", None),
     ("player\tChris\t克里斯\t自译\tmale\n", "", "names: player: every look needs 4 presets, there are [3, 4, 4, 4]"),
 ])
 def test_problems(tree, old, new, problem):
@@ -81,7 +81,7 @@ def ram_text(t, name, after):
 
 @pytest.mark.parametrize("name, shown", [
     ("Chikorita", "菊草叶"), ("Charmander", "小火龙"), ("Nidoran♂", "尼多朗"), ("Nidoran♀", "尼多兰"), ("Mew", "梦幻"),
-    ("Mewtwo", "超梦"), ("Falkner", "阿速"), ("Silver", "小银"),
+    ("Mewtwo", "超梦"), ("Falkner", "阿速"), ("Silver", "小银"), ("boy", "少年"), ("& James", "和小次郎"),
     ("ABCDEFGHIJ", "ABCDEFGHIJ"), ("Mewt", "Mewt"), ("Zz♂", "Zz♂"), ("Chikoritas", "Chikoritas"), ("A", "A"),
 ])
 def test_names_in_ram_are_drawn_in_chinese(talk, name, shown):

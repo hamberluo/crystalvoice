@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/ViridianNicknameSpeechHouse.asm:ViridianNicknameSpeechHousePokefanMText#1	54d3b0b46e	Do you put a lot{BR}of thought into{PARA}naming your{BR}#mon?{PARA}Giving them good{BR}nicknames adds to{PARA}the fun of trading{BR}with others.	给宝可梦取名字的时候，你会好好想一想吗？{PARA}取个好听的昵称，跟别人交换时就更有乐趣了。	
+maps/ViridianNicknameSpeechHouse.asm:ViridianNicknameSpeechHouseLassText#1	1d9467d0ea	They're Hooty--{BR}a Hoothoot--and{CONT}Rattey--a Rattata.	它们叫阿咕和拉拉，一只咕咕和一只小拉达。	
+maps/ViridianNicknameSpeechHouse.asm:HootyText#1	7d7e499c6f	Hooty: Hoot!	阿咕：咕咕！	
+maps/ViridianNicknameSpeechHouse.asm:RatteyText#1	82fd9c4d28	Rattey: Kikiii!	拉拉：叽叽叽！	

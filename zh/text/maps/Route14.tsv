@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/Route14.asm:GenericTrainerPokefanmTrevor#1	e4ff9ab71b	If only there were{BR}an easy way to{PARA}identify where I{BR}got my #mon…{PARA}Oh! I can just{BR}check its stats!	要是能轻松知道，{PARA}宝可梦是在哪儿抓到的就好了……{PARA}啊！看看能力资料不就行了！	
+maps/Route14.asm:PokefanmTrevorSeenText#1	0be31f889d	Hi. Did you know…?{PARA}#mon get more{BR}friendly if you{PARA}train them in a{BR}place that they{CONT}remember.	嗨，你知道吗……？{PARA}在宝可梦记得的地方训练它，它会跟你更亲近哦。	
+maps/Route14.asm:PokefanmTrevorBeatenText#1	88d6cf6c0f	Where did I meet{BR}this Psyduck?	我是在哪儿遇到这只可达鸭的来着？	
+maps/Route14.asm:GenericTrainerPokefanmCarter#1	bede64b18c	Squirtle, Charman-{BR}der and Bulbasaur…{PARA}I think that's a{BR}well-balanced mix.	杰尼龟、小火龙，还有妙蛙种子……{PARA}我觉得这个搭配很均衡。	
+maps/Route14.asm:PokefanmCarterSeenText#1	ea13fd94cc	Let me tell you,{BR}I had a hard time{PARA}catching my prized{BR}#mon.	我跟你说，{PARA}为了抓到这些心爱的宝可梦，我费了不少劲。	
+maps/Route14.asm:PokefanmCarterBeatenText#1	0e5f8d4376	Awaaah!	哇啊啊！	
+maps/Route14.asm:GenericTrainerBird_keeperRoy#1	7db84910d0	You have #mon{BR}that know the HM{PARA}move Fly, don't{BR}you? I envy you.	你有会秘传招式飞翔的宝可梦吧？真羡慕你。	ok 秘传招式
+maps/Route14.asm:Bird_keeperRoySeenText#1	e8b8a46de1	My dream is to fly{BR}with my beloved{CONT}bird #mon.	我的梦想，就是和心爱的鸟宝可梦一起飞上天空。	
+maps/Route14.asm:Bird_keeperRoyBeatenText#1	bd346bd056	I can dream, but I{BR}can't ever fly…	就算能做梦，我也永远飞不起来……	
+maps/Route14.asm:GenericTrainerBird_keeperJosh#1	1280a2c8f0	Maybe I should lie{BR}and say I'm in the{CONT}heavyweight class…	也许我该撒个谎，说自己是重量级的……	
+maps/Route14.asm:GenericTrainerBird_keeperJosh.SeenText#1	af943d508c	My weight puts me{BR}in the feather-{CONT}weight class!{PARA}…Huh? What do you{BR}mean that doesn't{CONT}sound very strong?	按体重，我属于羽量级！{PARA}……咦？什么叫听起来不怎么强？	
+maps/Route14.asm:GenericTrainerBird_keeperJosh.BeatenText#1	f1f7b4f87b	I lost as lightly{BR}as a feather{CONT}floats!	我输得像羽毛一样轻飘飘的！	
+maps/Route14.asm:GenericTrainerSchoolboyConnor#1	19f4395afb	Don't rush, and{BR}take the road one{CONT}step at a time.{PARA}Great advice!	别着急，路要一步一步走。{PARA}真是个好建议！	
+maps/Route14.asm:GenericTrainerSchoolboyConnor.SeenText#1	6b7fab6f5c	I can't wait to go{BR}home and drop off{CONT}my Bag!	好想快点回家，把包包放下！	
+maps/Route14.asm:GenericTrainerSchoolboyConnor.BeatenText#1	ae51e0ee93	I was in too much{BR}of a hurry.	我太着急了。	
+maps/Route14.asm:GenericTrainerSchoolboyTorin#1	d15b1a10fb	All right! Next{BR}time, I won't make{CONT}any mistakes!	好！下次我一定不会再出错了！	
+maps/Route14.asm:GenericTrainerSchoolboyTorin.SeenText#1	d02bb59ebb	It's good to put{BR}what you learn to{CONT}use immediately!	学到的东西，就该马上用起来！	
+maps/Route14.asm:GenericTrainerSchoolboyTorin.BeatenText#1	581def5eeb	I see. I see.	原来如此，原来如此。	
+maps/Route14.asm:GenericTrainerSchoolboyTravis#1	de318ca334	Maybe I should{BR}join your study{CONT}sessions!	也许我该参加你们的学习会！	
+maps/Route14.asm:GenericTrainerSchoolboyTravis.SeenText#1	7ae7f416be	Do you have after-{BR}school study{CONT}sessions?	你们放学后有学习会吗？	
+maps/Route14.asm:GenericTrainerSchoolboyTravis.BeatenText#1	3d71fc69b9	So strong…	好强……	
+maps/Route14.asm:GenericTrainerTeacherClarice#1	dff7f4a1fb	Don't relax just{BR}'cause you won.{PARA}Once you get home,{BR}you should do a{CONT}full review!	别因为赢了就松懈。{PARA}回到家以后，要好好从头复习一遍！	
+maps/Route14.asm:GenericTrainerTeacherClarice.SeenText#1	9f7746fc86	All right, let's{BR}get this #mon{CONT}battle started!	好了，宝可梦对战开始！	
+maps/Route14.asm:GenericTrainerTeacherClarice.BeatenText#1	87ff64e95a	All right! That{BR}concludes today's{CONT}battle.	好了！今天的对战就上到这里。	
+maps/Route14.asm:Route14SignText#1	420109d3b0	Route 14{PARA}Fuchsia City -{BR}Lavender Town	14号道路{PARA}浅红市～紫苑镇	

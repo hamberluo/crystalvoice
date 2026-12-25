@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/Route1617Gate2F.asm:Route1617Gate2FTutorTrickRoomScript.TutorRefused#1	7d7a75c192	What a pity.	真可惜。	
+maps/Route1617Gate2F.asm:Route1617Gate2FTutorTrickRoomScript.NoSilverLeaf#1	9f0029e86c	But I'll need a{BR}Silver Leaf first,{PARA}so come back when{BR}you get one.	不过，要先给我一片银色叶子。{PARA}等你拿到了再来吧。	
+maps/Route1617Gate2F.asm:Route1617Gate2FTutorTrickRoomScript.TeachMove#1	433f05e8c7	My technique is{BR}pretty clever,{CONT}don't you think?	我这招很巧妙吧？	
+maps/Route1617Gate2F.asm:Route1617Gate2FBinoculars1#1	e6d370eed7	Looked into the{BR}binoculars.{PARA}It's Celadon Dept.{BR}Store!	用望远镜看了看。{PARA}是玉虹百货公司！	
+maps/Route1617Gate2F.asm:Route1617Gate2FBinoculars2#1	1f7dcf4006	Looked into the{BR}binoculars.{PARA}There's a long{BR}path over water!	用望远镜看了看。{PARA}水面上有一条长长的路！	
+maps/Route1617Gate2F.asm:Route1617Gate2FPsychicText#1	e7953a2a30	There's a Psychic{BR}not far from here{PARA}who has the power{BR}to change his{PARA}surroundings in a{BR}#mon battle.{PARA}He's an inspiration{BR}of mine, so I've{PARA}worked on my own{BR}technique.	离这里不远有个超能力者，{PARA}能在宝可梦对战中改变周围的空间。{PARA}我受到他的启发，琢磨出了自己的招式。	
+maps/Route1617Gate2F.asm:Text_Route1617Gate2FTutorTrickRoom#1	9228c3838b	I can teach your{BR}#mon the move{CONT}Trick Room.{PARA}This will let{BR}slower #mon{PARA}outspeed faster{BR}ones for a time.	我可以教你的宝可梦戏法空间这个招式。{PARA}用了以后，速度慢的宝可梦暂时会比快的先行动。	
+maps/Route1617Gate2F.asm:Text_Route1617Gate2FTutorQuestion#1	943b7e9e44	Is a Silver Leaf{BR}a fair price?	收你一片银色叶子，可以吧？	

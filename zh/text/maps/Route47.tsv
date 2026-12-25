@@ -1,0 +1,35 @@
+key	en_hash	en	zh	note
+maps/Route47.asm:GenericTrainerHikerDevin#1	9d085a769c	After a battle,{BR}you should part{CONT}with a laugh!	对战结束之后，就该笑着道别！	
+maps/Route47.asm:TrainerCamperGrant.Script#1	1161f9fb87	See ya!	回头见！	
+maps/Route47.asm:GenericTrainerAceDuoThomandkae1#1	5fd7c3f580	Thom: Your power{BR}is impossible to{CONT}predict!	汤姆：你的实力根本无法预料！	
+maps/Route47.asm:GenericTrainerAceDuoThomandkae2#1	5e1410c27a	Kae: I figured you{BR}were an ordinary{PARA}lone trainer.{BR}Boy, was I wrong!	小凯：我还以为你只是个普通的独行训练家。{PARA}天哪，我错得太离谱了！	
+maps/Route47.asm:GenericTrainerCoupleDuffandeda1#1	694d8656e1	Duff: Thank you{BR}for the awe-{CONT}inspiring battle!	达夫：谢谢你带来这场令人敬佩的对战！	
+maps/Route47.asm:GenericTrainerCoupleDuffandeda2#1	cda281a18c	Eda: You should{BR}find a wonderful{CONT}partner, too.	艾达：你也应该找一个很棒的伴侣。	
+maps/Route47.asm:GenericTrainerCowgirlDaniela#1	c8fb4705d4	Have you ever{BR}tried to ride a{CONT}Tauros?	你试过骑肯泰罗吗？	
+maps/Route47.asm:GenericTrainerGruntF6#1	3a3e8299eb	If we treated{BR}every single{CONT}#mon well,{PARA}how would we{BR}make money?	要是对每一只宝可梦都那么好，我们还怎么赚钱？	
+maps/Route47.asm:GenericTrainerGruntM23#1	a52ccc69d7	It doesn't matter.{BR}You can't beat{CONT}all of us!	没关系。你不可能打败我们所有人！	
+maps/Route47.asm:GenericTrainerGruntM26#1	47fce73b7c	How we treat{BR}#mon is none{CONT}of your business!	我们怎么对待宝可梦，关你什么事！	
+maps/Route47.asm:HikerDevinSeenText#1	7a521fab85	Battles are{BR}battles, so{CONT}let's go!	对战就是对战，来吧！	
+maps/Route47.asm:HikerDevinBeatenText#1	39186978ee	Wah ha ha!	哇哈哈！	
+maps/Route47.asm:CamperGrantSeenText#1	7df134a0ef	I'm not good with{BR}crowds, so I'm{CONT}camping out here{CONT}with my #mon!	我不喜欢人多的地方，所以跟我的宝可梦在这里露营！	
+maps/Route47.asm:CamperGrantBeatenText#1	44b5bf62bf	I should head{BR}deeper into the{CONT}mountain…	我还是往山的更深处去吧……	
+maps/Route47.asm:AceDuoThomandkae1SeenText#1	5bbbca150a	Thom: One plus one{BR}is two. But the{PARA}two of us together{BR}is much stronger!	汤姆：一加一等于二。{PARA}但是我们两个在一起，可比这强得多！	
+maps/Route47.asm:AceDuoThomandkae1BeatenText#1	e535fe1ec0	Thom: That wasn't{BR}what I expected…	汤姆：真是没想到……	
+maps/Route47.asm:AceDuoThomandkae2SeenText#1	56feb4068c	Kae: The two of us{BR}aren't just some{CONT}boring pair!	小凯：我们可不是什么平平无奇的二人组！	
+maps/Route47.asm:AceDuoThomandkae2BeatenText#1	dac6f75791	Kae: You're{BR}unusual, too!	小凯：你也不一般！	
+maps/Route47.asm:CoupleDuffandeda1SeenText#1	f3cd9f8fab	Duff: Watching{BR}over my girlfriend{PARA}makes my heart{BR}soar!	达夫：只要守护着女朋友，我的心就像要飞起来一样！	
+maps/Route47.asm:CoupleDuffandeda1BeatenText#1	f006216326	Duff: I was no{BR}match for you…	达夫：我不是你的对手……	
+maps/Route47.asm:CoupleDuffandeda2SeenText#1	b3a4939947	Eda: My feelings{BR}for my boyfriend{PARA}are as wide and{BR}deep as the ocean.	艾达：我对男朋友的感情，像大海一样宽广深沉。	
+maps/Route47.asm:CoupleDuffandeda2BeatenText#1	8154f38699	Eda: You're really{BR}something…	艾达：你真了不起……	
+maps/Route47.asm:CowgirlDanielaSeenText#1	e868f52981	Hiya, cutie!	嗨呀，小可爱！	
+maps/Route47.asm:CowgirlDanielaBeatenText#1	c89d381a5f	Well aren't you a{BR}feisty one?	哎哟，你可真有股冲劲！	
+maps/Route47.asm:GruntF6SeenText#1	ee67f0cbe7	Why should we{BR}raise #mon like{CONT}ordinary trainers?{PARA}We're Team Rocket!	我们为什么要像普通训练家那样养宝可梦？{PARA}我们可是火箭队！	
+maps/Route47.asm:GruntF6BeatenText#1	f1997fab6c	Who are you?!	你到底是什么人？	
+maps/Route47.asm:GruntM23SeenText#1	d242530f55	Aww, are you here{BR}to save the cute{CONT}little #mon?	哎哟，你是来救那些可爱的小宝可梦的吗？	
+maps/Route47.asm:GruntM23BeatenText#1	21e8d52317	Ack!{BR}You're tough!	呃！你好强！	
+maps/Route47.asm:GruntM26SeenText#1	f5851dc0df	Stop meddling with{BR}our plans!	别再来妨碍我们的计划！	
+maps/Route47.asm:GruntM26BeatenText#1	31235a3961	Just leave us{BR}alone…	你就放过我们吧……	
+maps/Route47.asm:Route47RocketGirlText#1	06390640fa	What are you head-{BR}ing this way for,{CONT}you brat?	你往这边走干什么，臭小鬼？	
+maps/Route47.asm:Route47SealedCaveSign#1	3d75c7c5d0	There's a door-{BR}shaped groove in{CONT}the rock.	岩石上有一个门形的凹槽。	
+maps/Route47.asm:Route47QuietCaveSignText#1	0190a8d10f	Route 47{PARA}West to{BR}Quiet Cave	47号道路{PARA}往西通往安静洞窟	
+maps/Route47.asm:Route47AdvancedTipsSignText#1	536a024e6a	Advanced Tips!{PARA}Some #mon found{BR}in certain areas{PARA}may know a move{BR}unique to that{CONT}area!{PARA}But these moves{BR}can't be remembered{PARA}or inherited via{BR}breeding!	进阶小知识！{PARA}在某些地方遇到的宝可梦，可能会使用那里独有的招式！{PARA}不过，这些招式无法回忆起来，也无法通过培育遗传！	

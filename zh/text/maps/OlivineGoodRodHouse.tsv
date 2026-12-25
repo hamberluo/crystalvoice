@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/OlivineGoodRodHouse.asm:OfferGoodRodText#1	40a92fa9a9	Olivine is on the{BR}sea!{PARA}And if it's on the{BR}sea, there are{CONT}bound to be fish!{PARA}I've fished here{BR}for 30 years.{PARA}Would you like to{BR}face the sea and{CONT}fish?	浅葱市靠着大海！{PARA}既然靠着大海，就一定有鱼！{PARA}我在这里钓了30年的鱼。{PARA}你想不想也面朝大海，钓钓鱼？	
+maps/OlivineGoodRodHouse.asm:GiveGoodRodText#1	48e71ed0fc	Ah, hahah!{BR}We have ourselves{CONT}a new angler!	啊，哈哈！又多了一位钓鱼人！	
+maps/OlivineGoodRodHouse.asm:GaveGoodRodText#1	c89e7ff9b9	Fish aren't found{BR}in the sea alone.{PARA}They go wherever{BR}there is water.	鱼可不是只有海里才有。{PARA}只要有水，哪里都有它们。	
+maps/OlivineGoodRodHouse.asm:DontWantGoodRodText#1	aec5384c07	Whaaat? You don't{BR}like to fish?!{CONT}Incomprehensible!	什——么？你不喜欢钓鱼？真是不可理喻！	
+maps/OlivineGoodRodHouse.asm:HaveGoodRodText#1	91f9eb1099	How are things?{BR}Land the big one?	怎么样？钓到大鱼了吗？	

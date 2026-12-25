@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.IntroText1#1	78bb47ad50	The name's Fergus!{BR}I'm one of top four{PARA}trainers at Cela-{BR}don University.{PARA}They call us the{BR}Celadon Four!{PARA}I'll prove to you{BR}that I earned my{CONT}rep with a battle!	我叫弗格斯！玉虹大学最强的四名训练家之一。{PARA}大家叫我们“玉虹四人组”！{PARA}我的名声可不是吹出来的，打一场你就知道了！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.IntroText2#1	fcf3193cc1	The name's Fergus!{BR}I'm one of the{CONT}Celadon Four!{PARA}You're taking on{BR}all four of us?{PARA}Well then, let's{BR}battle!	我叫弗格斯！玉虹四人组的一员！{PARA}你要挑战我们四个人？{PARA}那好，来对战吧！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.NoBattleText#1	7cff0a89ea	Then don't get in{BR}my way.	那就别挡我的路。	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.SeenText#1	44140c4ba1	We'll show you!{BR}Let's go!	让你见识见识！上吧！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.BeatenText#1	361361465a	No way!	不会吧！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.AfterText1#1	61c71168cb	I've spent so much{BR}time training my{CONT}team, but you beat{CONT}us anyway.{PARA}With your power,{BR}you should take on{PARA}the rest of the{BR}Celadon Four!	我花了那么多时间训练队伍，结果还是输给了你。{PARA}以你的实力，应该去挑战玉虹四人组的其他人！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.AfterText2#1	a2edf098b7	All of the Celadon{BR}Four lost to you?{PARA}You really are{BR}something!{PARA}You've earned this{BR}reward!	玉虹四人组全都输给你了？{PARA}你真有两下子！{PARA}这份奖励是你应得的！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.FinalText#1	1776e3fd17	The Celadon Four{BR}are a big deal{CONT}here, but you're{PARA}making waves in{BR}the real world.{PARA}Keep it up!	玉虹四人组在这里算是名人，{PARA}但你可是在外面的世界掀起了波澜。{PARA}继续加油！	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolLassText#1	205837ade0	Ouch!{PARA}I'm working out a{BR}cramp in my leg.	哎哟！{PARA}我的腿抽筋了，正在揉呢。	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolSwimmer_girlText#1	1ae383ed6e	I applied for a{BR}special program to{PARA}study in the Sea-{BR}foam Islands!{PARA}I need to be pre-{BR}pared for intense{CONT}swimming.	我申请了去双子岛学习的特别课程！{PARA}得为高强度的游泳做好准备。	
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolTeacherText#1	cd1cbe449e	OK, five more{BR}laps!	好，再游五圈！	

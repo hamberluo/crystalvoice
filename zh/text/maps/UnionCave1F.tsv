@@ -1,0 +1,19 @@
+key	en_hash	en	zh	note
+maps/UnionCave1F.asm:GenericTrainerPokemaniacLarry#1	712cd5ff53	Every Friday, you{BR}can hear #mon{PARA}roars from deep{BR}inside the cave.	每到星期五，洞穴深处就会传来宝可梦的吼声。	
+maps/UnionCave1F.asm:GenericTrainerHikerRussell#1	e51c3a31c1	All right, then!{BR}I've decided.{PARA}I'm not leaving{BR}until my #mon{CONT}get tougher!	好！我决定了。{PARA}宝可梦不变强，我就不离开这里！	
+maps/UnionCave1F.asm:GenericTrainerHikerDaniel#1	7e5afd2d1d	I was conned into{BR}buying a Slowpoke-{CONT}Tail.{PARA}I feel sorry for{BR}the poor #mon.	我被人骗了，买了一条呆呆兽尾巴。{PARA}那只宝可梦真可怜啊。	
+maps/UnionCave1F.asm:GenericTrainerFirebreatherBill#1	1879b120cb	On weekends, you{BR}can hear strange{PARA}roars from deep in{BR}the cave.	一到周末，洞穴深处就会传来奇怪的吼声。	
+maps/UnionCave1F.asm:GenericTrainerFirebreatherRay#1	8e9fa4e04d	It's my #mon's{BR}fire that lights{CONT}up this cave.	这个洞穴，是靠我宝可梦的火照亮的。	
+maps/UnionCave1F.asm:GenericTrainerRuin_maniacJones#1	c060357011	The Ruins are hid-{BR}ing something…{CONT}I just know it!	那处遗迹隐藏着什么……我敢肯定！	
+maps/UnionCave1F.asm:HikerRussellSeenText#1	9ac4307b78	You're headed to{BR}Azalea, are you?{PARA}Let my #mon see{BR}if you are good{CONT}enough to battle.	你要去桧皮镇吗？{PARA}让我的宝可梦看看，你的对战实力够不够格。	
+maps/UnionCave1F.asm:HikerRussellBeatenText#1	5bb03317c5	Oh, oh, oh!	哦、哦、哦！	
+maps/UnionCave1F.asm:PokemaniacLarrySeenText#1	2da0ff7190	I roam far and{BR}wide in search of{CONT}#mon.{PARA}Are you looking{BR}for #mon too?{PARA}Then you're my{BR}collecting rival!	我为了找宝可梦，走遍了各地。{PARA}你也在找宝可梦吗？{PARA}那你就是我的收集劲敌！	
+maps/UnionCave1F.asm:PokemaniacLarryBeatenText#1	a7488dfe31	Ugh. My poor #-{BR}mon…	呜。我可怜的宝可梦……	
+maps/UnionCave1F.asm:HikerDanielSeenText#1	0e781c9c5d	Whoa! What a{BR}surprise!{PARA}I didn't expect to{BR}see anyone here!	哇！吓我一跳！{PARA}没想到这里居然有人！	
+maps/UnionCave1F.asm:HikerDanielBeatenText#1	8f18381958	Whoa! I'm beaten{BR}big time!	哇！输得好惨！	
+maps/UnionCave1F.asm:FirebreatherBillSeenText#1	a1a966e2b0	Zubat's Supersonic{BR}keeps confusing{CONT}my #mon.{PARA}I'm seriously{BR}upset about that!	超音蝠的超音波，老是让我的宝可梦混乱。{PARA}真是气死我了！	
+maps/UnionCave1F.asm:FirebreatherBillBeatenText#1	038bb7ba6a	I flamed out!	我的火熄灭了！	
+maps/UnionCave1F.asm:FirebreatherRaySeenText#1	5193a60e6b	If it's light, a{BR}cave isn't scary.{PARA}If you're strong,{BR}#mon aren't{CONT}scary.	只要有光，洞穴就不可怕。{PARA}只要够强，宝可梦就不可怕。	
+maps/UnionCave1F.asm:FirebreatherRayBeatenText#1	c8b82a5c08	Flash!	好刺眼！	ok a flash of light, not the move
+maps/UnionCave1F.asm:Ruin_maniacJonesSeenText#1	aa8e8ad257	Have you explored{BR}the Ruins of Alph?	你探索过阿露福遗迹吗？	
+maps/UnionCave1F.asm:Ruin_maniacJonesBeatenText#1	fdfd910dcb	Gahahah!	嘎哈哈！	

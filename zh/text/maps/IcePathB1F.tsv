@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/IcePathB1F.asm:IcePathB1FSetUpStoneTable.FinishBoulder#1	33f16ee1d0	The boulder fell{BR}through.	大石头掉下去了。	
+maps/IcePathB1F.asm:GenericTrainerBoarderMax#1	c13af925a8	I'm not giving up!	我不会放弃的！	
+maps/IcePathB1F.asm:GenericTrainerSkierBecky#1	8686ce8156	Don't forget to{BR}wear a scarf!	别忘了戴围巾哦！	
+maps/IcePathB1F.asm:BoarderMaxSeenText#1	f8bb9d6683	Blackthorn can't be{BR}much farther…	离烟墨市应该不远了吧……	
+maps/IcePathB1F.asm:BoarderMaxBeatenText#1	0147051624	Wiped out!	摔了个四脚朝天！	
+maps/IcePathB1F.asm:SkierBeckySeenText#1	d727f0e189	I can see my{BR}breath freezing!	我都能看见自己呼出的白气了！	
+maps/IcePathB1F.asm:SkierBeckyBeatenText#1	d7a5ceba8c	Achoo!	阿嚏！	

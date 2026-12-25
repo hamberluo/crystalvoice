@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/BurnedTower1F.asm:GenericTrainerHexManiacTamara#1	8d04e893ea	There are powers{BR}beyond our under-{PARA}standing in the{BR}world…	世上有些力量，不是我们能理解的……	
+maps/BurnedTower1F.asm:GenericTrainerFirebreatherNed#1	75a86f6064	We Firebreathers{BR}know the true{PARA}power of fire{BR}better than{CONT}anyone!	说到火真正的力量，没人比我们吹火人更清楚！	
+maps/BurnedTower1F.asm:BurnedTowerRival_BeforeText#1	a0f7eeb458	…… …… ……{PARA}…Oh, it's you.{PARA}I came looking for{BR}some legendary{PARA}#mon that they{BR}say roosts here.{PARA}But there's{BR}nothing here!{PARA}Nothing after all{BR}the trouble of{PARA}coming to this{BR}dump? No way!{PARA}It's all your{BR}fault!	…… …… ……{PARA}……哦，是你。{PARA}听说这里住着传说的宝可梦，我才来找的。{PARA}结果什么都没有！{PARA}我大老远跑到这种破地方，居然白跑一趟？{PARA}开什么玩笑！{PARA}都怪你！	
+maps/BurnedTower1F.asm:BurnedTowerRival_WinText#1	0815b5e5dd	…Humph!{PARA}This is why I hate{BR}battling wimps.{PARA}There's no{BR}challenge in it.	……哼！{PARA}所以我才讨厌跟弱者对战。{PARA}一点挑战都没有。	
+maps/BurnedTower1F.asm:BurnedTowerRival_AfterText1#1	7c1ecadc77	…Aw, whatever.{PARA}You would never be{BR}able to catch a{PARA}legendary #mon{BR}anyway.	……算了，随便吧。{PARA}反正传说的宝可梦，你也不可能抓得到。	
+maps/BurnedTower1F.asm:BurnedTowerRival_LossText#1	03bb4d672a	…Humph!{PARA}This is why I hate{BR}battling wimps.{PARA}It's just a waste{BR}of my time.	……哼！{PARA}所以我才讨厌跟弱者对战。{PARA}纯粹是浪费时间。	
+maps/BurnedTower1F.asm:BurnedTowerRival_AfterText2#1	c587a6b721	Humph!{PARA}What are you doing{BR}falling into a{PARA}hole? Some genius{BR}you are!{PARA}Serves you right!	哼！{PARA}居然会掉进洞里？你可真聪明！{PARA}活该！	
+maps/BurnedTower1F.asm:BurnedTower1FEusineIntroText#1	3cfbc4394e	Eusine: My name's{BR}Eusine.{PARA}I'm on the trail{BR}of a #mon named{CONT}Suicune.{PARA}And you are…?{PARA}{PLAYER}? Glad to{BR}meet you!{PARA}I heard rumors{BR}that Suicune is in{PARA}this Burned Tower,{BR}so I came to look.{PARA}But where exactly{BR}could it be?	水京：我叫水京。{PARA}我在追寻一只名叫水君的宝可梦。{PARA}你是……？{PARA}{PLAYER}？很高兴认识你！{PARA}听说水君就在这座烧焦塔里，所以我来找它。{PARA}可是，它到底在哪里呢？	
+maps/BurnedTower1F.asm:BurnedTower1FEusineText#1	dc950c135e	Eusine: I heard{BR}that Suicune is in{PARA}this Burned Tower,{BR}so I came to look.{PARA}But where exactly{BR}could it be?	水京：听说水君就在这座烧焦塔里，所以我来找它。{PARA}可是，它到底在哪里呢？	
+maps/BurnedTower1F.asm:BurnedTower1FMortyText#1	2e8842f9e2	Morty: Ecruteak's{BR}Gym Leader has to{PARA}study what are{BR}said to be the{PARA}legendary #mon{BR}--Suicune, Entei{CONT}and Raikou.{PARA}Eusine is here, so{BR}I've decided to{PARA}investigate the{BR}Tower with him.	松叶：身为缘朱道馆的馆主，{PARA}必须研究那几只传说的宝可梦——水君、炎帝和雷公。{PARA}正好水京来了，我就决定和他一起调查这座塔。	
+maps/BurnedTower1F.asm:HexManiacTamaraSeenText#1	96927c15fd	A strange power is{BR}present here…	这里有一股奇异的力量……	
+maps/BurnedTower1F.asm:HexManiacTamaraBeatenText#1	da6f317669	I have lost…	我输了……	
+maps/BurnedTower1F.asm:FirebreatherNedSeenText#1	891ba8a1b0	My soul is on{BR}fire. I'll show{PARA}you how hot it{BR}burns!	我的灵魂在燃烧。让你看看这火有多烫！	
+maps/BurnedTower1F.asm:FirebreatherNedBeatenText#1	abe6eeb59e	Still not hot{BR}enough…	还不够烫……	
+maps/BurnedTower1F.asm:FirebreatherDickBeforeText#1	2fd12adc77	Hey, I'm training{BR}secretly here!{PARA}Don't embarrass me{BR}by looking!	喂，我在这里偷偷修炼呢！{PARA}别盯着我看，怪难为情的！	
+maps/BurnedTower1F.asm:FirebreatherDickBeatenText#1	112ac965d9	I burned down to{BR}white ashes…	我烧成了一把白灰……	
+maps/BurnedTower1F.asm:FirebreatherDickAfterText#1	99441058e2	I was so into my{BR}training that I{PARA}fell down this{BR}hole.	我修炼得太投入，一不留神就从这个洞掉下来了。	

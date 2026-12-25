@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/wilton_overworld.asm:WiltonAskNumber1Text#1	5372723f7d	Eh, our battle was{BR}fun, I'd say…{PARA}When I'm fishing,{BR}I sometimes snag{PARA}items that people{BR}have dropped.{PARA}Do you want them?{BR}What's the number?	嗯，跟你对战，还挺有意思的……{PARA}我钓鱼的时候，偶尔会钓到别人掉的道具。{PARA}你想要吗？电话号码是多少？	
+data/phone/text/wilton_overworld.asm:WiltonAskNumber2Text#1	bab497c749	If I snag an item{BR}while I'm fishing,{PARA}it's yours. What's{BR}your number?	我钓鱼的时候，要是钓到了道具，就送给你。{PARA}你的电话号码是多少？	
+data/phone/text/wilton_overworld.asm:WiltonNumberAcceptedText#1	7b5c3fa532	If I snag anything{BR}good, I'll be sure{CONT}to let you know.	钓到了好东西，我一定告诉你。	
+data/phone/text/wilton_overworld.asm:WiltonNumberDeclinedText#1	ebed5b286a	All right… Come{BR}back if you have a{CONT}change of heart.	好吧……改变主意了就回来。	
+data/phone/text/wilton_overworld.asm:WiltonPhoneFullText#1	3b6ef14415	You can't register{BR}another number.	你存不下别的号码了。	
+data/phone/text/wilton_overworld.asm:WiltonRematchText#1	e19dc355b5	Argh! You startled{BR}Poliwag into{CONT}fleeing again!	啊！你又把蚊香蝌蚪吓跑了！	
+data/phone/text/wilton_overworld.asm:WiltonGiftText#1	a52b62fd6a	So here you are.{PARA}See this?{BR}I snagged it just{PARA}a little while{BR}ago. It's yours.	你来啦。{PARA}看到这个了吗？刚才钓上来的。{PARA}送给你了。	
+data/phone/text/wilton_overworld.asm:WiltonPackFullText#1	75a538c4e5	Your Bag's full?{PARA}I'll give it to{BR}you later.	你的包包满了？{PARA}我待会儿再给你。	

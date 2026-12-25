@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/CliffEdgeGate.asm:ProfOaksAide3Script.Explain#1	c91b09f659	That Macho Brace{BR}helps a #mon{PARA}grow more from{BR}battling, but{CONT}slows it down.	带上强制锻炼器，{PARA}宝可梦在对战中会成长得更多，但是速度会变慢。	
+maps/CliffEdgeGate.asm:ProfOaksAide3Script.NoRoom#1	3fc8a624e2	Oh! I see you{BR}don't have any{CONT}room for this.	哦！你好像没有地方放这个了。	
+maps/CliffEdgeGate.asm:GenericTrainerGruntM12#1	cfa828e095	Yellow Forest is{BR}full of rare{CONT}#mon.{PARA}We're nabbing them{BR}all for ourselves!	黄色森林里全是稀有的宝可梦。{PARA}我们要把它们统统抓走！	
+maps/CliffEdgeGate.asm:CliffEdgeGateReceptionistText#1	b2dcb0b761	Yellow Forest is{BR}this way!{PARA}It's a popular{BR}tourist sight!	去黄色森林请走这边！{PARA}那里是很受欢迎的观光胜地！	
+maps/CliffEdgeGate.asm:ProfOaksAide3HiText#1	3427ff4fc8	Hello there! I'm{BR}Prof.Oak's aide.{PARA}If you caught 45{BR}kinds of #mon,{PARA}I'm supposed to{BR}give you an item.{PARA}So, {PLAYER},{BR}have you caught{PARA}at least 45 kinds{BR}of #mon?	你好！我是大木博士的助手。{PARA}如果你捉到了45种宝可梦，我就要送你一样道具。{PARA}那么，{PLAYER}，你捉到至少45种宝可梦了吗？	
+maps/CliffEdgeGate.asm:ProfOaksAide3UhOhText#1	601ba6108f	Let's see…{BR}Uh-oh! You've only{PARA}caught {NUM:wTempDexOwn,2,3} kinds{BR}of #mon.{PARA}Come back and see{BR}me when you catch{CONT}45 kinds.	我看看……哎呀！你只捉到了{NUM:wTempDexOwn,2,3}种宝可梦。{PARA}等你捉到45种，再来找我吧。	
+maps/CliffEdgeGate.asm:ProfOaksAide3HereYouGoText#1	39c37348d3	Let's see…{BR}Great job! You've{PARA}caught {NUM:wTempDexOwn,2,3} kinds{BR}of #mon.{PARA}Congratulations!{BR}Here you go!	我看看……真厉害！你已经捉到{NUM:wTempDexOwn,2,3}种宝可梦了。{PARA}恭喜你！这个给你！	
+maps/CliffEdgeGate.asm:GruntM12SeenText#1	bf3aae7de8	You're curious{BR}about our plans?{PARA}Beat me and I'll{BR}tell you!	对我们的计划很好奇？{PARA}打赢我就告诉你！	
+maps/CliffEdgeGate.asm:GruntM12BeatenText#1	c66bf9abe0	You were supposed{BR}to lose!	输的应该是你才对啊！	

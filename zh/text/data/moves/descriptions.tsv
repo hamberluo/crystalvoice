@@ -1,13 +1,28 @@
 key	en_hash	en	zh	note
+data/moves/descriptions.asm:Move00Description#1	0543c64b67	?	？	
+data/moves/descriptions.asm:LowKickDescription#1	6b0d6e701a	Deals more damage{NEXT}to heavier foes.	对手越重，造成的伤害越大。	
 data/moves/descriptions.asm:XScissorDescription#1	8ba0294559	Has a high criti-{NEXT}cal hit ratio.	容易击中要害。	
 data/moves/descriptions.asm:AuraSphereDescription#1	2705b6ecfd	An attack that{NEXT}never misses.	必定会命中的招式。	
+data/moves/descriptions.asm:DrainPunchDescription#1	18952c258f	Steals 1/2 of the{NEXT}damage inflicted.	回复HP，相当于造成伤害的1/2。	
+data/moves/descriptions.asm:DrainKissDescription#1	1d18d1a838	Steals 3/4 of the{NEXT}damage inflicted.	回复HP，相当于造成伤害的3/4。	
 data/moves/descriptions.asm:DoubleSlapDescription#1	6efa8e2042	Repeatedly slaps{NEXT}2-5 times.	连续拍打对手2～5次。	
 data/moves/descriptions.asm:FuryStrikesDescription#1	cfbd731b31	Scratches or jabs{NEXT}2-5 times.	连续抓或刺对手2～5次。	
+data/moves/descriptions.asm:PinMissileDescription#1	65ee90ab2d	Fires pins that{NEXT}strike 2-5 times.	发射尖针，连续攻击2～5次。	
+data/moves/descriptions.asm:IcicleSpearDescription#1	439864427b	Fires icicles to{NEXT}hit 2-5 times.	发射冰柱，连续攻击2～5次。	
 data/moves/descriptions.asm:RockBlastDescription#1	7ede072b52	Hurls boulders to{NEXT}hit 2-5 times.	投掷岩石，连续攻击2～5次。	
 data/moves/descriptions.asm:DoubleEdgeDescription#1	cf56d2aa47	A tackle that also{NEXT}hurts the user.	猛撞对手，自己也会受伤。	
+data/moves/descriptions.asm:BraveBirdDescription#1	59f0d85cdb	A charge that also{NEXT}hurts the user.	向对手冲去，自己也会受伤。	
+data/moves/descriptions.asm:IcicleCrashDescription#1	5019fb6c74	An attack that may{NEXT}cause flinching.	有时会使对手畏缩。	
 data/moves/descriptions.asm:GunkShotDescription#1	84744923d5	An attack that may{NEXT}poison the foe.	有时会使对手中毒。	
+data/moves/descriptions.asm:ScaldDescription#1	f0de08eb8a	An attack that may{NEXT}inflict a burn.	有时会使对手灼伤。	
 data/moves/descriptions.asm:SparkDescription#1	5b976e1150	An attack that may{NEXT}cause paralysis.	有时会使对手麻痹。	
+data/moves/descriptions.asm:ZapCannonDescription#1	28fa9c8fe3	An attack that{NEXT}always paralyzes.	必定会使对手麻痹。	
+data/moves/descriptions.asm:BlizzardDescription#1	ea80082caf	An attack that may{NEXT}freeze the foe.	有时会使对手冰冻。	
 data/moves/descriptions.asm:HurricaneDescription#1	67cab56ff6	An attack that may{NEXT}confuse the foe.	有时会使对手混乱。	
+data/moves/descriptions.asm:DynamicpunchDescription#1	24e69d860c	An attack that{NEXT}confuses the foe.	攻击并使对手混乱。	
+data/moves/descriptions.asm:MetalClawDescription#1	be7da61474	An attack that may{NEXT}up user's Attack.	有时会提高自己的攻击。	
+data/moves/descriptions.asm:SteelWingDescription#1	4e8b811e1c	An attack that may{NEXT}up user's Defense.	有时会提高自己的防御。	
+data/moves/descriptions.asm:FlameChargeDescription#1	3b69e78012	An attack that may{NEXT}up user's Speed.	有时会提高自己的速度。	
 data/moves/descriptions.asm:AncientpowerDescription#1	5bb374174c	An attack that may{NEXT}raise all stats.	有时会提高自己的所有能力。	
 data/moves/descriptions.asm:CloseCombatDescription#1	927fcfb355	Lowers the user's{NEXT}Def and Sp.Def.	会降低自己的防御和特防。	
 data/moves/descriptions.asm:PlayRoughDescription#1	1ebede4425	An attack that may{NEXT}lower Attack.	有时会降低对手的攻击。	
@@ -15,21 +30,36 @@ data/moves/descriptions.asm:RockSmashDescription#1	5e27cbdaf4	Removes Reflect{NE
 data/moves/descriptions.asm:IronTailDescription#1	17562c4aea	An attack that may{NEXT}lower Defense.	有时会降低对手的防御。	
 data/moves/descriptions.asm:BubbleBeamDescription#1	336bc37006	An attack that may{NEXT}lower Speed.	有时会降低对手的速度。	
 data/moves/descriptions.asm:BulldozeDescription#1	b1c85451cd	A Ground attack{NEXT}that lowers Speed.	地面属性，降低对手速度的招式。	
+data/moves/descriptions.asm:IcyWindDescription#1	d1caf0c631	An icy attack that{NEXT}lowers Speed.	冰属性，降低对手速度的招式。	
+data/moves/descriptions.asm:MoonblastDescription#1	24373ba46f	An attack that may{NEXT}lower Sp.Atk.	有时会降低对手的特攻。	
+data/moves/descriptions.asm:FocusBlastDescription#1	51ad0f86ac	An attack that may{NEXT}lower Sp.Def.	有时会降低对手的特防。	
 data/moves/descriptions.asm:MudSlapDescription#1	4ef297513c	An attack that{NEXT}lowers accuracy.	攻击并降低对手的命中率。	
+data/moves/descriptions.asm:OctazookaDescription#1	b622eb803f	An attack that may{NEXT}lower accuracy.	有时会降低对手的命中率。	
+data/moves/descriptions.asm:SonicboomDescription#1	e14c7f4dba	Always inflicts{NEXT}20HP damage.	必定造成20点伤害。	
 data/moves/descriptions.asm:DragonRageDescription#1	6b65d37101	Always inflicts{NEXT}40HP damage.	必定造成40点伤害。	
 data/moves/descriptions.asm:NightShadeDescription#1	09c050a956	Damage equals the{NEXT}user's level.	造成与自己等级相同的伤害。	
 data/moves/descriptions.asm:PoisonpowderDescription#1	7fe5404153	A move that may{NEXT}poison the foe.	使对手中毒。	
+data/moves/descriptions.asm:WillOWispDescription#1	f3b67a6c66	A move that may{NEXT}burn the foe.	使对手灼伤。	
 data/moves/descriptions.asm:ThunderWaveDescription#1	143d13e54c	A move that{NEXT}paralyzes the foe.	使对手麻痹。	
 data/moves/descriptions.asm:GlareDescription#1	8ec6d80265	A move that may{NEXT}paralyze the foe.	使对手麻痹。	
 data/moves/descriptions.asm:HypnosisDescription#1	6b3b80c3d7	May cause the foe{NEXT}to fall asleep.	使对手陷入睡眠。	
+data/moves/descriptions.asm:SporeDescription#1	a38c4c6f38	A move that puts{NEXT}the foe to sleep.	使对手陷入睡眠。	
+data/moves/descriptions.asm:ToxicDescription#1	63ee9c7398	A Poison move with{NEXT}increasing damage.	使对手中毒，伤害会逐回合增加。	
 data/moves/descriptions.asm:SweetKissDescription#1	bbaa14ec24	A move that may{NEXT}confuse the foe.	使对手混乱。	
 data/moves/descriptions.asm:DefenseCurlDescription#1	12e1d11613	Raises the user's{NEXT}Defense.	提高自己的防御。	
+data/moves/descriptions.asm:DoubleTeamDescription#1	919d764825	Raises the user's{NEXT}evasiveness.	提高自己的闪避率。	
 data/moves/descriptions.asm:FocusEnergyDescription#1	26460a8b6b	Raises the criti-{NEXT}cal hit ratio.	使攻击更容易击中要害。	
 data/moves/descriptions.asm:SwordsDanceDescription#1	3dd2cb2b79	Sharply raises the{NEXT}user's Attack.	大幅提高自己的攻击。	
+data/moves/descriptions.asm:BarrierDescription#1	54b6108db3	Sharply raises the{NEXT}user's Defense.	大幅提高自己的防御。	
 data/moves/descriptions.asm:AgilityDescription#1	cbeba22111	Sharply raises the{NEXT}user's Speed.	大幅提高自己的速度。	
 data/moves/descriptions.asm:NastyPlotDescription#1	285d5ae771	Sharply raises the{NEXT}user's Sp.Atk.	大幅提高自己的特攻。	
+data/moves/descriptions.asm:AmnesiaDescription#1	e23ccf4f74	Sharply raises the{NEXT}user's Sp.Def.	大幅提高自己的特防。	
 data/moves/descriptions.asm:MinimizeDescription#1	e6479a04bc	Sharply raises the{NEXT}user's evasiveness.	大幅提高自己的闪避率。	
 data/moves/descriptions.asm:GrowthDescription#1	163f80c52c	Raises the user's{NEXT}Atk and Sp.Atk.	提高自己的攻击和特攻。	
+data/moves/descriptions.asm:BulkUpDescription#1	da3cfaab25	Raises the user's{NEXT}Atk and Def.	提高自己的攻击和防御。	
+data/moves/descriptions.asm:CalmMindDescription#1	cc0ab4db09	Raises the user's{NEXT}Sp.Atk and Sp.Def.	提高自己的特攻和特防。	
+data/moves/descriptions.asm:DragonDanceDescription#1	9265c7627c	Raises the user's{NEXT}Attack and Speed.	提高自己的攻击和速度。	
+data/moves/descriptions.asm:HoneClawsDescription#1	160c0e70fa	Raises the user's{NEXT}Atk and accuracy.	提高自己的攻击和命中率。	
 data/moves/descriptions.asm:GrowlDescription#1	149c4ecb2b	A move that lowers{NEXT}the foe's Attack.	降低对手的攻击。	
 data/moves/descriptions.asm:LeerDescription#1	60cc2fe464	A move that lowers{NEXT}the foe's Defense.	降低对手的防御。	
 data/moves/descriptions.asm:StringShotDescription#1	88d1219a67	A move that lowers{NEXT}the foe's Speed.	降低对手的速度。	
@@ -37,51 +67,120 @@ data/moves/descriptions.asm:FlashDescription#1	8bedb3fdd3	A move that lowers{NEX
 data/moves/descriptions.asm:CharmDescription#1	00b807f2cd	Sharply lowers the{NEXT}foe's Attack.	大幅降低对手的攻击。	
 data/moves/descriptions.asm:ScreechDescription#1	b9cc81a411	Sharply lowers the{NEXT}foe's Defense.	大幅降低对手的防御。	
 data/moves/descriptions.asm:ScaryFaceDescription#1	6f2a30ea05	Sharply lowers the{NEXT}foe's Speed.	大幅降低对手的速度。	
+data/moves/descriptions.asm:HazeDescription#1	9ec65a3d50	Eliminates all{NEXT}stat changes.	消除所有能力变化。	
 data/moves/descriptions.asm:SafeguardDescription#1	ec5c31a156	Prevents all{NEXT}status problems.	防止陷入任何异常状态。	
 data/moves/descriptions.asm:ReflectDescription#1	315debd8ac	Raises Defense{NEXT}with a barrier.	用屏障提高防御。	
 data/moves/descriptions.asm:LightScreenDescription#1	dd5e4923d0	Raises Sp.Def with{NEXT}a wall of light.	用光墙提高特防。	
+data/moves/descriptions.asm:RecoverDescription#1	e8d147b549	Restores HP by 1/2{NEXT}the max HP.	回复最大HP的1/2。	
+data/moves/descriptions.asm:FreshSnackDescription#1	0dae19dcfb	Restores HP by 1/2{NEXT}the user's max HP.	回复自己最大HP的1/2。	
 data/moves/descriptions.asm:RoostDescription#1	cc4070b375	Lands to restore{NEXT}1/2 the max HP.	降落休息，回复最大HP的1/2。	
+data/moves/descriptions.asm:OutrageDescription#1	fad214806f	Works 2-3 turns{NEXT}and confuses user.	连续攻击2～3回合，之后自己会混乱。	
 data/moves/descriptions.asm:WrapDescription#1	253c987544	Traps the foe for{NEXT}2-5 turns.	困住对手2～5回合。	
+data/moves/descriptions.asm:TrickRoomDescription#1	8663e9fe34	Slow #mon move{NEXT}first for 5 turns.	5回合内，慢的宝可梦会先行动。	
+data/moves/descriptions.asm:ExplosionDescription#1	10e67ef7b4	Very powerful but{NEXT}makes user faint.	威力非常强大，但自己会陷入濒死。	
+data/moves/descriptions.asm:EndureDescription#1	f6e0933f92	Endures any hit{NEXT}with at least 1HP.	受到任何攻击，都至少保留1点HP。	
+data/moves/descriptions.asm:FalseSwipeDescription#1	fcc4ad469d	Leaves the foe{NEXT}with at least 1HP.	至少会让对手保留1点HP。	
+data/moves/descriptions.asm:SolarBeamDescription#1	9fef319eb1	1st turn: Prepare{NEXT}2nd turn: Attack	第1回合蓄力，第2回合攻击。	
+data/moves/descriptions.asm:FlyDescription#1	1b45c24e55	1st turn: Fly{NEXT}2nd turn: Attack	第1回合飞起，第2回合攻击。	
+data/moves/descriptions.asm:GigaImpactDescription#1	bb036bfe0a	1st turn: Attack{NEXT}2nd turn: Rest	第1回合攻击，第2回合休息。	
+data/moves/descriptions.asm:DigDescription#1	134c10500c	1st turn: Burrow{NEXT}2nd turn: Attack	第1回合钻入地下，第2回合攻击。	
+data/moves/descriptions.asm:AcrobaticsDescription#1	139c7234fc	Damage doubles if{NEXT}user has no item.	自己没有携带道具时，伤害会变成2倍。	
+data/moves/descriptions.asm:HexDescription#1	e9621f27cf	Damage doubles if{NEXT}foe has status.	对手有异常状态时，伤害会变成2倍。	
+data/moves/descriptions.asm:AvalancheDescription#1	c0d674724e	Damage doubles if{NEXT}user is hit first.	自己先受到攻击时，伤害会变成2倍。	
+data/moves/descriptions.asm:VenoshockDescription#1	4e70e08194	Damage doubles if{NEXT}foe is poisoned.	对手中毒时，伤害会变成2倍。	
 data/moves/descriptions.asm:RainDanceDescription#1	7ffe88383b	Boosts Water-type{NEXT}moves for 5 turns.	5回合内，提高水属性招式的威力。	
+data/moves/descriptions.asm:SunnyDayDescription#1	5d22cf5bca	Boosts Fire-type{NEXT}moves for 5 turns.	5回合内，提高火属性招式的威力。	
+data/moves/descriptions.asm:HailDescription#1	09f1421546	Inflicts damage{NEXT}every turn.	每回合都会造成伤害。	
+data/moves/descriptions.asm:VoltSwitchDescription#1	7c62787d25	Switches out after{NEXT}making its attack.	攻击之后，换下场。	
 data/moves/descriptions.asm:FirePunchDescription#1	f539cf451b	A fiery punch. May{NEXT}cause a burn.	火焰拳头，有时会使对手灼伤。	
+data/moves/descriptions.asm:IcePunchDescription#1	5829a58731	An icy punch. May{NEXT}cause freezing.	冰冻拳头，有时会使对手冰冻。	
 data/moves/descriptions.asm:ThunderpunchDescription#1	8f504ef2fe	An electric punch.{NEXT}It may paralyze.	带电的拳头，有时会使对手麻痹。	
+data/moves/descriptions.asm:CounterDescription#1	3805a5406c	Returns a physical{NEXT}attack double.	以2倍的伤害奉还物理攻击。	
+data/moves/descriptions.asm:MirrorCoatDescription#1	063d291b21	Returns a special{NEXT}attack double.	以2倍的伤害奉还特殊攻击。	
+data/moves/descriptions.asm:SpikesDescription#1	1d7e12d5fe	Hurts foes when{NEXT}they switch in.	使替换上场的对手受伤。	
 data/moves/descriptions.asm:ToxicSpikesDescription#1	54f4dd5373	Poisons foes when{NEXT}they switch in.	使替换上场的对手中毒。	
 data/moves/descriptions.asm:QuickAttackDescription#1	5824a9eb89	Lets the user get{NEXT}in the first hit.	必定能够先制攻击。	
 data/moves/descriptions.asm:AquaJetDescription#1	41bc46e32e	A speedy lunge.{NEXT}Always goes first.	高速撞击，必定能够先制攻击。	
+data/moves/descriptions.asm:IceShardDescription#1	3a22715060	Hurls icy shards.{NEXT}Always goes first.	投掷冰块，必定能够先制攻击。	
 data/moves/descriptions.asm:MachPunchDescription#1	0f2c3fac0b	A fast punch that{NEXT}always goes first.	迅速出拳，必定能够先制攻击。	
+data/moves/descriptions.asm:BulletPunchDescription#1	e893ccaa7a	A tough punch that{NEXT}always goes first.	坚硬的拳头，必定能够先制攻击。	
 data/moves/descriptions.asm:ExtremespeedDescription#1	8897ec805c	A powerful first-{NEXT}strike attack.	威力强大的先制攻击。	
 data/moves/descriptions.asm:ScratchDescription#1	344bec4b43	Scratches with{NEXT}sharp claws.	用锐利的爪子抓对手。	
 data/moves/descriptions.asm:PeckDescription#1	79823d8c32	Jabs the foe with{NEXT}a beak, etc.	用尖嘴等刺向对手。	
 data/moves/descriptions.asm:VineWhipDescription#1	3dc0326ddd	Whips the foe with{NEXT}slender vines.	用细长的藤蔓抽打对手。	
+data/moves/descriptions.asm:DragonClawDescription#1	4607547049	Slashes the foe{NEXT}with sharp claws.	用锐利的爪子斩裂对手。	
 data/moves/descriptions.asm:CutDescription#1	062451d5e6	Cuts using claws,{NEXT}scythes, etc.	用爪子、镰刀等切斩对手。	
 data/moves/descriptions.asm:XScissorDescription#2	633cc86d1f	Slashes foe with{NEXT}scythes or claws.	用镰刀或爪子斩裂对手。	
 data/moves/descriptions.asm:GustDescription#1	df923b880e	Whips up a strong{NEXT}gust of wind.	刮起强风攻击对手。	
+data/moves/descriptions.asm:WingAttackDescription#1	a090847bce	Strikes the foe{NEXT}with wings.	用翅膀拍打对手。	
 data/moves/descriptions.asm:TackleDescription#1	ce61f50db3	A full-body charge{NEXT}attack.	用整个身体撞向对手。	
 data/moves/descriptions.asm:HornAttackDescription#1	6fa216486f	An attack using a{NEXT}horn to jab.	用尖角刺向对手。	
+data/moves/descriptions.asm:DoubleKickDescription#1	6cd9066ef9	A double kicking{NEXT}attack.	连踢两次的攻击。	
+data/moves/descriptions.asm:PayDayDescription#1	2a63ed711b	Throws coins. Gets{NEXT}them back later.	投掷金币攻击，之后可以捡回来。	
+data/moves/descriptions.asm:SuckerPunchDescription#1	79601e68ab	Attacks before the{NEXT}foe does.	抢在对手之前攻击。	
+data/moves/descriptions.asm:DazzlingleamDescription#1	476276f990	Dazzles with a{NEXT}powerful flash.	用强烈的闪光攻击对手。	
 data/moves/descriptions.asm:RoarDescription#1	6b845e4312	Scares wild foes{NEXT}to end battle.	吓跑野生宝可梦，结束战斗。	
 data/moves/descriptions.asm:DisableDescription#1	e0d15841b0	Disables the foe's{NEXT}most recent move.	让对手无法使用刚才用过的招式。	
 data/moves/descriptions.asm:WaterGunDescription#1	ca2896a069	Squirts water to{NEXT}attack.	喷水攻击对手。	
+data/moves/descriptions.asm:SurfDescription#1	dc8bfd1ce4	A strong Water-{NEXT}type attack.	强劲的水属性攻击。	
+data/moves/descriptions.asm:HydroPumpDescription#1	42e82c9236	A powerful Water-{NEXT}type attack.	威力强大的水属性攻击。	
+data/moves/descriptions.asm:DrillPeckDescription#1	a65f3f9184	A strong, spin-{NEXT}ning-peck attack.	边旋转边用尖嘴啄的强力攻击。	
+data/moves/descriptions.asm:StrengthDescription#1	1c8aea22bc	A powerful physi-{NEXT}cal attack.	威力强大的物理攻击。	
+data/moves/descriptions.asm:LeechSeedDescription#1	b2dcb91282	Steals HP from the{NEXT}foe on every turn.	每回合吸取对手的HP。	
 data/moves/descriptions.asm:RockThrowDescription#1	6ea10bf3f9	Drops rocks on the{NEXT}enemy.	向对手投掷岩石。	
+data/moves/descriptions.asm:EarthquakeDescription#1	b9845b58cc	Tough but useless{NEXT}vs. flying foes.	威力强大，但打不中飞着的对手。	
 data/moves/descriptions.asm:RageDescription#1	3a5679f66d	Raises Attack if{NEXT}the user is hit.	受到攻击时，会提高自己的攻击。	
+data/moves/descriptions.asm:TeleportDescription#1	8997af4375	A move for fleeing{NEXT}from battle.	用来逃离战斗的招式。	
 data/moves/descriptions.asm:DragonPulseDescription#1	5c07c976fa	Attacks foe with{NEXT}a shock wave.	用冲击波攻击对手。	
+data/moves/descriptions.asm:AquaTailDescription#1	07439179f0	Swings tail like a{NEXT}wave in a storm.	像狂风中的巨浪一样挥动尾巴。	
 data/moves/descriptions.asm:MetronomeDescription#1	43ddd19e10	Randomly uses any{NEXT}#mon move.	从宝可梦的所有招式中，随机使出一个。	
+data/moves/descriptions.asm:SkillSwapDescription#1	7b9b1416a8	Swaps abilities{NEXT}with the foe.	与对手互换特性。	
+data/moves/descriptions.asm:HiJumpKickDescription#1	dacc790499	May miss and hurt{NEXT}the user.	如果没有命中，自己会受伤。	
 data/moves/descriptions.asm:DreamEaterDescription#1	9a0dd497e6	Steals HP from a{NEXT}sleeping victim.	吸取睡着的对手的HP。	
+data/moves/descriptions.asm:TransformDescription#1	66ef4e1f5b	The user assumes{NEXT}the foe's guise.	自己变成对手的样子。	
 data/moves/descriptions.asm:SplashDescription#1	f7e7f51a0e	Has no effect{NEXT}whatsoever.	没有任何效果。	
+data/moves/descriptions.asm:BonemerangDescription#1	530960c7ce	An attack that{NEXT}strikes twice.	连续攻击2次。	
+data/moves/descriptions.asm:RestDescription#1	141d268e2e	Sleep for 2 turns{NEXT}to fully recover.	睡2回合，完全恢复。	
+data/moves/descriptions.asm:ConversionDescription#1	34b4a52b67	Change user's type{NEXT}to a move's type.	把自己的属性变得与某个招式相同。	
+data/moves/descriptions.asm:TriAttackDescription#1	d96166e9c1	Fires three kinds{NEXT}of beams at once.	同时发射3种光线。	
+data/moves/descriptions.asm:SuperFangDescription#1	e885d5d6bf	Cuts the foe's HP{NEXT}by 1/2.	使对手的HP减少1/2。	
+data/moves/descriptions.asm:SubstituteDescription#1	1140dd8405	Makes a decoy with{NEXT}1/4 user's max HP.	用自己最大HP的1/4制造替身。	
 data/moves/descriptions.asm:StruggleDescription#1	debef11379	Used only if all{NEXT}PP are exhausted.	只有在所有PP用尽后才能使用。	
+data/moves/descriptions.asm:SketchDescription#1	6a1b6df9e3	Copies the foe's{NEXT}move permanently.	永久学会对手使用的招式。	
 data/moves/descriptions.asm:ThiefDescription#1	b05922c54b	An attack that may{NEXT}steal a held item.	有时会偷走对手携带的道具。	
+data/moves/descriptions.asm:FacadeDescription#1	93cce13980	Double damage with{NEXT}Psn, Brn, or Prz.	中毒、灼伤或麻痹时，伤害会变成2倍。	
+data/moves/descriptions.asm:HyperVoiceDescription#1	8c13126623	Attack the foe{NEXT}with sound waves.	用声波攻击对手。	
 data/moves/descriptions.asm:CurseDescription#1	f232c2bf0c	Works differently{NEXT}for Ghost-types.	幽灵属性的宝可梦使用时，效果会不同。	
 data/moves/descriptions.asm:ReversalDescription#1	12c59e7fac	Stronger if the{NEXT}user's HP is low.	自己的HP越少，威力越大。	
+data/moves/descriptions.asm:SeedBombDescription#1	1f646991e7	Slams a barrage of{NEXT}seeds at the foe.	把大量种子砸向对手。	
+data/moves/descriptions.asm:ProtectDescription#1	d8b5b15f8c	Foils attack that{NEXT}turn. It may fail.	防住当回合的攻击，但有时会失败。	
+data/moves/descriptions.asm:BellyDrumDescription#1	e8005829b0	Sacrifices HP to{NEXT}maximize Attack.	消耗HP，把攻击提高到最大。	
 data/moves/descriptions.asm:ForesightDescription#1	0e36328fec	Negates foe's eva-{NEXT}sion and immunity.	无视对手的闪避率和属性免疫。	
+data/moves/descriptions.asm:DestinyBondDescription#1	eca3d86bf9	The foe faints if{NEXT}the user does.	自己陷入濒死时，对手也会一起濒死。	
 data/moves/descriptions.asm:PerishSongDescription#1	c692b6231d	Both user and foe{NEXT}faint in 3 turns.	3回合后，双方都会陷入濒死。	
+data/moves/descriptions.asm:PowerGemDescription#1	e8bb20e972	Attacks with a ray{NEXT}of gem-like light.	发射宝石般的光芒进行攻击。	
 data/moves/descriptions.asm:RolloutDescription#1	d627f1dde5	Attacks 5 turns{NEXT}with rising power.	连续攻击5回合，威力逐渐增强。	
+data/moves/descriptions.asm:SwaggerDescription#1	820c626eee	Causes confusion{NEXT}but raises Attack.	使对手混乱，但会提高对手的攻击。	
+data/moves/descriptions.asm:ShellSmashDescription#1	4db54b079e	Lowers defenses,{NEXT}raises offenses.	降低防御和特防，提高攻击、特攻和速度。	
 data/moves/descriptions.asm:BugBiteDescription#1	656226b78e	Bites the foe and{NEXT}eats a held Berry.	咬住对手，吃掉它携带的树果。	
 data/moves/descriptions.asm:MeanLookDescription#1	37ba91cc52	Prevents fleeing{NEXT}or switching.	让对手无法逃走或替换。	
+data/moves/descriptions.asm:AttractDescription#1	a9ad044ec7	Makes the opposite{NEXT}gender infatuated.	使异性的对手着迷。	
+data/moves/descriptions.asm:SleepTalkDescription#1	f8d7a62e18	Randomly attacks{NEXT}while asleep.	睡着时，随机使出自己的招式。	
 data/moves/descriptions.asm:HealBellDescription#1	825f4beb55	Eliminates all{NEXT}status problems.	治愈我方全员的异常状态。	
+data/moves/descriptions.asm:ReturnDescription#1	2462f75086	An attack that is{NEXT}based on loyalty.	越亲密，威力越大的招式。	
+data/moves/descriptions.asm:PsystrikeDescription#1	e1ca33d151	A wave that does{NEXT}physical damage.	发出能造成物理伤害的念波。	
+data/moves/descriptions.asm:PainSplitDescription#1	19c11c961e	Adds user & foe's{NEXT}HPs. Shares total.	把双方的HP相加，再平分。	
 data/moves/descriptions.asm:MagnitudeDescription#1	0f1f59a3ef	A Ground attack{NEXT}with random power.	地面属性，威力不固定的招式。	
+data/moves/descriptions.asm:MegahornDescription#1	e9dc49f04c	A powerful charge{NEXT}attack.	猛烈地冲向对手的强力攻击。	
 data/moves/descriptions.asm:PowerWhipDescription#1	362f4db6ae	A violent lash{NEXT}attack.	猛烈地抽打对手。	
+data/moves/descriptions.asm:DragonbreathDescription#1	b2ad8c7363	A strong breath{NEXT}attack.	用强烈的吐息攻击对手。	
+data/moves/descriptions.asm:BatonPassDescription#1	d0c0f85460	Switches while{NEXT}keeping effects.	与同伴替换，并延续自己的各种效果。	
 data/moves/descriptions.asm:EncoreDescription#1	40f4f6aa54	Makes the foe re-{NEXT}peat 2-6 times.	让对手连续2～6次使用同一招式。	
 data/moves/descriptions.asm:PursuitDescription#1	64acf766ed	Heavily strikes{NEXT}switching #mon.	重创正要替换的宝可梦。	
 data/moves/descriptions.asm:RapidSpinDescription#1	f387b83b47	A high-speed{NEXT}spinning attack.	高速旋转着撞向对手。	
 data/moves/descriptions.asm:HealingLightDescription#1	cd2dba3928	Restores HP based{NEXT}on weather.	回复HP，回复量随天气而变。	
+data/moves/descriptions.asm:KnockOffDescription#1	be0d6c6802	Slaps down the{NEXT}foe's held item.	打落对手携带的道具。	
 data/moves/descriptions.asm:HiddenPowerDescription#1	bee9f7ec2e	The type varies{NEXT}with the #mon.	属性因使用的宝可梦而异。	
 data/moves/descriptions.asm:FutureSightDescription#1	d09c153bda	An attack that{NEXT}hits on 3rd turn.	在第3回合攻击对手。	
+data/moves/descriptions.asm:GyroBallDescription#1	520180b886	Does more damage{NEXT}at lower speed.	自己的速度越慢，伤害越大。	
+data/moves/descriptions.asm:TrickDescription#1	a01bdf3f52	Swaps held items{NEXT}with the foe.	与对手互换携带的道具。	

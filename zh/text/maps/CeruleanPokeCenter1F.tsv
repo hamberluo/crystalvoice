@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/CeruleanPokeCenter1F.asm:PokemonJournalMistyScript#1	82d71692ee	#mon Journal{PARA}Special Feature:{BR}Leader Misty!{PARA}Misty is said to{BR}worship Lorelei,{PARA}a former member of{BR}the Elite Four.	宝可梦日志{PARA}本期专题：馆主小霞！{PARA}据说小霞非常崇拜前任四天王科拿。	
+maps/CeruleanPokeCenter1F.asm:CeruleanPokeCenter1FGymGuyScript#1	a199ae17a8	The Magnet Train{BR}travels at over{PARA}340 mph. It goes{BR}between Kanto and{PARA}Johto in almost no{BR}time at all.{PARA}It really makes{BR}Johto accessible.	磁浮列车的时速超过340英里。{PARA}往来关都和城都，几乎一眨眼就到。{PARA}去城都真的方便多了。	
+maps/CeruleanPokeCenter1F.asm:CeruleanPokeCenter1FGymGuyScript.MetricText#1	7a2765b632	The Magnet Train{BR}travels at over{PARA}550 kph. It goes{BR}between Kanto and{PARA}Johto in almost no{BR}time at all.{PARA}It really makes{BR}Johto accessible.	磁浮列车的时速超过550公里。{PARA}往来关都和城都，几乎一眨眼就到。{PARA}去城都真的方便多了。	
+maps/CeruleanPokeCenter1F.asm:CeruleanPokeCenter1FSuperNerdText#1	8ff2d9722f	For battles, I'd{BR}much rather use{PARA}#mon I've been{BR}raising, even if{PARA}they're weaker{BR}than some newly{CONT}caught #mon.	对战的时候，我更想用自己一直培育的宝可梦，{PARA}哪怕它们比刚捉到的宝可梦弱一些。	

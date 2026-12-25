@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/ShamoutiIsland.asm:ShamoutiIslandAlolanExeggutorScript#1	758ed46a94	The weird tree is…{BR}fast asleep?{PARA}Is it a #mon?	这棵奇怪的树……睡得很香？{PARA}难道是宝可梦？	
+maps/ShamoutiIsland.asm:ShamoutiIslandAlolanExeggutorScript.PokeFluteText#1	cb9e4f0b5a	The #gear was{BR}placed near the{CONT}weird tree…	把宝可装置放在了奇怪的树旁边……	
+maps/ShamoutiIsland.asm:ShamoutiIslandAlolanExeggutorScript.WokeUpText#1	c7394232c1	The #mon{BR}woke up!	宝可梦醒来了！	
+maps/ShamoutiIsland.asm:ShamoutiIslandWilhomenaScript.Text2#1	935e3bb9af	A shiny Pikachu{BR}would be a real{CONT}“Pikablu”.{PARA}I've never found{BR}one, but I'm very{PARA}happy with my{BR}little Marill.	异色的皮卡丘，才是真正的“皮卡布鲁”吧。{PARA}我一直没有找到，{PARA}不过有了我的小玛力露，我已经很幸福了。	
+maps/ShamoutiIsland.asm:ShamoutiIslandWilhomenaScript.Text1#1	6273c15101	Hello again! Let{BR}me give you that{CONT}souvenir.	又见面了！我把那份纪念品送给你吧。	
+maps/ShamoutiIsland.asm:ShamoutiIslandPikabluText#1	27394538a6	Pikablu: Rill!	皮卡布鲁：露哩！	
+maps/ShamoutiIsland.asm:ShamoutiIslandFisherText#1	8b75f9f4a9	Today we're dancing{BR}for no reason. ♪{PARA}Someday we'll{BR}disappear for no{CONT}reason.{PARA}…You thought we'd{BR}block the road?{PARA}That would be{BR}rude!	今天，我们毫无理由地跳着舞。♪{PARA}总有一天，我们也会毫无理由地消失。{PARA}……你以为我们会挡住路吗？{PARA}那也太没礼貌了！	
+maps/ShamoutiIsland.asm:ShamoutiIslandSignText#1	6c1a390457	Shamouti Island	亚西亚岛	
+maps/ShamoutiIsland.asm:ShamoutiHotelSignText#1	4606c4edd0	Shamouti Hotel	亚西亚酒店	
+maps/ShamoutiIsland.asm:ShamoutiTouristCenterSignText#1	babf7c590d	Shamouti Tourist{BR}Center	亚西亚游客中心	

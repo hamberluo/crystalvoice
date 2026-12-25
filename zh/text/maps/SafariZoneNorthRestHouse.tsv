@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/SafariZoneNorthRestHouse.asm:GenericTrainerCoupleErikandsara1#1	669388dbca	Erik: I used to{BR}get lost in the{CONT}Safari Zone.{PARA}Now it's become{BR}our favorite{CONT}quiet spot.	埃里：我以前常在狩猎地带迷路。{PARA}现在，这里成了我们最喜欢的清静地方。	ok 情侣组合里叫埃里
+maps/SafariZoneNorthRestHouse.asm:GenericTrainerCoupleErikandsara1.SeenText#1	b105e61317	Erik: You found{BR}our secret spot?!	埃里：你找到了我们的秘密地点？！	ok 情侣组合里叫埃里
+maps/SafariZoneNorthRestHouse.asm:GenericTrainerCoupleErikandsara1.BeatenText#1	899195db5c	Erik: Not so{BR}secret now…	埃里：现在不怎么秘密了……	ok 情侣组合里叫埃里
+maps/SafariZoneNorthRestHouse.asm:GenericTrainerCoupleErikandsara2#1	1630182f2b	Sara: We had our{BR}first date at the{CONT}Safari Zone.{PARA}It's been three{BR}years now!	莎拉：我们第一次约会就是在狩猎地带。{PARA}到现在已经三年了！	
+maps/SafariZoneNorthRestHouse.asm:GenericTrainerCoupleErikandsara2.SeenText#1	ce9faeb795	Sara: You found{BR}our secret spot?!	莎拉：你找到了我们的秘密地点？！	
+maps/SafariZoneNorthRestHouse.asm:GenericTrainerCoupleErikandsara2.BeatenText#1	99e41258b4	Sara: Not so{BR}secret now…	莎拉：现在不怎么秘密了……	

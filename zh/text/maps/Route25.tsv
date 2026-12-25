@@ -1,0 +1,30 @@
+key	en_hash	en	zh	note
+maps/Route25.asm:GenericTrainerSchoolboyDudley#1	94d968857b	I did my best.{BR}I have no regrets.	我尽了全力。没有什么遗憾。	
+maps/Route25.asm:GenericTrainerLassEllen#1	94d968857b	I did my best.{BR}I have no regrets.	我尽了全力。没有什么遗憾。	
+maps/Route25.asm:GenericTrainerSchoolboyJoe#1	94d968857b	I did my best.{BR}I have no regrets.	我尽了全力。没有什么遗憾。	
+maps/Route25.asm:GenericTrainerLassLaura#1	94d968857b	I did my best.{BR}I have no regrets.	我尽了全力。没有什么遗憾。	
+maps/Route25.asm:GenericTrainerCamperLloyd#1	94d968857b	I did my best.{BR}I have no regrets.	我尽了全力。没有什么遗憾。	
+maps/Route25.asm:GenericTrainerLassShannon#1	94d968857b	I did my best.{BR}I have no regrets.	我尽了全力。没有什么遗憾。	
+maps/Route25.asm:GenericTrainerSupernerdPat#1	dcd386d915	I'm sorry… I won't{BR}cheat anymore…	对不起……我再也不作弊了……	
+maps/Route25.asm:SchoolboyDudleySeenText#1	8f6d24bd59	Beat the six of us{BR}trainers to win a{CONT}fabulous prize!{PARA}Think you've got{BR}what it takes?	打败我们六个训练家，就能赢得超棒的奖品！{PARA}你觉得自己能行吗？	
+maps/Route25.asm:SchoolboyDudleyBeatenText#1	a49e2db95a	Whoo! Good stuff.	呜哇！真不错。	
+maps/Route25.asm:LassEllenSeenText#1	0381255168	I'm second.{BR}Now it's serious!	第二个是我。现在才动真格的！	
+maps/Route25.asm:LassEllenBeatenText#1	2813da6ce3	How could I lose?	我怎么会输呢？	
+maps/Route25.asm:SchoolboyJoeSeenText#1	a8a809e926	Here's No. 3!{BR}I won't be easy.	第三个来了！我可不好对付。	
+maps/Route25.asm:SchoolboyJoeBeatenText#1	a9129b2510	Ow! Stomped flat!	哎哟！被踩得扁扁的！	
+maps/Route25.asm:LassLauraSeenText#1	eb951c0567	I'm No. 4!{BR}Getting tired?	我是第四个！累了吧？	
+maps/Route25.asm:LassLauraBeatenText#1	54e38431d7	I lost too…	我也输了……	
+maps/Route25.asm:CamperLloydSeenText#1	4c8ea6782d	OK! I'm No. 5.{BR}I'll stomp you!	好！我是第五个。看我踩扁你！	
+maps/Route25.asm:CamperLloydBeatenText#1	17b3c0a87e	Whoa! Too much.	哇！太厉害了。	
+maps/Route25.asm:LassShannonSeenText#1	2b937dfce4	I'm the last in{BR}line, but I tell{CONT}you, I'm tough!	我是最后一个，不过告诉你，我可是很强的！	
+maps/Route25.asm:LassShannonBeatenText#1	cb21336c8e	You're kidding.	不会吧。	
+maps/Route25.asm:SupernerdPatSeenText#1	b0f195fe32	Mufufufu…{PARA}I have nothing to{BR}do with the six-{CONT}pack trainers.{PARA}I waited here to{BR}beat you when you{PARA}were tired out by{BR}all the battles.	呼呼呼……{PARA}我跟那六个训练家没有关系。{PARA}我等在这里，就是要趁你对战累垮了，再来打败你。	
+maps/Route25.asm:SupernerdPatBeatenText#1	19dd1f2e65	Aren't you tired{BR}at all?	你一点都不累吗？	
+maps/Route25.asm:Route25MewYoungsterText#1	c5db8d7e6d	One time I saw a{BR}Mew around here!{PARA}You don't believe{BR}me? Slowpoke saw{CONT}it too!	有一次，我在这附近看到了梦幻！{PARA}你不相信吗？呆呆兽也看到了！	
+maps/Route25.asm:Route25SlowpokeText1#1	3a2e2c3fda	Slowpoke: …{PARA}…… …… ……	呆呆兽：……{PARA}…… …… ……	
+maps/Route25.asm:Route25SlowpokeText2#1	e7be133704	…… ……Yawn?	…… ……哈欠？	
+maps/Route25.asm:CooltrainermKevinNuggetText#1	e41a21719b	You took on one{BR}more battle than{PARA}you expected, but{BR}you won anyway.{PARA}As promised, you{BR}win a prize.	多打的这一场虽然出乎你的意料，不过你还是赢了。{PARA}按照约定，奖品给你。	
+maps/Route25.asm:CooltrainermKevinSeenText#1	8667a186eb	But after seeing{BR}how you battle, I{PARA}want to see how{BR}I'll fare.{PARA}How about it? Let{BR}me take you on.	不过，看到你对战的样子，{PARA}我也想试试自己能打到什么程度。{PARA}怎么样？跟我比一场吧。	
+maps/Route25.asm:CooltrainermKevinBeatenText#1	abffa87d8f	I've never had a{BR}battle this good!	这么精彩的对战，我还是头一次！	
+maps/Route25.asm:CooltrainermKevinAfterBattleText#1	b594807523	That was a great{BR}battle!{PARA}You and your #-{BR}mon are truly out-{CONT}standing!	真是一场精彩的对战！{PARA}你和你的宝可梦，真的很出色！	
+maps/Route25.asm:NuggetBridgeNotClearedText#1	bff27a01dc	Hey there!{PARA}Six trainers and{BR}I are hosting a{PARA}battle challenge{BR}on this route.{PARA}You can't skip{BR}ahead of them!{PARA}There's a shortcut{BR}just below us back{CONT}to Route 24.	你好！{PARA}我和六个训练家，正在这条路上举办对战挑战赛。{PARA}你可不能跳过他们！{PARA}就在我们下面，有一条回24号道路的近路。	

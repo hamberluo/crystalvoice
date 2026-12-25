@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/tully_callee.asm:TullyAnswerPhoneText#1	07b7419ce0	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, Good morning,{BR}{PLAYER}.	喂，我是{RAM:wStringBuffer3}……{PARA}啊，早上好，{PLAYER}。	
+data/phone/text/tully_callee.asm:TullyAnswerPhoneDayText#1	af6dca7746	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}That voice…{BR}{PLAYER}, right?	喂，我是{RAM:wStringBuffer3}……{PARA}这个声音……是{PLAYER}吧？	
+data/phone/text/tully_callee.asm:TullyAnswerPhoneNiteText#1	c572fb8241	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}This must be{BR}{PLAYER}!	喂，我是{RAM:wStringBuffer3}……{PARA}一定是{PLAYER}吧！	
+data/phone/text/tully_callee.asm:TullyGreetText#1	7b18ae1e67	Hello!{BR}{RAM:wStringBuffer3} here…{PARA}Good morning! The{BR}weather's great!	你好！我是{RAM:wStringBuffer3}……{PARA}早上好！天气真棒！	
+data/phone/text/tully_callee.asm:TullyGreetDayText#1	aec6c6f3ba	Hello!{BR}{RAM:wStringBuffer3} here…{PARA}What a perfect day{BR}for fishing!	你好！我是{RAM:wStringBuffer3}……{PARA}今天真是钓鱼的好日子！	
+data/phone/text/tully_callee.asm:TullyGreetNiteText#1	d87182aeeb	Hello!{BR}{RAM:wStringBuffer3} here…{PARA}It's a great night{BR}for fishing!	你好！我是{RAM:wStringBuffer3}……{PARA}今晚正适合钓鱼！	
+data/phone/text/tully_callee.asm:TullyGenericText#1	0afff6ea70	How's your trip{BR}coming along?{PARA}I can't complain{BR}about my fishing!	旅行还顺利吗？{PARA}我钓鱼钓得还不错！	

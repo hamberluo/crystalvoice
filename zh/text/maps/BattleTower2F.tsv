@@ -1,0 +1,39 @@
+key	en_hash	en	zh	note
+maps/BattleTower2F.asm:BattleTower2FTVScript#1	aae120d32e	There's an intense{BR}battle on the TV.	电视上正在播放一场激烈的对战。	
+maps/BattleTower2F.asm:BattleTower2FCherylScript#1	1e55154c62	Oh, hello,{BR}{PLAYER}.{PARA}It's been a long{BR}time… Hasn't it?{PARA}Would you care{BR}to have a battle{CONT}with me?	哦，你好，{PLAYER}。{PARA}好久不见……对吧？{PARA}愿意跟我对战一场吗？	
+maps/BattleTower2F.asm:BattleTower2FCherylScript#2	9708d95e89	I should warn you,{BR}my #mon can be{CONT}quite rambunc-{CONT}tious.	我得先提醒你，我的宝可梦有时会很闹腾哦。	
+maps/BattleTower2F.asm:BattleTower2FCherylScript.AfterText#1	7eca4312de	Being a trainer{BR}isn't easy.{PARA}The more you{BR}battle, the more{CONT}you discover.{PARA}But, you know?{BR}I love #mon{CONT}for that, too!	当训练家可不轻松。{PARA}对战得越多，就会有越多新发现。{PARA}不过，你知道吗？我也喜欢宝可梦的这一点！	
+maps/BattleTower2F.asm:BattleTower2FCherylScript.BeatenText#1	c66f80076d	Striking the right{BR}balance of offense{CONT}and defense…{PARA}It's not easy{BR}to do.	攻击与防守，要拿捏好平衡……{PARA}真不容易呢。	
+maps/BattleTower2F.asm:BattleTower2FCherylScript.RefuseText#1	3248b570ca	Giggle…{PARA}#mon would get{BR}all worn out if we{PARA}battled all the{BR}time, wouldn't{CONT}they?	呵呵……{PARA}要是一直对战，宝可梦会累坏的，对吧？	
+maps/BattleTower2F.asm:BattleTower2FRileyScript#1	d823fcae3e	Hi. Long time,{BR}no see.{PARA}That look you{BR}have… I take it{PARA}you're ready for{BR}battle?	嗨。好久不见。{PARA}看你的眼神……是准备好对战了吧？	
+maps/BattleTower2F.asm:BattleTower2FRileyScript#2	0d80a048d0	Battling is our{BR}way of greeting!	对战，就是我们打招呼的方式！	
+maps/BattleTower2F.asm:BattleTower2FRileyScript.AfterText#1	8acab24c2b	If I weren't in{BR}Dim Cave then…{PARA}If you hadn't been{BR}in Dim Cave then…{PARA}Perhaps we would{BR}have never met.{PARA}Or, would we have{BR}met elsewhere?	那时候，要是我没有在黑暗洞窟……{PARA}那时候，要是你没有在黑暗洞窟……{PARA}也许，我们就永远不会相遇。{PARA}还是说，我们会在别的地方相遇呢？	
+maps/BattleTower2F.asm:BattleTower2FRileyScript.BeatenText#1	3d5fc05a0f	At times we bat-{BR}tle, and sometimes{CONT}we team up.{PARA}It's great how{BR}trainers can{CONT}interact.	有时对战，有时并肩作战。{PARA}训练家之间能这样交流，真好。	
+maps/BattleTower2F.asm:BattleTower2FRileyScript.RefuseText#1	a891e7133d	Oh, all right.{BR}Then we'll wait{CONT}till you're ready.	哦，好吧。那我们就等到你准备好为止。	
+maps/BattleTower2F.asm:BattleTower2FBuckScript#1	0d0033b206	Ehehehe! You're{BR}here at last!{PARA}So we are going{BR}to battle?	诶嘿嘿！你终于来了！{PARA}那么，要对战吗？	
+maps/BattleTower2F.asm:BattleTower2FBuckScript#2	6241fd640c	I can feel my{BR}#mon shivering{PARA}inside their #{BR}Balls with antici-{CONT}pation!	我能感觉到，我的宝可梦在精灵球里兴奋得发抖！	
+maps/BattleTower2F.asm:BattleTower2FBuckScript.AfterText#1	1e61a91dd9	Fweh! Too much!{PARA}I guess I'll keep{BR}improving my team.	呼哇！太厉害了！{PARA}看来我的队伍还得继续磨练。	
+maps/BattleTower2F.asm:BattleTower2FBuckScript.BeatenText#1	c7fbd79581	Heeheehee!{BR}So hot, you!	嘿嘿嘿！你可真够火热的！	
+maps/BattleTower2F.asm:BattleTower2FBuckScript.RefuseText#1	e376781c06	Huh, what? That{BR}takes the wind out{CONT}of my sails.	啊，什么嘛？真扫兴。	
+maps/BattleTower2F.asm:BattleTower2FMarleyScript#1	37b3a3533b	…Oh? A battle?{BR}With me?	……嗯？要对战？跟我？	
+maps/BattleTower2F.asm:BattleTower2FMarleyScript#2	31ec10a2ed	…OK. I… won't{BR}lose…!	……好。我……不会输的……！	
+maps/BattleTower2F.asm:BattleTower2FMarleyScript.AfterText#1	759c3c29d9	…I might like{BR}battling with you.{PARA}…Just a little.{BR}Only a tiny bit.	……跟你对战，我好像有点喜欢。{PARA}……只有一点点。真的只有一点点。	
+maps/BattleTower2F.asm:BattleTower2FMarleyScript.BeatenText#1	13f4774ccf	…Awww.	……唉。	
+maps/BattleTower2F.asm:BattleTower2FMarleyScript.RefuseText#1	182d755071	…Oh, you. I'm get-{BR}ting to dislike{CONT}you a little.	……你真是的。我要开始有点讨厌你了。	
+maps/BattleTower2F.asm:BattleTower2FMiraScript#1	e4438a568a	{PLAYER}! Mira is{BR}stronger now!{PARA}Please! Battle{BR}with Mira!	{PLAYER}！麦儿变强了哦！{PARA}拜托！跟麦儿对战吧！	
+maps/BattleTower2F.asm:BattleTower2FMiraScript#2	3aaeadf0c4	Mira will show you{BR}that Mira doesn't{PARA}get lost anymore,{BR}{PLAYER}!	麦儿要让{PLAYER}看看，麦儿已经不会再迷路了！	
+maps/BattleTower2F.asm:BattleTower2FMiraScript.AfterText#1	6dd4e0ada0	{PLAYER}, you are{BR}always with your{CONT}#mon.{PARA}That's how you got{BR}to be so strong.{PARA}Mira is beginning{BR}to understand!	{PLAYER}总是和宝可梦在一起。{PARA}所以才会变得这么强。{PARA}麦儿有点明白了！	
+maps/BattleTower2F.asm:BattleTower2FMiraScript.BeatenText#1	3add2ed2bd	Mira wonders if{BR}she can get very{PARA}far in the Battle{BR}Tower.	麦儿在对战塔里，能走多远呢？	
+maps/BattleTower2F.asm:BattleTower2FMiraScript.RefuseText#1	7e5ef9718c	Mira is a little{BR}sad…	麦儿有点难过……	
+maps/BattleTower2F.asm:BattleTower2FAnabelScript#1	ec709ff209	You really did{BR}come to see me…{PARA}I won't have to{BR}hold back against{CONT}you…{PARA}Are you ready?	你真的来见我了……{PARA}对你，我不必手下留情……{PARA}准备好了吗？	
+maps/BattleTower2F.asm:BattleTower2FAnabelScript#2	159c9cbfee	Let's begin,{BR}shall we?	那么，开始吧？	
+maps/BattleTower2F.asm:BattleTower2FAnabelScript.AfterText#1	588d46ce25	That was fun…{PARA}I have never had{BR}a #mon battle{PARA}so enjoyable{BR}before…	很开心……{PARA}我还从来没有过这么愉快的宝可梦对战……	
+maps/BattleTower2F.asm:BattleTower2FAnabelScript.BeatenText#1	4d93fb42a4	Thank you…	谢谢你……	
+maps/BattleTower2F.asm:BattleTower2FAnabelScript.RefuseText#1	f1edb61480	It's very dis-{BR}appointing…	真令人失望……	
+maps/BattleTower2F.asm:BattleTower2FCooltrainermText#1	0a51ea95d7	I need to go, but{BR}I just can't stop{PARA}watching this{BR}battle!	我得走了，可是这场对战实在让人移不开眼睛！	
+maps/BattleTower2F.asm:BattleTower2FLadyText#1	86e72cf8e8	What makes me most{BR}happy being a{CONT}trainer?{PARA}The fact that{BR}#mon will bring{PARA}me lots of{BR}friends!	当训练家，什么最让我开心？{PARA}就是宝可梦会带给我好多好多朋友！	
+maps/BattleTower2F.asm:BattleTower2FTwinText#1	3ae5b91d31	Some people are{BR}surprised to see{PARA}a small girl like{BR}me at the Battle{CONT}Tower.{PARA}It's not like I{BR}have to battle{CONT}myself, you know?	有些人在对战塔看到我这样的小女孩，会很惊讶。{PARA}又不是要我自己上场打，对吧？	
+maps/BattleTower2F.asm:BattleTower2FSuperNerdText#1	6eb5128453	Hehe! All the{BR}trainers around us{CONT}look so pathetic!{PARA}…Actually, that{BR}mindset makes you{CONT}lose with one hit!{PARA}Don't let your{BR}guard down,{CONT}Pikachu!	嘿嘿！周围的训练家，看起来都弱得很！{PARA}……其实，这么想的人，一招就会输掉！{PARA}别大意啊，皮卡丘！	
+maps/BattleTower2F.asm:BattleTower2FPikachuText#1	9f5ca9bc22	Pikachu: Pichuu!	皮卡丘：皮啾！	
+maps/BattleTower2F.asm:BattleTower2FYoungsterText#1	9dc2a2c638	To be strong is to{BR}be weak.{PARA}To be weak is to{BR}be strong.{PARA}Somebody told me{BR}that before.{PARA}I don't understand{BR}it, but it sounds{CONT}deep.	强即是弱。弱即是强。{PARA}以前有人这样告诉过我。{PARA}虽然听不懂，但感觉很深奥。	
+maps/BattleTower2F.asm:BattleTower2FBlackbeltText#1	78f438d3d7	The karate gi is{BR}the uniform of{CONT}fighters!{PARA}There is nothing{BR}better suited for{PARA}the Battle Tower{BR}than this!	空手道服，就是格斗家的制服！{PARA}来对战塔，没有比这更合适的衣服了！	

@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+maps/CeladonOldManSpeechHouse.asm:CeladonOldManSpeechHouseGrampsText#1	54aef1044b	Whashat?{BR}#-mon?{CONT}Never heard of it.	什么来着？宝可猛？没听说过啊。	ok misheard
+maps/CeladonOldManSpeechHouse.asm:CeladonOldManSpeechHouseLadyText#1	567c98646e	I'm sorry about{BR}my grandpa.{PARA}Age hasn't been{BR}kind to him.	我爷爷就是这样，不好意思。{PARA}他年纪大了，脑子不太灵光。	

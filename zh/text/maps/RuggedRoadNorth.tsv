@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/RuggedRoadNorth.asm:GenericTrainerBattleGirlMei#1	305f52a5f4	Pushing yourself{BR}a little further{CONT}every day.{PARA}That's my training{BR}style.	每天都比昨天再多努力一点。{PARA}这就是我的修炼方式。	
+maps/RuggedRoadNorth.asm:GenericTrainerBattleGirlMei.SeenText#1	e0dc815eda	Training in harsh{BR}environments like{PARA}this is essential{BR}if you want to be{CONT}your best.	想要达到自己的巅峰，{PARA}就一定要在这种严酷的环境里修炼。	
+maps/RuggedRoadNorth.asm:GenericTrainerBattleGirlMei.BeatenText#1	5601e2765d	I see you've done{BR}your training.	看得出来，你平时没少修炼。	
+maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text2#1	8d06154949	When you reach the{BR}top, don't forget{PARA}to thank your{BR}lucky stone!	等你到了山顶，别忘了谢谢你的幸运石！	
+maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text1#1	cb35e39f60	It's not just your{BR}skills that get{PARA}you to the top of{BR}a tough mountain.{PARA}Luck must be on{BR}your side to reach{CONT}the top!{PARA}This Oval Stone I{BR}found feels lucky.{PARA}Here, take it!	想登上险峻的高山，光有本事可不够。{PARA}还得有运气帮忙才行！{PARA}我捡到的这块浑圆之石，感觉能带来好运。{PARA}来，拿去吧！	
+maps/RuggedRoadNorth.asm:RuggedRoadNorthFirebreatherScript#1	f9e31670e4	Huff… puff…{PARA}Gathering wood for{BR}a fire tonight is{CONT}hard work,{PARA}but without it,{BR}I'd turn into a{CONT}NeverMeltIce.	呼……呼……{PARA}收集今晚生火用的木柴可真累，{PARA}但是没有火，我就要变成不融冰了。	
+maps/RuggedRoadNorth.asm:RuggedRoadNorthFirebreatherScript.FireText#1	e8c55b8b03	Huff… puff…{PARA}Keeping this fire{BR}lit is hard work,{PARA}but without it,{BR}I'd turn into a{CONT}NeverMeltIce.	呼……呼……{PARA}不让这堆火熄灭可真累，{PARA}但是没有火，我就要变成不融冰了。	
+maps/RuggedRoadNorth.asm:RuggedRoadNorthCampfireText#1	3f50372ad4	The campfire{BR}burns steadily.	营火静静地燃烧着。	

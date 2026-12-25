@@ -1,0 +1,20 @@
+key	en_hash	en	zh	note
+maps/FuchsiaGym.asm:FuchsiaGymJanineScript.AfterBattle#1	81e6324321	It's Poison Jab,{BR}a powerful Poison-{PARA}type move that{BR}may poison its{CONT}victim.	这是毒击，强力的毒属性招式，{PARA}有时会让对手中毒。	
+maps/FuchsiaGym.asm:FuchsiaGymGuyScript#1	82ef9aa4b2	Yo, Champ in{BR}making!{PARA}Whoops! Take a{BR}good look around{PARA}you. The trainers{BR}all look like the{CONT}Leader, Janine.{PARA}Which of them is{BR}the real Janine?	哟，未来的冠军！{PARA}哎呀！你仔细看看周围。{PARA}这些训练家看起来都跟馆主阿杏一模一样。{PARA}到底哪一个才是真正的阿杏呢？	
+maps/FuchsiaGym.asm:JanineText_DisappointYou#1	32e75bcebf	Fufufufu…{PARA}I'm sorry to dis-{BR}appoint you…{PARA}I'm only joking!{PARA}I'm the real deal!{PARA}Janine of Fuchsia{BR}Gym, that's me!	哼哼哼哼……{PARA}不好意思，让你失望了……{PARA}骗你的！{PARA}我就是本尊！{PARA}浅红道馆的阿杏，就是我！	
+maps/FuchsiaGym.asm:JanineText_ToughOne#1	3311fc6145	Janine: You're a{BR}tough one. You{CONT}definitely won…{PARA}Here's the Marsh{BR}Badge. Take it.	阿杏：你真有本事。这场确实是你赢了……{PARA}这是粉红徽章，拿去吧。	
+maps/FuchsiaGym.asm:JanineText_ToxicSpeech#1	fade4a4fe9	Janine: You're so{BR}tough! I have a{CONT}special gift!	阿杏：你真的好强！{PARA}我有一份特别的礼物！	
+maps/FuchsiaGym.asm:JanineText_ApplyMyself#1	08152bb036	Janine: I'm going{BR}to really apply{PARA}myself and improve{BR}my skills.{PARA}I want to become{BR}better than both{CONT}Father and you!	阿杏：我要更加努力，把本领练得更好。{PARA}我要变得比爸爸和你都厉害！	
+maps/FuchsiaGym.asm:LassAmandaBeforeText#1	0d021032d3	Fufufu!{PARA}I'm Janine, the{BR}Gym Leader!{PARA}No, I'm not!{BR}Gotcha, sucker!	哼哼哼！{PARA}我就是馆主阿杏！{PARA}才不是呢！上当了吧，笨蛋！	
+maps/FuchsiaGym.asm:LassAmandaBeatenText#1	ea5a8843f3	I had you fooled…	还以为骗过你了呢……	
+maps/FuchsiaGym.asm:LassAmandaAfterText#1	3cd84706e8	How will you dis-{BR}tinguish our real{CONT}Leader?	你要怎么分辨真正的馆主呢？	
+maps/FuchsiaGym.asm:LassLindaBeforeText#1	98d378a62f	Fooled you!{BR}Hahaha!	骗到你啦！哈哈哈！	
+maps/FuchsiaGym.asm:LassLindaBeatenText#1	776d22d9fc	Ooh… I lost…{BR}You're not weak…	呜……我输了……你还真不弱……	
+maps/FuchsiaGym.asm:LassLindaAfterText#1	636990720d	Well? Wasn't my{BR}disguise perfect?	怎么样？我的变装很完美吧？	
+maps/FuchsiaGym.asm:PicnickerCindyBeforeText#1	bfa74da544	I'm Janine!{PARA}How did you know I{BR}was real?{PARA}Let's battle!	我就是阿杏！{PARA}你怎么知道我是真的？{PARA}来对战吧！	
+maps/FuchsiaGym.asm:PicnickerCindyBeatenText#1	6faac146cf	Darn it!{BR}I wanted to win!	可恶！我好想赢啊！	
+maps/FuchsiaGym.asm:PicnickerCindyAfterText#1	ace2488f69	You must be{BR}getting tired.	你应该已经累了吧。	
+maps/FuchsiaGym.asm:CamperBarryBeforeText#1	66e2cf1061	Wahahaha!{PARA}You betcha!{BR}I'm Janine!	哇哈哈哈！{PARA}没错！我就是阿杏！	
+maps/FuchsiaGym.asm:CamperBarryBeatenText#1	2a231e616b	My disguise was{BR}right on! Dang!	我的变装明明那么像！可恶！	
+maps/FuchsiaGym.asm:CamperBarryAfterText#1	18b9d856cf	Hey, you. Was my{BR}disguise cute or{CONT}what, huh?	喂，你说，我的变装是不是很可爱？	
+maps/FuchsiaGym.asm:FuchsiaGymGuyWinText#1	568536073b	That was a great{BR}battle, trainer{CONT}from Johto!	真是一场精彩的对战，来自城都的训练家！	

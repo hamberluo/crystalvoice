@@ -1,0 +1,33 @@
+key	en_hash	en	zh	note
+maps/LakeOfRage.asm:LakeOfRageSignText#1	14af08a6ee	Lake of Rage,{BR}also known as{CONT}Gyarados Lake.	愤怒之湖，又称暴鲤龙之湖。	
+maps/LakeOfRage.asm:LakeOfRageAdvancedTipsSignText#1	cd5979f470	Advanced Tips!{PARA}The Hidden Power{BR}move can take on{CONT}any type, even{PARA}the newly disco-{BR}vered Fairy type!	进阶小知识！{PARA}觉醒力量这个招式，可以是任何属性，{PARA}就连新发现的妖精属性也不例外！	
+maps/LakeOfRage.asm:LakeOfRageFishingDudeSign.Text#1	7dd44bcc4a	Fishing Dude's{BR}House	钓鱼老兄的家	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.Refused#1	660cb81a18	Oh… Well, if you{BR}change your mind,{CONT}please help me.	哦……好吧，如果你改变了主意，还请帮帮我。	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.OverheardText#1	d48106a174	This lake is full{BR}of Gyarados but{CONT}nothing else…{PARA}So the Magikarp{BR}are being forced{CONT}to evolve…	这座湖里，除了暴鲤龙，什么都没有……{PARA}也就是说，鲤鱼王正在被迫进化……	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.IntroText#1	b363f72175	Did you come here{BR}because of the{CONT}rumors?{PARA}You're {PLAYER}?{BR}I'm Lance, a{CONT}trainer like you.{PARA}I heard some ru-{BR}mors, so I came to{CONT}investigate…{PARA}I saw the way you{BR}battled earlier,{CONT}{PLAYER}.{PARA}I can tell that{BR}you're a trainer{PARA}with considerable{BR}skill.{PARA}If you don't mind,{BR}could you help me{CONT}investigate?	你也是听到传闻才来的吗？{PARA}你叫{PLAYER}？我是阿渡，和你一样是训练家。{PARA}我听到了一些传闻，所以来这里调查……{PARA}{PLAYER}，我刚才看到了你对战的样子。{PARA}我看得出来，你是一位实力相当不错的训练家。{PARA}如果你愿意，能帮我一起调查吗？	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.YesText#1	04753ef405	Lance: Excellent!{PARA}It seems that the{BR}lake's Magikarp{PARA}are being forced{BR}to evolve.{PARA}A mysterious radio{BR}broadcast coming{PARA}from Mahogany is{BR}the cause.{PARA}I'll be waiting{BR}for you, {PLAYER}.	阿渡：太好了！{PARA}看来，湖里的鲤鱼王正在被迫进化。{PARA}原因就是从卡吉镇发出的神秘电波。{PARA}我等着你，{PLAYER}。	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.QuestionText#1	750e0bc395	Lance: Hm? Are you{BR}going to help me?	阿渡：嗯？你愿意帮我了吗？	
+maps/LakeOfRage.asm:LakeOfRageEngineerText#1	17e4962b89	I'm an urban{BR}planner.{PARA}I've got big ideas{BR}for this place,{CONT}just you wait!{PARA}It's the perfect{BR}spot for my next{CONT}project.	我是城市规划师。{PARA}我对这里有很大的构想，你就等着瞧吧！{PARA}这里太适合做我的下一个项目了。	
+maps/LakeOfRage.asm:LakeOfRageRedGyaradosScript.GyaradosText#1	1d7bf03cf0	Gyarados: Gyashaa!	暴鲤龙：嘎沙——！	
+maps/LakeOfRage.asm:LakeOfRageRedGyaradosScript.RedScaleText#1	ae8bff8659	{PLAYER} found{BR}Red Scale.	{PLAYER}找到了红色鳞片。	
+maps/LakeOfRage.asm:WesleyScript.MetWesley#1	e8510b91d5	Wesley: Black Belt{BR}beefs up the power{CONT}of Fighting moves.	星琪山：黑带能提高格斗属性招式的威力。	
+maps/LakeOfRage.asm:WesleyScript.NotWednesday#1	7666eef261	Wesley: Today's{BR}not Wednesday.{CONT}That's too bad.	星琪山：今天不是星期三，真可惜。	
+maps/LakeOfRage.asm:WesleyScript.MeetText#1	9c12bfaaeb	Wesley: Well, how{BR}do you do?{PARA}Seeing as how it's{BR}Wednesday today,{PARA}I'm Wesley of{BR}Wednesday.	星琪山：哎，你好你好。{PARA}既然今天是星期三，那我就是星期三的星琪山。	
+maps/LakeOfRage.asm:WesleyScript.GivesGiftText#1	e26a57d03b	Pleased to meet{BR}you. Please take a{CONT}souvenir.	很高兴认识你。请收下这份纪念品。	
+maps/LakeOfRage.asm:WesleyScript.WednesdayText#1	0e10e6cb1f	Wesley: Since you{BR}found me, you must{PARA}have met my broth-{BR}ers and sisters.{PARA}Or did you just{BR}get lucky?	星琪山：你能找到我，那一定也见过我的兄弟姐妹了吧。{PARA}还是说，你只是运气好？	
+maps/LakeOfRage.asm:GenericTrainerCooltrainermAaron#1	f5ef3e7929	#mon and their{BR}trainer become{PARA}powerful through{BR}constant battling.	宝可梦和训练家，都是在不断的对战中变强的。	
+maps/LakeOfRage.asm:GenericTrainerCooltrainermAaron.SeenText#1	1a42068f2a	If a trainer spots{BR}another trainer,{PARA}he has to make a{BR}challenge.{PARA}That is our{BR}destiny.	训练家的目光一旦相遇，就必须发起挑战。{PARA}这就是我们的宿命。	
+maps/LakeOfRage.asm:GenericTrainerCooltrainermAaron.BeatenText#1	bd543c2d50	Whew…{BR}Good battle.	呼……打得真好。	
+maps/LakeOfRage.asm:GenericTrainerCooltrainerfLois#1	161e56e640	Come to think of{BR}it, I've seen a{CONT}pink Butterfree.	说起来，我见过一只粉红色的巴大蝶。	
+maps/LakeOfRage.asm:GenericTrainerCooltrainerfLois.SeenText#1	0253ba50a9	What happened to{BR}the red Gyarados?{PARA}It's gone?{PARA}Oh, darn. I came{BR}here for nothing?{PARA}I know--let's{BR}battle!	那只红色的暴鲤龙怎么样了？{PARA}不在了？{PARA}啊，真扫兴。我白跑一趟了？{PARA}对了，我们来对战吧！	
+maps/LakeOfRage.asm:GenericTrainerCooltrainerfLois.BeatenText#1	dce48fcb3a	Good going!	打得真好！	
+maps/LakeOfRage.asm:GenericTrainerFisherAndre#1	e2c63efec6	I won't lose as an{BR}angler! I catch{CONT}#mon all day.	钓鱼我可不会输！我一整天都在捉宝可梦。	
+maps/LakeOfRage.asm:FisherAndreSeenText#1	c1e855dfbb	Let me battle with{BR}the #mon I just{CONT}caught!	让我用刚钓上来的宝可梦，跟你打一场！	
+maps/LakeOfRage.asm:FisherAndreBeatenText#1	619f80f751	I might be an ex-{BR}pert angler, but{PARA}I stink as a #-{BR}mon trainer…	钓鱼我也许是高手，{PARA}可是当宝可梦训练家，我就差劲得很……	
+maps/LakeOfRage.asm:GenericTrainerFisherRaymond#1	b67721f0a3	Why can't I catch{BR}any good #mon?	我怎么就钓不到好宝可梦呢？	
+maps/LakeOfRage.asm:FisherRaymondSeenText#1	2c706fe909	No matter what I{BR}do, all I catch{PARA}are the same #-{BR}mon…	不管怎么做，钓上来的都是同一种宝可梦……	
+maps/LakeOfRage.asm:FisherRaymondBeatenText#1	93ca882692	My line's all{BR}tangled up…	我的鱼线全缠在一起了……	
+maps/LakeOfRage.asm:LakeOfRageGrampsScript#1	a6cdf9c9e4	The Gyarados are{BR}angry!{PARA}It's a bad omen!	暴鲤龙发怒了！{PARA}这是不祥之兆！	
+maps/LakeOfRage.asm:LakeOfRageGrampsScript.Text2#1	5422c87fa7	Hahah! The Magi-{BR}karp are biting!	哈哈！鲤鱼王上钩了！	
+maps/LakeOfRage.asm:LakeOfRageSuperNerdText#1	e10595c29b	I heard this lake{BR}was made by ram-{CONT}paging Gyarados.{PARA}I wonder if there{BR}is any connection{PARA}to their mass out-{BR}break now?	听说这座湖，是暴鲤龙大闹一场之后形成的。{PARA}这跟它们现在大量出现，会不会有什么关系呢？	
+maps/LakeOfRage.asm:LakeOfRageCooltrainerFText#1	73e3b19265	Did my eyes de-{BR}ceive me? I saw a{PARA}red Gyarados in{BR}the lake…{PARA}But I thought{BR}Gyarados were{CONT}usually blue?	是我眼花了吗？我在湖里看到了一只红色的暴鲤龙……{PARA}可是，暴鲤龙不都是蓝色的吗？	

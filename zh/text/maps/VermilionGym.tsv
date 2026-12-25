@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/VermilionGym.asm:VermilionGymSurgeScript.FightDone#1	aeb7748068	That TM contains{BR}Wild Charge. Use{PARA}it to go like{BR}lightning!	这个招式学习器里是疯狂伏特。{PARA}用了它，就能快如闪电！	
+maps/VermilionGym.asm:GenericTrainerGentlemanGregory#1	3de3568cc0	When I was still{BR}in the army, Lt.{PARA}Surge saved my{BR}life.	我还在军队的时候，马志士救过我的命。	
+maps/VermilionGym.asm:GenericTrainerGuitaristmVincent#1	fd8f74d487	Lt.Surge is pro-{BR}tected by electric{PARA}fences so you{BR}won't underestimate{CONT}his strength!	马志士四周有电网保护，所以你可别小看他的实力！	
+maps/VermilionGym.asm:GenericTrainerJugglerHorton#1	98447a1176	Don't get too com-{BR}fortable about{PARA}beating me…{BR}Lt.Surge is tough.	赢了我可别太得意……马志士很厉害的。	
+maps/VermilionGym.asm:GenericTrainerGuitaristfJanet#1	77d496761f	Lt.Surge hid both{BR}switches for the{PARA}electric fences{BR}in the trash.	马志士把两个电网开关，都藏在垃圾桶里了。	
+maps/VermilionGym.asm:VermilionGymGuyScript#1	60336a5e30	Yo! Champ in{BR}making!{PARA}Lt.Surge is very{BR}cautious. He has{PARA}traps set all over{BR}the Gym.{PARA}But you're good at{BR}Gym puzzles by{CONT}now, aren't you?{PARA}You'll have no{BR}problem getting to{CONT}Lt.Surge.	哟！未来的冠军！{PARA}马志士非常谨慎，道馆里到处都设了机关。{PARA}不过，解道馆的谜题，你已经很拿手了吧？{PARA}要走到马志士面前，难不倒你的。	
+maps/VermilionGym.asm:LtSurgeIntroText#1	e9c02cb159	Surge: Hey, you{BR}little tyke!{PARA}I have to hand it{BR}to you. It may not{PARA}be very smart to{BR}challenge me, but{CONT}it takes guts!{PARA}When it comes to{BR}electric #mon,{CONT}I'm number one!{PARA}I've never lost on{BR}the battlefield.{PARA}I'll zap you just{BR}like I did my{CONT}enemies in war!	马志士：Hey，小不点！{PARA}我真得佩服你。来挑战我也许不太聪明，不过够胆量！{PARA}说到电属性的宝可梦，我就是Number One！{PARA}我在战场上从没输过。{PARA}我要像对付战场上的敌人那样，把你电得动弹不得！	
+maps/VermilionGym.asm:LtSurgeWinLossText#1	b78809da07	Surge: Arrrgh!{BR}You are strong!{PARA}OK, kid. You get{BR}the Thunder Badge!	马志士：噢！You are strong！{PARA}OK，小朋友。橙色徽章归你了！	
+maps/VermilionGym.asm:LtSurgeThunderBadgeText#1	243fe608fa	Surge: Consider it{BR}proof that you{CONT}defeated me.{PARA}Looks good on your{BR}Trainer Card,{CONT}doesn't it?{PARA}You wear it{BR}proudly, hear?{PARA}And here's a great{BR}TM for you!	马志士：这就是你打败我的证明。{PARA}别在训练家卡片上很好看吧？{PARA}要骄傲地戴着它，听到没有？{PARA}还有，这个很棒的招式学习器也给你！	
+maps/VermilionGym.asm:LtSurgeFightDoneText#1	ecd37ee91b	Surge: Hey, kid!{BR}Still slugging and{CONT}chugging away?{PARA}My #mon and I{BR}are still at it!	马志士：Hey，小朋友！还在拼命往前冲吗？{PARA}我和我的宝可梦也一样在拼呢！	
+maps/VermilionGym.asm:GentlemanGregorySeenText#1	bea3c2a54d	You're here to{BR}defeat Lt.Surge?{PARA}Not if I can help{BR}it!	你是来打败马志士的吗？{PARA}有我在，你休想！	
+maps/VermilionGym.asm:GentlemanGregoryBeatenText#1	52271b40a7	Sorry I failed{BR}you, Lt.Surge,{CONT}sir!	对不起，我没能做到，马志士长官！	
+maps/VermilionGym.asm:GuitaristmVincentSeenText#1	e2a8ef27e5	Lt.Surge recog-{BR}nized my potential{PARA}with Electric{BR}#mon.{PARA}Think you can beat{BR}me?	马志士看中了我用电属性宝可梦的潜力。{PARA}你觉得能赢我吗？	
+maps/VermilionGym.asm:GuitaristmVincentBeatenText#1	63539a1675	Ooh, how shocking!	哦，真是令人震惊！	
+maps/VermilionGym.asm:JugglerHortonSeenText#1	b03a974c7a	I'm going to take{BR}you down! Prepare{CONT}to be shocked!	我要打倒你！准备触电吧！	
+maps/VermilionGym.asm:JugglerHortonBeatenText#1	b12f3b0f31	Gwaaah!{BR}I was overpowered…	咕哇！我完全被压制了……	
+maps/VermilionGym.asm:GuitaristfJanetSeenText#1	796af256d6	I'm a lightweight,{BR}but I'm good with{CONT}electricity!	我虽然个子小，不过很会用电！	
+maps/VermilionGym.asm:GuitaristfJanetBeatenText#1	ff5da498c6	Fried!	烧焦了！	
+maps/VermilionGym.asm:VermilionGymGuyWinText#1	aca638237d	Whew! That was an{BR}electrifying bout!{PARA}It sure made me{BR}nervous.	呼！真是一场触电般的对战！{PARA}害我好紧张啊。	
+maps/VermilionGym.asm:VermilionGymFoundSwitchText#1	a70f73b878	A secret switch{BR}beneath the trash?{PARA}Better press it.	垃圾底下有一个秘密开关？{PARA}按下去吧。	
+maps/VermilionGym.asm:VermilionGymFoundFirstSwitchText#1	2de95fd15f	The first electric{BR}fence unlocked!	第一道电网解除了！	
+maps/VermilionGym.asm:VermilionGymFoundSecondSwitchText#1	8691b9dac3	The second{BR}electric fence{PARA}unlocked! The{BR}path is clear!	第二道电网解除了！{PARA}前面的路通了！	
+maps/VermilionGym.asm:VermilionGymResetSwitchesText#1	b85c5d4e49	Oh no, the elec-{BR}tric fence locked{CONT}again!	糟了，电网又锁上了！	
+maps/VermilionGym.asm:VermilionGymTrashCanText#1	5ddaf5a8ec	Nope! Nothing here{BR}but trash.	没有！这里只有垃圾。	
+maps/VermilionGym.asm:VermilionGymElectricFenceText#1	3e9c6dfb94	An electric fence!{BR}Don't touch it!	是电网！别碰！	

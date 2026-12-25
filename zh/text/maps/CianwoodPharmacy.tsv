@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+maps/CianwoodPharmacy.asm:PharmacistGiveSecretpotionText#1	1b3bc824c4	Your #mon{BR}appear to be fine.{PARA}Is something{BR}worrying you?{PARA}…{PARA}The Lighthouse{BR}#mon is in{CONT}trouble?{PARA}I got it!{PARA}This ought to do{BR}the trick.	你的宝可梦看起来都很健康。{PARA}你有什么烦心事吗？{PARA}……{PARA}光辉灯塔的宝可梦病了？{PARA}我明白了！{PARA}用这个应该就能治好。	
+maps/CianwoodPharmacy.asm:PharmacistDescribeSecretpotionText#1	e959c85be6	My SecretPotion is{BR}a tad too strong.{PARA}I only offer it in{BR}an emergency.	我的秘传之药药性有点太强。{PARA}不到紧急关头，我是不会拿出来的。	

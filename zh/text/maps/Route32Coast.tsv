@@ -1,0 +1,37 @@
+key	en_hash	en	zh	note
+maps/Route32Coast.asm:GenericTrainerSwimmermMichel#1	cef3057fd2	Lesson learned--{BR}do warm-up exer-{CONT}cises.	学到教训了……下水之前，要做热身运动。	
+maps/Route32Coast.asm:GenericTrainerSwimmermMichel.SeenText#1	170f84e37c	I was waiting{BR}for you!{PARA}Let's battle!{BR}Now!	我等你好久了！来对战吧！现在就来！	
+maps/Route32Coast.asm:GenericTrainerSwimmermMichel.BeatenText#1	5558034305	Oh, ouch!{BR}I got a cramp!	哎哟，好痛！抽筋了！	
+maps/Route32Coast.asm:TrainerSwimmermLucas.Script#1	bf4aa3a780	Rainbows caused by{BR}sunlight appear{PARA}opposite the sun{BR}in the sky.{PARA}Interesting, huh?	阳光造成的彩虹，会出现在天空中跟太阳相反的方向。{PARA}很有意思吧？	
+maps/Route32Coast.asm:TrainerSwimmermLucas.SeenText#1	5274047d64	Reflecting and re-{BR}fracting light{PARA}through water{BR}droplets creates{CONT}a rainbow.	光穿过水滴，反射又折射，就成了彩虹。	
+maps/Route32Coast.asm:TrainerSwimmermLucas.BeatenText#1	f21256ed6f	That battle was{BR}full of color!	真是一场多姿多彩的对战！	
+maps/Route32Coast.asm:GenericTrainerSwimmerfAlison#1	f06de0884d	Inhale…{BR}Exhale…{PARA}Isn't this{BR}refreshing?	吸气……呼气……{PARA}是不是神清气爽？	
+maps/Route32Coast.asm:GenericTrainerSwimmerfAlison.SeenText#1	fff85063ea	Before battling{BR}you must breathe{CONT}deeply.	对战之前，一定要深呼吸。	
+maps/Route32Coast.asm:GenericTrainerSwimmerfAlison.BeatenText#1	c407f3a6f7	Glub… I inhaled{BR}some seawater…	咕噜……吸进海水了……	
+maps/Route32Coast.asm:GenericTrainerSwimmerfStephanie#1	72e9b84db4	Sound travels{BR}faster in water{CONT}than in air.{PARA}Neat, isn't it?	声音在水里，传得比在空气里快。{PARA}很神奇吧？	
+maps/Route32Coast.asm:GenericTrainerSwimmerfStephanie.SeenText#1	9609713b7e	Did you hear that?	你听到了吗？	
+maps/Route32Coast.asm:GenericTrainerSwimmerfStephanie.BeatenText#1	764dc4793a	Boo!	哇！	
+maps/Route32Coast.asm:TrainerBird_keeperPowell.Script#1	531b7615eb	My #mon can{BR}use Fly even while{PARA}fainted, so I can{BR}still get home.{PARA}Convenient, eh?	我的宝可梦就算倒下了，也还能使用飞翔，{PARA}所以我照样回得了家。{PARA}很方便吧？	
+maps/Route32Coast.asm:TrainerBird_keeperPowell.SeenText#1	e184e0400a	I can't swim, so{BR}I flew here on my{CONT}#mon.	我不会游泳，是让宝可梦载着我飞过来的。	
+maps/Route32Coast.asm:TrainerBird_keeperPowell.BeatenText#1	af05d2e42e	Oh no! My{BR}#mon!	啊！我的宝可梦！	
+maps/Route32Coast.asm:GenericTrainerCosplayerChloe#1	8fcc066a36	When I'm dressed{BR}like this, people{PARA}say I'm the cutest{BR}wherever I go.	穿成这样，不管去哪里，大家都说我最可爱。	
+maps/Route32Coast.asm:GenericTrainerCosplayerChloe.SeenText#1	b7e9e1febc	Like my costume?{BR}It's super effect-{CONT}ive!	喜欢我的装扮吗？效果绝佳哦！	
+maps/Route32Coast.asm:GenericTrainerCosplayerChloe.BeatenText#1	99e3d2e9e2	Well, that wasn't{BR}very effective…	唉，看来效果不理想……	
+maps/Route32Coast.asm:GenericTrainerFisherKiley#1	5477265954	You have to have a{BR}good Rod if you{PARA}want to catch good{BR}#mon.	想钓到好宝可梦，就得有一根好钓竿。	
+maps/Route32Coast.asm:GenericTrainerFisherKiley.SeenText#1	61e39e0ef7	Heh, I'm on a roll{BR}today. How about a{CONT}battle, kid?	嘿，我今天手气正旺。来对战一场吧，孩子？	
+maps/Route32Coast.asm:GenericTrainerFisherKiley.BeatenText#1	cbdcce3e62	Oof. I wasn't{BR}lucky that time.	哎呀。这回运气不好。	
+maps/Route32Coast.asm:GenericTrainerCamperCraig#1	2fc5d89b46	Adventure lives{BR}outside your tent,{PARA}so get out there{BR}and have a blast!	冒险就在帐篷外面，快出去玩个痛快吧！	
+maps/Route32Coast.asm:GenericTrainerCamperCraig.SeenText#1	3919cffaa4	Nothing beats the{BR}great outdoors!	大自然最棒了，什么都比不上！	
+maps/Route32Coast.asm:GenericTrainerCamperCraig.BeatenText#1	039208d1f0	I'm one happy{BR}Camper.	我是个快乐的露营少年。	
+maps/Route32Coast.asm:GenericTrainerLassLayla#1	5de496f6bf	If you make a wish{BR}and tell someone{CONT}what it is, it{CONT}won't come true!	许了愿以后，要是告诉别人，就不会实现了！	
+maps/Route32Coast.asm:GenericTrainerLassLayla.SeenText#1	d12ff69d92	If you had one{BR}wish, what would{CONT}it be?	要是能实现一个愿望，你想要什么？	
+maps/Route32Coast.asm:GenericTrainerLassLayla.BeatenText#1	2ae43e044c	Don't tell me your{BR}wish, though!	不过，可不要把愿望告诉我哦！	
+maps/Route32Coast.asm:GenericTrainerCoupleFoxandrae1#1	d9eafe9838	Fox: Our teamwork{BR}as a Couple wasn't{CONT}enough this time.	福克：这一次，光靠我们俩的默契还不够啊。	
+maps/Route32Coast.asm:GenericTrainerCoupleFoxandrae1.SeenText#1	090b76bdbc	Fox: Come on, Rae,{BR}let's battle!	福克：蕾依，来，我们上！	
+maps/Route32Coast.asm:GenericTrainerCoupleFoxandrae1.BeatenText#1	41a61c8c3e	Fox: You beat Rae{BR}and me…	福克：你把蕾依和我打败了……	
+maps/Route32Coast.asm:GenericTrainerCoupleFoxandrae2#1	1a84d5de91	Rae: We lost, but{BR}we're still a{CONT}happy Couple.	蕾依：输是输了，但我们还是甜甜蜜蜜的一对。	
+maps/Route32Coast.asm:GenericTrainerCoupleFoxandrae2.SeenText#1	3a95526e55	Rae: Hey Fox, why{BR}don't we have a{CONT}battle?	蕾依：福克，我们来对战一场怎么样？	
+maps/Route32Coast.asm:GenericTrainerCoupleFoxandrae2.BeatenText#1	b75c973e2e	Rae: How could you{BR}beat Fox and me?	蕾依：你怎么能打败福克和我呢？	
+maps/Route32Coast.asm:Route32CoastLassText#1	ef2e4824c9	Pant, pant…{PARA}I finally got{BR}through that cave.{PARA}It was much bigger{BR}than I'd expected.{PARA}I got too tired to{BR}explore the whole{PARA}thing, so I came{BR}outside.	呼……呼……{PARA}总算从那个洞穴里走出来了。{PARA}里面比我想的大多了。{PARA}实在太累，没有全部逛完就出来了。	
+maps/Route32Coast.asm:Route32CoastTrainerTipsText#1	17f78de3c2	Trainer Tips{PARA}A #mon with the{BR}Pickup ability{PARA}might hold an item{BR}after a battle!	训练家小知识{PARA}拥有捡拾特性的宝可梦，对战结束后有时会带着道具！	
+maps/Route32Coast.asm:Route32CoastUnionCaveSignText#1	913529d4cf	Union Cave{BR}Ahead	前方是互连洞	

@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/ViridianPokeCenter1F.asm:PokemonJournalBlueScript#1	449ff83ba6	#mon Journal{PARA}Special Feature:{BR}Leader Blue!{PARA}Blue supposedly{BR}visits his cher-{CONT}ished #mon{PARA}every year in the{BR}House of Souls.	宝可梦日志{PARA}本期专题：馆主青绿！{PARA}据说青绿每年都会去灵魂之家，{PARA}探望他心爱的宝可梦。	
+maps/ViridianPokeCenter1F.asm:ViridianPokeCenter1FCooltrainermScript#1	ed513566a8	Where in the world{BR}is Viridian's Gym{PARA}Leader? I wanted{BR}to challenge him.	常青市的馆主到底跑哪儿去了？{PARA}我本来想挑战他的。	
+maps/ViridianPokeCenter1F.asm:ViridianPokeCenter1FCooltrainermScript.BlueText#1	0f46b7c43b	There are strong{BR}Gym Trainers at{CONT}the Viridian Gym.{PARA}Someday I'm going{BR}to join them!	常青道馆里有很强的训练家。{PARA}总有一天，我也要加入他们！	
+maps/ViridianPokeCenter1F.asm:ViridianPokeCenter1FCooltrainerfText#1	c7faa1e8a6	I heard that the{BR}Gym in Cinnabar is{CONT}gone.{PARA}I wonder what be-{BR}came of Blaine,{CONT}the Gym Leader.	听说红莲镇的道馆没了。{PARA}不知道馆主夏伯怎么样了。	
+maps/ViridianPokeCenter1F.asm:ViridianPokeCenter1FBugCatcherText#1	4db7066308	My dream is to be-{BR}come a Gym Leader.	我的梦想是当上道馆馆主。	

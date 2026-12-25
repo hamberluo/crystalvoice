@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/QuietCaveB1F.asm:QuietCaveB1FNurseKeikoScript.Beaten#1	f23b664c42	See how energetic{BR}your #mon are!	看，你的宝可梦多有精神！	
+maps/QuietCaveB1F.asm:QuietCaveB1FNurseKeikoScript.SeenText#1	fcc1e0cb04	You need a Nurse's{BR}help?{PARA}Sure, if you can{BR}win against me,{CONT}I'll heal you!	你需要护士帮忙吗？{PARA}行，要是能赢我，我就帮你治疗！	
+maps/QuietCaveB1F.asm:QuietCaveB1FNurseKeikoScript.BeatenText#1	4f9ba04403	Do you really{BR}need healing?	你真的需要治疗吗？	
+maps/QuietCaveB1F.asm:QuietCaveB1FNurseKeikoScript.AfterText#1	83af4f3ae7	OK then… Time to{BR}give your #mon{CONT}some energy!	那好吧……来给你的宝可梦补充点精力！	
+maps/QuietCaveB1F.asm:GenericTrainerBattleGirlKagami#1	f597d0e84e	I come here to{BR}train in peace{CONT}and solitude.	我来这里，是为了一个人安安静静地修炼。	
+maps/QuietCaveB1F.asm:GenericTrainerPokemaniacAidan#1	eff9c2657c	Sometimes a{BR}#mon in a{PARA}certain area will{BR}know a rare move.	有时候，某些地方的宝可梦，会使用少见的招式。	
+maps/QuietCaveB1F.asm:GenericTrainerHikerSteve#1	a42b71a2b1	Spelunking is also{BR}called caving.{PARA}It means exploring{BR}caves!	洞穴探险，也叫探洞。{PARA}意思就是到洞窟里去探险！	
+maps/QuietCaveB1F.asm:GenericTrainerPsychicVirgil#1	be555479d7	The silence helps{BR}focus my ESP.	安静的环境，能帮我集中超能力。	
+maps/QuietCaveB1F.asm:BattleGirlKagamiSeenText#1	5fbe468d50	Don't disturb my{BR}training!	不要打扰我修炼！	
+maps/QuietCaveB1F.asm:BattleGirlKagamiBeatenText#1	653899e249	Not good enough…	还不够好啊……	
+maps/QuietCaveB1F.asm:PokemaniacAidanSeenText#1	b0fd021cf1	My #mon!{PARA}Let me show{BR}you them!	我的宝可梦！{PARA}让我给你看看它们！	
+maps/QuietCaveB1F.asm:PokemaniacAidanBeatenText#1	572d3d94d3	My #mon…	我的宝可梦……	
+maps/QuietCaveB1F.asm:HikerSteveSeenText#1	b4cee78728	They call me a{BR}Hiker, but now{CONT}I'm a spelunker!	人家都叫我登山男，不过现在我是洞穴探险家！	
+maps/QuietCaveB1F.asm:HikerSteveBeatenText#1	ce84d392dc	And now I'm a{BR}loser…	现在我是失败者……	
+maps/QuietCaveB1F.asm:PsychicVirgilSeenText#1	6fd49d4c42	Shh! Be quiet!	嘘！安静！	
+maps/QuietCaveB1F.asm:PsychicVirgilBeatenText#1	6be5fc7225	Why must battling{BR}be so loud?	对战为什么非得这么吵呢？	

@@ -1,0 +1,20 @@
+key	en_hash	en	zh	note
+maps/DiglettsCave.asm:DiglettsCaveFossilManiacScript#1	01a90d7ec9	Hey, thanks!{PARA}I bet I can sell{BR}this for way more{CONT}than I just gave{CONT}you. Ha!{PARA}That's business{BR}for ya!	嘿，谢啦！{PARA}这东西转手一卖，肯定比我刚才给你的多得多。哈！{PARA}这就叫做生意！	
+maps/DiglettsCave.asm:DiglettsCaveFossilManiacScript.GreetingText#1	7d286df8a2	Hey, check it out.{BR}I've got a sweet{CONT}deal for ya!{PARA}You know how #-{BR}mon fossils turn{CONT}up in rocks?{PARA}If you find one,{BR}bring it to me.{PARA}I'll make it worth{BR}your while.	嘿，来看看。有笔好买卖要跟你谈！{PARA}你知道石头里会挖出宝可梦的化石吧？{PARA}要是找到了，就拿来给我。{PARA}绝对不会让你吃亏。	
+maps/DiglettsCave.asm:DiglettsCaveFossilManiacScript.OfferText#1	7f9c5ef428	Hey, nice! Let me{BR}check that out.{PARA}I'll give you{BR}¥{NUM:hMoneyTemp,3,7} for it.{CONT}Whaddaya say?	嘿，不错啊！让我瞧瞧。{PARA}我出¥{NUM:hMoneyTemp,3,7}买下它。怎么样？	
+maps/DiglettsCave.asm:DiglettsCaveFossilManiacScript.WrongItemText#1	c09a43221f	Nope, this is no{BR}good. Not worth{CONT}my while.	不行，这个不行。不值得我出钱。	
+maps/DiglettsCave.asm:DiglettsCaveFossilManiacScript.NoItemText#1	279aaf9fc2	…Nope, nothing{BR}cool in your Bag.{PARA}Oh well. Maybe{BR}next time!	……不行，你的包包里没什么好东西。{PARA}算了。下次再说吧！	
+maps/DiglettsCave.asm:GenericTrainerHikerGerard#1	882770f253	This place makes{BR}me so nervous.{PARA}What if a Diglett{BR}attacks me out of{CONT}nowhere?	这个地方让我好紧张。{PARA}要是突然冒出一只地鼠来攻击我，怎么办？	
+maps/DiglettsCave.asm:GenericTrainerHikerGerard.SeenText#1	1a4ca43267	Aah! I think that{BR}rock just moved!	啊！那块石头刚才好像动了！	
+maps/DiglettsCave.asm:GenericTrainerHikerGerard.BeatenText#1	3a502722c8	Must have been{BR}my imagination.	一定是我想多了。	
+maps/DiglettsCave.asm:GenericTrainerHikerDent#1	aabf0447ad	I'll fit right in{BR}with Pewter Gym's{CONT}buff crew. Hohoh!	我跟深灰道馆那群肌肉猛男一定合得来。呵呵！	
+maps/DiglettsCave.asm:GenericTrainerHikerDent.SeenText#1	07b4a8ef8c	I'm headed to{BR}Pewter.{PARA}Its Rock-type Gym{BR}is perfect for a{CONT}buff guy like me!	我正要去深灰市。{PARA}那里的岩石属性道馆，最适合我这种肌肉猛男了！	
+maps/DiglettsCave.asm:GenericTrainerHikerDent.BeatenText#1	bc186d5f1f	Hohoh!{BR}Someone more buff{CONT}than me!	呵呵！居然有人比我还猛！	
+maps/DiglettsCave.asm:GenericTrainerBlackbeltInigo#1	33b815d575	Making noises won't{BR}make you a better{CONT}fighter, but it{PARA}can intimidate{BR}your foes.	大喊大叫不会让人变强，不过能吓住对手。	
+maps/DiglettsCave.asm:GenericTrainerBlackbeltInigo.SeenText#1	7347c2bfe5	Prepare for{BR}battle!{CONT}HOO-HAH!	准备战斗吧！嚯哈！	
+maps/DiglettsCave.asm:GenericTrainerBlackbeltInigo.BeatenText#1	0439621e66	HIIYAAAH!	咿呀啊啊！	
+maps/DiglettsCave.asm:GenericTrainerEngineerSmith#1	9df27f346c	Those Diglett are{BR}just natural{CONT}engineers.	那些地鼠，真是天生的工程师。	
+maps/DiglettsCave.asm:GenericTrainerEngineerSmith.SeenText#1	464821ae6d	How did Diglett{BR}create such a long{CONT}tunnel?	地鼠到底是怎么挖出这么长的隧道的？	
+maps/DiglettsCave.asm:GenericTrainerEngineerSmith.BeatenText#1	f6e1bd66df	Amazing!	太神奇了！	
+maps/DiglettsCave.asm:DiglettsCaveCooltrainerfText#1	1cfcd92ff2	Look at all these{BR}cute Diglett!{PARA}I swear I saw one{BR}with a blue nose!	快看，这么多可爱的地鼠！{PARA}我发誓，我看到了一只蓝鼻子的！	
+maps/DiglettsCave.asm:DiglettsCavePokefanMText#1	892006c4f1	A bunch of Diglett{BR}popped out of the{PARA}ground! That was{BR}shocking.{PARA}I heard Diglett{BR}on Cinnabar Island{CONT}look different.	一大群地鼠从地里钻了出来！吓了我一大跳。{PARA}听说红莲镇的地鼠长得不一样。	

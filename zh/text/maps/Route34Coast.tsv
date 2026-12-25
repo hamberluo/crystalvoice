@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/Route34Coast.asm:GenericTrainerSwimmermFrank#1	88eec8424c	Sea, sand, sun,{BR}and #mon!{PARA}What more could a{BR}guy need?	大海、沙滩、阳光，还有宝可梦！{PARA}男人还需要什么呢？	
+maps/Route34Coast.asm:GenericTrainerSwimmermFrank.SeenText#1	ff3e60989d	I'm vacationing{BR}with my wife, but{CONT}OK--I'll battle{CONT}you.	我正和太太在度假，不过没关系，我来跟你对战。	
+maps/Route34Coast.asm:GenericTrainerSwimmermFrank.BeatenText#1	390e61c2e0	I don't care,{BR}I'm on vacation!	无所谓，反正我在度假！	
+maps/Route34Coast.asm:TrainerSwimmermNadar.Script#1	e1e301e67c	Practice swimming,{BR}or train with my{CONT}#mon?{PARA}What a dilemma.	是练游泳呢，还是跟宝可梦一起训练呢？{PARA}真难选啊。	
+maps/Route34Coast.asm:TrainerSwimmermNadar.SeenText#1	77c7d59872	Swimming is my{BR}speciality!{PARA}#mon battles{BR}are too!	游泳是我的拿手好戏！{PARA}宝可梦对战也是！	
+maps/Route34Coast.asm:TrainerSwimmermNadar.BeatenText#1	1705f84adf	I lost at my own{BR}speciality?	居然在自己的拿手好戏上输了？	
+maps/Route34Coast.asm:GenericTrainerSwimmermConrad#1	cb1d42b279	UV rays are refle-{BR}cted by the waves.{PARA}Always remember{BR}sun lotion.	紫外线会被海浪反射。{PARA}千万别忘了涂防晒油。	
+maps/Route34Coast.asm:GenericTrainerSwimmermConrad.SeenText#1	c312f52fa8	Lotion on, goggles{BR}down… I'm all{PARA}fired up to hit{BR}the waves!	防晒油，涂好了！泳镜，戴好了！……{PARA}我已经等不及要冲进浪里了！	
+maps/Route34Coast.asm:GenericTrainerSwimmermConrad.BeatenText#1	071c4e7ffe	Oof! The waves{BR}hit me this time.	呜！这回是我被浪打翻了。	
+maps/Route34Coast.asm:GenericTrainerSwimmerfCaroline#1	3059977e49	We're staying in{BR}Goldenrod, but{PARA}this Route makes{BR}for a lovely{CONT}excursion!	我们住在满金市，{PARA}不过这条路风景真美，很适合来走一走！	
+maps/Route34Coast.asm:GenericTrainerSwimmerfCaroline.SeenText#1	4b1623d3b0	My husband and I{BR}are here on a{CONT}vacation.	我和先生来这里度假。	
+maps/Route34Coast.asm:GenericTrainerSwimmerfCaroline.BeatenText#1	63e61971b0	Oh! What a shame.	哦！真可惜。	
+maps/Route34Coast.asm:GenericTrainerSwimmerfNatalia#1	8000c88c45	I think I bought{BR}the wrong bikini.{PARA}This really isn't{BR}my color.	我好像买错比基尼了。{PARA}这个颜色真不适合我。	
+maps/Route34Coast.asm:GenericTrainerSwimmerfNatalia.SeenText#1	702f32c3bb	I bought a new{BR}bikini.{PARA}It's the latest{BR}fashion.	我买了新的比基尼。{PARA}是最新流行的款式哦。	
+maps/Route34Coast.asm:GenericTrainerSwimmerfNatalia.BeatenText#1	d8a70235ea	Bah!	哼！	
+maps/Route34Coast.asm:GenericTrainerFisherFrancis#1	f371a14403	It doesn't matter{BR}if I win or lose.{PARA}I just want to{BR}have fun and keep{CONT}fishing.	是输是赢都无所谓。{PARA}我只想开开心心地继续钓鱼。	
+maps/Route34Coast.asm:GenericTrainerFisherFrancis.SeenText#1	e83842ce71	I like fishing for{BR}#mon in exotic{CONT}places.	我喜欢在异国风情的地方钓宝可梦。	
+maps/Route34Coast.asm:GenericTrainerFisherFrancis.BeatenText#1	6a0e2ddfb1	Oh! What a great{BR}hit!	哦！这一下真漂亮！	
+maps/Route34Coast.asm:GenericTrainerBird_keeperTony#1	02e55d6cb7	Everybody's heard{BR}that the bird is{CONT}the word.	大家都听说了，鸟就是王道！	
+maps/Route34Coast.asm:GenericTrainerBird_keeperTony.SeenText#1	5f0d484d69	Have you heard{BR}about the bird?	你听说过鸟的事吗？	
+maps/Route34Coast.asm:GenericTrainerBird_keeperTony.BeatenText#1	1d5906d546	Don't you know{BR}about the bird?	你居然不知道鸟的事？	

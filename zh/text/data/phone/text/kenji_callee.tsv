@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/kenji_callee.asm:KenjiAnswerPhoneText#1	55412a8178	{RAM:wStringBuffer3} here…{PARA}{PLAYER}! Beautiful{BR}morning, hey?	我是{RAM:wStringBuffer3}……{PARA}{PLAYER}！真是个美好的早晨，对吧？	
+data/phone/text/kenji_callee.asm:KenjiAnswerPhoneDayText#1	9801afe6c8	{RAM:wStringBuffer3} here…{PARA}{PLAYER}! Beautiful{BR}weather, hey?	我是{RAM:wStringBuffer3}……{PARA}{PLAYER}！天气真好，对吧？	
+data/phone/text/kenji_callee.asm:KenjiAnswerPhoneNiteText#1	1e88bff1ad	{RAM:wStringBuffer3} here…{PARA}{PLAYER}! Beautiful{BR}moonlight, hey?	我是{RAM:wStringBuffer3}……{PARA}{PLAYER}！月色真美，对吧？	
+data/phone/text/kenji_callee.asm:KenjiGreetText#1	9529f6a333	Hey, {PLAYER}!{BR}This is {RAM:wStringBuffer3}!	嘿，{PLAYER}！我是{RAM:wStringBuffer3}！	
+data/phone/text/kenji_callee.asm:KenjiGreetDayText#1	9529f6a333	Hey, {PLAYER}!{BR}This is {RAM:wStringBuffer3}!	嘿，{PLAYER}！我是{RAM:wStringBuffer3}！	
+data/phone/text/kenji_callee.asm:KenjiGreetNiteText#1	9529f6a333	Hey, {PLAYER}!{BR}This is {RAM:wStringBuffer3}!	嘿，{PLAYER}！我是{RAM:wStringBuffer3}！	

@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/ralph_overworld.asm:RalphAskNumber1Text#1	dea6368e8c	Don't young people{BR}fish anymore?{PARA}I've seen rare{BR}#mon while I've{CONT}been fishing…{PARA}You young people{BR}like that, right?{PARA}Want to trade{BR}phone numbers?{PARA}I'll let you know{BR}if I see anything.	现在的年轻人都不钓鱼了吗？{PARA}我钓鱼的时候，看到过稀有的宝可梦……{PARA}你们年轻人喜欢这个，对吧？{PARA}要不要交换电话号码？{PARA}看到了什么，我就告诉你。	
+data/phone/text/ralph_overworld.asm:RalphAskNumber2Text#1	629e9f293d	Hm? So you do want{BR}me to phone if I{CONT}see rare #mon?	嗯？看到稀有的宝可梦，你还是希望我打给你吧？	
+data/phone/text/ralph_overworld.asm:RalphNumberAcceptedText#1	4cbbb6e247	Yep, phone if I{BR}see rare #mon.{PARA}Don't worry, I{BR}won't forget!	好，看到稀有的宝可梦就打给你。{PARA}放心，我不会忘的！	
+data/phone/text/ralph_overworld.asm:RalphNumberDeclinedText#1	3742314473	Oh…{BR}My own kids won't{PARA}even give me their{BR}phone numbers…{PARA}Is that how young{BR}people are today?	啊……连我自己的孩子，都不肯告诉我电话号码……{PARA}现在的年轻人都是这样的吗？	
+data/phone/text/ralph_overworld.asm:RalphPhoneFullText#1	3834e76656	Your phone's{BR}memory is full.{PARA}It seems that{BR}young people all{CONT}have #gear.	你的电话簿存满了。{PARA}看来，年轻人人手一个宝可装置啊。	
+data/phone/text/ralph_overworld.asm:RalphRematchText#1	37050c42cb	Hey, kid!{PARA}No losing for me{BR}this day!	嘿，孩子！{PARA}今天我可不会输！	

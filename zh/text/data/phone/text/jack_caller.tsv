@@ -1,0 +1,19 @@
+key	en_hash	en	zh	note
+data/phone/text/jack_caller.asm:JackIntelligenceKeepsRisingText#1	1c79d293c5	My {RAM:wStringBuffer4}'s{BR}intelligence keeps{PARA}rising. It might{BR}be smarter than{CONT}yours!	我的{RAM:wStringBuffer4}越来越聪明了。{PARA}说不定比你的还要聪明！	
+data/phone/text/jack_caller.asm:JackDefeatedMonText#1	65b4ad1865	The other day, I{BR}easily defeated a{CONT}{RAM:wStringBuffer4}.{PARA}I think swapping{BR}tips with you is{CONT}starting to help.	前几天，我轻松地打倒了一只{RAM:wStringBuffer4}。{PARA}看来，跟你交流心得渐渐有效果了。	
+data/phone/text/jack_caller.asm:JackLostAMonText#1	1a634a1d60	Oh, and listen.{BR}I missed catching{PARA}a {RAM:wStringBuffer4} by{BR}just a tiny bit.{PARA}If I'd been a bit{BR}more informed, I'm{PARA}sure I would've{BR}caught it…	还有，你听我说。我差一点就捉到{RAM:wStringBuffer4}了。{PARA}要是我知道得再多一点，肯定就能捉到……	
+data/phone/text/jack_caller.asm:JackBattleRematchText#1	73aa5c3fda	Do you want to{BR}battle? I'll show{PARA}you how to battle{BR}logically.{PARA}I'll be in{BR}{RAM:wStringBuffer5}.{PARA}Give me a shout if{BR}you're nearby.	想对战吗？{PARA}我来让你看看，什么叫有条有理的对战。{PARA}我会在{RAM:wStringBuffer5}。{PARA}到附近了就叫我一声。	
+data/phone/text/jack_caller.asm:JackHangUpText#1	f7d5235c9a	See you later!	回头见！	
+data/phone/text/jack_caller.asm:JackThunderTriviaText#1	1cdf13b75a	Did you know?{PARA}When it's raining,{BR}Thunder is sure to{CONT}strike.	你知道吗？{PARA}下雨的时候，打雷必定会命中。	
+data/phone/text/jack_caller.asm:JackRolloutTriviaText#1	c698ee6f3f	Did you know…?{PARA}If you use Defense{BR}Curl, Rollout's{PARA}power goes way up{BR}past normal.	你知道吗……？{PARA}先用变圆的话，滚动的威力会比平时高很多。	
+data/phone/text/jack_caller.asm:JackSolarbeamTriviaText#1	8b54c4eead	Did you know…?{PARA}If the sunlight is{BR}harsh, Solar Beam{PARA}doesn't need to be{BR}charged up.	你知道吗……？{PARA}大晴天的时候，日光束不用蓄力就能使出来。	
+data/phone/text/jack_caller.asm:JackStompTriviaText#1	d5b27ff4ae	Did you know…?{PARA}If the opponent{BR}uses Minimize,{PARA}your Stomp becomes{BR}more powerful.	你知道吗……？{PARA}如果对手用了变小，踩踏的威力就会提高。	
+data/phone/text/jack_caller.asm:JackGustTriviaText#1	d4e5836ec7	Did you know…?{PARA}If your opponent{BR}is Flying, your{PARA}Gust becomes much{BR}more powerful.	你知道吗……？{PARA}如果对手正飞在空中，起风的威力就会大幅提高。	
+data/phone/text/jack_caller.asm:JackKnockOffTriviaText#1	d5d1551c3c	Did you know…?{PARA}If your opponent{BR}is holding an item{PARA}that your Knock{BR}Off can remove,{PARA}your Knock Off{BR}becomes more{CONT}powerful.	你知道吗……？{PARA}如果对手携带的道具可以被拍落打掉，{PARA}拍落的威力就会提高。	
+data/phone/text/jack_caller.asm:JackEarthquakeTriviaText#1	6c971f39e7	Did you know…?{PARA}If your opponent{BR}uses Dig, your{PARA}Earthquake becomes{BR}more powerful.	你知道吗……？{PARA}如果对手用了挖洞，地震的威力就会提高。	
+data/phone/text/jack_caller.asm:JackMagnitudeTriviaText#1	29853e2a1c	Did you know…?{PARA}If your opponent{BR}uses Dig, your{PARA}Magnitude becomes{BR}more powerful.	你知道吗……？{PARA}如果对手用了挖洞，震级的威力就会提高。	
+data/phone/text/jack_caller.asm:JackSandstormTriviaText#1	166badec8f	Did you know…?{PARA}The Rock, Ground{BR}and Steel types{PARA}can't be hurt by{BR}Sandstorm.	你知道吗……？{PARA}岩石、地面和钢属性的宝可梦，不怕沙暴的伤害。	
+data/phone/text/jack_caller.asm:JackSunnyDayTriviaText#1	01f210655b	Did you know…?{PARA}If the sunlight is{BR}harsh, Water-type{PARA}moves become much{BR}weaker.	你知道吗……？{PARA}大晴天的时候，水属性招式的威力会大幅降低。	
+data/phone/text/jack_caller.asm:JackRainDanceTriviaText#1	74fa76eb8f	Did you know…?{PARA}When it's raining,{BR}Fire-type moves{PARA}become much weaker{BR}than usual.	你知道吗……？{PARA}下雨的时候，火属性招式的威力会比平时低很多。	
+data/phone/text/jack_caller.asm:JackHeardSomeGreatTipsText#1	0fdc515f29	My friend heard{BR}some great tips.{PARA}He's going to let{BR}me in on some.{PARA}When he tells me,{BR}I'll call right{CONT}away and tell you.	我朋友打听到了一些很棒的窍门。{PARA}他说会告诉我几个。{PARA}等他告诉我了，我马上打给你。	
+data/phone/text/jack_caller.asm:JackReminderText#1	d8550171a5	Hey, {PLAYER}!{PARA}Do you remember{BR}your promise?{PARA}We have to battle{BR}soon!{PARA}I'll be at{BR}{RAM:wStringBuffer5}.	喂，{PLAYER}！{PARA}还记得我们的约定吗？{PARA}我们得快点对战才行！{PARA}我会在{RAM:wStringBuffer5}。	

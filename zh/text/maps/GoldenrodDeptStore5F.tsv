@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FReceptionistScript#1	8a35c85f31	It's adorable!{PARA}You should teach{BR}it good TM moves.	真可爱！{PARA}用招式学习器，教它一些好招式吧。	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FReceptionistScript.EventIsOver#1	2fa75231d3	There are sure to{BR}be TMs that are{PARA}just perfect for{BR}your #mon.	一定有最适合你宝可梦的招式学习器。	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FTwinScript.ComeBackText#1	efc86bb7ae	You can have{BR}another Berry{CONT}tomorrow.	明天再来，我还会给你树果哦。	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText#1	ea1f15f147	Hello. Oh, your{BR}#mon…	你好。哎呀，你的宝可梦……	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText#1	a8fdd2eb97	It's very attached{BR}to you.{PARA}This move should{BR}be perfect for a{CONT}pair like you.	它跟你非常亲近呢。{PARA}这个招式，正适合你们这样的好搭档。	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText#1	ebf7cf76df	Looking at the{BR}ground while I was{PARA}walking made me{BR}dizzy.{PARA}But, I did find{BR}this Berry!	我一直看着地面走路，走得头都晕了。{PARA}不过，我捡到了这颗树果！	
+maps/GoldenrodDeptStore5F.asm:MysteryGiftGirl_NoRoomText#1	ea94a053dd	But you can't{BR}carry it…	可是你带不下了……	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FLassText#1	ee192667f1	On Sundays, a lady{BR}comes to check out{CONT}#mon.{PARA}She even gives{BR}away TMs!	每到星期天，会有一位女士来看大家的宝可梦。{PARA}还会送招式学习器呢！	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FPokefanMText#1	82d6103670	You can't rename a{BR}#mon you get in{CONT}a trade.{PARA}The name is a re-{BR}flection of the{PARA}original trainer's{BR}feelings for it.	交换来的宝可梦，是不能改名的。{PARA}因为那个名字里，包含着原来的训练家对它的感情。	
+maps/GoldenrodDeptStore5F.asm:GoldenrodDeptStore5FDirectoryText#1	43153a1cf2	Customize Your{BR}#mon{PARA}5F TM Corner	让你的宝可梦与众不同{PARA}5F 招式学习器专柜	

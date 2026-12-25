@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/IvysLab.asm:ProfIvyScript.NoBerryText#1	60056f4237	Ivy: I under-{BR}stand…{PARA}You don't have{BR}three Liechi{CONT}Berries to spare.	内木博士：我明白了……{PARA}你拿不出三颗枝荔果啊。	
+maps/IvysLab.asm:ProfIvyScript.RequestText#1	5847431b9f	Ivy: Hello again,{BR}{PLAYER}!{PARA}Can I ask you to{BR}do me a favor?{PARA}This Nidorino{BR}is sick, and my{PARA}Lum Berries aren't{BR}helping it.{PARA}Can you please{BR}find three Liechi{CONT}Berries for it?	内木博士：又见面了，{PLAYER}！{PARA}能帮我一个忙吗？{PARA}这只尼多力诺生病了，我的木子果对它没有效果。{PARA}能不能请你找三颗枝荔果来？	
+maps/IvysLab.asm:ProfIvyScript.OkayText#1	74a241a853	Ivy: Perfect!{BR}Thanks, {PLAYER}!{PARA}Let's see if this{BR}helps Nidorino…	内木博士：太好了！谢谢你，{PLAYER}！{PARA}看看这个能不能让尼多力诺好起来……	
+maps/IvysLab.asm:ProfIvyScript.ThanksText#1	315f54daad	Ivy: Thank you,{BR}{PLAYER}!{PARA}Nidorino looks{BR}much healthier!{PARA}Please take this{BR}for your trouble.	内木博士：谢谢你，{PLAYER}！{PARA}尼多力诺看起来精神多了！{PARA}让你费心了，请收下这个吧。	
+maps/IvysLab.asm:ProfIvyScript.ChallengeText#1	598e61ebf7	Ivy: I could use a{BR}break from work.{PARA}How about a quick{BR}battle?	内木博士：工作久了，我也想歇一歇。{PARA}来场对战怎么样？	
+maps/IvysLab.asm:ProfIvyScript.NoText#1	ce063f29fb	Ah well, I'll just{BR}keep on with my{CONT}research.	好吧，那我就继续做研究了。	
+maps/IvysLab.asm:ProfIvyScript.SeenText#1	ba6c143f9a	Professor versus{BR}Champion--let's go!	博士对冠军，开始吧！	
+maps/IvysLab.asm:ProfIvyScript.BeatenText#1	67b35a69f3	No surprises{BR}here!	果然不出所料！	
+maps/IvysLab.asm:ProfIvyScript.AfterText#1	817cc23329	Ivy: That was an{BR}exhilarating{CONT}battle!	内木博士：真是一场痛快的对战！	
+maps/IvysLab.asm:IvysLabHopeScript#1	ba9618dd93	Hope: Prof.Ivy{BR}takes care of the{PARA}#mon on this{BR}island.{PARA}Right now she's{BR}tending to a sick{CONT}Nidorino.	霍普：内木博士负责照顾这座岛上的宝可梦。{PARA}她现在正在照料一只生病的尼多力诺。	
+maps/IvysLab.asm:IvysLabHopeScript.Text2#1	5122fada23	Hope: Thanks for{BR}helping out with{CONT}that Nidorino!	霍普：谢谢你帮了那只尼多力诺！	
+maps/IvysLab.asm:IvysLabNidorinoScript#1	34b25af078	Its cry is weak…	叫声很虚弱……	
+maps/IvysLab.asm:IvysLabNidorinoScript.WeakCry#1	7a934cdb22	Nidorino: Gyun…	尼多力诺：叽呜……	
+maps/IvysLab.asm:IvysLabNidorinoText#1	3fa076b466	Nidorino: Gyun!	尼多力诺：叽呜！	
+maps/IvysLab.asm:IvysLabWindowText#1	4ed9af1cc3	The window's open.{PARA}An ocean breeze{BR}is blowing in.	窗户开着。{PARA}海风轻轻地吹了进来。	
+maps/IvysLab.asm:IvysLabHealingMachine.Text#1	59cbfc32b1	Would you like to{BR}heal your #mon?	要治疗宝可梦吗？	
+maps/IvysLab.asm:PokemonJournalProfIvyScript#1	8467d8251d	#mon Journal{PARA}Special Feature:{BR}#mon Prof.Ivy!{PARA}Philena Ivy worked{BR}with Brock of Pew-{CONT}ter City to study{PARA}a shiny Onix's{BR}crystalline body.	宝可梦日志{PARA}本期专题：宝可梦博士内木！{PARA}内木博士曾和深灰市的小刚一起，{PARA}研究过闪光大岩蛇的水晶身体。	

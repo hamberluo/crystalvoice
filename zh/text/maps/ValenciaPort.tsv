@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/ValenciaPort.asm:ValenciaPortSailorScript.QuestionText#1	1c392573ca	Going back to{BR}Shamouti Island?	要回亚西亚岛吗？	
+maps/ValenciaPort.asm:ValenciaPortSailorScript.DepartText#1	ee19e1ec03	All right!{PARA}All aboard the{BR}Seagallop Ferry!	好嘞！{PARA}海鸥号渡轮，请上船！	
+maps/ValenciaPort.asm:ValenciaPortSailorScript.RefuseText#1	792575196e	I'll be waiting{BR}right here.	我就在这里等你。	
+maps/ValenciaPort.asm:ValenciaPortFisherText#1	370990f755	Have you noticed{BR}the sea?{PARA}These waters are{BR}different from{PARA}those found in{BR}Kanto and Johto.	你注意到这片海了吗？{PARA}这里的海水，跟关都和城都的都不一样。	

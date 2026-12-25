@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/CeladonUniversity1F.asm:CeladonUniversity1FSuperNerdText#1	bff26e7a91	Some academics be-{BR}lieve there are{PARA}other universes{BR}parallel to this{CONT}one.{PARA}Does that mean{BR}there's a universe{PARA}without any{BR}#mon?{PARA}That would be{BR}tragic!	有些学者相信，除了这个宇宙以外，还有平行的宇宙。{PARA}那是不是说，也有一个没有宝可梦的宇宙？{PARA}那也太悲惨了！	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FLassText#1	b43845d488	This place offers{BR}courses of study{PARA}in everything from{BR}flower arranging{PARA}to #mon{BR}psychology!	这里开设各种课程，{PARA}从插花到宝可梦心理学，什么都有！	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FCooltrainermText#1	5fd5bbcda6	Everyone at this{BR}university is a{CONT}#mon trainer.{PARA}To get offered a{BR}place here, you{PARA}have to pass a{BR}series of #mon{CONT}battling tests.	这所大学的每个人，都是宝可梦训练家。{PARA}想要入学，得通过一系列宝可梦对战测试。	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FYoungsterText#1	74d33bfc69	Magikarp is the{BR}university's mascot{CONT}#mon.{PARA}It's a symbol that{BR}anybody can aspire{CONT}to greatness!	鲤鱼王是这所大学的吉祥物宝可梦。{PARA}它象征着，谁都可以追求伟大！	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FChildText#1	6f52f7dd31	Ugh! I can't find{BR}my next class…{PARA}I'm gonna be late!	哎呀！我找不到下节课的教室了……{PARA}要迟到了！	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FPokefanmText#1	5c3cf01df7	I'm the janitor!{PARA}Be careful, the{BR}floor is wet!	我是清洁工！{PARA}小心，地板是湿的！	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FReceptionistText#1	db56466534	Welcome to Celadon{BR}University!{PARA}Classrooms and the{BR}principal's office{CONT}are down the hall.{PARA}The library is to{BR}your right, the{PARA}student lounge to{BR}your left.{PARA}The cafeteria,{BR}pool, and nurse's{PARA}office are up-{BR}stairs.	欢迎来到玉虹大学！{PARA}沿着走廊往前走，是教室和校长室。{PARA}右边是图书馆，左边是学生休息室。{PARA}食堂、游泳池和医务室在楼上。	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FCooltrainerfText#1	f9d03e4347	I'm studying to be{BR}a #mon nurse.{PARA}With so many spe-{BR}cies out there,{PARA}it's a steep{BR}learning curve!	我在学习当宝可梦护士。{PARA}宝可梦的种类那么多，要学的东西堆积如山！	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FPrincipalsOfficeSignText#1	26db441e1e	Principal's Office	校长室	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FClassroom1SignText#1	f87dce32d5	W2 Art	西2{PARA}美术教室	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FClassroom2SignText#1	ace83d0f3d	W1 History	西1{PARA}历史教室	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FClassroom3SignText#1	199a4f1b40	E1 Science	东1{PARA}科学教室	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FClassroom4SignText#1	3d8c16a1e5	E2 Battling	东2{PARA}对战教室	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FStudentLoungeSignText#1	ac5891927e	Student Lounge	学生休息室	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FLibrarySignText#1	0c736de2a8	Library	图书馆	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FTrophyCaseSignText#1	6f59a8595a	The case is full{BR}of trophies and{CONT}medals.	柜子里摆满了奖杯和奖牌。	
+maps/CeladonUniversity1F.asm:CeladonUniversity1FBookshelfText#1	6e7fcfff99	There are tons of{BR}yearbooks here.{PARA}Students have{BR}scribbled all over{CONT}them.	这里有好多毕业纪念册。{PARA}学生们在上面写满了字，画满了画。	

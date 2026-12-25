@@ -1,0 +1,27 @@
+key	en_hash	en	zh	note
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBattleScript2.FinishRivalBattle#1	3a1e113bdc	…I don't under-{BR}stand…{PARA}Is what that Lance{BR}guy said true?{PARA}That I don't treat{BR}#mon properly?{PARA}Love…{PARA}Trust…{PARA}Are they really{BR}what I lack?{PARA}Are they keeping{BR}me from winning?{PARA}I… I just don't{BR}understand.{PARA}But it's not going{BR}to end here.{PARA}Not now. Not{BR}because of this.{PARA}I won't give up my{BR}dream of becoming{PARA}the world's best{BR}#mon trainer!	……我不明白……{PARA}那个叫阿渡的家伙，说的是真的吗？{PARA}说我没有好好对待宝可梦？{PARA}爱……{PARA}信任……{PARA}我缺少的，真的是这些吗？{PARA}就是因为这些，我才赢不了吗？{PARA}我……我实在不明白。{PARA}但是，不会就这样结束。{PARA}不是现在。也不会因为这种事。{PARA}成为世界第一的宝可梦训练家，{PARA}这个梦想我绝不放弃！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntM11#1	3738daaa41	I'm confused too…{BR}The green switch{PARA}is the one to{BR}press last, but…	我也糊涂了……应该最后按绿色开关，可是……	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntM25#1	6cff73f24d	All right. A hint!{PARA}You push a color{BR}switch, and the{PARA}shutters around{BR}that color will{CONT}open or close.	好吧。给你个提示！{PARA}按下有颜色的开关，{PARA}那个颜色周围的闸门就会打开或关上。	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerBurglarDuncan#1	7dd171d19d	Steal and sell!{BR}That's basic in{CONT}crime, kid!	偷来，卖掉！这是犯罪的基本功，小鬼！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerBurglarOrson#1	8f602e5a1c	Underground Ware-{BR}house?{PARA}What do you want{BR}to go there for?{PARA}There's nothing{BR}down there.	地下仓库？{PARA}你去那里干什么？{PARA}下面什么都没有。	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntM13#1	a10874e7d6	You must have ice{BR}in your veins to{CONT}dis Team Rocket.	敢瞧不起火箭队，你胆子可真够大的。	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntF3#1	b47d8b52f1	Go wherever you'd{BR}like! Get lost!{CONT}See if I care!	爱去哪里就去哪里！走丢了也不关我的事！	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBeforeText#1	c7e88ccb9e	Hold it!{PARA}I saw you, so I{BR}tailed you.{PARA}I don't need you{BR}underfoot while I{PARA}take care of Team{BR}Rocket.{PARA}…Wait a second.{BR}You beat me be-{CONT}fore, didn't you?{PARA}That was just a{BR}fluke.{PARA}But I repay my{BR}debts!	站住！{PARA}我看到你，就跟过来了。{PARA}我要收拾火箭队，你别在旁边碍手碍脚。{PARA}……等等。你以前赢过我吧？{PARA}那只是碰巧。{PARA}不过，欠的账我一定会还！	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalWinText#1	aeadcf25bc	…Why…{BR}Why do I lose?{PARA}I've assembled the{BR}toughest #mon.{PARA}I didn't ease up{BR}on the gas.{PARA}So why do I lose?	……为什么……为什么我会输？{PARA}我凑齐了最强的宝可梦。{PARA}也没有半点松懈。{PARA}那为什么会输？	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalLossText#1	b703e02cf2	Humph. This is my{BR}real power, wimp.{PARA}I'll make Team{BR}Rocket history.{PARA}And I'm going to{BR}grind that Lance{CONT}under my heels.	哼。这才是我真正的实力，没用的家伙。{PARA}我会让火箭队成为历史。{PARA}那个阿渡，也会被我踩在脚下。	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM11SeenText#1	26578733b8	Open one shutter,{BR}another closes.{PARA}Bet you can't get{BR}where you want!	一道闸门打开，另一道就会关上。{PARA}谅你也到不了想去的地方！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM11BeatenText#1	a9fd51d5f2	Drat! I was sunk{BR}by indecision!	可恶！都怪我犹豫不决！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM25SeenText#1	6bcafe2031	Kwahaha!{PARA}Confounded by the{BR}shutters, are we?{PARA}I'll let you in on{BR}a secret if you{CONT}can beat me!	夸哈哈！{PARA}被这些闸门弄糊涂了吧？{PARA}要是你能打败我，就告诉你一个秘密！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM25BeatenText#1	5bbfdad27a	Uwww…{BR}I blew it.	呜呜……搞砸了。	
+maps/GoldenrodUndergroundSwitchRoom.asm:BurglarDuncanSeenText#1	f2059ad3ef	Fork over your{BR}goodies!	把值钱的东西交出来！	
+maps/GoldenrodUndergroundSwitchRoom.asm:BurglarDuncanBeatenText#1	dbfc72fe31	Mercy!	饶命啊！	
+maps/GoldenrodUndergroundSwitchRoom.asm:BurglarOrsonSeenText#1	7648bfc108	They ditched this{BR}project before{CONT}they finished.{PARA}I'm searching for{BR}leftover loot.	他们工程没做完，就扔下不管了。{PARA}我正在找剩下的宝贝。	
+maps/GoldenrodUndergroundSwitchRoom.asm:BurglarOrsonBeatenText#1	f3542d642f	Over the top!	太猛了！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM13SeenText#1	586db5ea95	I don't care if{BR}you're lost.{PARA}You show up here,{BR}you're nothing but{CONT}a victim!	你是不是迷路了，我可不管。{PARA}既然来了这里，你就只能是受害者！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM13BeatenText#1	a00c5aebf2	Urk! Yeah, think{BR}you're cool, huh?	呃！哼，觉得自己很酷是吧？	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntF3SeenText#1	a709ffca50	Are you lost? No,{BR}you can't be.{PARA}You don't have{BR}that scared look.{PARA}I'll give you{BR}something to be{CONT}scared about!	你迷路了？不，不可能。{PARA}你一点也没有害怕的样子。{PARA}那就让我来吓吓你！	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntF3BeatenText#1	09b878a1ce	How could you?	你怎么能这样？	
+maps/GoldenrodUndergroundSwitchRoom.asm:SwitchRoomText_RedSwitch#1	72bdcff6af	Press the red{BR}switch?	要按下红色开关吗？	
+maps/GoldenrodUndergroundSwitchRoom.asm:SwitchRoomText_GreenSwitch#1	57f7e34279	Press the green{BR}switch?	要按下绿色开关吗？	
+maps/GoldenrodUndergroundSwitchRoom.asm:SwitchRoomText_BlueSwitch#1	b441c7d758	Press the blue{BR}switch?	要按下蓝色开关吗？	
+maps/GoldenrodUndergroundSwitchRoom.asm:SwitchRoomText_EmergencySwitch#1	329393eb52	Press the emer-{BR}gency switch?	要按下紧急开关吗？	

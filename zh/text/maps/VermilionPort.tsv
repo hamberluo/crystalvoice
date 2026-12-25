@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/VermilionPort.asm:VermilionPortAlreadyRodeScript#1	c081febd50	Sorry. You can't{BR}board now.	抱歉，现在不能上船。	
+maps/VermilionPort.asm:VermilionPortDepartingText#1	964242b7b3	We're departing{BR}soon. Please get{CONT}on board.	马上就要开船了，请上船吧。	
+maps/VermilionPort.asm:VermilionPortAskBoardingText#1	c665178533	Welcome to Fast{BR}Ship S.S.Aqua.{PARA}Will you be board-{BR}ing today?	欢迎乘坐高速船水流号。{PARA}今天要上船吗？	
+maps/VermilionPort.asm:VermilionPortAskTicketText#1	d0a8d3fde6	May I see your{BR}S.S.Ticket?	请出示船票。	
+maps/VermilionPort.asm:VermilionPortComeAgainText#1	e569e27e7e	We hope to see you{BR}again!	欢迎再次乘坐！	
+maps/VermilionPort.asm:VermilionPortSSTicketText#1	b67dc9ae03	{PLAYER} flashed{BR}the S.S.Ticket.{PARA}That's it.{BR}Thank you!	{PLAYER}出示了船票。{PARA}没问题，谢谢！	
+maps/VermilionPort.asm:VermilionPortNoTicketText#1	e8f6164d5e	{PLAYER} tried to{BR}show the S.S.{CONT}Ticket…{PARA}…But no Ticket!{PARA}Sorry!{BR}You may board only{PARA}if you have an{BR}S.S.Ticket.	{PLAYER}想要出示船票……{PARA}……但是没有船票！{PARA}抱歉！没有船票的话，不能上船。	
+maps/VermilionPort.asm:VermilionPortSailMondayText#1	389e909246	The Fast Ship will{BR}sail on Wednesday.	高速船下次出航是星期三。	
+maps/VermilionPort.asm:VermilionPortSailSundayText#1	673f1ebe8a	The Fast Ship will{BR}sail next Sunday.	高速船下次出航是星期日。	
+maps/VermilionPort.asm:VermilionPortSuperNerdText#1	1c4c09859e	You came from{BR}Johto?{PARA}I hear many rare{BR}#mon live over{CONT}there.	你是从城都来的？{PARA}听说那里有很多稀有的宝可梦。	

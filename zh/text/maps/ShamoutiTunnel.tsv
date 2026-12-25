@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/ShamoutiTunnel.asm:OreManiacScript#1	2acba944b7	The deal is done!{BR}I've scored an ore{CONT}I can adore!	成交！又到手一块我最爱的矿石！	
+maps/ShamoutiTunnel.asm:OreManiacScript.GreetingText#1	ca9d0a8f8b	Ore, ore, ore…{BR}Ores that I adore!{PARA}I'll pay you well{BR}for rare ores.{PARA}Don't you have an{BR}adorable ore that{CONT}shakes my core?	矿石，矿石，矿石……让我痴狂的矿石！{PARA}稀有的矿石，我会出高价收购。{PARA}你有没有能让我心头一颤的可爱矿石？	
+maps/ShamoutiTunnel.asm:OreManiacScript.OfferText#1	d48bea728c	That ore, it's{BR}shaking me!{PARA}Will you sell it{BR}for ¥{NUM:hMoneyTemp,3,7}?	这块矿石，让我心头直颤！{PARA}¥{NUM:hMoneyTemp,3,7}，卖给我好吗？	
+maps/ShamoutiTunnel.asm:OreManiacScript.WrongItemText#1	e99b7faaec	Huh? What on earth{BR}is this?{PARA}You can't shake my{BR}core with an ore{CONT}so poor!	咦？这到底是什么？{PARA}这么寒酸的石头，可没法让我心头一颤！	
+maps/ShamoutiTunnel.asm:OreManiacScript.NoItemText#1	c9673dbbf4	Hmmm. My core won't{BR}change.{PARA}I hope you sell{BR}one to me someday.	唔——我的心毫无波澜。{PARA}希望有一天，你能卖一块给我。	
+maps/ShamoutiTunnel.asm:GenericTrainerTamerOswald#1	409ea6eb95	I'm a Tamer now,{BR}but when I first{PARA}started out in{BR}the circus I was{PARA}in the #mon{BR}trapeze act.	我现在是驯兽师，不过刚进马戏团的时候，{PARA}表演的是宝可梦空中飞人。	
+maps/ShamoutiTunnel.asm:GenericTrainerTamerOswald.SeenText#1	826a5f385b	I was born a{BR}circus man.{PARA}Now I'm also a{BR}fierce battler.	我天生就是属于马戏团的人。{PARA}如今，我还是个凶猛的对战高手。	
+maps/ShamoutiTunnel.asm:GenericTrainerTamerOswald.BeatenText#1	5dfdf374e3	I couldn't tame{BR}your #mon…	我驯服不了你的宝可梦……	
+maps/ShamoutiTunnel.asm:GenericTrainerFirebreatherTala#1	281c036c49	My fire-breathing{BR}act is really{PARA}popular with the{BR}tourists.{PARA}Some even leave{BR}donations!	我的喷火表演很受游客欢迎。{PARA}有些人还会给赏钱呢！	
+maps/ShamoutiTunnel.asm:GenericTrainerFirebreatherTala.SeenText#1	b881f0a9e6	Roll up, roll up,{BR}for my spectacular{CONT}fire-breathing{CONT}extravaganza!	来来来，走过路过，别错过我精彩绝伦的喷火大表演！	
+maps/ShamoutiTunnel.asm:GenericTrainerFirebreatherTala.BeatenText#1	9e22af2639	Burned out{BR}already!	已经烧光了！	
+maps/ShamoutiTunnel.asm:GenericTrainerSightseerfNoelle#1	7506ff0b0c	I'm making a photo{BR}album to show my{CONT}parents.{PARA}Hey, don't look!{BR}It's private!	我在做一本给爸妈看的相册。{PARA}喂，不许看！这是隐私！	
+maps/ShamoutiTunnel.asm:GenericTrainerSightseerfNoelle.SeenText#1	8a0f310eeb	Oh my gosh!{BR}You have #mon{PARA}that I haven't{BR}seen before!{PARA}Can I take a{BR}photo?	我的天哪！你有我从来没见过的宝可梦！{PARA}可以拍张照吗？	
+maps/ShamoutiTunnel.asm:GenericTrainerSightseerfNoelle.BeatenText#1	8ae488f199	Aww… I lost?{BR}No problem!{PARA}Selfie! ♥{BR}Click!	哎呀……我输了？没关系！{PARA}自拍一张！♥咔嚓！	
+maps/ShamoutiTunnel.asm:GenericTrainerSightseermChester#1	d096a30abd	So you're from{BR}Johto? I haven't{CONT}been there!{PARA}Maybe I'll see{BR}you in the Battle{CONT}Tower.	你是从城都来的啊？我还没去过那里呢！{PARA}说不定我们会在对战塔再见。	
+maps/ShamoutiTunnel.asm:GenericTrainerSightseermChester.SeenText#1	e025abcf61	I'm traveling{BR}around the world.{PARA}Which region{BR}should I visit{CONT}next?	我正在环游世界。{PARA}接下来该去哪个地区呢？	
+maps/ShamoutiTunnel.asm:GenericTrainerSightseermChester.BeatenText#1	948e3b46d3	What a great{BR}experience!	真是一次美妙的体验！	

@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/SafariZoneHubRestHouse.asm:GenericTrainerBurglarPierce#1	5d7252b8b0	There's nothing{BR}worth stealing{CONT}here anyway.	反正这里也没什么值得偷的。	
+maps/SafariZoneHubRestHouse.asm:GenericTrainerBurglarPierce.SeenText#1	617799be20	Hey!{BR}Get outta here!{CONT}This is my turf!	喂！滚出去！这是我的地盘！	
+maps/SafariZoneHubRestHouse.asm:GenericTrainerBurglarPierce.BeatenText#1	7e7977fcdb	I'm sorry!	对不起！	
+maps/SafariZoneHubRestHouse.asm:PokemonJournalKogaScript#1	fa9d335c75	#mon Journal{PARA}Special Feature:{BR}Elite Four Koga!{PARA}Koga is said to{BR}have a thorough{PARA}knowledge of{BR}medicine.{PARA}He even concocts{BR}medicine to nurse{PARA}his #mon to{BR}health.	宝可梦日志{PARA}本期专题：四天王阿桔！{PARA}据说阿桔精通医药知识。{PARA}他甚至会自己调配药物，照顾生病的宝可梦。	

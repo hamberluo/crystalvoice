@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+maps/CeladonHomeDecorStore2F.asm:CeladonHomeDecorStore2FClerkText#1	ebd0473f31	Welcome! Are you{BR}in the market for{CONT}a new bed?	欢迎光临！想买一张新床吗？	
+maps/CeladonHomeDecorStore2F.asm:BoughtPinkBedText#1	7e82d21372	{PLAYER} bought{BR}Pink Bed.	{PLAYER}买了粉红床。	
+maps/CeladonHomeDecorStore2F.asm:PinkBedSentText#1	ad814d540d	Pink Bed{BR}was sent home.	粉红床送到家里了。	
+maps/CeladonHomeDecorStore2F.asm:BoughtPolkaDotBedText#1	ccf7a116ed	{PLAYER} bought{BR}PolkaDot Bed.	{PLAYER}买了圆点床。	
+maps/CeladonHomeDecorStore2F.asm:PolkaDotBedSentText#1	44fb3e1f5f	PolkaDot Bed{BR}was sent home.	圆点床送到家里了。	
+maps/CeladonHomeDecorStore2F.asm:BoughtPikachuBedText#1	49620aa038	{PLAYER} bought{BR}Pikachu Bed.	{PLAYER}买了皮卡丘床。	
+maps/CeladonHomeDecorStore2F.asm:PikachuBedSentText#1	741313a89c	Pikachu Bed{BR}was sent home.	皮卡丘床送到家里了。	
+maps/CeladonHomeDecorStore2F.asm:CeladonHomeDecorStore2FNoMoneyText#1	d63e899665	You can't afford{BR}that!	你买不起那个！	
+maps/CeladonHomeDecorStore2F.asm:CeladonHomeDecorStore2FAlreadyBoughtText#1	802509092e	You already have{BR}that!	你已经有那个了！	
+maps/CeladonHomeDecorStore2F.asm:CeladonHomeDecorStore2FPokefanfText#1	601144badc	Brand-name items{BR}cost more than{CONT}generic ones.{PARA}But the Pikachu{BR}Bed is so cute…	名牌商品比普通的贵。{PARA}可是皮卡丘床好可爱啊……	
+maps/CeladonHomeDecorStore2F.asm:CeladonHomeDecorStore2FDirectoryText#1	210ca24f1d	Soft and Fluffy!{PARA}2F: Beds	又软又蓬松！{PARA}2F：床	

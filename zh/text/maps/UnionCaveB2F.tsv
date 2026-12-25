@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/UnionCaveB2F.asm:GenericTrainerCooltrainermNick#1	16623a328b	Your #mon style{BR}is stunning and{CONT}colorful, I admit.{PARA}You'll just keep{BR}getting better!	我承认，你的宝可梦风格既惊艳又多彩。{PARA}你以后还会越来越强！	
+maps/UnionCaveB2F.asm:GenericTrainerCooltrainerfGwen#1	0ad8d7e272	I'm going to train{BR}by myself until I{CONT}improve.	在进步之前，我要一个人好好修炼。	
+maps/UnionCaveB2F.asm:GenericTrainerCooltrainerfEmma#1	bf85de5e89	Just once a week,{BR}a #mon comes to{CONT}the water's edge.{PARA}I wanted to see{BR}that #mon…	每星期只有一次，会有一只宝可梦来到水边。{PARA}我就是想看看那只宝可梦……	
+maps/UnionCaveB2F.asm:CooltrainermNickSeenText#1	593e0881c6	There are two{BR}kinds of people.{PARA}Those who have{BR}style, and those{CONT}who don't.{PARA}What kind of{BR}person are you?	世上有两种人。{PARA}有格调的，和没有格调的。{PARA}你是哪一种呢？	
+maps/UnionCaveB2F.asm:CooltrainermNickBeatenText#1	cbd85e1d84	You've got{BR}dazzling style!	你的格调真耀眼！	
+maps/UnionCaveB2F.asm:CooltrainerfGwenSeenText#1	642d7717e7	I'm in training.{BR}Care for a round?	我正在修炼。来过两招吧？	
+maps/UnionCaveB2F.asm:CooltrainerfGwenBeatenText#1	6ad552de89	Aww, no! You're{BR}too good for me.	啊，不会吧！你太强了，我比不过。	
+maps/UnionCaveB2F.asm:CooltrainerfEmmaSeenText#1	c8fb64f8a6	If the #mon I{BR}liked were there,{CONT}I'd go anywhere.{PARA}That's what a real{BR}trainer does.	只要那里有我喜欢的宝可梦，哪里我都去。{PARA}这才是真正的训练家。	
+maps/UnionCaveB2F.asm:CooltrainerfEmmaBeatenText#1	c29c92304e	I'd rather pet my{BR}babies than this!	早知道，还不如去摸摸我的宝贝们！	

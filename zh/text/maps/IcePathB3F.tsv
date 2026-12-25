@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/IcePathB3F.asm:LoreleiAfterScript.Finish#1	6a9a7d4640	If you do beat{BR}them, meet me here{CONT}for a rematch.	如果你真的打败了他们，就回这里来，我们再较量一场。	
+maps/IcePathB3F.asm:LoreleiRematchAfterText#1	6cfa92e883	Your journey isn't{BR}over, you know.{PARA}You can earn more{BR}Badges in Kanto,{PARA}catch new species{BR}of #mon,{PARA}improve yourself{BR}and your team.{PARA}Becoming a{BR}#mon master is{CONT}a life's work.	你的旅程，可还没有结束哦。{PARA}你可以去关都赢得更多徽章，捉到新的宝可梦，{PARA}还可以继续锻炼自己和你的队伍。{PARA}想成为宝可梦大师，可是要花上一辈子的。	
+maps/IcePathB3F.asm:Text_IcePathB3FIceRock#1	e3476067af	The boulder is{BR}coated with ice.{PARA}It is bone-chill-{BR}ing to touch.	这块大石头被冰裹住了。{PARA}摸上去冷得刺骨。	
+maps/IcePathB3F.asm:LoreleiIntroText#1	8e3e5a26e3	Lorelei: Hello{BR}there, trainer.{CONT}I am Lorelei.{PARA}See that icy rock{BR}over there?{PARA}It emits an energy{BR}I've never seen in{CONT}Kanto.{PARA}As an expert on{BR}Ice-type #mon,{CONT}I had to investi-{CONT}gate it.{PARA}And what are you{BR}doing here?	科拿：你好啊，训练家。我是科拿。{PARA}看见那边那块冰岩了吗？{PARA}它散发着一种我在关都从没见过的能量。{PARA}身为冰属性宝可梦的专家，我当然要来调查一番。{PARA}那么，你又是来做什么的？	
+maps/IcePathB3F.asm:LoreleiAfterIntroText#1	b9307e7994	Lorelei: You're{BR}taking the #mon{PARA}League challenge.{BR}I see.{CONT}How ironic.{PARA}Why don't I test{BR}your skill?	科拿：你要去挑战宝可梦联盟？原来如此。真是讽刺。{PARA}那么，就让我来试试你的实力吧。	
+maps/IcePathB3F.asm:LoreleiNoBattleText#1	f8673a86fb	If you can't face{BR}me, you'll never{PARA}be able to beat{BR}the Champion.	连我都不敢面对，你是绝对赢不了冠军的。	
+maps/IcePathB3F.asm:LoreleiSeenText#1	0719403e89	Hahaha! Get ready{BR}to be frozen{CONT}solid!	呵呵呵！准备好被冻成冰块吧！	
+maps/IcePathB3F.asm:LoreleiBeatenText#1	e85c128c76	You're better than{BR}I thought!	你比我想象的要强！	
+maps/IcePathB3F.asm:LoreleiRewardText#1	60368aa4c4	You know how to{BR}handle Ice-type{CONT}#mon.{PARA}Then you can use{BR}this item.	你很懂得应付冰属性的宝可梦。{PARA}那么，这件道具你一定用得上。	
+maps/IcePathB3F.asm:LoreleiRematchIntroAgainText#1	d5fb61d92c	Lorelei: Hello{BR}again, {PLAYER}.	科拿：又见面了，{PLAYER}。	
+maps/IcePathB3F.asm:LoreleiRematchSeenText#1	6e0d768d45	So you battled{BR}the Elite Four?{PARA}I hope you took{BR}Karen down a peg.{PARA}…………You're the{BR}new Champion.{CONT}I'm impressed.{PARA}Then I won't have{BR}to hold back!	你和四天王对战过了？{PARA}希望你挫了挫梨花的锐气。{PARA}…………你就是新的冠军？真了不起。{PARA}那我就不必手下留情了！	
+maps/IcePathB3F.asm:LoreleiRematchBeatenText#1	75c4f9f4d0	As expected of{BR}the Champion!	不愧是冠军！	
+maps/IcePathB3F.asm:LoreleiOneMoreBadgeText#1	20fba5b0d1	Go on ahead. You{BR}can challenge the{PARA}#mon League{BR}with one more{CONT}Badge.	往前走吧。只要再拿到一枚徽章，{PARA}你就能挑战宝可梦联盟了。	
+maps/IcePathB3F.asm:LoreleiAllBadgesText#1	07336cac6d	Go on ahead. You{BR}have enough Badges{PARA}to challenge the{BR}#mon League.	往前走吧。你的徽章已经够了，可以去挑战宝可梦联盟。	

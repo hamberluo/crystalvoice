@@ -90,18 +90,24 @@ def tables(root, glyphs):
     return changed
 
 
+OTHER_FIRST = ["b", "&"]  # as in ZhFindName
+
+
 def drawn(root, glyphs):
     """The assembly of the names looked up when drawn, by first letter, and of the player's presets."""
     rows = read(root)
-    asm = ["\tsetcharmap no_ngrams", "ZhNames:"] + [f"\tdw .{chr(65 + i)}" for i in range(26)]
+    asm = ["\tsetcharmap no_ngrams", "ZhNames:"] + [f"\tdw .{chr(65 + i)}" for i in range(26)] + ["\tdw .other"]
     found = {}
     for r in rows:
-        if r["kind"] in DRAWN and r["en"][:1].isalpha():
+        if r["kind"] in DRAWN and r["en"][:1].isascii() and r["zh"] != r["en"]:
             found.setdefault(r["en"], r["zh"])
-    for i in range(26):
-        letter = chr(65 + i)
+    capitals = [chr(65 + i) for i in range(26)]
+    lost = [en for en in found if en[0] not in capitals + OTHER_FIRST]
+    assert not lost, f"ZhFindName does not look for {lost}"
+    for letter in capitals + ["other"]:
         asm.append(f".{letter}:")
-        asm += [f'\tdb "{en}@", {encode(zh, glyphs)}, "@"' for en, zh in sorted(found.items()) if en[0] == letter]
+        asm += [f'\tdb "{en}@", {encode(zh, glyphs)}, "@"' for en, zh in sorted(found.items())
+                if en[0] == letter or letter == "other" and en[0] in OTHER_FIRST]
         asm.append('\tdb "@"')
     asm.append("ZhPresetMenus::")
     asm += [f"\tdw .{look}" for look in LOOKS]

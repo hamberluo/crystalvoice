@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/jose_callee.asm:JoseAnswerPhoneText#1	062d167b31	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, {PLAYER}?{BR}Good morning!	喂，我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}吗？早上好！	
+data/phone/text/jose_callee.asm:JoseAnswerPhoneDayText#1	c47d72dbb4	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, {PLAYER}? Hi!	喂，我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}吗？你好！	
+data/phone/text/jose_callee.asm:JoseAnswerPhoneNiteText#1	c642d48135	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, {PLAYER}?{BR}Good evening!	喂，我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}吗？晚上好！	
+data/phone/text/jose_callee.asm:JoseGreetText#1	b57d622161	Oh, {PLAYER}?{PARA}Tweet! Yeah, it's{BR}me, {RAM:wStringBuffer3}.	哦，{PLAYER}吗？{PARA}啾！对，是我，{RAM:wStringBuffer3}。	
+data/phone/text/jose_callee.asm:JoseGreetDayText#1	b57d622161	Oh, {PLAYER}?{PARA}Tweet! Yeah, it's{BR}me, {RAM:wStringBuffer3}.	哦，{PLAYER}吗？{PARA}啾！对，是我，{RAM:wStringBuffer3}。	
+data/phone/text/jose_callee.asm:JoseGreetNiteText#1	b57d622161	Oh, {PLAYER}?{PARA}Tweet! Yeah, it's{BR}me, {RAM:wStringBuffer3}.	哦，{PLAYER}吗？{PARA}啾！对，是我，{RAM:wStringBuffer3}。	
+data/phone/text/jose_callee.asm:JoseGenericText#1	ce25e76dd0	Are your #mon{BR}still cooking?{PARA}My {RAM:wStringBuffer4} has{BR}too much energy.{PARA}Once it takes off,{BR}it won't come back{CONT}for a while.	你的宝可梦还是那么带劲吗？{PARA}我的{RAM:wStringBuffer4}精力太旺盛了。{PARA}一飞出去，好一阵子都不回来。	

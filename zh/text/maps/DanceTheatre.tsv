@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/DanceTheatre.asm:GenericTrainerKimono_girlNaoko#1	1191bbdd4c	I enjoyed that{BR}bout. I would like{CONT}to see you again.	刚才的比试真开心。希望还能再见到你。	
+maps/DanceTheatre.asm:GenericTrainerKimono_girlSayo.Script#1	741957fe78	Rhythm is impor-{BR}tant for both{PARA}dancing and #-{BR}mon.	无论跳舞还是宝可梦，节奏都很重要呢。	
+maps/DanceTheatre.asm:GenericTrainerKimono_girlZuki.Script#1	bb138e32ec	I put a different{BR}flower in my bar-{CONT}rette every month.	我每个月都会给发簪换上不同的花。	
+maps/DanceTheatre.asm:GenericTrainerKimono_girlKuni.Script#1	a98a1c1782	I trained a lot,{BR}so I thought I was{PARA}a capable trainer.{BR}I guess I'm not.	我练习了很久，还以为自己是个不错的训练家。{PARA}看来还差得远呢。	
+maps/DanceTheatre.asm:GenericTrainerKimono_girlMiki.Script#1	7360a575c3	I can keep dancing{BR}because there are{PARA}people who enjoy{BR}what I do.{PARA}My #mon keep my{BR}spirits up too.	因为有人喜欢看，我才能一直跳下去。{PARA}我的宝可梦也总是给我打气。	
+maps/DanceTheatre.asm:DanceTheaterSurfGuy#1	1c96100879	That's Surf.{PARA}It's a move that{BR}lets #mon swim{CONT}across water.	那是冲浪。{PARA}学会这个招式，宝可梦就能在水面上游了。	
+maps/DanceTheatre.asm:DanceTheaterSurfGuy.KimonoGirlsUndefeated#1	c960563301	Kiddo! If you can{BR}defeat all the{PARA}Kimono Girls, I'll{BR}give you a gift.	小朋友！你要是能打败所有的和服女孩，{PARA}我就送你一件礼物。	
+maps/DanceTheatre.asm:MapDanceTheatreSignpost1Script#1	aa66591ad7	It's a fancy panel{BR}that's decorated{CONT}with flowers.	是一块用花装饰的华丽展板。	
+maps/DanceTheatre.asm:Kimono_girlNaokoSeenText#1	27a4007300	You have lovely{BR}#mon. May I see{CONT}them in battle?	你的宝可梦真可爱。能让我看看它们对战的样子吗？	
+maps/DanceTheatre.asm:Kimono_girlNaokoBeatenText#1	a4d6b7b9b4	Oh, you are very{BR}strong.	哎呀，你真厉害。	
+maps/DanceTheatre.asm:Kimono_girlSayoSeenText#1	148b13464d	I always dance{BR}with my #mon.{PARA}Of course, I also{BR}train them.	我总是和宝可梦一起跳舞。{PARA}当然啦，也会好好锻炼它们。	
+maps/DanceTheatre.asm:Kimono_girlSayoBeatenText#1	1957eacadd	Oh, so close!{BR}I almost had you.	哎呀，真可惜！差一点就赢了呢。	
+maps/DanceTheatre.asm:Kimono_girlZukiSeenText#1	6c5f1709a0	Isn't my barrette{BR}pretty?{PARA}Oh. A #mon{BR}battle?	我的发簪漂亮吧？{PARA}哎呀，要来一场宝可梦对战？	
+maps/DanceTheatre.asm:Kimono_girlZukiBeatenText#1	f4de69334e	I don't have any{BR}#mon left…	我已经没有宝可梦了……	
+maps/DanceTheatre.asm:Kimono_girlKuniSeenText#1	62a4916432	Oh, you're a cute{BR}trainer. Would you{CONT}like to battle?	哎呀，真是个可爱的训练家。要不要来对战？	
+maps/DanceTheatre.asm:Kimono_girlKuniBeatenText#1	216163ac5a	You're stronger{BR}than you look.	你比看上去厉害多了呢。	
+maps/DanceTheatre.asm:Kimono_girlMikiSeenText#1	5b60d715b8	Do you like my{BR}dancing? I'm good{CONT}at #mon too.	喜欢我的舞蹈吗？我对宝可梦也很拿手哦。	
+maps/DanceTheatre.asm:Kimono_girlMikiBeatenText#1	a5a3885256	Ooh, you're good{BR}at #mon too.	哎呀，你对宝可梦也很拿手呢。	
+maps/DanceTheatre.asm:SurfGuyNeverLeftAScratchText#1	eb230cd85e	Not only are the{BR}Kimono Girls great{PARA}dancers, they're{BR}also skilled at{CONT}#mon.{PARA}I always challenge{BR}them, but I've{PARA}never even left a{BR}scratch…	和服女孩们不光舞跳得好，对宝可梦也很拿手。{PARA}我总是向她们挑战，可是连她们一根汗毛都没碰到过……	
+maps/DanceTheatre.asm:SurfGuyLikeADanceText#1	9f6135e10f	The way you bat-{BR}tled, it was like{CONT}watching a dance.{PARA}It was a rare{BR}treat to see!{PARA}I want you to have{BR}this. Don't worry{CONT}--take it!	你对战的样子，简直像在跳舞一样。{PARA}真是难得一见，大饱眼福！{PARA}这个送给你。别客气，拿着吧！	
+maps/DanceTheatre.asm:SurfGuyElegantKimonoGirlsText#1	acb48a95d1	I wish my #mon{BR}were as elegant as{CONT}the Kimono Girls.	真希望我的宝可梦，也能像和服女孩那样优雅。	
+maps/DanceTheatre.asm:RhydonText#1	475c551e52	Rhydon: Gugooh{BR}gugogooh!	钻角犀兽：咕咕哦哦！	
+maps/DanceTheatre.asm:DanceTheatreCooltrainerMText#1	00f8686787	That man's always{BR}with his Rhydon.{PARA}Says he wants a{BR}#mon that can{CONT}Surf and dance.{PARA}Is he trying to{BR}make a synchro-{CONT}nized swimming{CONT}#mon?	那个人总是带着他的钻角犀兽。{PARA}说是想要一只又会冲浪又会跳舞的宝可梦。{PARA}他是想培养一只会花样游泳的宝可梦吗？	
+maps/DanceTheatre.asm:DanceTheatreGrannyText#1	fb207967cf	The Kimono Girls{BR}are so beautiful…{PARA}But they have to{BR}go through rigor-{CONT}ous training.{PARA}And they have to{BR}learn to follow{PARA}customs before ap-{BR}pearing in public.{PARA}But if you love{BR}something, any-{CONT}thing is possible.	和服女孩们真美啊……{PARA}不过，她们得经过严格的训练。{PARA}还得学会各种规矩，才能在大家面前登台。{PARA}可是只要真心喜欢，就没有做不到的事。	
+maps/DanceTheatre.asm:DanceTheatreLadyText#1	8b824d8b93	Eevee can evolve{BR}into Leafeon, Gla-{CONT}ceon, or Sylveon,{PARA}but I don't see{BR}any of them here.{PARA}I wonder if the{BR}Kimono Girls who{PARA}use them are{BR}somewhere else?	伊布可以进化成叶伊布、冰伊布，或者仙子伊布，{PARA}可是这里一只都没看到。{PARA}用它们的和服女孩，会不会在别的地方呢？	

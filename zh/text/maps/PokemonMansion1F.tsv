@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/PokemonMansion1F.asm:GenericTrainerBurglarPete#1	5726ec98d0	Some valuable{BR}items probably{PARA}survived the{BR}eruption.	火山喷发后，应该还有些值钱的东西留了下来。	
+maps/PokemonMansion1F.asm:GenericTrainerBurglarLouis#1	c59ec0fd42	I just want to{BR}find some loot{CONT}and get out.	我只想找点值钱货，然后就走人。	
+maps/PokemonMansion1F.asm:BurglarPeteSeenText#1	ee081d4808	Who are you? There{BR}shouldn't be{CONT}anyone here.	你是谁？这里应该没有人才对。	
+maps/PokemonMansion1F.asm:BurglarPeteBeatenText#1	17b2f574d4	Ouch!	好痛！	
+maps/PokemonMansion1F.asm:BurglarLouisSeenText#1	9f47336ef1	This place is{BR}creepy!	这地方阴森森的！	
+maps/PokemonMansion1F.asm:BurglarLouisBeatenText#1	c90177660f	Ayah!	哎呀！	
+maps/PokemonMansion1F.asm:PokemonMansion1FMewtwoStatueText#1	d6b82506a5	A #mon statue…{PARA}It looks very{BR}threatening.	是宝可梦的石像……{PARA}看起来气势汹汹的。	
+maps/PokemonMansion1F.asm:PokemonMansion1FFlowerPotText#1	0f9fb3ef98	It's filled with{BR}soil and ashes…	里面装满了泥土和火山灰……	

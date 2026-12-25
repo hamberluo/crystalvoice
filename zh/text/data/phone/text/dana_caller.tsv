@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+data/phone/text/dana_caller.asm:DanaTakingPhotosText#1	36d5b17439	My {RAM:wStringBuffer4} is{BR}getting prettier!{PARA}I've been taking{BR}photos galore!	我的{RAM:wStringBuffer4}越来越漂亮了！{PARA}我给它拍了好多好多照片！	
+data/phone/text/dana_caller.asm:DanaDefeatedMonText#1	39f3377551	It took only an{BR}instant to KO a{CONT}wild {RAM:wStringBuffer4}.{PARA}It must be because{BR}you gave me some{PARA}battling tips last{BR}time.	我一下子就打倒了野生的{RAM:wStringBuffer4}。{PARA}一定是因为上次你教了我一些对战的窍门。	
+data/phone/text/dana_caller.asm:DanaLostAMonText#1	f46ec1f1eb	You know what?{BR}A wild {RAM:wStringBuffer4}{PARA}got away from me{BR}again.{PARA}It was so close!{BR}Really, just a{PARA}little bit more,{BR}and I would've…	你知道吗？{PARA}野生的{RAM:wStringBuffer4}又从我手里逃掉了。{PARA}就差一点点！真的，再差那么一点点，我就……	
+data/phone/text/dana_caller.asm:DanaBattleRematchText#1	f5091660a1	Right now, I'm on{BR}{RAM:wStringBuffer5}.{PARA}If you're close{BR}by, let's battle!{PARA}I'll be waiting{BR}for you!	我现在在{RAM:wStringBuffer5}。{PARA}你要是在附近，就来对战吧！{PARA}我等着你哦！	
+data/phone/text/dana_caller.asm:DanaHangUpText#1	eb649495ec	See you!	再见！	
+data/phone/text/dana_caller.asm:DanaFoundItemText#1	c8dfd5e72a	You know what?{BR}I got a good gift!{PARA}As I promised,{BR}it's yours!{PARA}I'm sure you'd{BR}like it. Come get{PARA}it! I'm waiting on{BR}{RAM:wStringBuffer5}!	你知道吗？我收到了一份好礼物！{PARA}按照约定，送给你啦！{PARA}你一定会喜欢的，快来拿吧！{PARA}我在{RAM:wStringBuffer5}等你！	
+data/phone/text/dana_caller.asm:DanaCanYouWaitABitLongerText#1	1ea333d6d5	Oh! You wanted a{BR}gift, right?{PARA}I got one, but I{BR}want to keep this.{PARA}Can you wait a bit{BR}longer?	啊！你是想要礼物，对吧？{PARA}我是收到了一份，不过这个我想自己留着。{PARA}能再多等一会儿吗？	
+data/phone/text/dana_caller.asm:DanaReminderText#1	90da852e24	Hi! You haven't{BR}forgotten about{PARA}your promise to{BR}battle me?{PARA}I'm waiting on{BR}{RAM:wStringBuffer5}!	嗨！你没忘记答应过要跟我对战吧？{PARA}我在{RAM:wStringBuffer5}等你！	
+data/phone/text/dana_caller.asm:DanaComePickUpText#1	9be9054d0d	Hello?{PARA}If you don't come{BR}get your present{PARA}soon, I'll give it{BR}to someone else.{PARA}I'm waiting on{BR}{RAM:wStringBuffer5}!	喂？{PARA}你再不来拿礼物，我就要送给别人了哦。{PARA}我在{RAM:wStringBuffer5}等你！	

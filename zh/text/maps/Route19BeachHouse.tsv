@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.NoPikachu#1	83b57329f5	You can do it,{BR}too!{PARA}Go out there and{BR}find a Surfing{CONT}Pikachu!{PARA}Show me that you{BR}love Surfing too!	你也可以的！{PARA}去外面找一只会冲浪的皮卡丘吧！{PARA}让我看看你也热爱冲浪！	
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.GreetingText#1	42ce900e01	Hey there, friend!{BR}The name's Victor.{PARA}I love to Surf,{BR}and so does Puka.{CONT}That's my Pikachu!	嘿，朋友！我叫维克托。{PARA}我最爱冲浪了，噗咔也一样。它是我的皮卡丘！	
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.ChallengeText#1	72dbd4159c	Whoa!{PARA}Your Pikachu knows{BR}how to Surf! So,{CONT}I'm not alone…{PARA}Great! You earned{BR}the right to a{PARA}Surfing battle{BR}with me and Puka!{PARA}Give it a go?	哇！{PARA}你的皮卡丘会冲浪！原来不是只有我们啊……{PARA}太好了！你有资格跟我和噗咔来一场冲浪对战！{PARA}要不要试试？	
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.SeenText#1	0e7112abff	The sea unites{BR}all in surfdom!{CONT}Let's go!	大海让所有冲浪手心连着心！出发！	
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.BeatenText#1	8e4238ef73	I knew you could{BR}do it!	我就知道你能行！	
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.AfterText#1	dc6614d859	I hear some Pika-{BR}chu in Johto{PARA}taught themselves{BR}to Surf.{PARA}Maybe that's where{BR}mine came from.{PARA}I found Puka wash-{BR}ed ashore years{CONT}ago, and we've been{PARA}partners ever{BR}since then.	听说城都有些皮卡丘，自己学会了冲浪。{PARA}也许我的皮卡丘就是从那里来的。{PARA}几年前，噗咔被冲上了岸，让我发现了。{PARA}从那以后，我们就一直是搭档。	
+maps/Route19BeachHouse.asm:Route19BeachHouseVictorScript.NoBattleText#1	77e00c0145	Shucks. Come Surf{BR}anytime, friend!	真可惜。随时来冲浪啊，朋友！	
+maps/Route19BeachHouse.asm:Route19BeachHouseSurfingPikachuScript.Text#1	bb87585835	Puka: Pi-kaa!	噗咔：皮——咔！	

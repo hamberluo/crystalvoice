@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/dana_callee.asm:DanaAnswerPhoneText#1	ce3bc0a732	Hi, {RAM:wStringBuffer3} on the{BR}line.{PARA}Hey! It's {PLAYER}!	你好，我是{RAM:wStringBuffer3}。{PARA}嘿！是{PLAYER}啊！	
+data/phone/text/dana_callee.asm:DanaAnswerPhoneDayText#1	b6d8c62883	Hi, {RAM:wStringBuffer3} on the{BR}line.{PARA}I know!{BR}It's {PLAYER}!	你好，我是{RAM:wStringBuffer3}。{PARA}我知道了！你是{PLAYER}！	
+data/phone/text/dana_callee.asm:DanaAnswerPhoneNiteText#1	96a2ad70d0	Hi, {RAM:wStringBuffer3} on the{BR}line.{PARA}{PLAYER}?{BR}What's up?	你好，我是{RAM:wStringBuffer3}。{PARA}{PLAYER}？怎么啦？	
+data/phone/text/dana_callee.asm:DanaGreetText#1	e78bde7511	Uh, {PLAYER}?{PARA}It's me!{BR}It's me, {RAM:wStringBuffer3}!	呃，{PLAYER}吗？{PARA}是我！是我呀，{RAM:wStringBuffer3}！	
+data/phone/text/dana_callee.asm:DanaGreetDayText#1	e78bde7511	Uh, {PLAYER}?{PARA}It's me!{BR}It's me, {RAM:wStringBuffer3}!	呃，{PLAYER}吗？{PARA}是我！是我呀，{RAM:wStringBuffer3}！	
+data/phone/text/dana_callee.asm:DanaGreetNiteText#1	e78bde7511	Uh, {PLAYER}?{PARA}It's me!{BR}It's me, {RAM:wStringBuffer3}!	呃，{PLAYER}吗？{PARA}是我！是我呀，{RAM:wStringBuffer3}！	
+data/phone/text/dana_callee.asm:DanaGenericText#1	9cf1bfc8be	My {RAM:wStringBuffer4} is{BR}so full of energy,{PARA}it's a little{BR}scary.{PARA}How are your{BR}#mon doing?	我的{RAM:wStringBuffer4}精力太旺盛了，有点吓人。{PARA}你的宝可梦怎么样？	

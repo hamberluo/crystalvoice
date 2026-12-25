@@ -1,0 +1,30 @@
+key	en_hash	en	zh	note
+maps/CeladonCity.asm:CeladonCityTutorSwaggerScript.TutorRefused#1	bc11c6f4cf	Then goodbye!	那么，告辞了！	
+maps/CeladonCity.asm:CeladonCityTutorSwaggerScript.NoSilverLeaf#1	6368e12f2f	…You have no{BR}Silver Leaf?{CONT}What a pity.	……你没有银色叶子？真是遗憾。	
+maps/CeladonCity.asm:CeladonCityTutorSwaggerScript.TeachMove#1	b8af114339	Behold! Your #-{BR}mon has learned{CONT}to Swagger!	请看！你的宝可梦学会虚张声势了！	
+maps/CeladonCity.asm:CeladonCityRichBoyText#1	4cd8d7aefe	Is my suit not{BR}bedazzling?{PARA}It turns heads{BR}when I swagger{CONT}down the street!{PARA}The people love{BR}me!{PARA}I'm in a generous{BR}mood today.	我这身衣服是不是光彩夺目？{PARA}我在街上大摇大摆地走，人人都回头看我！{PARA}大家都爱我！{PARA}我今天心情很好，愿意慷慨一回。	
+maps/CeladonCity.asm:Text_CeladonCityTutorSwagger#1	15f5a4df63	I shall teach{BR}your #mon to{PARA}Swagger like me{BR}for merely a{CONT}Silver Leaf.	只要一片银色叶子，{PARA}我就教你的宝可梦像我一样虚张声势。	
+maps/CeladonCity.asm:Text_CeladonCityTutorQuestion#1	d98872122f	You wish me to{BR}teach your #-{CONT}mon Swagger?	你希望我教你的宝可梦虚张声势吗？	
+maps/CeladonCity.asm:CeladonCityFisherText#1	f833b54cfb	This Poliwrath is{BR}my partner.{PARA}It used to be{BR}Quiet, but the{PARA}manager lady in{BR}the condo here{PARA}brewed us some{BR}tea with a Mint{PARA}Leaf that made it{BR}act more Jolly!	这只蚊香泳士是我的搭档。{PARA}它本来是冷静的性格，{PARA}不过这里公寓的管理员女士，{PARA}用薄荷叶给我们泡了茶，{PARA}它就变得更爽朗了！	
+maps/CeladonCity.asm:CeladonCityPoliwrathText#1	0f2626cbac	Poliwrath: Croak!	蚊香泳士：呱！	
+maps/CeladonCity.asm:CeladonCityTeacher1Text#1	e177f84fd7	I lost at the slot{BR}machines again…{PARA}We girls also play{BR}the slots now.{PARA}You should check{BR}them out too.	老虎机又输了……{PARA}现在我们女孩子也玩老虎机了。{PARA}你也去看看吧。	
+maps/CeladonCity.asm:CeladonCityGramps1Text#1	350b21517a	Grimer have been{BR}appearing lately.{PARA}See that pond out{BR}in front of the{PARA}house? Grimer live{BR}there now.{PARA}Where did they{BR}come from? This is{CONT}a serious problem…	最近一直有臭泥出现。{PARA}看到那栋房子前面的池塘了吗？现在有臭泥住在那里。{PARA}它们是从哪里来的？这可是个大问题……	
+maps/CeladonCity.asm:CeladonCityGramps2Text#1	40f2d68bb1	Nihihi! This Gym{BR}is great! Only{PARA}girls are allowed{BR}here!	咿嘻嘻！这个道馆真棒！只让女孩子进去！	
+maps/CeladonCity.asm:CeladonCityPicnickerText#1	a20bac1c04	It's our responsi-{BR}bility as Gym{PARA}trainers to tend{BR}to these flowers.{PARA}The University{BR}here also counts{PARA}it as practical{BR}gardening credit.	身为道馆的训练家，照料这些花是我们的责任。{PARA}而且这里的大学，会把它算成园艺实践课的学分。	
+maps/CeladonCity.asm:CeladonCityYoungster1Text#1	9b0cf0f4f4	Want to know a{BR}secret?{PARA}Celadon Condo{BR}has a hidden back{CONT}door.	想知道一个秘密吗？{PARA}玉虹公寓有一扇隐藏的后门。	
+maps/CeladonCity.asm:CeladonCityYoungster2Text#1	7b77210179	The restaurant{BR}there is having an{CONT}eating contest.{PARA}There's one con-{BR}testant from the{PARA}Sinnoh region this{BR}year.{PARA}Just watching her{BR}go at it makes me{CONT}feel bloated…	那边的餐厅正在举办大胃王比赛。{PARA}今年有一位来自神奥地区的选手。{PARA}光是看她吃，我就觉得肚子胀了……	
+maps/CeladonCity.asm:CeladonCityTeacher2Text#1	79641c5239	Celadon Dept.Store{BR}has the biggest{PARA}and best selection{BR}of merchandise.{PARA}If you can't get{BR}it there, you{PARA}can't get it any-{BR}where.{PARA}Gee… I sound like{BR}a sales clerk.	玉虹百货公司的商品最多，种类最全。{PARA}在那里都买不到的，别处也绝对买不到。{PARA}哎呀……我说话怎么像个店员似的。	
+maps/CeladonCity.asm:CeladonCityLassText_PCC#1	d225b6b4ea	I love being{BR}surrounded by tall{CONT}buildings!{PARA}Isn't it true that{BR}Goldenrod #mon{PARA}Center was made{BR}much, much bigger?{PARA}That is so neat!{BR}I wish we had a{PARA}place like that in{BR}Kanto…	我最喜欢被高楼包围的感觉了！{PARA}听说满金宝可梦中心变得大多了，是真的吗？{PARA}太棒了！真希望关都也有那样的地方……	
+maps/CeladonCity.asm:CeladonCityLassText#1	47c14c72a8	#mon are offer-{BR}ed as prizes at{CONT}the Game Corner.{PARA}The poor things…	在游戏城，宝可梦被当成奖品。{PARA}好可怜啊……	
+maps/CeladonCity.asm:CeladonCitySignText#1	f182b85e48	Celadon City{PARA}The City of{BR}Rainbow Dreams	玉虹市{PARA}彩虹色的梦想之城	
+maps/CeladonCity.asm:CeladonGymSignText#1	a1853d08d9	Celadon City{BR}#mon Gym{CONT}Leader: Erika{PARA}The Nature-Loving{BR}Princess	玉虹市宝可梦道馆{BR}馆主：莉佳{PARA}热爱大自然的公主	break: sign, two lines
+maps/CeladonCity.asm:CeladonUniversitySignText#1	c54a1c6af6	Celadon University{PARA}“Growth Through{BR}Studying”	玉虹大学{PARA}“以学习促成长”	
+maps/CeladonCity.asm:CeladonCityDeptStoreSignText#1	d19e2c7d51	Find What You{BR}Need at Celadon{CONT}Dept.Store!	想要的东西，这里都有！{PARA}玉虹百货公司	
+maps/CeladonCity.asm:CeladonCityHomeDecorStoreSignText#1	0ec48654d6	Celadon Dept.Store{BR}Home Decor Wing	玉虹百货公司{PARA}家居装饰馆	
+maps/CeladonCity.asm:CeladonCityMansionSignText#1	70ccbfe839	Celadon{BR}Condominiums	玉虹公寓	
+maps/CeladonCity.asm:CeladonCityGameCornerSignText#1	c4754dee26	The Playground for{BR}Everybody!{PARA}Celadon City{BR}Game Corner	大家的游乐场！{PARA}玉虹市游戏城	
+maps/CeladonCity.asm:CeladonCityPrizeExchangeSignText#1	107a656902	Coins exchanged{BR}for prizes!{CONT}Prize Exchange	代币兑换奖品！{PARA}奖品兑换处	
+maps/CeladonCity.asm:CeladonCityCafeSignText#1	e8051b66e1	Celadon Diner{PARA}Eatathon Contest{BR}all day today!	玉虹餐厅{PARA}大胃王比赛，今天全天举行！	
+maps/CeladonCity.asm:CeladonCityHotelSignText#1	50fd39e34c	Celadon Hotel{PARA}Relax in our{BR}swimming pool!	玉虹酒店{PARA}来我们的泳池放松一下吧！	
+maps/CeladonCity.asm:CeladonCityTrainerTips1Text#1	a0ed2a427b	Trainer Tips{PARA}Guard Stats{BR}protects #mon{PARA}against stat{BR}reductions.{PARA}Get your items at{BR}Celadon Dept.{CONT}Store!	训练家小知识{PARA}能力防守能保护宝可梦，不让能力降低。{PARA}想买道具，就来玉虹百货公司！	
+maps/CeladonCity.asm:CeladonCityTrainerTips2Text#1	4f1ab1a796	Trainer Tips{PARA}Eevee is a #mon{BR}full of potential.{PARA}Try exposing it to{BR}many different{CONT}locations, times{CONT}of day, and{CONT}Evolution stones.	训练家小知识{PARA}伊布是充满可能性的宝可梦。{PARA}试试带它去不同的地方，在不同的时间，{PARA}或者使用各种进化石吧。	

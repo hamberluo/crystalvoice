@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/gaven_caller.asm:GavenMonGreaterThanImaginedText#1	9fb397a24e	My {RAM:wStringBuffer4}{BR}might be greater{CONT}than I imagined.{PARA}I doubt I'll see a{BR}{RAM:wStringBuffer4} that's{CONT}better than mine.	我的{RAM:wStringBuffer4}也许比我想的还要了不起。{PARA}应该再也找不到比它更棒的{RAM:wStringBuffer4}了。	
+data/phone/text/gaven_caller.asm:GavenDefeatedMonText#1	3a268dd2d9	Oh, and I managed{BR}to barely defeat{PARA}{RAM:wStringBuffer4} the{BR}other day.{PARA}I've never seen a{BR}{RAM:wStringBuffer4} get{CONT}that strong…{PARA}You shouldn't let{BR}your guard down,{PARA}even against a{BR}#mon you're{CONT}used to seeing.	还有，前几天我好不容易才打败了{RAM:wStringBuffer4}。{PARA}我从没见过那么强的{RAM:wStringBuffer4}……{PARA}就算是见惯了的宝可梦，也不能大意啊。	
+data/phone/text/gaven_caller.asm:GavenLostAMonText#1	7942a4c697	And a while back,{BR}I tried to catch a{CONT}wild {RAM:wStringBuffer4}.{PARA}But it managed to{BR}elude me.{PARA}One wrong decision{BR}could mean total{PARA}failure… You ought{BR}to be careful too.	还有，前阵子我想捉一只野生的{RAM:wStringBuffer4}，{PARA}结果让它溜掉了。{PARA}走错一步，就可能前功尽弃……{PARA}你也要小心啊。	
+data/phone/text/gaven_caller.asm:GavenBattleRematchText#1	2313ee9d66	Let's battle!{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}.{PARA}Give me a shout{BR}when you're close.	来对战吧！{PARA}我会在{RAM:wStringBuffer5}等你。{PARA}快到了就叫我一声。	
+data/phone/text/gaven_caller.asm:GavenHangUpText#1	9422b30259	OK, I'll talk to{BR}you soon!	好，回头再聊！	
+data/phone/text/gaven_caller.asm:GavenHangUpNotThursdayText#1	64f0863069	I obsess over how{BR}to beat you.	我满脑子都在想怎么才能赢你。	
+data/phone/text/gaven_caller.asm:GavenReminderText#1	36a7996246	{PLAYER}, why{BR}aren't you here?{PARA}I'll take you down{BR}with {RAM:wStringBuffer5}!	{PLAYER}，你怎么还没来？{PARA}我要在{RAM:wStringBuffer5}打倒你！	

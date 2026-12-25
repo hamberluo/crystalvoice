@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/PewterMuseumOfScience1F.asm:Museum1FReceptionistScript#1	1edc4fd990	Welcome!{PARA}Thanks to a gene-{BR}rous donation{CONT}by Silph Co.,{PARA}admission is free{BR}of charge!{PARA}Please go ahead.	欢迎光临！{PARA}感谢西尔佛公司慷慨捐助，现在免费参观！{PARA}请进。	
+maps/PewterMuseumOfScience1F.asm:Museum1FReceptionistScript.Sneak#1	1cfc51b1e8	You can't sneak{BR}in the back way!	不能从后面偷偷溜进来！	
+maps/PewterMuseumOfScience1F.asm:KabutopsFossilSignpostScript#1	cee9926660	Kabutops Fossil{BR}(Dome){PARA}A primitive and{BR}rare #mon.	镰刀盔化石{BR}（甲壳）{PARA}原始而稀有的宝可梦。	break: exhibit label
+maps/PewterMuseumOfScience1F.asm:OmastarFossilSignpostScript#1	c02a6a1607	Omastar Fossil{BR}(Helix){PARA}A primitive and{BR}rare #mon.	多刺菊石兽化石{BR}（贝壳）{PARA}原始而稀有的宝可梦。	break: exhibit label
+maps/PewterMuseumOfScience1F.asm:AerodactylFossilSignpostScript#1	5198785b56	Aerodactyl Fossil{PARA}A primitive and{BR}rare #mon.	化石翼龙化石{PARA}原始而稀有的宝可梦。	
+maps/PewterMuseumOfScience1F.asm:Museum1FScientistText#1	526ee5221e	We are proud of{BR}three fossils of{PARA}rare, prehistoric{BR}#mon.{PARA}I helped assemble{BR}them!	我们馆里有三件稀有的史前宝可梦化石，{PARA}是我们的骄傲。{PARA}我也参与了组装！	
+maps/PewterMuseumOfScience1F.asm:Museum1FFossilScientistText#1	f569362000	Did you know that{BR}you can extract{PARA}#mon from{BR}fossils?{PARA}If you ever need{BR}to, let me take{CONT}care of it!	你知道吗？可以从化石里复原出宝可梦。{PARA}有需要的话，就交给我吧！	
+maps/PewterMuseumOfScience1F.asm:Museum1FGrampsText#1	b7b3735d15	That is one{BR}magnificent{CONT}fossil!	真是一件了不起的化石！	
+maps/PewterMuseumOfScience1F.asm:Museum1FYoungsterText#1	d754404cbf	There are two{BR}places that I{CONT}love!{PARA}One is the Ruins{BR}of Alph in Johto.{PARA}The other is the{BR}Pewter Museum!{PARA}I get a sense of{BR}history from both{CONT}of them.	我最喜欢两个地方！{PARA}一个是城都的阿露福遗迹。{PARA}另一个就是深灰博物馆！{PARA}在这两个地方，我都能感受到历史。	
+maps/PewterMuseumOfScience1F.asm:Museum1FBookshelfSignpostText#1	16ddfbfba7	Thick and well-{BR}read books!{PARA}Archaeology Man-{BR}ual, Lost #mon,{CONT}#mon Ancestors,{PARA}Caring at the{BR}Loamy Layer of{CONT}Kanto…	都是翻旧了的厚书！{PARA}《考古学手册》《失落的宝可梦》《宝可梦的祖先》{PARA}《关都壤土层的养护》……	

@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText1#1	12c29570ff	The machine is{BR}powered off.{PARA}Turn it on?	机器的电源关着。{PARA}要打开吗？	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText2#1	db97820942	Ping! The machine{BR}powered on.	叮！机器启动了。	ok Ping! is a sound here
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText3#1	e6fc5cdeaf	The machine is{BR}running smoothly.	机器正在平稳地运转。	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText4#1	896eb9951c	Huh?! Something's{BR}wrong!	咦？不对劲！	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText5#1	e9f2c76636	This machine isn't{BR}running properly!{PARA}Multiple WARNING{BR}messages rapidly{PARA}flash across the{BR}small screen and{PARA}a burning smell{BR}fills the air.{PARA}Hit the emergency{BR}shutdown button?	这台机器的运转不正常！{PARA}小屏幕上飞快地闪过一条条警告信息，空气中满是焦味。{PARA}要按下紧急停止按钮吗？	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText6#1	b018052876	Ding! The machine{BR}powered off.	叮咚！机器的电源关闭了。	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideMachineText7#1	848c53cb83	The machine is{BR}surrounded by the{PARA}faint stench of{BR}melted plastic…{PARA}It appears to be{BR}totally fried.	机器周围隐约有一股塑料烧化的臭味……{PARA}看来是彻底烧坏了。	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideLodestoneText#1	5475f72a8e	The lodestone is{BR}smooth and warm.{PARA}It has a faint{BR}aura of static.	这块磁石光滑又温暖。{PARA}微微带着静电。	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideEngineerText1#1	78060aa4d6	The lodestone here{BR}gives off a strong{CONT}magnetic field.{PARA}We had to bring in{BR}specialized equip-{PARA}ment to complete{BR}this tunnel by the{CONT}foreman's deadline.{PARA}Our team was under{BR}heavy pressure to{CONT}deliver on time.	这里的磁石会发出很强的磁场。{PARA}为了赶上工头定的期限，{PARA}我们只好运来专用设备，才挖通了这条隧道。{PARA}工期那么紧，我们这队人压力可大了。	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideEngineerText2#1	74ecdef866	Since the day we{BR}began construction{PARA}on this tunnel,{BR}the number of wild{PARA}Electric-type{BR}#mon here has{CONT}more than doubled.	自从这条隧道动工以来，{PARA}这里的野生电属性宝可梦已经多了一倍还不止。	
+maps/MagnetTunnelInside.asm:MagnetTunnelInsideScientistText#1	65746374a7	Every day, more{BR}Magnemite arrive{CONT}and cause issues.{PARA}The foreman thinks{BR}they must be drawn{PARA}to the lodestone's{BR}unique magnetic{CONT}properties.{PARA}I wonder why?	每天都有更多的小磁怪跑来捣乱。{PARA}工头觉得，它们一定是被磁石独特的磁性吸引来的。{PARA}到底是为什么呢？	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerGraden#1	2737d54dff	I'm the foreman{BR}on this jobsite.{PARA}We dug out this{BR}tunnel to make a{PARA}path for the new{BR}Magnet Train{CONT}railway, but…{PARA}Little did I know,{BR}all of the lode-{PARA}stone would cause{BR}so much headache!	我是这个工地的工头。{PARA}我们挖这条隧道，是为了给新的磁浮列车铺轨道，可是……{PARA}谁能想到，这些磁石会让人这么头疼！	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerGraden.SeenText#1	5c57bd4d0f	Admiring all of{BR}our handiwork?{PARA}Haha!{BR}Admire this!	在欣赏我们的杰作吗？{PARA}哈哈！那就来欣赏欣赏这个！	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerGraden.BeatenText#1	ecf0548bca	Haha! You've got{BR}guts. I like that!	哈哈！你有胆量，我喜欢！	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerGustav#1	0b03f9c178	I've tried to fix{BR}it, but its been{CONT}no use…{PARA}I can't seem to{BR}figure out what's{CONT}going on!{PARA}I'm worried if I{BR}turn it on again,{PARA}the machine will{BR}short-circuit and{CONT}be kaput…	我想把它修好，可是怎么修都没用……{PARA}根本搞不懂到底是哪里出了问题！{PARA}我担心再打开一次，机器就会短路，彻底报废……	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerGustav.SeenText#1	29b1a5dfbd	Stand back!{PARA}This machine has{BR}been on the fritz!	退后！{PARA}这台机器一直在出毛病！	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerGustav.BeatenText#1	3ed04932e7	Blown out! Just{BR}like a fuse…	烧断了！就像保险丝一样……	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerNicolas#1	5588ed6fe2	These things can{BR}generate some{CONT}serious voltage!{PARA}When powered on,{BR}they create an{PARA}extremely strong{BR}magnetic field.{PARA}So be careful in{BR}here, alright kid?	这些家伙的电压可不得了！{PARA}一通上电，就会产生极强的磁场。{PARA}所以在这里要小心点，知道了吗，小朋友？	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerNicolas.SeenText#1	ec644f0015	Hey! Be careful{BR}around the equip-{CONT}ment kid!	喂！小心别碰到设备，小朋友！	
+maps/MagnetTunnelInside.asm:GenericTrainerEngineerNicolas.BeatenText#1	b28f956394	Shutdown!	停机！	

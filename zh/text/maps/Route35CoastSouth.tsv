@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/Route35CoastSouth.asm:GenericTrainerSwimmermWalter#1	e6261c881c	The sun reflects{BR}off the water{PARA}and it burned me{BR}anyway!	太阳光从水面反射过来，结果我还是晒伤了！	
+maps/Route35CoastSouth.asm:GenericTrainerSwimmerfLisa#1	4a2ec469ef	There's enough{BR}room in the sea{PARA}for fishing and{BR}battling.	大海这么宽，钓鱼和对战都有地方。	
+maps/Route35CoastSouth.asm:GenericTrainerSwimmerfJill#1	c164e88f50	I'll forget my{BR}loss with a swim.	我要去游个泳，把输掉的事忘掉。	
+maps/Route35CoastSouth.asm:GenericTrainerBird_keeperBryan#1	c0b702b20e	Some #mon flee{BR}right away.{PARA}Try catching them{BR}with Kurt's Fast{CONT}Ball.{PARA}Whenever I find a{BR}Wht Apricorn, I{CONT}take it to Kurt.{PARA}He turns it into a{BR}custom Ball.	有些宝可梦，一下子就会逃走。{PARA}用钢铁师傅做的速度球捉捉看吧。{PARA}我一找到白球果，就拿去给钢铁师傅。{PARA}他会把它做成特制的球。	
+maps/Route35CoastSouth.asm:GenericTrainerSrandjrBeaandmay1#1	b37d57dcff	Bea: I'll teach{BR}May how to become{CONT}stronger.	小碧：我会教小梅怎样变强。	
+maps/Route35CoastSouth.asm:GenericTrainerSrandjrBeaandmay2#1	b3b88f1596	May: I'll ask Bea{BR}how to become{CONT}stronger.	小梅：我要请教小碧，怎样才能变强。	
+maps/Route35CoastSouth.asm:GenericTrainerSailorHarvey#1	32cda61765	On the sea, the{BR}only thing you can{PARA}count on is your{BR}own good self!{PARA}I'm so proud of my{BR}buff bod!	在大海上，能依靠的只有自己！{PARA}这身结实的肌肉，是我的骄傲！	
+maps/Route35CoastSouth.asm:SwimmermWalterSeenText#1	ce901b312a	I forgot to wear{BR}sunscreen, so I'm{PARA}hiding by these{BR}shady rocks.	我忘了涂防晒油，所以躲在这些岩石的阴影里。	
+maps/Route35CoastSouth.asm:SwimmermWalterBeatenText#1	17b2f574d4	Ouch!	好痛！	
+maps/Route35CoastSouth.asm:SwimmerfLisaSeenText#1	04481359ad	The fishermen{BR}yelled at me for{CONT}bugging them…	那些钓鱼的人嫌我吵，对我大吼大叫……	
+maps/Route35CoastSouth.asm:SwimmerfLisaBeatenText#1	c5d53a9890	I only wanted{BR}to battle…	我只不过是想对战嘛……	
+maps/Route35CoastSouth.asm:SwimmerfJillSeenText#1	b601482b9b	Don't I look good{BR}in this bikini?	我穿这身比基尼，很好看吧？	
+maps/Route35CoastSouth.asm:SwimmerfJillBeatenText#1	73018841f2	Hmph!	哼！	
+maps/Route35CoastSouth.asm:Bird_keeperBryanSeenText#1	ed1320ed33	What kinds of{BR}Balls do you use?	你用什么样的球？	
+maps/Route35CoastSouth.asm:Bird_keeperBryanBeatenText#1	5bf1adb837	Yikes! Not fast{BR}enough!	哇！还不够快！	
+maps/Route35CoastSouth.asm:SrandjrBeaandmay1SeenText#1	36532546a3	Bea: I like strong{BR}#mon better{PARA}than cute{BR}#mon.{PARA}But together, we{BR}have cute and{CONT}strong #mon!	小碧：比起可爱的宝可梦，我更喜欢强大的宝可梦。{PARA}不过我们俩加起来，就是既可爱又强大！	
+maps/Route35CoastSouth.asm:SrandjrBeaandmay1BeatenText#1	9ed30f5c2f	Bea: Strength and{BR}cuteness weren't{CONT}enough!	小碧：光靠强大和可爱，还不够啊！	
+maps/Route35CoastSouth.asm:SrandjrBeaandmay2SeenText#1	9d75f83dfc	May: I like cute{BR}#mon better{PARA}than strong{BR}#mon.{PARA}But together, we{BR}have strong and{CONT}cute #mon!	小梅：比起强大的宝可梦，我更喜欢可爱的宝可梦。{PARA}不过我们俩加起来，就是既强大又可爱！	
+maps/Route35CoastSouth.asm:SrandjrBeaandmay2BeatenText#1	2d057ce504	May: Cuteness and{BR}strength weren't{CONT}enough!	小梅：光靠可爱和强大，还不够啊！	
+maps/Route35CoastSouth.asm:SailorHarveySeenText#1	f5da1c13d6	Hah! Your #mon{BR}sure look like{CONT}lightweights!	哈！你的宝可梦看起来轻飘飘的，没什么分量嘛！	
+maps/Route35CoastSouth.asm:SailorHarveyBeatenText#1	918180cfbc	What power!{BR}How would you like{PARA}to sail the seas{BR}with me?	好大的力气！要不要跟我一起出海？	

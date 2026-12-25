@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.Text5#1	6acd346aff	Antidotes cure{BR}poison in #-{CONT}mon, but a person{PARA}would get sick{BR}by drinking one.	解毒药能治好宝可梦的中毒，不过人喝了会生病的。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.NoRoomForAntidote#1	6ffdb893a1	Oh… Keep your{BR}Fresh Water then…	哦……那你还是留着美味之水吧……	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.Text1#1	12a92eb891	Wow, I'm thirsty!{PARA}But I don't have{BR}change for the{CONT}vending machines…{PARA}Do you have any{BR}Fresh Water?	哇，我好渴！{PARA}可是，我没有零钱买自动售货机的饮料……{PARA}你有没有美味之水？	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.Text2#1	c038294ef0	Give away a{BR}Fresh Water?	要送出一瓶美味之水吗？	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.Text3#1	f511aa567f	{PLAYER} gave away{BR}the Fresh Water.	{PLAYER}送出了美味之水。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.Text4#1	18979f1bac	Thank you so much!{BR}Here, take this!	太谢谢你了！来，这个给你！	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainerfScript.Text6#1	4e45b76a34	Oh… But I'm so{BR}thirsty…	哦……可是我好渴啊……	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCooltrainermText#1	f91eba4ef2	The cafeteria gets{BR}pretty crowded,{PARA}so I prefer to eat{BR}in the hall.	食堂里人太多了，所以我更喜欢在走廊上吃。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FYoungster1Text#1	651fc3535e	I failed the{BR}Hyper Test again…{PARA}But I won't{BR}give up!	我的极限测试又没有通过……{PARA}不过我不会放弃的！	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCowgirlText#1	3484768e7d	My class is going{BR}on a field trip to{CONT}the Safari Zone!	我们班要去狩猎地带校外教学！	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FBug_catcherText#1	f7650feaeb	Prof.Willow sends{BR}his assistants to{PARA}wander all over{BR}the city and study{PARA}the #mon that{BR}live here.	威洛博士派他的助手们在城里四处走动，{PARA}研究住在这里的宝可梦。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FLassText#1	1bced6a1fc	In addition to{BR}being the Celadon{CONT}Gym Leader,{PARA}Erika was top of{BR}her class here at{CONT}the university.{PARA}I wish I was as{BR}cool as her.	莉佳不但是玉虹道馆的馆主，{PARA}当年在这所大学里，还是全班第一名。{PARA}真希望我也能像她那么优秀。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FYoungster2Text#1	c5a74ec846	Prof.Westwood is a{BR}little eccentric.{PARA}Sometimes he apol-{BR}ogizes to his{PARA}ancestors' por-{BR}traits.	西木博士有点古怪。{PARA}有时候，他会对着祖先的画像道歉。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCafeteriaSignText#1	d0558ed832	Cafeteria	食堂	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FHyperTestSignText#1	8a9b1068e1	Hyper Test Room	极限测试室	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FPoolSignText#1	cd65014ed4	Swimming Pool	游泳池	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FWillowsOfficeSignText#1	95284f58ba	Prof.Willow's{BR}Office	威洛博士的办公室	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FNursesOfficeSignText#1	62cb688cf7	Nurse's{BR}Office	医务室	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FWestwoodsOfficeSignText#1	de59454ada	Prof.Westwood's{BR}Office	西木博士的办公室	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FMagikarpSign#1	d2917ff5c2	A Magikarp is{BR}swimming around.	有一只鲤鱼王在游来游去。	
+maps/CeladonUniversity2F.asm:CeladonUniversity2FCuboneSign#1	2b842e8a30	It's the Thick Club{BR}and skull helmet{CONT}of a Cubone.	是卡拉卡拉的粗骨头和头骨头盔。	

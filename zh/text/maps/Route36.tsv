@@ -1,18 +1,39 @@
 key	en_hash	en	zh	note
+maps/Route36.asm:Route36FloriaScript.FloriaMessage#1	1f4118944d	I'm the Flower{BR}Shop's Floria!{PARA}Listen, listen!{PARA}When I sprinkled{BR}water on that{PARA}wiggly tree, it{BR}jumped right up!{PARA}It just has to be{BR}a #mon.{PARA}I bet it would be{BR}shocked out of its{PARA}disguise if you{BR}soaked it!{PARA}I know! I'll tell{BR}my sis and borrow{CONT}her water bottle!	我是花店的花莉！{PARA}听我说，听我说！{PARA}我给那棵扭来扭去的树洒了点水，{PARA}它一下子就跳起来了！{PARA}它一定是宝可梦。{PARA}要是把它浇个透，它肯定会吓得现出原形！{PARA}有了！我去跟姐姐说，借她的洒水壶！	
 maps/Route36.asm:Route36RockSmashGuyScript#1	7543662da0	Wa-hey!{PARA}I was going to{BR}snap that tree{PARA}with my straight-{BR}arm punch.{PARA}But I couldn't!{BR}I'm a failure!	哇哈！{PARA}我本来想用我的直拳，把那棵树打断。{PARA}结果打不断！我真没用！	
 maps/Route36.asm:Route36RockSmashGuyScript.AlreadyGotRockSmash#1	3556301e66	That happens to be{BR}Brick Break.{PARA}You can shatter{BR}rocks with just a{PARA}single well-aimed{BR}smack.{PARA}If any rocks are{BR}in your way, just{CONT}break 'em up!	那就是劈瓦。{PARA}只要看准了打一下，就能劈碎岩石。{PARA}要是有岩石挡路，把它们劈开就行！	
 maps/Route36.asm:Route36LassScript#1	20b5a41f47	An odd tree is{BR}blocking the way{CONT}to Goldenrod City.{PARA}I wanted to go see{BR}the huge #mon{PARA}Center they just{BR}opened…	有棵奇怪的树，挡住了去满金市的路。{PARA}我还想去看看刚开业的大型宝可梦中心呢……	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.AfterText2#1	701af9cf3a	With skill like{BR}yours, I'm not the{PARA}only elite trainer{BR}who'll want to test{CONT}you.	你有这样的本领，{PARA}想考验你的精英训练家，可不止我一个。	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.IntroText#1	83b78e0f94	I saw how you woke{BR}up that Sudowoodo.{PARA}You did great!{PARA}And you have a{BR}Plain Badge.{CONT}So do I!{PARA}How about this?{BR}Take out all the{PARA}trainers on Routes{BR}36 and 37.{PARA}Then I'll fight{BR}you myself!	我看到你叫醒那只树才怪了。{PARA}你真厉害！{PARA}而且你也有常规徽章。我也有哦！{PARA}这样吧，{PARA}把36号道路和37号道路上的训练家全部打败，{PARA}我就亲自跟你对战！	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.QuestionText#1	551ee83fc6	So you beat every-{BR}one else in the{CONT}area.{PARA}Then it's time for{BR}our showdown!{PARA}I use a Binding{BR}Band to press my{CONT}advantage.{PARA}Think you're ready{BR}for me?	看来，这一带的其他人你都打败了。{PARA}那么，决一胜负的时候到了！{PARA}我会用紧绑束带，把优势牢牢抓住。{PARA}你准备好跟我对战了吗？	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.RefusedText#1	5095bb0e85	Well, I'm ready{BR}when you are!	好吧，等你准备好了，随时奉陪！	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.SeenText#1	b7e4667180	You won't last{BR}long against my{CONT}technique!	在我的战术面前，你撑不了多久！	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.BeatenText#1	d4f2e8c50a	I'm the one who{BR}didn't last?!	撑不久的居然是我？！	
+maps/Route36.asm:Route36CooltrainerfChiaraScript.AfterText1#1	5af95ca1d4	You observed my{BR}technique and{CONT}countered it.{PARA}Why not try it{BR}yourself?{PARA}Here, it's for{BR}you!	你看穿了我的战术，还找到了破解的办法。{PARA}不如你自己也来试试吧？{PARA}来，这个给你！	
+maps/Route36.asm:GenericTrainerPsychicMark#1	07dd79b719	I'd be strong if{BR}only I could tell{PARA}what my opponent{BR}was thinking.	要是能知道对手在想什么，我就会变强了。	
 maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	0e4e7f969d	I still have a{BR}lot to learn.	我还有好多东西要学。	
 maps/Route36.asm:ArthurScript.MetArthur#1	2f3c2a2cbc	Arthur: A #mon{BR}that uses Rock-{PARA}type moves should{BR}hold on to that.{PARA}It pumps up Rock-{BR}type attacks.	星琪思：会用岩石属性招式的宝可梦，应该带着它。{PARA}它能提升岩石属性招式的威力。	
 maps/Route36.asm:ArthurNotThursdayScript#1	14b278e513	Arthur: Today's{BR}not Thursday. How{CONT}disappointing.	星琪思：今天不是星期四。真可惜。	
 maps/Route36.asm:UseSquirtbottleText#1	44d6f6d69f	It's a weird tree.{BR}Use SquirtBottle?	是一棵奇怪的树。要用杰尼龟喷壶吗？	
 maps/Route36.asm:UsedSquirtbottleText#1	464f5c21d5	{PLAYER} used the{BR}SquirtBottle.	{PLAYER}使用了杰尼龟喷壶。	
+maps/Route36.asm:SudowoodoAttackedText#1	dc933de3fa	The weird tree{BR}doesn't like the{CONT}SquirtBottle!{PARA}The weird tree{BR}attacked!	奇怪的树不喜欢杰尼龟喷壶！{PARA}奇怪的树扑过来了！	
+maps/Route36.asm:FloriaTextAfterSquirtBottle#1	2c1b8a787e	I'm the Flower{BR}Shop's Floria!{PARA}When I told my sis{BR}about the jiggly{PARA}tree, she said{BR}it's dangerous.{PARA}Oh, she lent you{BR}her water bottle?{PARA}You must be a good{BR}trainer then!{PARA}I'll leave the{BR}weird tree to you.{PARA}Ta-ta!	我是花店的花莉！{PARA}我跟姐姐说起那棵扭来扭去的树，{PARA}她说很危险。{PARA}咦，她把洒水壶借给你了？{PARA}那你一定是个很棒的训练家！{PARA}那棵怪树就交给你啦。{PARA}拜拜！	
+maps/Route36.asm:FloriaTextAfterSudowoodo#1	b0b2e97107	I just knew that{BR}wiggly tree was a{CONT}#mon!{PARA}I was going to{BR}shock it out of{PARA}its disguise, but{BR}you beat me to it!{PARA}Oh well, I'll head{BR}back to the Flower{CONT}Shop.{PARA}I'm Floria, by the{BR}way.{PARA}Ta-ta!	我就知道，那棵扭来扭去的树是宝可梦！{PARA}本来想让它吓得现出原形的，被你抢先了！{PARA}算了，我回花店去啦。{PARA}对了，我叫花莉。{PARA}拜拜！	
+maps/Route36.asm:RockSmashGuyText2#1	7ad14c7459	Did you clear that{BR}wretched tree?{PARA}I'm impressed!{BR}I want you to{CONT}have this.	那棵可恶的树，是你清除掉的吗？{PARA}真了不起！这个给你。	
 maps/Route36.asm:Route36LassText_ClearedSudowoodo#1	53309fd18f	That odd tree dis-{BR}appeared without a{CONT}trace.{PARA}Oh! That tree was{BR}really a #mon?	那棵奇怪的树消失得无影无踪了。{PARA}哦！原来那棵树是宝可梦呀？	
+maps/Route36.asm:PsychicMarkSeenText#1	16bee19633	I'm going to read{BR}your thoughts!	我来读一读你的心思！	
+maps/Route36.asm:PsychicMarkBeatenText#1	47868e6991	I misread you!	我看错你了！	
 maps/Route36.asm:SchoolgirlMollySeenText#1	b1b2dc29af	Mr.Earl taught me{BR}how to battle with{CONT}#mon!	初始先生教过我怎样用宝可梦对战！	
 maps/Route36.asm:SchoolgirlMollyBeatenText#1	bc30879a9f	My studying…	我的功课……	
+maps/Route36.asm:SchoolboyAlan1SeenText#1	b1747292fb	Thanks to my stud-{BR}ies, I'm ready for{CONT}any #mon!	多亏了平时的学习，{PARA}不管来什么宝可梦，我都准备好了！	
+maps/Route36.asm:SchoolboyAlan1BeatenText#1	1727b4939e	Oops! Computation{BR}error?	哎呀！计算错误？	
+maps/Route36.asm:SchoolboyAlanBooksText#1	b4004f1788	Darn. I study five{BR}hours a day too.{PARA}There's more to{BR}learning than just{CONT}reading books.	可恶。我每天还学习五个小时呢。{PARA}看来光读书，是学不到所有东西的。	
 maps/Route36.asm:MeetArthurText#1	7074a4e87e	Arthur: Who are{BR}you?{PARA}I'm Arthur of{BR}Thursday.	星琪思：你是谁？{PARA}我是星期四的星琪思。	
 maps/Route36.asm:ArthurGivesGiftText#1	3abe3cbe8d	Here. You can have{BR}this.	来，这个给你。	
 maps/Route36.asm:ArthurThursdayText#1	77895420a4	Arthur: I'm Arthur{BR}of Thursday. I'm{PARA}the second son out{BR}of seven children.	星琪思：我是星期四的星琪思。{PARA}七个兄弟姐妹中的次子。	
 maps/Route36.asm:Route36SignText#1	58e1beaedc	Route 36	36号道路	
 maps/Route36.asm:RuinsOfAlphNorthSignText#1	b6a0c258ea	Ruins of Alph{BR}North Entrance	阿露福遗迹{BR}北侧入口	break: sign, two lines
+maps/Route36.asm:Route36TrainerTips1Text#1	69b9ce18a4	Trainer Tips{PARA}#mon stats{BR}vary--even within{CONT}the same species.{PARA}Their stats may be{BR}similar at first.{PARA}However, differ-{BR}ences will become{PARA}pronounced as the{BR}#mon grow.	训练家小知识{PARA}就算是同一种宝可梦，能力也有高有低。{PARA}一开始，它们的能力可能差不多。{PARA}但是随着宝可梦成长，差别会越来越明显。	
+maps/Route36.asm:Route36TrainerTips2Text#1	c80eb15b45	Trainer Tips{PARA}Use Dig to return{BR}to the entrance of{CONT}any place.{PARA}It is convenient{BR}for exploring{PARA}caves and other{BR}landmarks.	训练家小知识{PARA}使用挖洞，可以从任何地方回到入口。{PARA}探索洞穴等地方的时候非常方便。	
 maps/Route36.asm:Route36AdvancedTips1Text#1	cecb76daa2	Advanced Tips!{PARA}You can pick from{BR}twenty different{CONT}textbox frames and{PARA}eight different{BR}text typefaces in{CONT}the Options!	进阶小知识！{PARA}在选项里，可以从二十种对话框边框{PARA}和八种字体中挑选！	
+maps/Route36.asm:Route36AdvancedTips2Text#1	afa0eff774	Advanced Tips!{PARA}Treating your{BR}#mon with hair-{CONT}cuts, blessings or{PARA}massages can make{BR}them help you out{PARA}in battles due to{BR}their affection!	进阶小知识！{PARA}给宝可梦理发、祝福、按摩，{PARA}它们就会跟你更亲近，{PARA}对战的时候，说不定会帮上你的忙！	

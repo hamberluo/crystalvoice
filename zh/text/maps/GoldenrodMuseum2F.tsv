@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/GoldenrodMuseum2F.asm:LugiaPaintingScript#1	8e274803ac	  The Leviathan{BR}     Awakens	沧海巨兽之觉醒	
+maps/GoldenrodMuseum2F.asm:HoOhPaintingScript#1	57aa7cdc4b	   The Phoenix{BR}    Ascending	不死鸟之飞升	
+maps/GoldenrodMuseum2F.asm:BellTowerPaintingScript#1	2907611177	    Friendship{BR}     and Hope	友情与希望	
+maps/GoldenrodMuseum2F.asm:KabutoPuzzleScript.Text#1	70f89c7e55	It's the completed{BR}Kabuto panel!	是完整的化石盔石板！	
+maps/GoldenrodMuseum2F.asm:OmanytePuzzleScript.Text#1	2866ab7364	It's the completed{BR}Omanyte panel!	是完整的菊石兽石板！	
+maps/GoldenrodMuseum2F.asm:AerodactylPuzzleScript.Text#1	a08eae8131	It's the completed{BR}Aerodactyl panel!	是完整的化石翼龙石板！	
+maps/GoldenrodMuseum2F.asm:HoOhPuzzleScript.Text#1	3a6b61c64f	It's the completed{BR}Ho-Oh panel!	是完整的凤王石板！	
+maps/GoldenrodMuseum2F.asm:EmptyPuzzleText#1	1880eaa2ce	Ruins of Alph{BR}panel replica{PARA}(restoration{BR}in progress)	阿露福遗迹石板复制品{PARA}（修复中）	
+maps/GoldenrodMuseum2F.asm:PokemonJournalCynthiaScript#1	2e2a5d5d92	#mon Journal{PARA}Special Feature:{BR}Researcher{CONT}Cynthia!{PARA}Cynthia is said to{BR}have learned many{PARA}legends and myths{BR}from her grand-{CONT}mother in Sinnoh.	宝可梦日志{PARA}本期专题：研究者竹兰！{PARA}据说竹兰在神奥地区，{PARA}从奶奶那里听到了许多传说和神话。	
+maps/GoldenrodMuseum2F.asm:TowerRelicText#1	2c43cbae75	An ancient mural{BR}depicting a mys-{CONT}terious #mon.	描绘着神秘宝可梦的古代壁画。	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FSightseerMText#1	ce27811b9c	These paintings{BR}are beautiful!{PARA}One day, I hope my{BR}art is hung in a{PARA}museum for all to{BR}see too.	这些画真美！{PARA}希望有一天，我的作品{PARA}也能挂在博物馆里，给所有人欣赏。	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FSmeargleText#1	da8d9a6728	Smeargle: Smeer!	图图犬：图图！	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FScientistScript#1	777beac633	I was expecting{BR}there to be more{CONT}exhibits…{PARA}Where are the{BR}Alph carvings?	我还以为会有更多展品呢……{PARA}阿露福的雕刻在哪里啊？	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FScientistSomeArtifactsText#1	b57e7e987d	These artifacts{BR}are fascinating!{PARA}Its a shame they're{BR}just replicas…{PARA}I'd love to study{BR}the real thing{CONT}up close.	这些文物太迷人了！{PARA}可惜都只是复制品……{PARA}真想凑近研究一下真品。	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FTutorBatonPassScript.TutorRefused#1	cbff334f25	If you say so.	那就算了吧。	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FTutorBatonPassScript.NoSilverLeaf#1	848aa15d85	You don't have a{BR}Silver Leaf!	你没有银色叶子啊！	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FTutorBatonPassScript.TeachMove#1	4fb667155b	Now your #mon{BR}knows how to use{CONT}Baton Pass!	好了，你的宝可梦学会接棒了！	ok Baton Pass
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FTutorIntroText#1	7a95603405	Before the con-{BR}struction of the{PARA}new Radio Tower,{BR}there once stood{PARA}an ancient wooden{BR}tower.{PARA}This mural was{BR}originally in{CONT}that tower.{PARA}Moving it here{BR}was necessary{PARA}to preserve a{BR}piece of Johto's{CONT}history.{PARA}Even #mon{BR}can understand{PARA}the value of{BR}preservation!	在建造新的广播塔之前，那里有一座古老的木塔。{PARA}这幅壁画，本来就在那座塔里。{PARA}为了留住城都的一段历史，必须把它搬到这里。{PARA}连宝可梦也懂得，保护文物有多重要！	
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FTutorBatonPassText#1	385b69b1a5	I can teach your{BR}#mon to use{PARA}Baton Pass for one{BR}Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学接棒。	ok Baton Pass
+maps/GoldenrodMuseum2F.asm:GoldenrodMuseum2FTutorQuestion#1	26ebbfd4e8	Should I teach{BR}your #mon{CONT}Baton Pass?	要让你的宝可梦学习接棒吗？	ok Baton Pass

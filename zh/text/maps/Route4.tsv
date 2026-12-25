@@ -1,0 +1,28 @@
+key	en_hash	en	zh	note
+maps/Route4.asm:GenericTrainerYoungsterOliver#1	28e494ad35	People say that{BR}I ask too many{CONT}questions, but{PARA}that's what kids{BR}do, right?	大家都说我问题太多，{PARA}可是小孩子不就是这样吗？	
+maps/Route4.asm:GenericTrainerLassJennifer#1	af10aa6fad	#mon are so{BR}much fun.{CONT}Don't you agree?	跟宝可梦在一起真开心。你不觉得吗？	
+maps/Route4.asm:GenericTrainerBird_keeperHank#1	b7e94cc275	If you have a{BR}specific #mon{PARA}that you want to{BR}raise, put it out{PARA}first, then switch{BR}it right away.{PARA}That's how to do{BR}it.	要是有想培育的宝可梦，{PARA}就先让它上场，然后马上换下来。{PARA}就是这样做的。	
+maps/Route4.asm:GenericTrainerPicnickerHope#1	88cd76089e	I heard Clefairy{BR}appear at Mt.Moon.{PARA}But where could{BR}they be?	听说月见山会有皮皮出没。{PARA}可是它们到底在哪里呢？	
+maps/Route4.asm:GenericTrainerPicnickerSharon#1	e5f4a9cb3d	……I'll go train{BR}some more…	……我再去训练训练……	
+maps/Route4.asm:Route4TutorIronHeadScript.TutorRefused#1	f22bdf31b8	But it's better{BR}than Aqua Tail!	可是它比水流尾好啊！	
+maps/Route4.asm:Route4TutorIronHeadScript.TeachMove#1	387f1f2ba9	Now your #mon{BR}knows how to use{CONT}Iron Head!	你的宝可梦学会铁头了！	ok Iron Head
+maps/Route4.asm:Route4TutorAquaTailScript.TutorRefused#1	269b9dd48c	But it's better{BR}than Iron Head!	可是它比铁头好啊！	ok Iron Head
+maps/Route4.asm:Route4TutorAquaTailScript.TeachMove#1	f56bfbfaae	Now your #mon{BR}knows how to use{CONT}Aqua Tail!	你的宝可梦学会水流尾了！	
+maps/Route4.asm:YoungsterOliverSeenText#1	d2de961d42	Hi! What's your{BR}name? Where are{CONT}you going?	嗨！你叫什么名字？你要去哪里？	
+maps/Route4.asm:YoungsterOliverBeatenText#1	749658b0d3	I was just{BR}asking…	我只是问问嘛……	
+maps/Route4.asm:LassJenniferSeenText#1	46a4b0dd68	I battle every{BR}chance I get,{PARA}just to spend time{BR}with my #mon.	一有机会我就对战，这样就能跟宝可梦多待在一起。	
+maps/Route4.asm:LassJenniferBeatenText#1	53410986a9	Wheeee!	哇哦！	
+maps/Route4.asm:Bird_keeperHankSeenText#1	6230f93bad	I'm raising my{BR}#mon. Want to{CONT}battle with me?	我在培育宝可梦。你要不要跟我对战？	
+maps/Route4.asm:Bird_keeperHankBeatenText#1	7a739c2f81	Ack! I lost that{BR}one…	哎呀！这场输了……	
+maps/Route4.asm:PicnickerHopeSeenText#1	5c01a06f4f	I have a feeling{BR}that I can win.{PARA}Let's see if I'm{BR}right!	我有预感，这次我能赢。{PARA}看看我猜得对不对！	
+maps/Route4.asm:PicnickerHopeBeatenText#1	f3bd191c13	Aww, you are too{BR}strong.	啊，你太强了。	
+maps/Route4.asm:PicnickerSharonSeenText#1	01b0e18244	Um…{BR}I…	那个……我……	
+maps/Route4.asm:PicnickerSharonBeatenText#1	6f60aa8fc5	…	……	
+maps/Route4.asm:Route4SuperNerd1Text#1	d7b5f81bb8	#mon with tough{BR}heads are best!{PARA}Arcanine, Golem,{BR}Snorlax!{PARA}Don't you agree?	头硬的宝可梦最棒！{PARA}风速狗、隆隆岩、卡比兽！{PARA}你不觉得吗？	
+maps/Route4.asm:Route4SuperNerd2Text#1	314166eab6	#mon with long{BR}tails are best!{PARA}Slowbro, Golduck,{BR}Feraligatr!{PARA}Don't you agree?	尾巴长的宝可梦最棒！{PARA}呆壳兽、哥达鸭、大力鳄！{PARA}你不觉得吗？	
+maps/Route4.asm:Text_Route4TutorIronHead#1	22b791b525	If you give me a{BR}Silver Leaf, I'll{PARA}teach your #mon{BR}to use Iron Head!	给我一片银色叶子，我就教你的宝可梦学会铁头！	ok Iron Head
+maps/Route4.asm:Text_Route4TutorAquaTail#1	b73d5b4b1c	If you give me a{BR}Silver Leaf, I'll{PARA}teach your #mon{BR}to use Aqua Tail!	给我一片银色叶子，我就教你的宝可梦学会水流尾！	
+maps/Route4.asm:Text_Route4TutorsNoSilverLeaf#1	c222a98aa6	But you don't have{BR}a Silver Leaf.	可是你没有银色叶子啊。	
+maps/Route4.asm:Text_Route4Tutor1Question#1	917515946e	Should I teach{BR}your #mon{CONT}Iron Head?	要让我教你的宝可梦铁头吗？	ok Iron Head
+maps/Route4.asm:Text_Route4Tutor2Question#1	a828001c59	Should I teach{BR}your #mon{CONT}Aqua Tail?	要让我教你的宝可梦水流尾吗？	
+maps/Route4.asm:MtMoonSignText#1	4aaae9a1a5	Mt.Moon Tunnel	月见山隧道	

@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/SaffronCity.asm:SaffronCityLass1Script#1	d9485ba357	A little girl who{BR}is an expert at{PARA}mimicking people{BR}lives here.{PARA}She even mimics{BR}the people she's{PARA}conversing with.{BR}It's confusing.	这里住着一个小女孩，模仿别人的本事可大了。{PARA}连跟她说话的人都会被她模仿，搞得人晕头转向。	
+maps/SaffronCity.asm:SaffronCityPokefanMScript#1	ff2989e719	You came out from{BR}Johto?{PARA}You can zip back{BR}home if the Magnet{CONT}Train's running.	你是从城都出来的？{PARA}要是磁浮列车在开，一下子就能飞奔回家了。	
+maps/SaffronCity.asm:SaffronCityFisherScript#1	fde0a955a2	Chew… Chew…{PARA}I hear there's big{BR}trouble brewing at{CONT}the Power Plant.{PARA}Chew… Chew…	嚼嚼……{PARA}听说无人发电厂出大事了。{PARA}嚼嚼……	
+maps/SaffronCity.asm:SaffronCityLass1Text_ReturnedMachinePart#1	a2a256b4ee	The Copycat girl{BR}looked unhappy.{PARA}She said she lost{BR}her favorite #{CONT}Doll--Clefairy.	模仿少女看起来不开心。{PARA}她说自己弄丢了最喜欢的皮皮玩偶。	
+maps/SaffronCity.asm:SaffronCityPokefanMText_ReturnedMachinePart#1	d33ef5eb55	You came out from{BR}Johto?{PARA}You can zip back{BR}home by hopping on{CONT}the Magnet Train.	你是从城都出来的？{PARA}坐上磁浮列车，一下子就能回家了。	
+maps/SaffronCity.asm:SaffronCityCooltrainerMText#1	483adce978	I went to the Gym,{BR}raring for battles{CONT}against trainers…{PARA}It turns out, I{BR}stumbled into the{PARA}Fighting Dojo{BR}next door.{PARA}Boy, I was pretty{BR}embarrassed.	我摩拳擦掌地去道馆，想跟训练家对战……{PARA}结果，闯进了隔壁的格斗道场。{PARA}哎呀，真是丢脸。	
+maps/SaffronCity.asm:SaffronCityCooltrainerFText#1	7ee761e50b	This is Silph Co.,{BR}famous for #mon{CONT}merchandise.{PARA}In the past, Team{BR}Rocket wanted the{PARA}company because of{BR}that.	这里是西尔佛公司，因为宝可梦商品而出名。{PARA}就因为这个，以前火箭队也打过这家公司的主意。	
+maps/SaffronCity.asm:SaffronCityFisherText_ReturnedMachinePart#1	31b55578f6	Chew… Chew…{PARA}I hear there was{BR}big trouble at the{CONT}Power Plant.{PARA}Chew… Chew…{BR}Haaah, I'm full!	嚼嚼……{PARA}听说无人发电厂之前出了大事。{PARA}嚼嚼……哈啊，吃饱了！	
+maps/SaffronCity.asm:SaffronCityYoungster1Text#1	75e2b0f46f	Going into an{BR}alley for the{PARA}first time makes{BR}me sorta anxious.	第一次走进小巷，总有点紧张。	
+maps/SaffronCity.asm:SaffronCityYoungster2Text#1	ecb13b7868	There's a place{BR}called Trainer{PARA}House in Viridian{BR}where trainers{PARA}gather from all{BR}over the place.	常青市有个叫训练家之家的地方，{PARA}各地的训练家都会聚到那里。	
+maps/SaffronCity.asm:SaffronCityLass2Text#1	ef78d60f2c	Our city was{BR}featured on a{CONT}radio program.{PARA}It's nice to hear{BR}praise for your{PARA}city, but it's a{BR}bit embarrassing{CONT}too.	我们的城市在电台节目里被介绍了。{PARA}听到别人夸自己的城市，当然开心，{PARA}不过也有点不好意思。	
+maps/SaffronCity.asm:SaffronCityBlackBelt1Text#1	53b9be1971	Every morning when{BR}I wake up I run{PARA}two laps around{BR}the city.{PARA}It's a great way{BR}to start the day!	我每天早上一起床，就绕着城市跑两圈。{PARA}这是开始新一天的好办法！	
+maps/SaffronCity.asm:SaffronCityBlackBelt2Text#1	79cdd30e69	If I was an item,{BR}I'd be X Attack.{PARA}I'm just brimming{BR}with power, and{PARA}the X makes it{BR}sound cool.	如果我是道具，那一定是力量强化。{PARA}我浑身都是力量，而且“强化”这两个字听起来很帅。	ok X pun
+maps/SaffronCity.asm:SaffronCitySuperNerdText#1	24702cafaa	There was a time{BR}when Psychic-type{PARA}#mon were be-{BR}lieved to be the{PARA}strongest, and Bug{BR}types the weakest.{PARA}The irony is, Bug{BR}is super effective{CONT}against Psychic!	以前，大家都认为超能力属性的宝可梦最强，{PARA}虫属性最弱。{PARA}好笑的是，虫属性对超能力属性效果绝佳！	
+maps/SaffronCity.asm:SaffronCityScientistText#1	a49140c411	The original Silph{BR}Scope had some{CONT}bugs, so we've been{PARA}working tirelessly{BR}on its successor--{CONT}the SilphScope2!	最初的西尔佛检视镜有些毛病，{PARA}所以我们一直在埋头开发它的后续型号，{PARA}西尔佛检视镜2！	
+maps/SaffronCity.asm:SaffronCitySilphEmployeeText#1	af525ce695	Silph is named{BR}after a mythical{CONT}spirit of the air.{PARA}What that has to{BR}do with the com-{PARA}pany's business,{BR}I have no idea.	西尔佛这个名字，来自神话里的风精灵。{PARA}它跟公司的生意有什么关系，我可就不知道了。	
+maps/SaffronCity.asm:SaffronCitySignText#1	50f951e576	Saffron City{PARA}Shining, Golden{BR}Land of Commerce	金黄市{PARA}金光闪耀的商业之都	
+maps/SaffronCity.asm:SaffronGymSignText#1	69069d23b9	Saffron City{BR}#mon Gym{CONT}Leader: Sabrina{PARA}The Mistress of{BR}Psychic #mon!	金黄市宝可梦道馆{BR}馆主：娜姿{PARA}超能力宝可梦的掌控者！	break: sign, two lines
+maps/SaffronCity.asm:FightingDojoSignText#1	bd41e7cb33	Everyone Welcome!{BR}Fighting Dojo	欢迎所有人！{PARA}格斗道场	
+maps/SaffronCity.asm:SilphCoSignText#1	87c4f2e49f	Silph Co.{BR}Office Building	西尔佛公司{PARA}办公大楼	
+maps/SaffronCity.asm:MrPsychicsHouseSignText#1	e2d59c8246	Mr.Psychic's{BR}House	超能力大叔的家	ok Mr.Psychic
+maps/SaffronCity.asm:SaffronCityMagnetTrainStationSignText#1	3d11e7afa2	Saffron City{BR}Magnet Train{CONT}Station	金黄市{PARA}磁浮列车车站	
+maps/SaffronCity.asm:PokemonTrainerFanClubSignText#1	6f2947f574	#mon Trainer{BR}Fan Club{PARA}Many trainers have{BR}scribbled their{CONT}names here…	宝可梦训练家发烧友俱乐部{PARA}很多训练家在这里潦草地写下了自己的名字……	
+maps/SaffronCity.asm:SaffronTrainerTips1Text#1	29c3213c5c	Trainer Tips{PARA}New SilphScope2{BR}identifies even{PARA}the most well-{BR}disguised #mon!	训练家小知识{PARA}新的西尔佛检视镜2，能识破伪装得最巧妙的宝可梦！	
+maps/SaffronCity.asm:SaffronTrainerTips2Text#1	5b800cf133	Trainer Tips{PARA}Use Quick Balls{BR}early during a{CONT}battle. Later,{CONT}use Timer Balls.{PARA}They cost more{BR}than # Balls,{PARA}but they're more{BR}convenient.	训练家小知识{PARA}对战刚开始就用先机球，拖久了就用计时球。{PARA}它们比精灵球贵，不过更方便。	

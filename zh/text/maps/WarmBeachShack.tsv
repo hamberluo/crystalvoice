@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/WarmBeachShack.asm:WarmBeachShackTutorBodySlamScript.TeachMove#1	7e3bff65b5	Come again!{BR}Boioing!	再来啊！嘣嘣！	
+maps/WarmBeachShack.asm:WarmBeachShackBodySlamFisherText#1	88b5cde0e5	Ready?{BR}Boing!{PARA}We're having a{BR}sumo match to see{PARA}who wimps out{BR}first.{PARA}I use Body Slam,{BR}and he Endures it!	准备好了吗？嘣！{PARA}我们正在比相扑，看谁先认输。{PARA}我用泰山压顶，他用挺住来扛！	
+maps/WarmBeachShack.asm:Text_WarmBeachShackBodySlamTutorBodySlamQuestion#1	2bd67bd99d	How about I teach{BR}Body Slam to a{PARA}#mon of yours{BR}for a Silver Leaf?	给我一片银色叶子，{PARA}我就教你的宝可梦泰山压顶，怎么样？	
+maps/WarmBeachShack.asm:WarmBeachShackTutorEndureScript.TeachMove#1	567585d000	Come again!{BR}Nnnh!	再来啊！唔唔！	
+maps/WarmBeachShack.asm:WarmBeachShackEndureFisherText#1	17444c8506	Ready?{BR}Nnnh!{PARA}We're having a{BR}sumo match to see{PARA}who gives up{BR}first.{PARA}He uses Body Slam,{BR}and I Endure it!	准备好了吗？唔唔！{PARA}我们正在比相扑，看谁先认输。{PARA}他用泰山压顶，我用挺住来扛！	
+maps/WarmBeachShack.asm:Text_WarmBeachShackEndureTutorEndureQuestion#1	1815f5d62b	How about I teach{BR}Endure to one of{PARA}your #mon for{BR}a Silver Leaf?	给我一片银色叶子，我就教你的宝可梦挺住，怎么样？	
+maps/WarmBeachShack.asm:Text_WarmBeachShackTutorsNoSilverLeaf#1	e4c29bd6a2	Huh? You don't{BR}have any!	咦？你根本没有啊！	
+maps/WarmBeachShack.asm:Text_WarmBeachShackTutorsRefused#1	93bd44696c	Alright then.	那好吧。	

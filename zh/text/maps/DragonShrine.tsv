@@ -1,0 +1,34 @@
+key	en_hash	en	zh	note
+maps/DragonShrine.asm:DragonShrineElder1Script#1	d4d21efc9f	Clair appears to{BR}have learned an{PARA}invaluable lesson{BR}from you.{PARA}I thank you as her{BR}grandfather.	小椿似乎从你身上，学到了宝贵的一课。{PARA}作为她的祖父，我要谢谢你。	
+maps/DragonShrine.asm:DragonShrineElderGreetingText#1	f5dff38569	Hm… Good to see{BR}you here.{PARA}No need to explain{BR}why you came.{PARA}Clair sent you{BR}here, didn't she?{PARA}That girl is a{BR}handful…{PARA}I am sorry, but I{BR}must test you.{PARA}Not to worry, you{BR}are to answer only{CONT}a few questions.{PARA}Ready?	嗯……你来得好。{PARA}不必说明来意。{PARA}是小椿叫你来的吧？{PARA}那孩子，真叫人不省心……{PARA}抱歉，我必须考验你。{PARA}不用担心，只是回答几个问题而已。{PARA}准备好了吗？	
+maps/DragonShrine.asm:DragonShrineQuestion1Text#1	36140f73ea	What are #mon{BR}to you?	对你来说，宝可梦是什么？	
+maps/DragonShrine.asm:DragonShrineQuestion2Text#1	d9c33e085f	What helps you to{BR}win battles?	帮助你在对战中取胜的，是什么？	
+maps/DragonShrine.asm:DragonShrineQuestion3Text#1	a18bf9e481	What kind of{BR}trainer do you{CONT}wish to battle?	你想和什么样的训练家对战？	
+maps/DragonShrine.asm:DragonShrineQuestion4Text#1	3b62b1081d	What is most{BR}important for{CONT}raising #mon?	培育宝可梦，最重要的是什么？	
+maps/DragonShrine.asm:DragonShrineQuestion5Text#1	c8dfaa08d4	Strong #mon.{BR}Weak #mon.{PARA}Which is more{BR}important?	强大的宝可梦，弱小的宝可梦。{PARA}哪一种更重要？	
+maps/DragonShrine.asm:DragonShrinePassedTestText#1	c8c9534d17	Hm… I see…{PARA}You care deeply{BR}for #mon.{PARA}Very commendable.{PARA}That conviction is{BR}what is important!{PARA}{PLAYER}, don't{BR}lose that belief.{PARA}It will see you{BR}through at the{CONT}#mon League.	嗯……原来如此……{PARA}你非常爱护宝可梦。{PARA}十分难得。{PARA}这份信念，才是最重要的！{PARA}{PLAYER}，不要丢掉这份信念。{PARA}到了宝可梦联盟，它也会支撑着你走下去。	
+maps/DragonShrine.asm:DragonShrineMustIInformLanceText#1	5113747931	Clair!{PARA}This child is{BR}impeccable, in{CONT}skill and spirit!{PARA}Admit defeat and{BR}confer the Rising{CONT}Badge!{PARA}…Or must I inform{BR}Lance of this?	小椿！{PARA}这孩子无论实力还是心灵，都无可挑剔！{PARA}快认输，把升龙徽章交出来！{PARA}……还是说，要我把这件事告诉阿渡？	
+maps/DragonShrine.asm:DragonShrineElderScoldsClairText#1	38ca911850	Clair…{PARA}Reflect upon what{BR}it is that you{PARA}lack and this{BR}child has.	小椿……{PARA}好好反省一下，这孩子拥有、而你欠缺的，究竟是什么。	
+maps/DragonShrine.asm:DragonShrineComeAgainText#1	81b229ba7d	Come again, if you{BR}so desire.	想来的时候，就再来吧。	
+maps/DragonShrine.asm:DragonShrineTakeThisDratiniText#1	14b81861e5	Hm… Good to see{BR}you here.{PARA}Your arrival is{BR}most fortunate.{PARA}I have something{BR}for you.{PARA}Take this Dratini{BR}as proof that I{PARA}have recognized{BR}your worth.	嗯……你来得好。{PARA}你来得正是时候。{PARA}我有东西要给你。{PARA}收下这只迷你龙吧，这是我认可你的证明。	
+maps/DragonShrine.asm:DragonShrinePartyAndBoxFullText#1	cd577edf9f	Hm? Your party and{BR}Box are both full.	嗯？你的队伍和盒子都满了。	
+maps/DragonShrine.asm:DragonShrineSymbolicDragonText#1	abf4cf022e	Dragon #mon are{BR}symbolic of our{CONT}clan.{PARA}You have shown{BR}that you can be{PARA}entrusted with{BR}one.	龙宝可梦，是我们一族的象征。{PARA}你已经证明了，可以放心将它托付给你。	
+maps/DragonShrine.asm:DragonShrineSilverIsInTrainingText#1	3ffca87622	A boy close to{BR}your age is in{CONT}training here.{PARA}He is much like{BR}Clair when she was{PARA}younger. It is a{BR}little worrisome…	有个和你年纪相仿的少年，正在这里修炼。{PARA}他像极了小时候的小椿，让人有些担心……	
+maps/DragonShrine.asm:DragonShrineWrongAnswerText1#1	095f27c747	Hah? I didn't{BR}quite catch that…	啊？我没听清楚……	
+maps/DragonShrine.asm:DragonShrineWrongAnswerText2#1	ae873fef5c	What was it you{BR}said?	你刚才说什么？	
+maps/DragonShrine.asm:DragonShrineRightAnswerText#1	5d56cd68ac	Oh, I understand…	哦，我明白了……	
+maps/DragonShrine.asm:DragonShrineElder2Text#1	72d742b152	It's been quite{BR}some time since a{PARA}trainer has gained{BR}our Master's rare{CONT}approval.{PARA}In fact, not since{BR}Master Lance.	已经很久没有训练家，能得到师父难得的认可了。{PARA}说起来，自从阿渡大人以后，你还是头一个。	
+maps/DragonShrine.asm:DragonShrineElder3Text#1	c030e4ba8c	You know young{BR}Master Lance?{PARA}He looks so much{BR}like our Master{CONT}did in his youth.{PARA}It's in their{BR}blood.	你认识年轻的阿渡大人吗？{PARA}他跟师父年轻的时候，长得一模一样。{PARA}这就是血脉相承啊。	
+maps/DragonShrine.asm:DragonShrineClairYouPassedText#1	0d33618d2d	So how did it go?{PARA}I guess there's no{BR}point in asking.{PARA}You did fail?{PARA}………………………………{PARA}…What? You passed?	结果怎么样？{PARA}算了，问了也是白问。{PARA}没通过吧？{PARA}…………{PARA}……什么？你通过了？	
+maps/DragonShrine.asm:DragonShrineClairThatCantBeText#1	9497777a77	That can't be!	这不可能！	
+maps/DragonShrine.asm:DragonShrineClairYoureLyingText#1	91abc96a2b	You're lying!{PARA}Even I haven't{BR}been approved!	你骗人！{PARA}连我都还没有得到认可呢！	
+maps/DragonShrine.asm:DragonShrineIUnderstandText#1	52b45d55b8	I-I understand…	我……我知道了……	
+maps/DragonShrine.asm:DragonShrineHereRisingBadgeText#1	6b056073a4	Here, this is the{BR}Rising Badge…{PARA}Hurry up! Take it!	拿去，这是升龙徽章……{PARA}快点！收下！	
+maps/DragonShrine.asm:DragonShrineRisingBadgeExplanationText#1	446eb797d3	The Rising Badge{BR}will enable your{PARA}#mon to use the{BR}move for climbing{CONT}waterfalls.{PARA}Also, all #mon{BR}will recognize you{PARA}as a trainer and{BR}obey your every{PARA}command without{BR}question.	有了升龙徽章，你的宝可梦就能使用攀登瀑布的招式了。{PARA}而且，所有的宝可梦都会承认你这位训练家，{PARA}乖乖听从你的每一个命令。	
+maps/DragonShrine.asm:DragonShrineSpeechlessText#1	499fefc568	………………………………	…………	
+maps/DragonShrine.asm:KimonoGirlMinaScript.OutroText#1	bed878cca9	Coming here from{BR}Ecruteak City{PARA}was worth the{BR}trouble.{PARA}Dragon's Den is an{BR}ideal place for me{CONT}to train.	大老远从缘朱市来到这里，真是值得呢。{PARA}龙穴对我来说，是再理想不过的修行之地了。	
+maps/DragonShrine.asm:KimonoGirlMinaScript.BagFullText#1	2866d65169	…That is, once you{BR}have freed up some{CONT}space in your Bag.	……不过，得先等你的包包腾出些空位才行呢。	
+maps/DragonShrine.asm:KimonoGirlMinaScript.IntroText#1	37b6aa39ed	I am a Kimono{BR}Girl.{PARA}Haven't you met my{BR}five dancing cou-{CONT}sins in Ecruteak?{PARA}Let me know if{BR}you do.	我是和服女孩。{PARA}你见过我在缘朱市跳舞的五位表姐妹了吗？{PARA}要是见过了，就告诉我一声哦。	
+maps/DragonShrine.asm:KimonoGirlMinaScript.SeenText#1	3c1444dcaf	She who knows the{BR}most speaks the{CONT}least!{PARA}Allow me to cha-{BR}llenge you and{CONT}your #mon!	真正懂的人，话反而最少！{PARA}请让我向你和你的宝可梦挑战吧！	
+maps/DragonShrine.asm:KimonoGirlMinaScript.BeatenText#1	3cc7665c61	Oh, you are{BR}wonderful…	哎呀，你真是太出色了……	
+maps/DragonShrine.asm:KimonoGirlMinaScript.AfterText#1	340e31cae2	You are quite the{BR}Trainer.{PARA}You are worthy of{BR}this item!	你真是位了不起的训练家。{PARA}这件道具，你受之无愧！	

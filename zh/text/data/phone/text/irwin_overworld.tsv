@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+data/phone/text/irwin_overworld.asm:IrwinAskNumber1Text#1	54847bf36d	You're the best{BR}I've ever battled!{PARA}Huh? You're the{BR}one who saved all{CONT}the Slowpoke?{PARA}Well, no wonder I{BR}couldn't beat you!{PARA}Would it be OK to{BR}get your number?{PARA}I don't want to{BR}miss anything you{CONT}do from now on!	你是跟我对战过的人里最厉害的！{PARA}咦？救了那些呆呆兽的人就是你？{PARA}哎呀，难怪我赢不了你！{PARA}可以告诉我你的电话号码吗？{PARA}从今以后，你做的每一件事，我都不想错过！	
+data/phone/text/irwin_overworld.asm:IrwinAskNumber2Text#1	4b3f1647ea	You will tell me{BR}your phone number?	你愿意告诉我你的电话号码吗？	
+data/phone/text/irwin_overworld.asm:IrwinNumberAcceptedText#1	3c7dc0b2a5	Wow! Gee, thanks!{BR}Now I can call you{PARA}anytime, whether{BR}anything's up or{PARA}not. You know,{BR}just to chat!	哇！太谢谢你了！{PARA}这样，不管有没有事，我随时都能打给你了。{PARA}你懂的，就是聊聊天嘛！	
+data/phone/text/irwin_overworld.asm:IrwinNumberDeclinedText#1	7aa2703ec6	Oh, but…{BR}I'm not dangerous!{PARA}I just want to{BR}call and chat{PARA}about everything{BR}and nothing!	啊，可是……我不是什么危险人物啊！{PARA}我只是想打电话，跟你东拉西扯地聊聊天！	
+data/phone/text/irwin_overworld.asm:IrwinPhoneFullText#1	7f472abe55	Your phone list is{BR}already full…{PARA}You must be really{BR}popular…	你的电话簿已经满了……{PARA}你一定很受欢迎吧……	

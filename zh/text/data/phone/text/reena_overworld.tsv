@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/reena_overworld.asm:ReenaAskNumber1Text#1	fce946dc63	Not bad…{BR}It's something to{PARA}beat me, even by{BR}an unlikely fluke…{PARA}I like you! Give{BR}me your number!{PARA}You can be my{BR}practice partner!	不错嘛……{PARA}就算是万中无一的侥幸，能赢我也不简单……{PARA}我中意你了！把你的号码给我！{PARA}你可以来当我的练习对手！	
+data/phone/text/reena_overworld.asm:ReenaAskNumber2Text#1	65fd100bb3	Give me your phone{BR}number!{PARA}You are going to{BR}be my practice{CONT}partner!	把你的电话号码给我！{PARA}你要来当我的练习对手！	
+data/phone/text/reena_overworld.asm:ReenaNumberAcceptedText#1	746314ff04	Don't be too proud{BR}about beating me!{PARA}It was a fluke!	别因为赢了我就得意忘形！{PARA}那只是侥幸！	
+data/phone/text/reena_overworld.asm:ReenaNumberDeclinedText#1	5ba85af3cf	I don't believe{BR}it! You're going{CONT}to regret this!	不敢相信！你会后悔的！	
+data/phone/text/reena_overworld.asm:ReenaPhoneFullText#1	522ab625e8	What? Your phone{BR}list has no room!	什么？你的电话簿没有位置了！	
+data/phone/text/reena_overworld.asm:ReenaRematchText#1	7555ea3b76	What took you?{BR}Start right away!	怎么这么久？马上开始！	

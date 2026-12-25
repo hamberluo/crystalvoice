@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/Route9.asm:GenericTrainerCamperDean#1	ef40f3f9dd	My #mon were{BR}hurt before even{PARA}entering Rock{BR}Tunnel.{PARA}I'd better take{BR}them to a #mon{CONT}Center right away.	我的宝可梦还没进岩山隧道，就受伤了。{PARA}我得赶快带它们去宝可梦中心。	
+maps/Route9.asm:GenericTrainerPicnickerHeidi#1	479a0850ce	We bake lots of{BR}goodies and share{PARA}them all around.{BR}They're delicious!	我们会烤很多点心，分给大家吃。可好吃了！	
+maps/Route9.asm:GenericTrainerCamperSid#1	2832287bb7	Sorry. You weren't{BR}littering. It was{CONT}my mistake.	对不起，你没有乱扔垃圾。是我弄错了。	
+maps/Route9.asm:GenericTrainerPicnickerEdna#1	6065463d9a	Conserving energy{BR}is important, but{PARA}the environment is{BR}even more vital.	节约能源很重要，不过环境更重要。	
+maps/Route9.asm:GenericTrainerHikerTim#1	17475a0ad8	Battles are about{BR}concentration.	对战要靠集中精神。	
+maps/Route9.asm:GenericTrainerHikerSidney#1	8a569359bf	The Power Plant is{BR}across a small{CONT}river.	过了那条小河，对面就是无人发电厂。	
+maps/Route9.asm:CamperDeanSeenText#1	6fac2b14c0	I came to explore{BR}Rock Tunnel.	我是来岩山隧道探险的。	
+maps/Route9.asm:CamperDeanBeatenText#1	9e478f7032	Whoa! Danger, man.	哇！危险啊，兄弟。	
+maps/Route9.asm:PicnickerHeidiSeenText#1	bf9f47f01d	Have you ever been{BR}to a picnic?{PARA}They're so much{BR}fun!	你去野餐过吗？{PARA}可好玩了！	
+maps/Route9.asm:PicnickerHeidiBeatenText#1	e3713acd44	Ohhhh!	哦哦哦！	
+maps/Route9.asm:CamperSidSeenText#1	4143d82236	Hey, you!{BR}Don't litter!	喂，你！别乱扔垃圾！	
+maps/Route9.asm:CamperSidBeatenText#1	f428a094d6	I was just point-{BR}ing out…	我只是在提醒你……	
+maps/Route9.asm:PicnickerEdnaSeenText#1	dd9cc9b39f	People shouldn't{BR}leave any litter{CONT}behind.	大家不应该留下垃圾。	
+maps/Route9.asm:PicnickerEdnaBeatenText#1	11a38d44ab	Ohh… I lost…	哦……我输了……	
+maps/Route9.asm:HikerTimSeenText#1	3afd784634	♪ She'll be coming{BR}'round Mt.Silver{CONT}when she comes… ♪{PARA}Mt.Silver is in{BR}Johto, right?	♪她要绕过白银山来啦，绕过白银山来……♪{PARA}白银山是在城都吧？	ok Mt.Silver
+maps/Route9.asm:HikerTimBeatenText#1	9b93c9f278	I was too busy{BR}singing…	光顾着唱歌了……	
+maps/Route9.asm:HikerSidneySeenText#1	46115583ed	I'll tell you a{BR}secret.{PARA}But first, we{BR}battle!	我告诉你一个秘密。{PARA}不过，先对战再说！	
+maps/Route9.asm:HikerSidneyBeatenText#1	df426cdf40	Oh, dang!{BR}I lost that…	哦，可恶！这场输了……	
+maps/Route9.asm:Route9SignText#1	4c41ce09d4	Route 9{PARA}Cerulean City -{BR}Rock Tunnel	9号道路{PARA}华蓝市～岩山隧道	
+maps/Route9.asm:Route9AdvancedTipsSignText#1	5c78a1fdc5	Advanced Tips!{PARA}A #mon holding{BR}a Toxic Orb will{CONT}be poisoned, and{PARA}one holding a{BR}Flame Orb will{CONT}be burned.{PARA}But the Ability{BR}Guts makes this{PARA}an advantage by{BR}boosting Attack!	进阶小知识！{PARA}携带剧毒宝珠的宝可梦会中剧毒，{PARA}携带火焰宝珠的会灼伤。{PARA}有了毅力这个特性，就能提高攻击，反倒成了优势！	

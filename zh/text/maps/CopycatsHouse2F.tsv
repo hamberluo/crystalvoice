@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/CopycatsHouse2F.asm:CopycatRetortScript#1	b67684567f	Copycat: Hmm?{BR}Quit mimicking?{PARA}But that's my{BR}favorite hobby!	模仿少女：嗯？叫我别模仿了？{PARA}可这是我最大的爱好！	
+maps/CopycatsHouse2F.asm:CopycatWorriedScript#1	95761dcd22	Copycat: Pardon?{PARA}I shouldn't decide{BR}what you should{CONT}do?{PARA}But I'm really{BR}worried… What if{CONT}someone finds it?	模仿少女：什么？{PARA}我不该替你做决定？{PARA}可是人家真的很担心……要是被别人找到了怎么办？	
+maps/CopycatsHouse2F.asm:CopycatFoundLostItemScript.FoundDollText#1	c3a1c9e217	Copycat: Yay!{BR}That's my Clefairy{CONT}# Doll!{PARA}See the tear where{BR}the right leg is{PARA}sewn on? That's{BR}proof!	模仿少女：太好了！这是我的皮皮玩偶！{PARA}看，右腿缝过的地方有条裂口吧？这就是证据！	
+maps/CopycatsHouse2F.asm:CopycatGivePassScript#1	13e5437d4a	Copycat: That's{BR}the pass for the{CONT}Magnet Train.{PARA}The rail company{BR}man gave me that{PARA}when they tore{BR}down our old house{CONT}for the station.	模仿少女：这是磁浮列车的定期月票。{PARA}当初为了盖车站，拆掉了我们家的老房子，{PARA}铁路公司的人就给了我这个。	
+maps/CopycatsHouse2F.asm:CopycatGivePassScript.GivePassText#1	bb30638d38	OK. Here's the{BR}Magnet Train Pass{CONT}like I promised!	好了，说好的磁浮列车定期月票，给你！	
+maps/CopycatsHouse2F.asm:CopycatFinalScript#1	23e17c24d4	Copycat: You bet!{BR}It's a scream!	模仿少女：那当然！好玩得不得了！	
+maps/CopycatsHouse2F.asm:CopycatGreeting1Text#1	5175595c09	{PLAYER}: Hi! Do{BR}you like #mon?{PARA}{PLAYER}: Uh, no, I{BR}just asked you.{PARA}{PLAYER}: Huh?{BR}You're strange!	{PLAYER}：你好！你喜欢宝可梦吗？{PARA}{PLAYER}：呃，不是，是我在问你啊。{PARA}{PLAYER}：咦？你好奇怪！	
+maps/CopycatsHouse2F.asm:CopycatLostDoll1Text#1	e8b164014f	{PLAYER}: Hi!{BR}I heard that you{PARA}lost your favorite{BR}# Doll.{PARA}{PLAYER}: If I find{BR}it, you'll give me{CONT}a rail pass?{PARA}{PLAYER}: I'll go{BR}find it for you.{PARA}You think you lost{BR}it when you went{CONT}to Vermilion City?	{PLAYER}：你好！听说你弄丢了最喜欢的宝可梦玩偶。{PARA}{PLAYER}：我要是找到了，你就把列车的月票给我？{PARA}{PLAYER}：我去帮你找回来。{PARA}你觉得是去枯叶市的时候弄丢的？	
+maps/CopycatsHouse2F.asm:CopycatThanks1Text#1	26f446c2a8	{PLAYER}: Hi!{BR}Thanks a lot for{CONT}the rail pass!{PARA}{PLAYER}: Pardon?{PARA}{PLAYER}: Is it{BR}that fun to mimic{CONT}my every move?	{PLAYER}：你好！谢谢你的列车月票！{PARA}{PLAYER}：什么？{PARA}{PLAYER}：模仿我的一举一动，就那么好玩吗？	
+maps/CopycatsHouse2F.asm:CopycatGreeting2Text#1	8285895248	{PLAYER}: Hi. You{BR}must like #mon.{PARA}{PLAYER}: No, not{BR}me. I asked you.{PARA}{PLAYER}: Pardon?{BR}You're weird!	{PLAYER}：你好。你一定很喜欢宝可梦吧。{PARA}{PLAYER}：不，不是说我。我是在问你。{PARA}{PLAYER}：什么？你这个人真怪！	
+maps/CopycatsHouse2F.asm:CopycatLostDoll2Text#1	039f2d3a08	{PLAYER}: Hi. Did{BR}you really lose{CONT}your # Doll?{PARA}{PLAYER}: You'll{BR}really give me a{PARA}rail pass if I{BR}find it for you?{PARA}{PLAYER}: Sure,{BR}I'll look for it!{PARA}You think you lost{BR}it when you were{CONT}in Vermilion?	{PLAYER}：你好。你真的弄丢了宝可梦玩偶吗？{PARA}{PLAYER}：我找到的话，你真的会给我列车的月票？{PARA}{PLAYER}：好，我去找！{PARA}你觉得是在枯叶市的时候弄丢的？	
+maps/CopycatsHouse2F.asm:CopycatThanks2Text#1	1d360192d3	{PLAYER}: Thank you{BR}for the rail pass!{PARA}{PLAYER}: …Pardon?{PARA}{PLAYER}: Is it{BR}really that fun to{PARA}copy what I say{BR}and do?	{PLAYER}：谢谢你的列车月票！{PARA}{PLAYER}：……什么？{PARA}{PLAYER}：学我说话、学我做事，真的那么好玩吗？	
+maps/CopycatsHouse2F.asm:CopycatsDodrioScript#1	2a828d1f89	Mirror, mirror on{BR}the wall, who's{PARA}the fairest one of{BR}all?	魔镜啊魔镜，谁是世界上最美丽的人？	
+maps/CopycatsHouse2F.asm:CopycatsDodrioScript.Text1#1	c4b138718f	Dodrio: Gii giii!	嘟嘟利：嘎嘎！	
+maps/CopycatsHouse2F.asm:CopycatsHouse2FDollScript#1	3f028884dc	This is a rare{BR}#mon! Huh?{PARA}It's only a doll…	这是稀有的宝可梦！咦？{PARA}原来只是个玩偶……	
+maps/CopycatsHouse2F.asm:CopycatsHouse2FDittoText#1	eafcb668ff	Ditto: Dii…	百变怪：百变……	

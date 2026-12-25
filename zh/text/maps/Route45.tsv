@@ -1,0 +1,40 @@
+key	en_hash	en	zh	note
+maps/Route45.asm:Route45Dragon_tamerScript.AfterText2#1	569ad6562d	The art of train-{BR}ing Dragon-type{CONT}#mon is just{CONT}amazing.{PARA}You should become{BR}a Dragon Tamer{CONT}too.	训练龙属性宝可梦，真是一门了不起的学问。{PARA}你也来当驯龙师吧。	
+maps/Route45.asm:Route45Dragon_tamerScript.IntroText#1	7c6211c5f5	I'm training my{BR}dragons here.{PARA}Huh? A battle?{BR}I want a good one,{PARA}so prove to me{BR}that you're strong.{PARA}Win against every{BR}trainer on this{PARA}route and I'll{BR}battle you.	我在这里训练我的龙。{PARA}嗯？要对战？我只想打精彩的对战，{PARA}你得先证明自己够强。{PARA}赢了这条路上所有的训练家，我就跟你对战。	
+maps/Route45.asm:Route45Dragon_tamerScript.QuestionText#1	a7e07b61c5	Oh, you're ready.{BR}It's time for a{CONT}duel: your #mon{CONT}versus my dragons.{PARA}Should we start{BR}now?	哦，你准备好了啊。{PARA}你的宝可梦和我的龙，该一决高下了。{PARA}现在就开始吗？	
+maps/Route45.asm:Route45Dragon_tamerScript.RefusedText#1	9f6e0ce33c	No problem.{BR}I'll keep on{CONT}training.	没关系。我继续训练就是了。	
+maps/Route45.asm:Route45Dragon_tamerScript.SeenText#1	bcb1dc927a	Let's see if you{BR}can handle my{PARA}dragons' unyield-{BR}ing focus.{CONT}Go, Dragonite!	我的龙意志坚定，看你能不能招架得住。{PARA}上吧，快龙！	
+maps/Route45.asm:Route45Dragon_tamerScript.BeatenText#1	c016e23c97	How powerful!{BR}My #mon were{CONT}no match for you.	好强的力量！我的宝可梦完全不是你的对手。	
+maps/Route45.asm:Route45Dragon_tamerScript.AfterText1#1	39dee85c73	Your strength{BR}rivals my own!{PARA}Take this. You{BR}deserve it.	你的实力跟我不相上下！{PARA}收下这个吧，这是你应得的。	
+maps/Route45.asm:GenericTrainerBattleGirlNozomi#1	860a56411b	Thanks for the{BR}workout, {PLAYER}!	多谢你陪我锻炼，{PLAYER}！	
+maps/Route45.asm:BlackbeltKenji1Script.Morning#1	09c043ca50	I'm going to train{BR}a bit more before{CONT}I break for lunch.	我要再练一会儿，然后去吃午饭。	
+maps/Route45.asm:BlackbeltKenji1Script.Night#1	7189567b6b	We had plenty of{BR}rest at lunch, so{PARA}now we're all{BR}ready to go again!{PARA}We're going to{BR}train again!	午饭时间已经好好休息过了，现在又浑身是劲！{PARA}我们要继续修行了！	
+maps/Route45.asm:GenericTrainerHikerErik#1	a49f912122	I'll head back to{BR}Blackthorn's Ice{PARA}Path and train{BR}some more.	我要回烟墨市的冰雪小径，再多练练。	
+maps/Route45.asm:GenericTrainerHikerMichael#1	0e7b618bb2	Boy, do I love{BR}HP Up! Mmmm, yum!{PARA}I keep drinking my{BR}#mon's!{PARA}I can't help it!	哎呀，我最爱喝HP增强剂了！嗯，好喝！{PARA}老是把宝可梦的那份喝掉！{PARA}就是忍不住啊！	
+maps/Route45.asm:GenericTrainerHikerTimothy#1	60e49089d5	The best thing to{BR}ever happen to me{PARA}was discovering{BR}#mon.	认识了宝可梦，是我这辈子最幸运的事。	
+maps/Route45.asm:GenericTrainerCooltrainermRyan#1	93ddb37ffc	I see you're rais-{BR}ing your #mon{CONT}with care.{PARA}The bond you build{BR}will save you in{CONT}tough situations.	看得出来，你对宝可梦非常用心。{PARA}你们培养出来的羁绊，会在艰难的时候帮到你。	
+maps/Route45.asm:GenericTrainerCooltrainerfKelly#1	8aef31a8c5	I'm not in favor{BR}of overly power-{CONT}ful moves.{PARA}I want to win, but{BR}I also don't want{CONT}to harm #mon.	我不太赞成使用威力过大的招式。{PARA}我想赢，可是我也不想伤害宝可梦。	
+maps/Route45.asm:GenericTrainerCamperQuentin#1	94e9ff21ed	Have you been to{BR}the Battle Tower?{PARA}I never, ever lose{BR}there, but…	你去过对战塔吗？{PARA}我在那里从来没有输过，可是……	
+maps/Route45.asm:BattleGirlNozomiSeenText#1	cd0d52b8e5	This is no place{BR}for weak #mon!	这里可不是弱小的宝可梦该来的地方！	
+maps/Route45.asm:BattleGirlNozomiBeatenText#1	f8048c3e53	What a fight!	打得真精彩！	
+maps/Route45.asm:HikerErikSeenText#1	6d3646c57b	Be prepared for{BR}anything!{PARA}Let me see if your{BR}#mon have been{CONT}raised properly!	什么情况都要有所准备！{PARA}让我看看，你的宝可梦有没有好好培养！	
+maps/Route45.asm:HikerErikBeatenText#1	3b5e85d210	Oh, I lost that!	哦，我输了！	
+maps/Route45.asm:HikerMichaelSeenText#1	f66aac6c86	Yo! You're spunky!{BR}But you know what?{PARA}When it comes to{BR}sheer spunkiness,{CONT}I'm the man!	哟！你很有精神嘛！不过告诉你，{PARA}要说谁最有精神，那还得是我！	
+maps/Route45.asm:HikerMichaelBeatenText#1	f7a4637d14	My #mon weren't{BR}spunky enough!	我的宝可梦精神还不够足！	
+maps/Route45.asm:HikerParry1SeenText#1	4a22189a85	My #mon are{BR}power packed!	我的宝可梦全身都是力量！	
+maps/Route45.asm:HikerParry1BeatenText#1	0b94894815	Wahahah! I'm the{BR}big loser!	哇哈哈！我输惨了！	
+maps/Route45.asm:HikerParryAfterBattleText#1	c88961bcb8	I'm not much good{BR}at thinking, see?{PARA}So, I just plow{BR}ahead with power!	你也看出来了吧，我这个人不太会动脑子。{PARA}所以，就靠力气一路冲过去！	
+maps/Route45.asm:HikerTimothySeenText#1	11295a71ed	Why do I climb{BR}mountains?{PARA}Because they're{BR}there.{PARA}Why do I train{BR}#mon?{PARA}Because they're{BR}there!	我为什么要爬山？因为山就在那里。{PARA}我为什么要训练宝可梦？因为宝可梦就在那里！	
+maps/Route45.asm:HikerTimothyBeatenText#1	5aee4479ed	Losses…{BR}They're there too!	失败……也在那里！	
+maps/Route45.asm:HikerParryGivesIronText#1	31f450fb93	I just can't find{BR}a way to win!{PARA}Keep it up!{PARA}Oh, and take this{BR}--it's the gift{PARA}you couldn't take{BR}when we last met.	我怎么都赢不了你！继续加油吧！{PARA}对了，这个拿去。{PARA}就是上次见面时，你没能收下的礼物。	
+maps/Route45.asm:BlackbeltKenji1SeenText#1	764b3891cb	I was training{BR}here alone.{PARA}Behold the fruits{BR}of my labor!	我一直独自在这里修行。{PARA}看看我苦练的成果吧！	
+maps/Route45.asm:BlackbeltKenji1BeatenText#1	fbc99d8260	Waaaargh!	哇啊啊啊！	
+maps/Route45.asm:BlackbeltKenjiAfterBattleText#1	85e86fee6c	This calls for{BR}extreme measures.{PARA}I must take to the{BR}hills and train in{CONT}solitude.	看来得下狠心了。{PARA}我要到深山里去，一个人苦练。	
+maps/Route45.asm:CooltrainermRyanSeenText#1	f7b9e024ff	What are your{BR}thoughts on rais-{CONT}ing #mon?	你对培育宝可梦有什么看法？	
+maps/Route45.asm:CooltrainermRyanBeatenText#1	503eb13d04	You've won my{BR}respect.	我对你心服口服。	
+maps/Route45.asm:CooltrainerfKellySeenText#1	abd63e54ee	What is your{BR}battle strategy?{PARA}It is foolish to{BR}use strong moves{CONT}indiscriminately.	你对战时用什么战术？{PARA}不分场合乱用强力的招式，可不聪明。	
+maps/Route45.asm:CooltrainerfKellyBeatenText#1	8533ba7d89	Fine. I lost.	好吧，我输了。	
+maps/Route45.asm:CamperQuentinSeenText#1	6782b655ba	I'm really, really{BR}tough!{PARA}Is there anywhere{BR}I can prove how{CONT}tough I really am?	我非常非常强！{PARA}有没有什么地方，能证明我到底有多强？	
+maps/Route45.asm:CamperQuentinBeatenText#1	2304965b53	I was tough at the{BR}Battle Tower…	我在对战塔里明明很强的……	
+maps/Route45.asm:Route45SignText#1	ae8120ddd0	Route 45{BR}Mountain Rd. Ahead	45号道路{PARA}前方是山路	
+maps/Route45.asm:Route45DarkCaveSignText#1	ec96a67f36	Dark Cave	黑暗穴	

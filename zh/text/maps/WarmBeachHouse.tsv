@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/WarmBeachHouse.asm:WarmBeachHouseGrampsText#1	ed5be67367	TODO	待制作	开发中的占位文字
+maps/WarmBeachHouse.asm:WarmBeachHouseGrannyText#1	ed5be67367	TODO	待制作	开发中的占位文字
+maps/WarmBeachHouse.asm:WarmBeachHouseBookScript#1	713b03135b	From the trio of{BR}islands, ancient{CONT}spheres shall you{CONT}take.{PARA}For between life{BR}and death, all the{CONT}difference you'll{CONT}make.{PARA}Climb to the{BR}shrine to right{CONT}what is wrong,{PARA}and the world{BR}shall be healed{CONT}by the guardian's{CONT}song…	自三座岛屿，取来远古的宝珠。{PARA}生死之间，成败将由你定夺。{PARA}登上神社，拨乱反正，{PARA}守护神的歌声，将治愈这个世界……	
+maps/WarmBeachHouse.asm:WarmBeachHouseBookScript.Text0#1	203a0b83de	The Shamouti{BR}Prophecy{PARA}Want to read it?	亚西亚的预言{PARA}要读读看吗？	
+maps/WarmBeachHouse.asm:WarmBeachHouseBookScript.Text1#1	8533ae9406	Disturb not the{BR}harmony of fire,{CONT}ice, or lightning,{PARA}lest these titans{BR}wreak destruction{CONT}upon the world in{CONT}which they clash.{PARA}Though the water's{BR}great guardian sh-{CONT}all arise to quell{CONT}the fighting,{PARA}alone its song{BR}will fail, and{CONT}thus the earth{CONT}shall turn to ash.{PARA}Keep reading?	切莫扰乱火、冰、雷的和谐，{PARA}否则三位巨神将在争斗之地，为世界带来毁灭。{PARA}纵使水之伟大守护神现身，欲平息这场纷争，{PARA}仅凭它的歌声也无济于事，大地终将化为灰烬。{PARA}要继续读吗？	
+maps/WarmBeachHouse.asm:WarmBeachHouseBookScript.Text2#1	9ecd7fdab5	O Chosen One,{BR}into thine hands{CONT}bring together{CONT}all three.{PARA}Their treasures{BR}combined tame the{CONT}beast of the sea.{PARA}Keep reading?	天选之人啊，将三者汇聚于你的手中。{PARA}三件宝物合而为一，便能驯服海之神兽。{PARA}要继续读吗？	

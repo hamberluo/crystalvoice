@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/SeafoamIslandsB2F.asm:GenericTrainerSkierCady#1	53b4d43421	That was a hot{BR}battle!	真是一场火热的对战！	
+maps/SeafoamIslandsB2F.asm:GenericTrainerBoarderShaun#1	8545487190	All right, please{BR}pass through!	好了，请过去吧！	
+maps/SeafoamIslandsB2F.asm:GenericTrainerBoarderBryce#1	98e4592802	Trainers are{BR}everywhere.	到处都有训练家啊。	
+maps/SeafoamIslandsB2F.asm:SkierCadySeenText#1	413aefe920	To beat the cold,{BR}try warm clothes{CONT}and a hot drink!	想要赶走寒冷，就试试厚衣服和热饮吧！	
+maps/SeafoamIslandsB2F.asm:SkierCadyBeatenText#1	19a5abdd9c	Argh, all the way{BR}out here!	啊啊，在这种地方输了！	
+maps/SeafoamIslandsB2F.asm:BoarderShaunSeenText#1	e0a85ed849	Hey, hey, you're{BR}in my way! Right!	喂，喂，你挡我的路了！真是的！	
+maps/SeafoamIslandsB2F.asm:BoarderShaunBeatenText#1	5b53a9b7db	I got kicked{BR}around…	被打得团团转……	
+maps/SeafoamIslandsB2F.asm:BoarderBryceSeenText#1	61e10af74d	What did you{BR}come all the way{CONT}out here for,{CONT}I wonder.	你大老远跑来这种地方，是为了什么呢？	
+maps/SeafoamIslandsB2F.asm:BoarderBryceBeatenText#1	261b8501e7	I lost all the{BR}way out here…	在这么偏僻的地方输掉了……	

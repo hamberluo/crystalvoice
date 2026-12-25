@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/arnie_overworld.asm:ArnieAskNumber1Text#1	99c3a640f8	Do you get the{BR}feeling that there{PARA}are more rare{BR}#mon around?{PARA}I'm positive there{BR}are, so I look all{CONT}the time.{PARA}If I find one, I{BR}want to share the{PARA}good news with{BR}everyone I know.{PARA}I know! Give me{BR}your phone number.	你会不会觉得，附近还有更多稀有的宝可梦？{PARA}我敢肯定有，所以一直都在找。{PARA}找到了，就想把这个好消息告诉所有认识的人。{PARA}对了！把你的电话号码给我吧。	
+data/phone/text/arnie_overworld.asm:ArnieAskNumber2Text#1	c53609fa36	I want to let{BR}people know if I{CONT}see rare #mon.{PARA}Please give me{BR}your phone number!	看到稀有的宝可梦，我想告诉大家。{PARA}请把你的电话号码给我！	
+data/phone/text/arnie_overworld.asm:ArnieNumberAcceptedText#1	d5ee37b41c	If I spot any{BR}awesome #mon,{PARA}I'll be sure to{BR}give you a call!	发现了不得了的宝可梦，我一定打电话告诉你！	
+data/phone/text/arnie_overworld.asm:ArnieNumberDeclinedText#1	5f4a769a2a	Aww! I want to{BR}tell someone about{CONT}my discoveries!	唉！我好想跟人说说我的发现啊！	
+data/phone/text/arnie_overworld.asm:ArniePhoneFullText#1	43dc3ff021	There's no space{BR}for my number.{PARA}If you make room,{BR}register me!	没有地方存我的号码了。{PARA}空出位置的话，记得把我加上！	
+data/phone/text/arnie_overworld.asm:ArnieRematchText#1	30165b5a14	It's my turn to{BR}win now!{PARA}I've turned over a{BR}new leaf!	这次轮到我赢了！{PARA}我已经跟以前不一样了！	

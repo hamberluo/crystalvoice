@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/MahoganyTown.asm:RageCandyBarMerchantScript#1	24019242c4	Good! Savor it!	好嘞！慢慢品尝吧！	
+maps/MahoganyTown.asm:RageCandyBarMerchantScript.NotEnoughMoney#1	856856d082	You don't have{BR}enough money.	你的钱不够。	
+maps/MahoganyTown.asm:MahoganyTownGrampsScript#1	7d93103254	Are you off to see{BR}the Gyarados ram-{CONT}page at the lake?	你也是要去湖边，看暴鲤龙大闹的吗？	
+maps/MahoganyTown.asm:MahoganyTownSouvenirShopSign#1	2b09f79969	Grandma's{BR}Souvenir Shop	老奶奶的土特产店	
+maps/MahoganyTown.asm:RageCandyBarMerchantTryOneText#1	7af356472d	Hiya, kid!{PARA}I see you're new{BR}in Mahogany Town.{PARA}Since you're new,{BR}you should try a{PARA}yummy Cake of{BR}Rage!{PARA}Right now, it can{BR}be yours for just{CONT}¥300! Want one?	嗨，小朋友！{PARA}你是第一次来卡吉镇吧。{PARA}既然是第一次来，就该尝尝好吃的愤怒馒头！{PARA}现在只要¥300！来一个吗？	
+maps/MahoganyTown.asm:RageCandyBarMerchantRefusedText#1	489cf1500d	Oh, fine then…	哦，那算了……	
+maps/MahoganyTown.asm:RageCandyBarMerchantNoRoomText#1	5114da3766	You don't have{BR}room for this.	你已经装不下了。	
+maps/MahoganyTown.asm:RageCandyBarMerchantSoldOutText#1	950f2ad847	Cakes of Rage are{BR}sold out.{PARA}I'm packing up.{BR}Don't bother me,{CONT}kiddo.	愤怒馒头卖完了。{PARA}我要收摊了。别来烦我，小鬼。	
+maps/MahoganyTown.asm:MahoganyTownGrampsText_ClearedRocketHideout#1	c39c1fd6be	Magikarp have{BR}returned to Lake{CONT}of Rage.{PARA}That should be{BR}good news for the{CONT}anglers there.	鲤鱼王又回到愤怒之湖了。{PARA}对那里的钓鱼人来说，这应该是个好消息。	
+maps/MahoganyTown.asm:MahoganyTownFisherText#1	b32260ae03	Since you came{BR}this far, take the{PARA}time to do some{BR}sightseeing.{PARA}You should head{BR}north and check{PARA}out Lake of Rage{BR}right now.	你都来到这里了，不如花点时间观光一下。{PARA}你应该现在就往北走，去看看愤怒之湖。	
+maps/MahoganyTown.asm:MahoganyTownLassText#1	922458ee05	Visit Grandma's{BR}shop. She sells{PARA}stuff that nobody{BR}else has.	去老奶奶的店里看看吧。那里卖的东西，别处都没有。	
+maps/MahoganyTown.asm:MahoganyTownSignText#1	1180930754	Mahogany Town{PARA}Welcome to the{BR}Home of the Ninja	卡吉镇{PARA}欢迎来到忍者之乡	
+maps/MahoganyTown.asm:MahoganyTownSouvenirShopSignText1#1	b5d6c56293	Just a Souvenir{BR}Shop{PARA}Nothing Suspicious{BR}About It{PARA}No Need to Be{BR}Alarmed	只是一家土特产店{PARA}没有任何可疑之处{PARA}大可不必惊慌	
+maps/MahoganyTown.asm:MahoganyGymSignText#1	c71cbd29bb	Mahogany Town{BR}#mon Gym{CONT}Leader: Pryce{PARA}The Teacher of{BR}Winter's Harshness	卡吉镇宝可梦道馆{PARA}馆主：柳伯{PARA}传授冬之严酷的人	

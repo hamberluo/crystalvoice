@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/GoldenrodBikeShop.asm:GoldenrodBikeShopClerkFirstRateBikesText#1	d3f0369cfd	My Bicycles are{BR}first-rate! You{PARA}can ride them{BR}anywhere.	我的自行车可是一流的！骑着它，哪里都能去。	
+maps/GoldenrodBikeShop.asm:GoldenrodBikeShopClerkIntroText#1	f295914c94	…sigh… I opened{BR}a branch here,{PARA}but I can't sell{BR}my Bicycles.{CONT}Why is that?{PARA}Could you ride a{BR}Bicycle and adver-{CONT}tise for me?	……唉……我在这里开了家分店，{PARA}可是自行车一辆都卖不出去。这是为什么呢？{PARA}你能不能骑上自行车，帮我做做宣传？	
+maps/GoldenrodBikeShop.asm:GoldenrodBikeShopClerkAgreedText#1	810a32dace	Really? Great!{PARA}Give me your name{BR}and phone number,{PARA}and I'll loan you{BR}a Bicycle.	真的吗？太好了！{PARA}告诉我你的名字和电话号码，{PARA}我就借你一辆自行车。	
+maps/GoldenrodBikeShop.asm:GoldenrodBikeShopClerkRefusedText#1	68e3ee7750	…sigh… Oh, for{BR}the kindness of{CONT}people…	……唉……怎么就没有好心人呢……	
+maps/GoldenrodBikeShop.asm:GoldenrodBikeShopBicycleText#1	234eac4362	It's a shiny new{BR}Bicycle!	是闪闪发亮的崭新自行车！	
+maps/GoldenrodBikeShop.asm:GoldenrodBikeShopJustReleasedCompactBikeText#1	7927040df2	Just released!{PARA}First-rate compact{BR}Bicycles!	全新上市！{PARA}一流的折叠自行车！	

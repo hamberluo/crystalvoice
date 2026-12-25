@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/tiffany_overworld.asm:TiffanyAskNumber1Text#1	927aab5d15	Hey! You like{BR}Clefairy too?{PARA}They're so very{BR}cute, aren't they?{PARA}I think we can be{BR}good friends!{PARA}I want to know{BR}your phone number!{PARA}Let's talk about{BR}Clefairy!	嘿！你也喜欢皮皮吗？{PARA}它们真的好可爱，对吧？{PARA}我觉得我们能成为好朋友！{PARA}我想知道你的电话号码！{PARA}我们来聊聊皮皮吧！	
+data/phone/text/tiffany_overworld.asm:TiffanyAskNumber2Text#1	3c922fe7a2	I want to know{BR}your phone number!{PARA}Let's talk about{BR}Clefairy!	我想知道你的电话号码！{PARA}我们来聊聊皮皮吧！	
+data/phone/text/tiffany_overworld.asm:TiffanyNumberAcceptedText#1	1305e7660b	Isn't my Clefairy{BR}super adorable?	我的皮皮是不是超级可爱？	
+data/phone/text/tiffany_overworld.asm:TiffanyNumberDeclinedText#1	3367fde185	Aww… Oh well.{BR}Look for me if you{PARA}want to talk about{BR}Clefairy.	啊……好吧。想聊皮皮的话，就来找我哦。	
+data/phone/text/tiffany_overworld.asm:TiffanyPhoneFullText#1	b538850cb3	Oh? Your phone{BR}registry is full.	咦？你的电话簿满了。	
+data/phone/text/tiffany_overworld.asm:TiffanyRematchText#1	a0cf88efd4	There you are!{PARA}Clefairy, I want{BR}you to try hard!	你来啦！{PARA}皮皮，你要好好加油哦！	
+data/phone/text/tiffany_overworld.asm:TiffanyGiftText#1	6bbdc85c5f	You took a long{BR}time. See this?{PARA}Isn't it cute?{BR}It's my Clefairy's{CONT}FairyFeather.	你来得好慢哦。看到这个了吗？{PARA}可爱吧？这是我家皮皮的妖精之羽。	
+data/phone/text/tiffany_overworld.asm:TiffanyPackFullText#1	ec393e11f5	Uh-oh. Your Bag{BR}is crammed full.	哎呀，你的包包塞得满满的。	

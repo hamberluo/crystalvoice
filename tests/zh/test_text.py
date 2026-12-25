@@ -173,6 +173,18 @@ def test_inject(tree):
     assert f"ZhText_maps_A_Greeting_Local_1::\n\tdb ${a:02x}, ${b:02x}," in asm
 
 
+def test_a_constant_of_the_map_goes_along(tree):
+    """The translations are assembled apart from the map."""
+    path = tree / "maps/A.asm"
+    path.write_text('DEF CAP EQU 30\nDEF UNUSED EQU 5\n' + SOURCE.replace('"The end."', '"{d:CAP} points"'), encoding="utf-8")
+    assert run(tree, "extract").returncode == 0
+    rows = text.read_table(table(tree))
+    rows[-1]["zh"] = "{CALC:CAP}分"
+    text.write_table(table(tree), rows)
+    _, asm = text.inject(tree, font.Table({"分"}))
+    assert asm.count("DEF CAP EQU 30") == 1 and asm.index("DEF CAP") < asm.index('"%d", CAP') and "UNUSED" not in asm
+
+
 def test_game_shows_the_translation(rom_zh):
     """VioletGym's first three texts are translated, the rest is still English."""
     from gbrun import load_symbols
@@ -207,6 +219,13 @@ def test_reads_the_branch_that_is_built():
     assert found[0][2][0] == '\ttext "Learn"' and found[0][2][-1] == "\tdone"
 
 
+def test_a_text_may_start_with_a_condition():
+    found = texts('A:\nif DEF(FAITHFUL)\n\ttext "Brass"\nelse\n\ttext "Gong"\nendc\n\tline "Tower"\n\tdone\n'
+                  'B:\nif DEF(FAITHFUL)\n\ttext "One"\n\tdone\nelse\n\ttext "Two"\n\tdone\nendc\n')
+    assert [(k, en) for k, en, _ in found] == [("A#1", "Gong{BR}Tower"), ("B#1", "One"), ("B#2", "Two")]
+    assert found[0][2][0] == "if DEF(FAITHFUL)" and found[0][2][-1] == "\tdone"
+
+
 def test_a_text_may_start_with_a_line():
     assert [en for _, en, _ in texts('A:\n\tline "a boosted"\n\tcont "one"\n\tprompt\n')] == ["{BR}a boosted{CONT}one"]
 
@@ -224,8 +243,19 @@ def test_scope_can_leave_labels_out(tree):
     assert text.in_scope(tree, scope)[0][1] == []
 
 
+def test_scope_can_name_a_folder(tree):
+    scope = tree / "part.txt"
+    scope.write_text("maps/**/*.asm\nmaps/A.asm:!*\n", encoding="utf-8")
+    (tree / "maps/B.asm").write_text('B:\n\ttext "One"\n\tdone\n', encoding="utf-8")
+    (tree / "maps/C.asm").write_text("C:\n\tret\n", encoding="utf-8")
+    assert [(path, len(found)) for path, found in text.in_scope(tree, scope)] == [("maps/A.asm", 0), ("maps/B.asm", 1)]
+
+
 def test_longest_name_counts(tmp_path):
-    terms = [("Silver", ["小银"]), ("Silver Leaf", ["银色叶子"]), ("Don", ["树泰"]), ("?", ["？"]), ("Route 2", ["2号道路"])]
+    (tmp_path / "zh").mkdir()
+    (tmp_path / "zh/glossary.tsv").write_text(
+        "en\tzh\nSilver\t小银\nSilver Leaf\t银色叶子\nDon\t树泰\n?\t？\nRoute 2\t2号道路\n", encoding="utf-8")
+    terms = text.glossary(tmp_path)
     for en, zh, bad in (("A Silver Leaf!", "银色叶子！", []), ("Silver!", "你！", ["Silver"]), ("Don't? Route 29", "别？", []),
                         ("Don's", "你的", ["Don"])):
         t = text.Text("k", 0)

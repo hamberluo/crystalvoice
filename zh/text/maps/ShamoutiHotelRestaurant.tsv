@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantChallengeScript.GreetingText#1	222ae4b2fe	Welcome to the{BR}Oasis Restaurant.{PARA}Here you can par-{BR}take, not just in{PARA}food, but in #-{BR}mon battles.{PARA}Every day we have{BR}a new menu.{PARA}The fee is ¥5000.{BR}Would you like to{CONT}enter?	欢迎光临绿洲餐厅。{PARA}在这里，除了美食，还能享受宝可梦对战。{PARA}我们每天都会推出新菜单。{PARA}费用是¥5000。要进去吗？	
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantChallengeScript.AlreadyAteText#1	33c24f2821	I'm so sorry, but{BR}you already came{CONT}here today.{PARA}Please do visit{BR}again tomorrow.	非常抱歉，你今天已经来过了。{PARA}欢迎明天再来。	
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantChallengeScript.NeverMindText#1	d80fdac4ce	I understand.{BR}Have a nice day!	好的。祝你今天愉快！	
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantChallengeScript.NotEnoughMoneyText#1	db63578c06	I'm so sorry, but{BR}you don't have{CONT}enough money.	非常抱歉，你的钱不够。	
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantLeavingTrigger1.LeavingText#1	4711cdb2c5	Are you ready to{BR}leave?	你要离开了吗？	
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantLeavingTrigger1.GoodbyeText#1	b383596004	Thank you for{BR}coming.{PARA}Please do visit{BR}again tomorrow.	感谢光临。{PARA}欢迎明天再来。	
+maps/ShamoutiHotelRestaurant.asm:ShamoutiHotelRestaurantReceptionistText#1	62abbfd374	Please enjoy a{BR}meal and a battle.	请享用美食和对战。	

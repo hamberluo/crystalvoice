@@ -1,0 +1,24 @@
+key	en_hash	en	zh	note
+maps/Route6.asm:GenericTrainerPokefanmRex#1	328315ac92	Look how adorable{BR}my Phanpy acts!{PARA}Isn't it cute{BR}enough to make{CONT}your heart melt?	看看我的小小象，举动多可爱啊！{PARA}可爱得让人心都化了吧？	
+maps/Route6.asm:PokefanmRexSeenText#1	6f20556025	My Phanpy is the{BR}cutest in the{CONT}world.	我的小小象是世界上最可爱的。	
+maps/Route6.asm:PokefanmRexBeatenText#1	01f8006af7	My Phanpy!	我的小小象！	
+maps/Route6.asm:GenericTrainerPokefanmAllan#1	e2428503a9	Look how adorable{BR}my Teddiursa acts!{PARA}Isn't it cute{BR}enough to make{CONT}your heart melt?	看看我的熊宝宝，举动多可爱啊！{PARA}可爱得让人心都化了吧？	
+maps/Route6.asm:PokefanmAllanSeenText#1	6f7f58cf51	My Teddiursa is{BR}the cutest in the{CONT}world.	我的熊宝宝是世界上最可爱的。	
+maps/Route6.asm:PokefanmAllanBeatenText#1	80fd06812a	My Teddiursa!	我的熊宝宝！	
+maps/Route6.asm:GenericTrainerTwinsDayanddani1#1	7850c5dad6	Day: You beat us…	小黛：你打败我们了……	
+maps/Route6.asm:TwinsDayanddani1SeenText#1	4261b9ca57	Day: Are you going{BR}to beat us?	小黛：你要打败我们吗？	
+maps/Route6.asm:TwinsDayanddani1BeatenText#1	95d115da0c	Day: Waah!	小黛：哇啊！	
+maps/Route6.asm:GenericTrainerTwinsDayanddani2#1	b6125ae4f5	Dani: Looks like{BR}we got bounced.	丹妮：看来我们被弹飞了。	
+maps/Route6.asm:TwinsDayanddani2SeenText#1	1525088f9f	Dani: We'll knock{BR}you flat!	丹妮：我们要把你打趴下！	
+maps/Route6.asm:TwinsDayanddani2BeatenText#1	7663777a0f	Dani: Eeeeh!	丹妮：咿呀！	
+maps/Route6.asm:GenericTrainerYoungsterChaz#1	a53d817ded	Me and my big{BR}mouth…	都怪我多嘴……	
+maps/Route6.asm:GenericTrainerYoungsterChaz.SeenText#1	652ec778da	Do I see a strong{BR}trainer?{PARA}Nope, there's only{BR}trash here!	我眼前的是厉害的训练家吗？{PARA}才不是，这里只有垃圾！	
+maps/Route6.asm:GenericTrainerYoungsterChaz.BeatenText#1	5eeb1552c0	The trash was me…	原来垃圾是我……	
+maps/Route6.asm:GenericTrainerGuitaristfWanda#1	ecc997b959	Just move along…	走开走开……	
+maps/Route6.asm:GenericTrainerGuitaristfWanda.SeenText#1	c638aa073c	You'd better{BR}scatter and run!	你还是赶快逃命吧！	
+maps/Route6.asm:GenericTrainerGuitaristfWanda.BeatenText#1	e4dc1fea9a	The battle's lost{BR}and not won…	这场对战只有输，没有赢……	
+maps/Route6.asm:OfficerfJennyScript.DaytimeText#1	bff09101f2	Us Officers are{BR}here to keep the{CONT}peace.	我们警察在这里，就是为了维护治安。	
+maps/Route6.asm:OfficerfJennyScript.SeenText#1	c1a5cb4f7b	You don't look{BR}familiar.{PARA}Squirtle Squad,{BR}attack!	你看起来很面生。{PARA}杰尼龟小队，进攻！	
+maps/Route6.asm:OfficerfJennyScript.BeatenText#1	687aeedcad	Squirtle Squad,{BR}retreat…	杰尼龟小队，撤退……	
+maps/Route6.asm:OfficerfJennyScript.AfterText#1	a069050378	Sorry to bother{BR}you, kid.{PARA}I get jumpy at{BR}night.	打扰你了，小朋友。{PARA}我一到晚上就神经紧张。	
+maps/Route6.asm:Route6AdvancedTipsSignText#1	6cd04cbe45	Advanced Tips!{PARA}Some items may{BR}seem harmful to{CONT}the holder, like{PARA}an Iron Ball or{BR}a Choice Scarf.{PARA}But with the move{BR}Trick, the holder{PARA}can swap their{BR}item with the{CONT}opponent!	进阶小知识！{PARA}有些道具看起来会给携带者添麻烦，{PARA}比如黑色铁球，还有讲究围巾。{PARA}不过，用戏法这个招式，就能跟对手交换携带的道具！	

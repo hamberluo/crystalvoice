@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/HallOfFame.asm:HallOfFameEnterScene.LanceText1#1	5f9fd37295	Lance: It's been a{BR}long time since I{CONT}last came here.{PARA}This is where we{BR}honor the League{PARA}Champions for all{BR}eternity.{PARA}Their courageous{BR}#mon are also{CONT}inducted.	阿渡：我也很久没来这里了。{PARA}这里是永久表彰联盟冠军的地方。{PARA}他们英勇的宝可梦，也会一同载入名册。	
+maps/HallOfFame.asm:HallOfFameEnterScene.LanceTrophyText#1	2289274aa8	Take this as a{BR}memento of what{PARA}you accomplished{BR}here today.	收下这个吧，纪念你今天在这里取得的成就。	
+maps/HallOfFame.asm:HallOfFameEnterScene.LanceText2#1	cb761a3ea0	Here today, we{BR}witnessed the rise{PARA}of a new League{BR}Champion--a{PARA}trainer who feels{BR}compassion for,{PARA}and trust toward,{BR}all #mon.{PARA}A trainer who{BR}succeeded through{PARA}perseverance and{BR}determination.{PARA}The new League{BR}Champion who has{PARA}all the makings{BR}of greatness!{PARA}{PLAYER}, allow me{BR}to register you{PARA}and your partners{BR}as Champions!	今天，我们在此见证了一位新的联盟冠军诞生。{PARA}这位训练家，对所有的宝可梦都怀着关爱和信任。{PARA}这位训练家，凭着坚持与决心走到了最后。{PARA}这位新的联盟冠军，具备成就伟业的一切资质！{PARA}{PLAYER}，请让我将你和你的伙伴们，作为冠军登记下来！	
+maps/HallOfFame.asm:HallOfFameEnterScene.GoldTrophyText#1	ef4c7568dd	{PLAYER} received{BR}Gold Trophy.	{PLAYER}得到了金奖杯。	
+maps/HallOfFame.asm:HallOfFameEnterScene.GoldTrophySentText#1	fe8d4073cc	Gold Trophy{BR}was sent home.	金奖杯送到家里了。	
+maps/HallOfFame.asm:HallOfFameEnterScene.SilverTrophyText#1	480beb943a	{PLAYER} received{BR}Silver Trophy.	{PLAYER}得到了银奖杯。	ok Silver is the metal
+maps/HallOfFame.asm:HallOfFameEnterScene.SilverTrophySentText#1	e1395a176a	Silver Trophy{BR}was sent home.	银奖杯送到家里了。	ok Silver is the metal

@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/GoldenrodGym.asm:GoldenrodGymWhitneyScript.FightDone#1	a4a6ce1998	Waaaaah!{PARA}Waaaaah!{PARA}…Snivel, hic…{BR}…You meanie!	哇啊啊啊！{PARA}哇啊啊！{PARA}……呜呜，嗝……你太坏了！	
+maps/GoldenrodGym.asm:GoldenrodGymWhitneyScript.GotPlainBadge#1	a3be3cc49b	It's Attract!{BR}It makes full use{PARA}of a #mon's{BR}charm.{PARA}Isn't it just per-{BR}fect for a cutie{CONT}like me? ♥	是迷人哦！它能把宝可梦的魅力全部发挥出来。{PARA}跟我这样的小可爱，是不是正相配？♥	
+maps/GoldenrodGym.asm:TrainerLassCathy.Script#1	9ceb10f63f	Do my #mon{BR}think I'm cute?	我的宝可梦会不会觉得我很可爱呢？	
+maps/GoldenrodGym.asm:GenericTrainerSrandjrJoandcath1#1	90ef278b8c	Jo: I'm helping my{BR}junior Cath to{PARA}earn a Badge{BR}from Whitney.{PARA}She's improving{BR}gradually.	小乔：我在帮学妹凯丝，让她能从小茜那里拿到徽章。{PARA}她正在一点一点进步呢。	
+maps/GoldenrodGym.asm:GenericTrainerSrandjrJoandcath2#1	b9137e020c	Cath: I keep on{BR}losing to Whitney.{CONT}It's depressing.{PARA}I'm OK! If I lose,{BR}I'll just try{CONT}harder next time!	凯丝：我老是输给小茜，好沮丧。{PARA}没关系！输了的话，下次再加把劲就好了！	
+maps/GoldenrodGym.asm:GenericTrainerBeautyVictoria#1	01d3d83299	Wow, you must be{BR}good to beat me!{CONT}Keep it up!	哇，能赢我，你一定很厉害！继续加油哦！	
+maps/GoldenrodGym.asm:GenericTrainerBeautySamantha#1	ba75187248	I taught Meowth{BR}moves for taking{CONT}on any type…	我教给喵喵的招式，能对付任何属性的啊……	
+maps/GoldenrodGym.asm:GoldenrodGymGuyScript#1	8831c18d46	Yo! Champ in{BR}making!{PARA}This Gym is home{BR}to Normal-type{CONT}#mon trainers.{PARA}I recommend you{BR}use Fighting-type{CONT}#mon.{PARA}But be careful--{BR}Fairy #mon{PARA}resist Fighting-{BR}type moves,{PARA}and they're used{BR}here too!	哟！未来的冠军！{PARA}这个道馆里，都是使用一般属性宝可梦的训练家。{PARA}我建议你用格斗属性的宝可梦。{PARA}不过要小心。{PARA}妖精属性的宝可梦能抵抗格斗属性的招式，{PARA}这里也有人在用哦！	
+maps/GoldenrodGym.asm:WhitneyBeforeText#1	798700c33c	Hi! I'm Whitney!{PARA}Everyone was into{BR}#mon, so I got{CONT}into it too!{PARA}#mon are{BR}super cute!{PARA}You want to bat-{BR}tle? I'm warning{CONT}you--I'm good!	嗨！我是小茜！{PARA}大家都在玩宝可梦，所以我也跟着玩起来啦！{PARA}宝可梦真是可爱得不得了！{PARA}你想对战？先说好，人家可是很厉害的哦！	
+maps/GoldenrodGym.asm:WhitneyShouldntBeSoSeriousText#1	09635d4212	Sob…{PARA}…Waaaaaaah!{BR}You're mean!{PARA}You shouldn't be{BR}so serious! You…{CONT}you child, you!	呜呜……{PARA}……哇啊啊啊啊！你好过分！{PARA}干嘛那么认真嘛！你……你真是小孩子！	
+maps/GoldenrodGym.asm:WhitneyWhatDoYouWantText#1	845fc4b89f	…Sniff…{PARA}What? What do you{BR}want? A Badge?{PARA}Oh, right.{BR}I forgot. Here's{CONT}the Plain Badge.	……呜……{PARA}什么？你还要干嘛？徽章？{PARA}哦，对了，我忘了。常规徽章，给你。	
+maps/GoldenrodGym.asm:WhitneyPlainBadgeText#1	47583c74b7	The Plain Badge{BR}lets your #mon{PARA}use Strength out-{BR}side of battle.{PARA}Oh, you can have{BR}this too!	有了常规徽章，你的宝可梦在对战以外也能使用怪力。{PARA}哦，这个也给你吧！	
+maps/GoldenrodGym.asm:WhitneyGoodCryText#1	5a1196c280	Ah, that was a{BR}good cry!{PARA}Come for a visit{BR}again! Bye-bye!	啊，哭得真痛快！{PARA}要再来玩哦！拜拜！	
+maps/GoldenrodGym.asm:LassCathySeenText#1	4ce0f8f848	Don't let my{BR}#mon's cute{PARA}looks fool you.{BR}They can whip you!	别被我宝可梦可爱的样子骗了。{PARA}它们能把你打得落花流水！	
+maps/GoldenrodGym.asm:LassCathyBeatenText#1	00d34fd6d2	Darn… I thought{BR}you were weak…	可恶……我还以为你很弱……	
+maps/GoldenrodGym.asm:SrandjrJoandcath1SeenText#1	b736188dd2	Jo: If you want to{BR}face Whitney,{PARA}you'll have to go{BR}through me!{PARA}Cath, did that{BR}sound cool?	小乔：想见小茜，得先过我这一关！{PARA}凯丝，刚才那句话帅不帅？	
+maps/GoldenrodGym.asm:SrandjrJoandcath1BeatenText#1	d0c108af9d	Jo: Losing isn't{BR}cool at all!	小乔：输了就一点也不帅了！	
+maps/GoldenrodGym.asm:SrandjrJoandcath2SeenText#1	54b74ebdaf	Cath: I'm trying{BR}to beat Whitney,{CONT}but my senior and{PARA}I can beat you{BR}first!	凯丝：我正在努力，想要打败小茜。{PARA}不过，我和学姐可以先打败你！	
+maps/GoldenrodGym.asm:SrandjrJoandcath2BeatenText#1	5bb8d4ea6d	Cath: Oh, no,{BR}no, no!	凯丝：啊，不要不要不要！	
+maps/GoldenrodGym.asm:JoWhitneyCriesText#1	116e0f1a43	Oh, no. You made{BR}Whitney cry.{PARA}It's OK. She'll{BR}stop soon. She{PARA}always cries when{BR}she loses.	哎呀，你把小茜弄哭了。{PARA}没关系，她一会儿就不哭了。{PARA}她每次输了都会哭。	
+maps/GoldenrodGym.asm:BeautyVictoriaSeenText#1	2eef1a71f6	Oh, you are a cute{BR}little trainer! ♥{PARA}I like you, but I{BR}won't hold back!	哦，好可爱的小训练家！♥{PARA}我喜欢你，不过不会手下留情哦！	
+maps/GoldenrodGym.asm:BeautyVictoriaBeatenText#1	cdc9b28c1e	Let's see… Oops,{BR}it's over?	我看看……咦，已经结束了？	
+maps/GoldenrodGym.asm:BeautySamanthaSeenText#1	0ecd629b36	Give it your best{BR}shot, or I'll take{CONT}you down!	使出全力吧，不然我就把你打倒！	
+maps/GoldenrodGym.asm:BeautySamanthaBeatenText#1	29e5c7a522	No! Oh, Meowth,{BR}I'm so sorry!	不！哦，喵喵，对不起！	
+maps/GoldenrodGym.asm:GoldenrodGymGuyWinText#1	6fedc9432d	You won? Great! I{BR}was busy admiring{CONT}the ladies here.	你赢了？太好了！我刚才光顾着欣赏这里的美女了。	

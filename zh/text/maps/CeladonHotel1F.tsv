@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+maps/CeladonHotel1F.asm:CeladonHotel1FGrampsText#1	1107e9ab6a	#mon? No, this{BR}is a hotel for{CONT}people.{PARA}We're full up.	宝可梦？不，这是给人住的酒店。{PARA}已经客满了。	
+maps/CeladonHotel1F.asm:CeladonHotel1FLadyText#1	f30e014501	This is my first{BR}trip to Kanto.{PARA}There's so much to{BR}see in Celadon!	这是我第一次来关都旅行。{PARA}玉虹市值得看的东西真多！	
+maps/CeladonHotel1F.asm:CeladonHotel1FCooltrainerFText#1	e093f17619	Ahh, I really{BR}needed this{CONT}vacation!	啊，我太需要这次度假了！	
+maps/CeladonHotel1F.asm:RichBoyGeraldGreetingText#1	10d5facc6f	My sister's enjoy-{BR}ing our vacation,{PARA}but I'm bored.{BR}Care for a battle?	我姐姐在享受我们的假期，我可无聊死了。{PARA}要不要来对战？	
+maps/CeladonHotel1F.asm:RichBoyGeraldSeenText#1	31911c23fa	Then prepare to{BR}lose!	那就准备输吧！	
+maps/CeladonHotel1F.asm:RichBoyGeraldBeatenText#1	0249739c6c	At least you're{BR}not boring.	至少你不无聊。	
+maps/CeladonHotel1F.asm:RichBoyGeraldAfterText#1	64cef87d8d	Next time we ought{BR}to vacation at{CONT}Olivine City.{PARA}I'd quite like to{BR}challenge the{CONT}Battle Tower.	下次度假，应该去浅葱市。{PARA}我很想挑战一下对战塔。	
+maps/CeladonHotel1F.asm:RichBoyGeraldNoBattleText#1	6f81793e41	Hmph! Fine.	哼！算了。	
+maps/CeladonHotel1F.asm:CeladonHotel1FSignpost1Text#1	48d560e163	Celadon Hotel{PARA}Enjoy your stay!	玉虹酒店{PARA}祝你住得愉快！	
+maps/CeladonHotel1F.asm:CeladonHotel1FSignpost2Text#1	4aa0eed364	Hotel Pool{PARA}Please wear a swim{BR}cap in the water.	酒店泳池{PARA}下水时请戴泳帽。	
+maps/CeladonHotel1F.asm:CeladonHotel1FSignpost3Text#1	c0527e84be	Suites{BR}Upstairs	套房请上楼	

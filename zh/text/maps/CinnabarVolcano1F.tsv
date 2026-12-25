@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBouldersFall.Fall#1	af14e64bfc	The boulder fell{BR}through!	大石头掉下去了！	
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBuckScript.ChallengeText#1	fc410c9f5b	Howdy! I'm Buck.{BR}And you're…{CONT}{PLAYER}?{PARA}Don't tell me{BR}you're hunting for{CONT}treasure too?{PARA}Stark Mountain{BR}back home has{PARA}treasure deep in-{BR}side, so I'm sure{CONT}this volcano does{CONT}too!{PARA}That's why I'm here.{PARA}So, {PLAYER}, what{BR}do you say we bat-{CONT}tle for it?	你好啊！我叫麦可。你是……{PLAYER}？{PARA}难道你也是来寻宝的？{PARA}我老家的严酷山深处就有宝物，{PARA}所以我敢肯定，这座火山里也有！{PARA}我就是为了这个来的。{PARA}那么，{PLAYER}，{PARA}我们用对战来决定宝物归谁，怎么样？	
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBuckScript.YesText#1	08d6fe78cd	OK! I'm telling you{BR}right now. I'm ser-{CONT}iously tough.	好！我可先说好了，我真的很厉害哦。	
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBuckScript.NoText#1	2be68a9241	I'll keep asking{BR}until you say{CONT}“Yes!”	在你说“好”之前，我会一直问下去的！	
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBuckScript.BeatenText#1	c7fbd79581	Heeheehee!{BR}So hot, you!	嘿嘿嘿！你可真够火热的！	
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBuckScript.ItemText#1	200b676b1a	Fweh! Too much!{PARA}This volcano's{BR}treasure isn't for{CONT}me…{PARA}But, hey, {PLAYER}!{BR}You're an amazing{CONT}trainer!{PARA}You should like{BR}this!	呼哇！太厉害了！{PARA}看来这座火山的宝物不属于我……{PARA}不过，嘿，{PLAYER}！你真是个了不起的训练家！{PARA}这个你应该会喜欢！	
+maps/CinnabarVolcano1F.asm:CinnabarVolcano1FBuckScript.GoodbyeText#1	65f624dadd	I guess I'll better{BR}my team at the{CONT}Battle Tower.{PARA}Be seeing you,{BR}{PLAYER}!{CONT}Bye-bye!	我看我还是去对战塔把队伍练得更强吧。{PARA}再见啦，{PLAYER}！拜拜！	
+maps/CinnabarVolcano1F.asm:GenericTrainerScientistOskar#1	7c0aebb39d	It's important to{BR}study natural{CONT}disasters so we{PARA}can prepare for{BR}the next one.	研究自然灾害很重要，{PARA}这样才能为下一次灾害做好准备。	
+maps/CinnabarVolcano1F.asm:GenericTrainerSuperNerdLuis#1	7613bb5f7c	It's so thrilling{BR}to be inside a{CONT}volcano!{PARA}But scary at the{BR}same time.	待在火山里面真是太刺激了！{PARA}不过也挺吓人的。	
+maps/CinnabarVolcano1F.asm:ScientistOskarSeenText#1	3b82fc7b45	I'm studying the{BR}volcano to learn{CONT}why it erupted.	我在研究这座火山，想弄清楚它为什么会喷发。	
+maps/CinnabarVolcano1F.asm:ScientistOskarBeatenText#1	0d28217a7b	Better luck next{BR}time!	祝你下次好运！	
+maps/CinnabarVolcano1F.asm:SuperNerdLuisSeenText#1	d0a1107b6c	Did you know that{BR}magma is only{PARA}called lava once{BR}it reaches the{PARA}surface through{BR}a volcano vent?	你知道吗？岩浆从火山口喷出地表以后，才叫熔岩。	
+maps/CinnabarVolcano1F.asm:SuperNerdLuisBeatenText#1	a294d57e52	You just taught{BR}me…	你给我上了一课……	

@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/jose_overworld.asm:JoseAskNumber1Text#1	9c09118564	If my {RAM:wStringBuffer4}{BR}sees anything{PARA}pretty, it goes{BR}and gets it.{PARA}Do you like pretty{BR}things?{PARA}I could share if{BR}it gets some more.{PARA}What's your phone{BR}number? I'll call.{PARA}Don't expect a{BR}whole lot, OK?	{RAM:wStringBuffer4}看到漂亮的东西，就会去叼回来。{PARA}你喜欢漂亮的东西吗？{PARA}它要是再找到什么，可以分给你。{PARA}你的电话号码是多少？我会打给你的。{PARA}不过别太期待哦，好吗？	
+data/phone/text/jose_overworld.asm:JoseAskNumber2Text#1	8752f1de2c	Do you like pretty{BR}things?{PARA}I could share if{BR}Farfetch'd goes{CONT}and gets more.{PARA}What's your phone{BR}number? I'll call.	你喜欢漂亮的东西吗？{PARA}大葱鸭要是再叼回来什么，可以分给你。{PARA}你的电话号码是多少？我会打给你的。	
+data/phone/text/jose_overworld.asm:JoseNumberAcceptedText#1	7b9e7a0c42	I'll call you as{BR}soon as I get{CONT}something pretty.	一拿到漂亮的东西，我就打给你。	
+data/phone/text/jose_overworld.asm:JoseNumberDeclinedText#1	15e1b24254	You sure? Well,{BR}tell me if you{CONT}change your mind.	真的不要？那么，改变主意了就告诉我。	
+data/phone/text/jose_overworld.asm:JosePhoneFullText#1	458451ece7	Huh? Your phone{BR}list is full.	咦？你的电话簿满了。	
+data/phone/text/jose_overworld.asm:JoseRematchText#1	4a68d20834	Tweet! Tweeeet!{PARA}Kept me waiting!{BR}Go, Farfetch'd!	啾！啾啾！{PARA}让我等了好久！上吧，大葱鸭！	
+data/phone/text/jose_overworld.asm:JoseGiftText#1	a16c74dd47	Kept me waiting!{BR}Look, this is it!{PARA}See? Isn't it some{BR}kind of pretty?	让我等了好久！你看，就是这个！{PARA}怎么样？是不是漂亮极了？	
+data/phone/text/jose_overworld.asm:JosePackFullText#1	219bc5c083	Huh? You don't{BR}have anywhere to{PARA}put this. Better{BR}come back for it.	咦？你没有地方放这个了。{PARA}待会儿再来拿吧。	

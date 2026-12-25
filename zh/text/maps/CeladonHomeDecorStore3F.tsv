@@ -1,0 +1,19 @@
+key	en_hash	en	zh	note
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FClerk2Script#1	c877666beb	Thank you!{BR}Have a nice day!	谢谢惠顾！祝你今天愉快！	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FClerk1Text#1	7f1422488d	Welcome! Would{BR}you like a carpet?	欢迎光临！要不要来一块地毯？	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FClerk2Text#1	97518823d2	Doesn't a carpet{BR}really tie your{CONT}room together?	铺上地毯，整个房间是不是就更搭了？	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FClerk2SaleText#1	e1d1e4e9fc	Our imported{BR}Royal Blue Carpet{PARA}is on sale right{BR}now for ¥35,000.{PARA}Would you like to{BR}buy one?	我们进口的宝蓝色地毯，现在特价¥35,000。{PARA}要不要买一块？	ok the color
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FClerk2NoText#1	aa6dce98ea	Have a nice day!	祝你今天愉快！	
+maps/CeladonHomeDecorStore3F.asm:BoughtRedCarpetText#1	4173f77c0e	{PLAYER} bought{BR}Red Carpet.	{PLAYER}买了红色地毯。	
+maps/CeladonHomeDecorStore3F.asm:RedCarpetSentText#1	3792fa4144	Red Carpet{BR}was sent home.	红色地毯送到家里了。	
+maps/CeladonHomeDecorStore3F.asm:BoughtBlueCarpetText#1	ad2531e3af	{PLAYER} bought{BR}Blue Carpet.	{PLAYER}买了蓝色地毯。	ok the color
+maps/CeladonHomeDecorStore3F.asm:BlueCarpetSentText#1	f942688872	Blue Carpet{BR}was sent home.	蓝色地毯送到家里了。	ok the color
+maps/CeladonHomeDecorStore3F.asm:BoughtYellowCarpetText#1	5210ab7ac7	{PLAYER} bought{BR}Yellow Carpet.	{PLAYER}买了黄色地毯。	
+maps/CeladonHomeDecorStore3F.asm:YellowCarpetSentText#1	8a7ae2bdde	Yellow Carpet{BR}was sent home.	黄色地毯送到家里了。	
+maps/CeladonHomeDecorStore3F.asm:BoughtGreenCarpetText#1	72239829d3	{PLAYER} bought{BR}Green Carpet.	{PLAYER}买了绿色地毯。	
+maps/CeladonHomeDecorStore3F.asm:GreenCarpetSentText#1	44e44a9761	Green Carpet{BR}was sent home.	绿色地毯送到家里了。	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FNoMoneyText#1	d63e899665	You can't afford{BR}that!	你买不起那个！	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FAlreadyBoughtText#1	802509092e	You already have{BR}that!	你已经有那个了！	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FYoungsterText#1	14a535f361	This carpet feels{BR}so plush!	这块地毯好柔软啊！	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FBeautyText#1	72c0508489	Some of these{BR}carpets are im-{CONT}ported from Kalos!	这里有些地毯，是从卡洛斯进口的！	
+maps/CeladonHomeDecorStore3F.asm:CeladonHomeDecorStore3FDirectoryText#1	e7b17fc1e0	Colorful Elegance{PARA}3F: Carpets	缤纷优雅{PARA}3F：地毯	

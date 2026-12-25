@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/MountMoonSquareCableCarGate.asm:MountMoonSquareCableCarGateReceptionistScript.ReadyToGoDownText#1	054134927a	The cable car is{BR}ready to go down.{PARA}Would you like{BR}to be on it?	下山的缆车可以出发了。{PARA}要搭乘吗？	
+maps/MountMoonSquareCableCarGate.asm:MountMoonSquareCableCarGateReceptionistScript.AnotherTimeText#1	b16858e3e7	Please ride with{BR}us another time.	欢迎下次再来搭乘。	
+maps/MountMoonSquareCableCarGate.asm:MountMoonSquareCableCarGateReceptionistScript.StepThisWayText#1	5aaaa824c1	Please step this{BR}way.	请往这边走。	
+maps/MountMoonSquareCableCarGate.asm:MountMoonSquareCableCarGateHikerScript.Text2#1	61ea03765a	If your #mon's{BR}stats get dropped,{PARA}that Eject Pack{BR}will zip them back{CONT}out of the battle.	宝可梦的能力被降低时，{PARA}避难背包会让它马上从对战中退下来。	
+maps/MountMoonSquareCableCarGate.asm:MountMoonSquareCableCarGateHikerScript.Text1#1	6ffa97c00e	The first time I{BR}climbed Mt.Moon,{PARA}there was nothing{BR}at the top but{CONT}pure mountain air.{PARA}Now the cable car{BR}zips me back down.{PARA}I won't be needing{BR}this Eject Pack{CONT}after all.	我第一次爬上月见山的时候，{PARA}山顶上除了清新的空气，什么都没有。{PARA}现在有缆车，一下子就能下山。{PARA}这个避难背包，看来是用不着了。	
+maps/MountMoonSquareCableCarGate.asm:MountMoonSquareCableCarGateLadyText#1	b705757bb7	Thanks to the{BR}cable car, people{PARA}like me can appre-{BR}ciate this lovely{PARA}square who could{BR}never have hiked{PARA}up Mt.Moon on our{BR}own.{PARA}Isn't technology{BR}useful?	多亏有了缆车，像我这样靠自己爬不上月见山的人，{PARA}也能来欣赏这个美丽的广场。{PARA}科技真是方便，对吧？	

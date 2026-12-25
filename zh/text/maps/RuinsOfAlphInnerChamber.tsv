@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/RuinsOfAlphInnerChamber.asm:RuinsOfAlphStrangePresenceText#1	34d83552e9	There is a strange{BR}presence here…	这里有种奇怪的气息……	
+maps/RuinsOfAlphInnerChamber.asm:RuinsOfAlphInnerChamberFisherText#1	c2e60209cd	This is a big{BR}room, but there's{CONT}nothing here.	房间这么大，里面却什么也没有。	
+maps/RuinsOfAlphInnerChamber.asm:RuinsOfAlphInnerChamberTeacherText#1	6968ef7d96	This place has a{BR}mystical quality{CONT}to it.{PARA}It feels sort of{BR}ethereal even.	这个地方有种神秘的感觉。{PARA}甚至有点不像人间呢。	
+maps/RuinsOfAlphInnerChamber.asm:RuinsOfAlphInnerChamberGrampsText#1	0db5e4cd3d	The ruins have not{BR}been robbed or{CONT}tampered with.{PARA}Something here{BR}must make people{CONT}want to preserve{CONT}it.	这处遗迹从没被盗过，也没被破坏过。{PARA}这里一定有什么，让人想要好好保护它。	
+maps/RuinsOfAlphInnerChamber.asm:RuinsOfAlphInnerChamberScientistText#1	7adf1faa32	The patterns on{BR}the wall appear to{CONT}be words!{PARA}And those sliding{BR}stone panels seem{PARA}to be signals of{BR}some kind.{PARA}I think they make{BR}#mon appear,{PARA}but it's not clear{BR}yet…	墙上的图案好像是文字！{PARA}还有那些滑动石板，似乎是某种信号。{PARA}我想，是它们让宝可梦出现的，{PARA}不过还不能确定……	

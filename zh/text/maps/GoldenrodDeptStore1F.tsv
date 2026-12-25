@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/GoldenrodDeptStore1F.asm:GoldenrodDeptStore1FReceptionistText#1	3487036839	Welcome to Golden-{BR}rod Dept.Store.	欢迎光临满金百货公司。	
+maps/GoldenrodDeptStore1F.asm:GoldenrodDeptStore1FGentlemanText#1	476870b483	The Dept.Store{BR}has a decent se-{CONT}lection.{PARA}But some items{BR}are only available{PARA}as Game Corner{BR}prizes.	百货公司的商品还算齐全。{PARA}不过有些道具，只有在游戏城当奖品才能换到。	
+maps/GoldenrodDeptStore1F.asm:GoldenrodDeptStore1FPokefanFText#1	3cf0dbcae1	I'm raring to shop{BR}again today!	今天也要买个痛快！	
+maps/GoldenrodDeptStore1F.asm:GoldenrodDeptStore1FBugCatcherText#1	b2484d243c	Mom's good at{BR}bargain hunting.{PARA}She always buys{BR}stuff at lower{CONT}prices.	妈妈最会淘便宜货了。{PARA}她买东西总是比别人便宜。	
+maps/GoldenrodDeptStore1F.asm:GoldenrodDeptStore1FDirectoryText#1	893d4df262	1F Service Counter{PARA}2F Trainer's{BR}   Market{PARA}3F Battle{BR}   Collection{PARA}4F Medicine Box{PARA}5F TM Corner{PARA}6F Tranquil Square{PARA}Rooftop Lookout	1F 服务台{PARA}2F 训练家市场{PARA}3F 对战用品{PARA}4F 药品柜{PARA}5F 招式学习器专柜{PARA}6F 静谧广场{PARA}顶楼 展望台	ok Medicine Box

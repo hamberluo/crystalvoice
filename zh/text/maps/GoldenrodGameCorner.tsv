@@ -1,0 +1,24 @@
+key	en_hash	en	zh	note
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerTutorPayDayScript.TutorRefused#1	c0ff3e518f	Never mind then.	那就算了。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerTutorPayDayScript.NoSilverLeaf#1	adba37773e	You don't have a{BR}Silver Leaf?{CONT}Never mind then.	你没有银色叶子？那就算了。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerTutorPayDayScript.TeachMove#1	b0a1e94927	Pay Day nets you{BR}more money after a{CONT}battle.{PARA}Keep using it and{BR}you'll be rich!	使用聚宝功，对战之后能拿到更多的钱。{PARA}一直用下去，你就发财啦！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript#1	2e93edb2cd	Sorry! You need{BR}more coins.	抱歉！你的代币不够。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerLeftTheirDrinkScript#1	f2ca6c26a5	Someone left their{BR}drink.{PARA}It smells sweet.	有人把饮料落在这里了。{PARA}闻起来甜甜的。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorIntroText#1	32c5417f19	Welcome!{PARA}We exchange your{BR}game coins for{CONT}fabulous prizes!	欢迎光临！{PARA}这里可以用代币兑换精美奖品！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorWhichPrizeText#1	b02948cf72	Which prize would{BR}you like?	想要哪个奖品？	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorConfirmPrizeText#1	94926d583c	{RAM:wStringBuffer3}.{BR}Is that right?	{RAM:wStringBuffer3}，对吗？	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorHereYouGoText#1	a60580adf2	Here you go!	请收好！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorAlreadyHaveTMText#1	3ebc961fbb	But you already{BR}have that TM!	可是，你已经有那个招式学习器了！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoMoreRoomText#1	dc439c3cd3	Oh, no. You can't{BR}carry any more and{CONT}your Box is full.{PARA}I'll return your{BR}coins to you.	哎呀。你带不下了，盒子也满了。{PARA}代币还给你。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorQuitText#1	acfe832fb5	OK. Please save{BR}your coins and{CONT}come again!	好的。攒够代币，欢迎再来！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoCoinCaseText#1	fded3a797f	Oh? You don't have{BR}a Coin Case.	哦？你没有代币盒啊。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	c0fcd23c38	Today's my pay day!{BR}Time to celebrate{CONT}with some slots!{PARA}…You know, #mon{BR}get a Pay Day too.	今天是发薪日！得玩几把老虎机庆祝一下！{PARA}……对了，宝可梦也有发薪日，{PARA}就是聚宝功嘛。	
+maps/GoldenrodGameCorner.asm:Text_GoldenrodGameCornerTutorPayDayQuestion#1	35da6aed38	If you give me a{BR}Silver Leaf, I'll{PARA}teach Pay Day to{BR}your #mon.	给我一片银色叶子，我就教你的宝可梦学聚宝功。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPharmacistText#1	4fcfd00f42	I always play this{BR}slot machine. It{PARA}pays out more than{BR}others, I think.	我总是玩这台老虎机。{PARA}总觉得它比别的更容易出奖。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPokefanM1Text#1	3f482bf2bc	I just love this{BR}new slot machine.{PARA}It's more of a{BR}challenge than the{CONT}ones in Celadon.	我就是喜欢这台新的老虎机。{PARA}比玉虹市的那些更有挑战性。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerCooltrainerMText#1	5e8714b8a4	Life is a gamble.{BR}I'm going to flip{CONT}cards till I drop!	人生就是一场赌博。我要翻牌翻到倒下为止！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPokefanFText#1	50a495fa90	Card flip…{PARA}I prefer it over{BR}the slots because{PARA}it's easier to{BR}figure the odds.{PARA}But the payout is{BR}much lower.	翻牌啊……{PARA}比起老虎机，我更喜欢这个，{PARA}因为更容易算出胜率。{PARA}不过奖金就少得多了。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerCooltrainerFText#1	08dfc24b0d	I won't quit until{BR}I win!	不赢我就不走！	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerGentlemanText#1	aa47869e12	I taught Ice Beam{BR}to my #mon.{PARA}It was hard to get{BR}enough coins for{PARA}it, but it was{BR}worth it.	我教会了宝可梦冰冻光束。{PARA}攒够代币很不容易，不过很值得。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPokefanM2Text#1	0a0c14fbc8	I couldn't win at{BR}the slots, and I{PARA}blew it on card{BR}flipping…{PARA}I got so furious,{BR}I tossed out my{PARA}Coin Case in the{BR}Underground.	我玩老虎机赢不了，翻牌又全输光了……{PARA}我气得把代币盒扔在了地下通道里。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPokefanM3Text#1	a2a5d7ff6a	Wahahah! The coins{BR}keep rolling in!	哇哈哈！代币源源不断地滚进来！	

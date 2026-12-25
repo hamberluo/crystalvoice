@@ -1,0 +1,27 @@
+key	en_hash	en	zh	note
+maps/NoisyForest.asm:GenericTrainerBug_maniacPierre#1	5806cf5d3e	Bzzz… Bzzz…{PARA}That noise is{BR}stuck in my head…	嗡嗡嗡……嗡嗡嗡……{PARA}那声音在我脑子里挥之不去……	
+maps/NoisyForest.asm:GenericTrainerBug_maniacPierre.SeenText#1	3c872e1880	My #mon love{BR}this forest.{PARA}They buzz nonstop{BR}here!	我的宝可梦最喜欢这片森林了。{PARA}它们在这里嗡嗡叫个不停！	
+maps/NoisyForest.asm:GenericTrainerBug_maniacPierre.BeatenText#1	6c84a2e7d3	Bzzz! I lost!	嗡嗡嗡！我输了！	
+maps/NoisyForest.asm:GenericTrainerBug_maniacDylan#1	5923db616b	There's something{BR}about the buzz of{PARA}this forest that{BR}bugs just love.	这片森林的嗡嗡声，好像特别讨虫宝可梦喜欢。	
+maps/NoisyForest.asm:GenericTrainerBug_maniacDylan.SeenText#1	b33dca1244	I've never seen my{BR}bugs this happy!	我从来没见过我的虫宝可梦这么开心！	
+maps/NoisyForest.asm:GenericTrainerBug_maniacDylan.BeatenText#1	51b2956172	Aw, but they were{BR}so happy!	唉，它们刚才明明那么开心！	
+maps/NoisyForest.asm:GenericTrainerGuitaristfJaclyn#1	f120413ddc	Wait up! I'm not{BR}done singing!	等等！我还没唱完呢！	
+maps/NoisyForest.asm:GenericTrainerGuitaristfJaclyn.SeenText#1	a309d63f3a	Let my guitar{BR}howl!{PARA}Hear me scream!	让我的吉他咆哮吧！{PARA}听我呐喊！	
+maps/NoisyForest.asm:GenericTrainerGuitaristfJaclyn.BeatenText#1	acef8452dd	Giyaaaah!	叽呀啊啊啊！	
+maps/NoisyForest.asm:GenericTrainerGuitaristmEzekiel#1	cd361559bd	If you listen{BR}carefully, you can{PARA}hear the rhythm of{BR}the forest's hum.	仔细听的话，就能听到森林低吟的节奏。	
+maps/NoisyForest.asm:GenericTrainerGuitaristmEzekiel.SeenText#1	4ab9775b1b	Battle? Yeah, I'm{BR}up for that.	对战？好啊，来吧。	
+maps/NoisyForest.asm:GenericTrainerGuitaristmEzekiel.BeatenText#1	c4782681b8	Wow. Good stuff.	哇，真不赖。	
+maps/NoisyForest.asm:GenericTrainerHikerLester#1	3004d64f7b	What, can't a Hiker{BR}explore a forest{PARA}instead of a moun-{BR}tain now and then?	怎么，登山男偶尔就不能不爬山，来逛逛森林吗？	
+maps/NoisyForest.asm:GenericTrainerHikerLester.SeenText#1	85409ccad0	Yahoo!	呀嗬！	
+maps/NoisyForest.asm:GenericTrainerHikerLester.BeatenText#1	b8557fee62	Gweh! Cough!{PARA}Hollering choked{BR}me up!	呃！咳咳！{PARA}喊得太用力，呛到了！	
+maps/NoisyForest.asm:GenericTrainerBird_keeperTrent#1	b1f9d4329f	I get up early{BR}every day to train{CONT}my birds here.{PARA}The din is part of{BR}our training.	我每天都早早起床，在这里训练鸟宝可梦。{PARA}这阵喧闹也是训练的一部分。	
+maps/NoisyForest.asm:GenericTrainerBird_keeperTrent.SeenText#1	d212d4f188	The early bird{BR}catches the worm!	早起的鸟儿有虫吃！	
+maps/NoisyForest.asm:GenericTrainerBird_keeperTrent.BeatenText#1	c8058b632d	Looks like I was{BR}the worm…	看来我才是那条虫……	
+maps/NoisyForest.asm:NoisyForestTeacherText#1	fbaa059cf3	I come here for my{BR}morning stroll.{PARA}I even have a ped-{BR}ometer that counts{CONT}my steps!	我每天早上都来这里散步。{PARA}还带着计步器，数自己走了多少步呢！	
+maps/NoisyForest.asm:NoisyForestChildText#1	4a1f1470ec	Gah! This place{BR}is deafening!	哇！这里吵得耳朵都要聋了！	
+maps/NoisyForest.asm:NoisyForestPikabluScript.PikabluText#1	fe4dc34f9b	Marill: Rill!	玛力露：露哩！	
+maps/NoisyForest.asm:NoisyForestPikabluScript.OwnerText1#1	89d8bb42a9	My little Pikablu{BR}is safe!{CONT}Thank goodness!{PARA}I can't thank you{BR}enough.	我的小皮卡布鲁没事！太好了！{PARA}真不知道该怎么感谢你。	
+maps/NoisyForest.asm:NoisyForestPikabluScript.OwnerText2#1	6f48ca913c	I'm so grateful…{BR}Please, let me{CONT}give you this.	我真的太感激了……请收下这个吧。	
+maps/NoisyForest.asm:NoisyForestPikabluScript.OwnerText3#1	0fe533dd35	A souvenir of your{BR}time on Shamouti{CONT}Island!{PARA}Doesn't it look{BR}strange?{PARA}Bye, and take{BR}care!	就当作你来过亚西亚岛的纪念！{PARA}样子是不是很奇怪？{PARA}再见，多保重！	
+maps/NoisyForest.asm:NoisyForestPikabluScript.OwnerText4#1	408f9c26d2	Oh, you can't carry{BR}it right now.{PARA}Come find me by{BR}the #mon Center{CONT}if you want it.	哎呀，你现在拿不下了。{PARA}想要的话，就到宝可梦中心旁边来找我。	
+maps/NoisyForest.asm:NoisyForestSignpostText#1	b0405a922a	Noisy Forest	喧闹森林	

@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/SafariZoneEast.asm:GenericTrainerCowgirlApril#1	f6f3afcbb0	Sometimes you'll{BR}see 10 of the same{PARA}#mon, all in a{BR}row!	有时候，你会看到10只一样的宝可梦排成一排！	
+maps/SafariZoneEast.asm:CowgirlAprilSeenText#1	2d7ee39e20	Yeehaw!{BR}I just caught a{CONT}whole herd of{CONT}#mon!	咿哈！我刚捉到了一大群宝可梦！	
+maps/SafariZoneEast.asm:CowgirlAprilBeatenText#1	adb5893ac0	Well, shoot!	哎呀，糟糕！	
+maps/SafariZoneEast.asm:SafariZoneEastAreaSignText#1	8318c5ab68	Safari Zone{BR}East Area	狩猎地带 东区	
+maps/SafariZoneEast.asm:SafariZoneEastRestHouseSignText#1	33f4aa3f8f	Rest House	休息小屋	
+maps/SafariZoneEast.asm:SafariZoneEastTrainerTipsSignText#1	245ba51690	Trainer Tips{PARA}Search for rare{BR}#mon at night{CONT}or in the morning!	训练家小知识{PARA}晚上或早上，去找找稀有的宝可梦吧！	

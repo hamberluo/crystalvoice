@@ -1,0 +1,30 @@
+key	en_hash	en	zh	note
+maps/ScaryCave1F.asm:ScaryCave1FMiraScript.ChallengeText#1	fee3ff3cdc	I'm Mira…{BR}I was catching{PARA}#mon, but this{BR}cave is too scary…{PARA}I want to get{BR}tougher so I won't{CONT}be such a scaredy-{CONT}cat.{PARA}Please! Please{BR}battle with me!	我是麦儿……我在捉宝可梦，{PARA}可是这个洞窟太可怕了……{PARA}我想变强，不想再当胆小鬼了。{PARA}求求你！请跟我对战吧！	
+maps/ScaryCave1F.asm:ScaryCave1FMiraScript.YesText#1	aacce82731	Yes! Mira will{BR}show you her #-{CONT}mon!	好耶！让你看看麦儿的宝可梦！	
+maps/ScaryCave1F.asm:ScaryCave1FMiraScript.NoText#1	b0b2adc75d	Mira is sad…	麦儿好难过……	
+maps/ScaryCave1F.asm:ScaryCave1FMiraScript.BeatenText#1	7e8461f826	Mira wants to get{BR}a lot, lot strong-{CONT}er, like {PLAYER}!	麦儿也想变得好强好强，跟{PLAYER}一样！	
+maps/ScaryCave1F.asm:ScaryCave1FMiraScript.ItemText#1	ffa11421bc	{PLAYER}, did you{BR}get to be so good{PARA}because you're al-{BR}ways with your{CONT}#mon?{PARA}Yes! That has to{BR}be it!{PARA}Mira is beginning{BR}to understand!{PARA}Thank you,{BR}{PLAYER}!{PARA}Mira wants you to{BR}have this!	{PLAYER}，你这么厉害，{PARA}是因为总跟宝可梦在一起吗？{PARA}对！一定是这样！{PARA}麦儿好像有点明白了！{PARA}谢谢你，{PLAYER}！{PARA}麦儿要把这个送给你！	
+maps/ScaryCave1F.asm:ScaryCave1FMiraScript.GoodbyeText#1	a487653e24	Mira will try like{BR}you, {PLAYER}!{PARA}I'll get stronger{BR}at the Battle{CONT}Tower!{PARA}{PLAYER},{BR}bye-bye!	麦儿会像{PLAYER}一样努力的！{PARA}我要去对战塔，变得更强！{PARA}{PLAYER}，拜拜！	
+maps/ScaryCave1F.asm:ScaryCave1FPharmacistScript.TutorRefused#1	bc78cdff3c	It's your funeral.	到时候送了命，可别怪我。	
+maps/ScaryCave1F.asm:ScaryCave1FPharmacistScript.IntroText#1	6de2865b30	Ghosts are masters{BR}of the cheap shot.{PARA}The way to deal{BR}with them is to{CONT}hit them first!{PARA}Give 'em a good{BR}surprise Sucker{CONT}Punch!	幽灵最会耍阴招了。{PARA}对付它们的办法，就是抢先出手！{PARA}用突袭给它们一个大大的惊喜！	
+maps/ScaryCave1F.asm:ScaryCave1FPharmacistScript.QuestionText#1	0acfbd766f	I'll teach you to{BR}Sucker Punch, but{PARA}I want a Silver{BR}Leaf.	我可以教突袭这个招式，不过要用银色叶子来换。	
+maps/ScaryCave1F.asm:ScaryCave1FPharmacistScript.NoSilverLeaf#1	fb6b8d8693	No Silver Leaf?{BR}Forget it then.	没有银色叶子？那就算了。	
+maps/ScaryCave1F.asm:ScaryCave1FPharmacistScript.TeachMove#1	496eb39b18	Now you can use{BR}Sucker Punch!{PARA}If a foe is about{BR}to hit you, you{CONT}hit them first!	现在你们会用突袭了！{PARA}对手正要出招的时候，抢先打过去！	
+maps/ScaryCave1F.asm:GenericTrainerRuin_maniacSmilte#1	084ffaacb2	I hear an echo.{BR}There's a deeper{CONT}cave nearby!{PARA}I wonder if that{BR}is where I'll find{CONT}my big discovery…	有回声。附近一定有更深的洞窟！{PARA}说不定，我的大发现就在那里……	
+maps/ScaryCave1F.asm:GenericTrainerRuin_maniacSmilte.SeenText#1	46ba023903	I'm on the edge of{BR}a big discovery!{PARA}I can just feel{BR}it!	我马上就要有大发现了！{PARA}我感觉得到！	
+maps/ScaryCave1F.asm:GenericTrainerRuin_maniacSmilte.BeatenText#1	506e7eaffe	Are you after my{BR}discovery?!	你是来抢我的大发现的吗？	
+maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta#1	819365d8f4	I guess even the{BR}best-laid plans{CONT}can be ruined.	看来再周密的计划，也会被打乱啊。	
+maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.SeenText#1	bc46418435	You can't beat me!{BR}I've got the per-{CONT}fect plan!	你赢不了我的！我有完美的计划！	
+maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.BeatenText#1	077d089c7c	My plan failed?!{PARA}Back to the draw-{BR}ing board…	我的计划失败了？{PARA}得从头想过了……	
+maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.Script#1	80cb53f332	Joe: We're on a{BR}ghost hunt, but{PARA}I'm not scared as{BR}long as I have my{CONT}Jo beside me!	阿乔：我们在抓幽灵。{PARA}只要有小乔陪在身边，我就不怕！	
+maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.SeenText#1	6288c6d915	Joe: A ghost!{BR}Stay close, my{CONT}dear Jo!	阿乔：有幽灵！亲爱的小乔，别离开我！	
+maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.BeatenText#1	9b6e73c079	Joe: Oh. It was{BR}just a trainer.	阿乔：哦，原来只是个训练家。	
+maps/ScaryCave1F.asm:TrainerCoupleJoeandjo2.Script#1	17d267fc1c	Jo: I'm so lucky{BR}to have my wonder-{CONT}ful Joe to ward{PARA}off any creepy{BR}ghosts.	小乔：有这么棒的阿乔帮我赶走吓人的幽灵，真幸福。	
+maps/ScaryCave1F.asm:TrainerCoupleJoeandjo2.SeenText#1	dfc1c7f14c	Jo: Eek! Hold me{BR}tight, Joe!	小乔：呀！阿乔，抱紧我！	
+maps/ScaryCave1F.asm:TrainerCoupleJoeandjo2.BeatenText#1	471f8d042e	Jo: Aren't you{BR}scared?	小乔：你不怕吗？	
+maps/ScaryCave1F.asm:GenericTrainerHex_maniacBethany#1	e2af2960b6	The aura of fear{BR}in this cave is{CONT}delightful…{CONT}Fufufufu…	这个洞窟里弥漫的恐惧，真是美妙……呼呼呼呼……	
+maps/ScaryCave1F.asm:GenericTrainerHex_maniacBethany.SeenText#1	d71f8d6d52	BOO!	哇！	
+maps/ScaryCave1F.asm:GenericTrainerHex_maniacBethany.BeatenText#1	64bdc29aeb	Did I scare you?	吓到你了吗？	
+maps/ScaryCave1F.asm:GenericTrainerScientistPiotr#1	5c34deba8c	Algae grow here{BR}and release a{PARA}cloudy pigment{BR}in the water.{PARA}It's nothing to{BR}be afraid of!{CONT}…Right?	这里长着藻类，会往水里释放浑浊的色素。{PARA}没什么好怕的！……对吧？	
+maps/ScaryCave1F.asm:GenericTrainerScientistPiotr.SeenText#1	fb43a150eb	Do you know why{BR}the water here is{CONT}so dark?	你知道这里的水为什么这么黑吗？	
+maps/ScaryCave1F.asm:GenericTrainerScientistPiotr.BeatenText#1	1362b8b1e6	Fine, I'll tell{BR}you!	好吧，我告诉你！	

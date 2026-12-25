@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.SeenText#1	4ae72d0bf3	…Tell me some-{BR}thing.{PARA}Is it true that{BR}Team Rocket has{CONT}returned?{PARA}What? You beat{BR}them? Hah! Quit{CONT}lying.{PARA}You're not joking?{BR}Then let's see how{CONT}good you are.	……我问你。{PARA}火箭队复活了，是真的吗？{PARA}什么？你打败了他们？哈！少骗人了。{PARA}不是在开玩笑？那就让我看看你有多大本事。	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.WinText#1	940438d507	…Humph! Useless{BR}#mon!{PARA}Listen, you. You{BR}only won because{PARA}my #mon were{BR}weak.	……哼！没用的宝可梦！{PARA}你给我听好。你能赢，只是因为我的宝可梦太弱。	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.LossText#1	bdc75de32f	…Humph! I knew{BR}you were lying.	……哼！我就知道你在骗人。	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.AfterText#1	5ee2e48958	I hate the weak.{PARA}#mon, trainers.{BR}It doesn't matter{CONT}who or what.{PARA}I'm going to be{BR}strong and wipe{CONT}out the weak.{PARA}That goes for Team{BR}Rocket too.{PARA}They act big and{BR}tough in a group.{PARA}But get them{BR}alone, and they're{CONT}weak.{PARA}I hate them all.{PARA}You stay out of my{BR}way. A weakling{PARA}like you is only a{BR}distraction.	我讨厌弱者。{PARA}宝可梦也好，训练家也好，是谁都一样。{PARA}我会变强，把弱者全部扫除。{PARA}火箭队也不例外。{PARA}成群结队就神气活现，落了单就不堪一击。{PARA}那种家伙，我全都讨厌。{PARA}你别来碍事。像你这样的弱者，只会让我分心。	
+maps/AzaleaTown.asm:AzaleaTown_CelebiTrigger#1	4a0060cfdb	Ilex Forest is{BR}restless!{PARA}What is going on?	栎树林不太平静！到底出了什么事？	
+maps/AzaleaTown.asm:AzaleaTown_CelebiTrigger#2	56d4fe046f	{PLAYER}, here's{BR}your GS Ball back!	{PLAYER}，这颗GS球还给你！	
+maps/AzaleaTown.asm:AzaleaTownSignText#1	30f2940b3c	Azalea Town{BR}Where People and{PARA}#mon Live in{BR}Happy Harmony	桧皮镇{PARA}人与宝可梦和乐共居之镇	
+maps/AzaleaTown.asm:KurtsHouseSignText#1	7022577de6	Kurt's House	钢铁师傅的家	
+maps/AzaleaTown.asm:AzaleaGymSignText#1	ed477858e2	Azalea Town{BR}#mon Gym{CONT}Leader: Bugsy{PARA}The Walking{BR}Bug #mon{CONT}Encyclopedia	桧皮镇宝可梦道馆{BR}馆主：阿笔{PARA}行走的虫宝可梦百科全书	break: sign, two lines
+maps/AzaleaTown.asm:SlowpokeWellSignText#1	209cc69df1	Slowpoke Well{PARA}Also known as the{BR}Rainmaker Well.{PARA}Locals believe{BR}that a Slowpoke's{CONT}yawn summons rain.{PARA}Records show that{BR}a Slowpoke's yawn{PARA}ended a drought{BR}400 years ago.	呆呆兽之井{PARA}又名“唤雨之井”。{PARA}当地人相信，呆呆兽一打哈欠就会下雨。{PARA}据记载，400年前有一场大旱，{PARA}就是在呆呆兽的哈欠声中结束的。	
+maps/AzaleaTown.asm:CharcoalKilnSignText#1	6f04898fb3	Charcoal Kiln	烧炭小屋	ok the kiln, not the item
+maps/AzaleaTown.asm:AzaleaTownIlexForestSignText#1	8a47f2878f	Ilex Forest{PARA}Enter through the{BR}gate.	栎树林{PARA}请从大门进入。	
+maps/AzaleaTown.asm:AzaleaTownAdvancedTipsSignText#1	e5d98c6347	Advanced Tips!{PARA}The Switch battle{BR}style lets you{PARA}know which #-{BR}mon an opponent is{CONT}about to send out,{PARA}but the Predict{BR}style does not!	进阶小知识！{PARA}对战方式选“可替换”，{PARA}可以知道对手接下来派出哪只宝可梦，{PARA}选“预告”就不会知道！	
+maps/AzaleaTown.asm:AzaleaTownGrampsScript#1	8736f44a4e	The Slowpoke have{BR}disappeared from{CONT}town…{PARA}I heard their{BR}Tails are being{CONT}sold somewhere.	镇上的呆呆兽都不见了……{PARA}听说有人在什么地方卖它们的尾巴。	
+maps/AzaleaTown.asm:AzaleaTownGrampsScript.Text2#1	e17b31e136	The Slowpoke have{BR}returned.{PARA}Knowing them, they{BR}could've just been{PARA}goofing off some-{BR}where.	呆呆兽都回来了。{PARA}照它们的性子，说不定只是跑到哪里偷懒去了。	
+maps/AzaleaTown.asm:AzaleaTownTeacherScript.Text2#1	849e1272f0	He has changed,{BR}but he'll always be{PARA}my little Wooster{BR}to me.	样子虽然变了，它永远是我的小伍斯特。	
+maps/AzaleaTown.asm:AzaleaTownTeacherScript.Text1#1	9161933845	It hasn't rained{BR}since the Slow-{CONT}poke vanished.{PARA}My poor Wooster{BR}can't thrive in{CONT}this weather…	自从呆呆兽不见了，这里就一直没下过雨。{PARA}这种天气，可怜的伍斯特都没精神了……	
+maps/AzaleaTown.asm:AzaleaTownTeacherScript.Text3#1	6d7a578817	In a sudden down-{BR}pour, my Wooster{CONT}evolved!{PARA}Oh? You brought{BR}the Slowpoke back?{PARA}They brought the{BR}rain with them!{PARA}Thank you so{BR}much!{PARA}Please take this,{BR}you deserve it!	突然下了一场大雨，我的伍斯特进化了！{PARA}咦？是你把呆呆兽带回来的？{PARA}是它们带来了这场雨呀！{PARA}真是太感谢你了！{PARA}请收下这个，这是你应得的！	
+maps/AzaleaTown.asm:AzaleaTownWoosterText#1	84bf733eca	Wooster: Gugyoo…	伍斯特：咕啾……	
+maps/AzaleaTown.asm:AzaleaTownYoungsterText#1	81644576db	Cut through Azalea{BR}and you'll be in{CONT}Ilex Forest.{PARA}But these skinny{BR}trees make it{PARA}impossible to get{BR}through.{PARA}The Charcoal Man's{BR}#mon can Cut{CONT}down trees.	穿过桧皮镇，前面就是栎树林。{PARA}可是有细细的小树挡着，根本过不去。{PARA}烧炭大叔的宝可梦会用居合劈，能把树砍断。	ok the Charcoal Man
+maps/AzaleaTown.asm:AzaleaTownRocket1Text#1	8e9dddf89b	It's unsafe to go{BR}in there, so I'm{CONT}standing guard.{PARA}Aren't I a good{BR}Samaritan?	里面很危险，所以我在这里把守。{PARA}我可真是个大善人啊！	
+maps/AzaleaTown.asm:AzaleaTownRocket2Text#1	632e59814e	Do you know about{BR}SlowpokeTail? I{CONT}heard it's tasty!{PARA}Aren't you glad I{BR}told you that?	你知道呆呆兽尾巴吗？听说可好吃了！{PARA}有我告诉你，高兴吧？	
+maps/AzaleaTown.asm:AzaleaTownSlowpokeScript#1	3a2e2c3fda	Slowpoke: …{PARA}…… …… ……	呆呆兽：……{PARA}…… …… ……	
+maps/AzaleaTown.asm:AzaleaTownSlowpokeScript#2	e7be133704	…… ……Yawn?	…… ……哈欠？	
+maps/AzaleaTown.asm:AzaleaTownKurtText#1	b074d7dd81	Could you go see{BR}why Ilex Forest is{CONT}so restless?	栎树林为什么那么不平静，你能去看看吗？	

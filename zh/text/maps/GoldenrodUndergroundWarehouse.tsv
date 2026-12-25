@@ -1,0 +1,13 @@
+key	en_hash	en	zh	note
+maps/GoldenrodUndergroundWarehouse.asm:GenericTrainerGruntM24#1	e5de1d967a	Team Rocket will{BR}keep going, wait-{CONT}ing for the return{CONT}of Giovanni.{PARA}We'll do whatever{BR}it takes.	火箭队会继续下去，等待坂木大人归来。{PARA}为此我们什么都愿意做。	
+maps/GoldenrodUndergroundWarehouse.asm:GenericTrainerGruntM14#1	b6aec4f55e	I lost…{PARA}Please forgive me,{BR}Giovanni!	我输了……{PARA}请原谅我，坂木大人！	
+maps/GoldenrodUndergroundWarehouse.asm:GenericTrainerGruntM15#1	ca32499ec4	Hyuck-hyuck-hyuck!{BR}That was a blast!{CONT}I'll remember you!	嘿哈哈哈！真痛快！我会记住你的！	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM24SeenText#1	258bb1b9e6	How did you get{BR}this far?{PARA}I guess it can't{BR}be helped. I'll{CONT}dispose of you.	你是怎么走到这里来的？{PARA}没办法了。只好把你处理掉。	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM24BeatenText#1	0d5531e6c6	I got disposed of…	我被处理掉了……	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM14SeenText#1	2bcf21b588	You're not going{BR}any farther!{PARA}I don't show mercy{BR}to my enemies, not{CONT}even brats!	不准再往前走！{PARA}我对敌人绝不留情，小鬼也一样！	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM14BeatenText#1	a836386e46	Blast it!	可恶！	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM15SeenText#1	6d2d84328f	Hyuck-hyuck-hyuck!{BR}I remember you!{PARA}You got me good{BR}at our hideout!	嘿哈哈哈！我记得你！{PARA}在我们的基地里，你可把我整惨了！	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM15BeatenText#1	1437966654	Hyuck-hyuck-hyuck!{BR}So, that's how?	嘿哈哈哈！原来还有这一手？	
+maps/GoldenrodUndergroundWarehouse.asm:DirectorIntroText#1	2f231d26b4	Director: Who?{BR}What? You came to{CONT}rescue me?{PARA}Thank you!{PARA}The Radio Tower!{PARA}What's happening{BR}there?{PARA}Taken over by Team{BR}Rocket?{PARA}Here. Take this{BR}Card Key.	台长：谁？什么？你是来救我的？{PARA}谢谢你！{PARA}广播塔！{PARA}那边怎么样了？{PARA}被火箭队占领了？{PARA}来，拿上这把钥匙卡。	
+maps/GoldenrodUndergroundWarehouse.asm:DirectorCardKeyText#1	f4f4386714	Director: Use that{BR}to open the shut-{CONT}ters on 3F.	台长：用它可以打开3F的闸门。	
+maps/GoldenrodUndergroundWarehouse.asm:DirectorAfterText#1	0647ff095b	I'm begging you to{BR}help.{PARA}There's no telling{BR}what they'll do if{PARA}they control the{BR}transmitter.{PARA}They may even be{BR}able to control{PARA}#mon using a{BR}special signal!{PARA}You're the only{BR}one I can call on.{PARA}Please save the{BR}Radio Tower…{PARA}And all the #-{BR}mon nationwide!	我求求你，帮帮忙吧。{PARA}要是让他们控制了发射装置，{PARA}不知道会干出什么事来。{PARA}说不定，他们能用特殊的信号来控制宝可梦！{PARA}我能依靠的只有你了。{PARA}请救救广播塔……{PARA}还有全国的宝可梦！	

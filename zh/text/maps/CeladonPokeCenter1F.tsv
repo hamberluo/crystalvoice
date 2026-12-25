@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/CeladonPokeCenter1F.asm:PokemonJournalErikaScript#1	c8f991067d	#mon Journal{PARA}Special Feature:{BR}Leader Erika!{PARA}Rumor has it that{BR}if you peek into{CONT}Celadon Gym, you{PARA}can often see{BR}Erika snoozing.	宝可梦日志{PARA}本期专题：馆主莉佳！{PARA}据说往玉虹道馆里偷看，常常能看到莉佳在打瞌睡。	
+maps/CeladonPokeCenter1F.asm:CeladonPokeCenter1FPharmacistText#1	a257a85111	Team Rocket's{BR}hideout is in the{PARA}basement of the{BR}Game Corner.{PARA}Oh, wait. That was{BR}three years ago.{PARA}I wonder what it's{BR}used for now?	火箭队的基地，就在游戏城的地下。{PARA}哦，等等。那是三年前的事了。{PARA}不知道现在那里用来做什么？	
+maps/CeladonPokeCenter1F.asm:CeladonPokeCenter1FCooltrainerfText#1	d5da552244	Erika is a master{BR}of grass #mon.{PARA}She'll make you{BR}pay if you don't{CONT}watch yourself.	莉佳是草属性宝可梦的高手。{PARA}不小心一点，会吃苦头的。	
+maps/CeladonPokeCenter1F.asm:CeladonPokeCenter1FLassText#1	3ec04a9b8a	Erika isn't just{BR}a Gym Leader.{PARA}She also lectures{BR}at the university.	莉佳不只是道馆馆主。{PARA}她还在大学里讲课。	

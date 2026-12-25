@@ -1,0 +1,61 @@
+key	en_hash	en	zh	note
+maps/FightingDojo.asm:FightingDojoBlackBelt#1	f80e1df702	Hello!{PARA}Karate King, the{BR}Fighting Dojo's{PARA}master, is in a{BR}cave in Johto for{CONT}training.	你好！{PARA}格斗道场的主人空手道大王，正在城都的一个山洞里修炼。	
+maps/FightingDojo.asm:MapFightingDojoSignpost2Script.saturday#1	19f9720e4b	Saturday: Whitney,{BR}Chuck, ???	星期六：小茜、阿四、？？？	
+maps/FightingDojo.asm:MapFightingDojoSignpost2Script.saturday_agatha#1	61282dc3d1	Saturday: Whitney,{BR}Chuck, Agatha	星期六：小茜、阿四、菊子	
+maps/FightingDojo.asm:BlackBeltText_ExplainsRematches#1	bf5780ece7	Gym Leaders from{BR}Kanto and Johto{PARA}come to this{BR}Fighting Dojo{CONT}to train.{PARA}You should join{BR}them!	关都和城都的道馆馆主们，都会来这座格斗道场修炼。{PARA}你也一起来吧！	
+maps/FightingDojo.asm:FightingDojoSign1Text#1	f41444b5c4	What goes around{BR}comes around!	因果循环，自作自受！	
+maps/FightingDojo.asm:FightingDojoSign2Text#1	d010d20d08	Enemies on every{BR}side!	四面楚歌，八方皆敌！	
+maps/FightingDojo.asm:BrockText_Greeting#1	ed42fcc070	I like Rock-type{BR}#mon best.{PARA}They're solid and{BR}rough, yet brittle{CONT}at the same time.{PARA}You'll see how{BR}much stronger my{PARA}rock #mon have{BR}become!	我最喜欢岩石属性的宝可梦。{PARA}它们又坚硬又粗犷，同时却也很脆弱。{PARA}我的岩石宝可梦变强了多少，你马上就会知道！	
+maps/FightingDojo.asm:MistyText_Greeting#1	6d6f951c7b	I've heard a lot{BR}of good things{PARA}about you since{BR}our last battle.{PARA}Let me test how{BR}good you are!	上次对战之后，我可听说了不少夸你的话。{PARA}让我来试试，你到底有多厉害！	
+maps/FightingDojo.asm:SurgeText_Greeting#1	4367c7a7ba	I can feel great{BR}electric power{PARA}around the Magnet{BR}Train station!{PARA}I'm psyched for{BR}an electrifying{CONT}battle!	磁浮列车的车站附近，有很强的电力！{PARA}我已经热血沸腾了，来一场触电般的对战吧！Come on！	
+maps/FightingDojo.asm:ErikaText_Greeting#1	c4c8a870fb	Good to see you{BR}again!{PARA}How are you?{PARA}This place doesn't{BR}really suit me,{CONT}but…{PARA}let's ignore that{BR}and battle!	很高兴再见到你。{PARA}你最近好吗？{PARA}这个地方不太适合我呢……{PARA}不过，先不管这些，来对战吧。	
+maps/FightingDojo.asm:JanineText_Greeting#1	7ac6d56dfb	I can't use my{BR}ninja technique,{PARA}but I won't let{BR}you win!	虽然在这里用不了忍术，但我可不会让你赢！	
+maps/FightingDojo.asm:SabrinaText_Greeting#1	bcf2d4c03d	I knew you'd come{BR}battle me again.{PARA}I had a feeling.	我早就知道，你会再来跟我对战。{PARA}我有预感。	
+maps/FightingDojo.asm:BlaineText_Greeting#1	97a8553200	My Gym is still{BR}gone, so let's{PARA}hold our rematch{BR}right here!	我的道馆还是没了，那就在这里重新较量一场吧！	
+maps/FightingDojo.asm:BlueText_Greeting#1	b57094cb1a	Good! You're{BR}here too.{PARA}Thanks for coming{BR}to lose to me!	很好！你也来了。{PARA}多谢你专程来输给我！	
+maps/FightingDojo.asm:FalknerText_Greeting#1	8d08a46aca	I'm in top form{BR}today.{PARA}It's a pleasure to{BR}be able to battle{CONT}you again!	我今天状态绝佳。{PARA}能再次和你对战，真是荣幸！	
+maps/FightingDojo.asm:BugsyText_Greeting#1	2029d1a66f	Good to see you{BR}again! Behold my{CONT}bug research!	很高兴再见到你！请看看我研究虫宝可梦的成果！	
+maps/FightingDojo.asm:WhitneyText_Greeting#1	c3def511b9	Hi, {PLAYER}!{BR}Since we're both{PARA}here, let's have{BR}a battle!{PARA}Are you ready?	嗨，{PLAYER}！难得我们都在这里，来对战嘛！{PARA}准备好了没？	
+maps/FightingDojo.asm:MortyText_Greeting#1	307a6b8c82	The legendary{BR}#mon did not{CONT}choose me…{PARA}But that does not{BR}mean I have lost{PARA}out on my future.{BR}Let's battle!	传说的宝可梦，没有选择我……{PARA}但这并不代表，我的未来就此落空。来对战吧！	
+maps/FightingDojo.asm:ChuckText_Greeting#1	860d80f3da	There you are!{PARA}Taste my 24-hour{BR}training!	你来啦！{PARA}尝尝我24小时修炼的成果吧！	
+maps/FightingDojo.asm:JasmineText_Greeting#1	773f61b2f4	Hello, {PLAYER}…{BR}How are you?{CONT}I'm doing well…{PARA}Anyway, are you{BR}prepared to{CONT}battle me again?	你好，{PLAYER}……你好吗？我很好……{PARA}那个……你准备好再和我对战了吗？	
+maps/FightingDojo.asm:PryceText_Greeting#1	38b59e9c1a	No need for words.{BR}A #mon battle{PARA}is the way for us{BR}to communicate.	不必多言。宝可梦对战，就是我们交流的方式。	
+maps/FightingDojo.asm:ClairText_Greeting#1	ff3463f37b	…So you are here.{PARA}Now let's battle!	……你来了啊。{PARA}那就来对战吧！	
+maps/FightingDojo.asm:PalmerText_Greeting#1	5a4db3f948	So, you've come{BR}this far!{PARA}As the Tower{BR}Tycoon, I'll have{PARA}to give you my{BR}best effort.{PARA}That's how the best{BR}trainers show{PARA}respect to each{BR}other.{PARA}By battling all-{BR}out as dedicated{PARA}students of{BR}#mon!	你终于来到这里了！{PARA}身为塔大亨，我必须拿出全部的实力。{PARA}顶尖的训练家，就是这样向彼此表达敬意的。{PARA}同为钻研宝可梦的人，让我们全力一战！	
+maps/FightingDojo.asm:LoreleiText_Greeting#1	189baf97de	Hello again,{BR}{PLAYER}.{PARA}We're on my home{BR}ground now.{PARA}I won't lose!	又见面了，{PLAYER}。{PARA}这次可是在我的主场。{PARA}我不会输的！	
+maps/FightingDojo.asm:AgathaText_Greeting#1	d356ddf75b	Hello, child.{PARA}You're still{BR}filling a #dex{PARA}for that old duff{BR}Oak?{PARA}#mon are for{BR}battling!{PARA}Show me your{BR}real talent{CONT}as a trainer!	你好啊，孩子。{PARA}你还在帮大木那个老家伙填图鉴吗？{PARA}宝可梦就是用来对战的！{PARA}让我看看你当训练家的真本事！	
+maps/FightingDojo.asm:WalkerText_Greeting#1	3d13a81c26	Hey there,{BR}{PLAYER}!{PARA}Seems like I just{BR}missed my son{PARA}Falkner here{BR}earlier…{PARA}How about if we{BR}battle instead?	嗨，{PLAYER}！{PARA}看来，我刚好跟儿子阿速错过了……{PARA}要不，换我来跟你打一场？	
+maps/FightingDojo.asm:YellowText_Greeting#1	b4dca91d9a	Hi, {PLAYER}!{PARA}Let me see…{PARA}Yes! You still{BR}take good care of{CONT}your #mon!{PARA}You've gotten{BR}stronger, but so{CONT}have I!	嗨，{PLAYER}！{PARA}我看看……{PARA}嗯！你还是把宝可梦照顾得很好！{PARA}你变强了，不过我也一样！	
+maps/FightingDojo.asm:BrockText_WinLoss#1	e349c228c9	I've lost again…{PARA}You aren't adven-{BR}turing around{CONT}for nothing!	我又输了……{PARA}你这一路的冒险，果然没有白费！	
+maps/FightingDojo.asm:MistyText_WinLoss#1	277e17a737	Wow! You're{BR}getting stronger{CONT}by the battle!	哇！你真是越打越强了！	
+maps/FightingDojo.asm:SurgeText_WinLoss#1	efa78530f8	You're very{BR}strong!{PARA}But I'll repay my{BR}debt someday!	你真是very strong！{PARA}不过，这笔账我总有一天要讨回来！	
+maps/FightingDojo.asm:ErikaText_WinLoss#1	1c7132792e	You have grown{BR}even stronger…	你变得更强了呢……	
+maps/FightingDojo.asm:JanineText_WinLoss#1	e4bca46d18	I lost today, but{BR}I'll win next time!	今天我输了，不过下次我一定会赢！	
+maps/FightingDojo.asm:SabrinaText_WinLoss#1	cfa643d7c8	I know… we will{BR}meet again some-{CONT}time.	我知道……我们总有一天会再见面的。	
+maps/FightingDojo.asm:BlaineText_WinLoss#1	1dbb4337de	Waaah! I've burned{BR}out again!	哇啊！我又燃烧殆尽了！	
+maps/FightingDojo.asm:BlueText_WinLoss#1	17131eab0f	Just as I{BR}expected!{PARA}No wonder you've{BR}become the{CONT}Champion…	不出我所料！{PARA}难怪你能当上冠军……	
+maps/FightingDojo.asm:FalknerText_WinLoss#1	37d2bc8bb4	Mmm… It's still a{BR}long way to become{CONT}the best trainer…	唔……要成为最强的训练家，路还长着呢……	
+maps/FightingDojo.asm:BugsyText_WinLoss#1	d34b3487c5	You must have{BR}studied a lot{CONT}about #mon!	你一定好好研究过宝可梦！	
+maps/FightingDojo.asm:WhitneyText_WinLoss#1	f5c028561f	You really are{BR}strong!{PARA}But I won't lose{BR}next time!	你真的好强哦！{PARA}不过，下次我绝对不会输的！	
+maps/FightingDojo.asm:MortyText_WinLoss#1	86b2a6e92b	I've lost again…{BR}You have something{PARA}more than just{BR}strength.	我又输了……你拥有的，不只是强大而已。	
+maps/FightingDojo.asm:ChuckText_WinLoss#1	efa9f6c955	Wahaha!{BR}A battle with you{CONT}is never boring!	哇哈哈！跟你对战，永远不会无聊！	
+maps/FightingDojo.asm:JasmineText_WinLoss#1	391b5e4651	True to your{BR}reputation…	果然名不虚传……	
+maps/FightingDojo.asm:PryceText_WinLoss#1	083777b826	Mmm… Impressive!	唔……了不起！	
+maps/FightingDojo.asm:ClairText_WinLoss#1	a64a7f55b0	Way to go.{BR}…{PARA}Now give it{BR}your all!	打得不错。……{PARA}接下来，也给我全力以赴！	
+maps/FightingDojo.asm:PalmerText_WinLoss#1	88c2b6a3f1	Bravo! I feel{BR}inspired in my{CONT}heart!	精彩！我内心深受鼓舞！	
+maps/FightingDojo.asm:LoreleiText_WinLoss#1	39d4a2733c	How dare you!	你好大的胆子！	
+maps/FightingDojo.asm:AgathaText_WinLoss#1	43a4c26fbc	Woo-hoo!	哎哟哟！	
+maps/FightingDojo.asm:WalkerText_WinLoss#1	45608afe7a	I was no match{BR}for you!	我不是你的对手啊！	
+maps/FightingDojo.asm:YellowText_WinLoss#1	18e69fc314	Hahaha!	哈哈哈！	
+maps/FightingDojo.asm:YellowText_Done#1	cf8329adac	I'm done battling{BR}for today.	今天的对战，我已经打完了。	
+maps/FightingDojo.asm:FightingDojoScheduleQuestionText#1	823d9488a8	It's a training{BR}schedule! Read it?	是修炼日程表！要看看吗？	
+maps/FightingDojo.asm:FightingDojoScheduleSundayText#1	b24cac8461	Sunday: Jasmine,{BR}Erika, Sabrina	星期日：阿蜜、莉佳、娜姿	
+maps/FightingDojo.asm:FightingDojoScheduleMondayText#1	b9ff5148fc	Monday: Falkner,{BR}Janine, ???	星期一：阿速、阿杏、？？？	
+maps/FightingDojo.asm:FightingDojoScheduleMondayWalkerText#1	eb16e5c7a7	Monday: Falkner,{BR}Janine, Walker	星期一：阿速、阿杏、阿翔	
+maps/FightingDojo.asm:FightingDojoScheduleTuesdayText#1	f751cc8cba	Tuesday: Pryce,{BR}Blaine, ???	星期二：柳伯、夏伯、？？？	
+maps/FightingDojo.asm:FightingDojoScheduleTuesdayLoreleiText#1	798ef844ad	Tuesday: Pryce,{BR}Blaine, Lorelei	星期二：柳伯、夏伯、科拿	
+maps/FightingDojo.asm:FightingDojoScheduleWednesdayText#1	86dfd0282f	Wednesday: Brock,{BR}Misty, Blue	星期三：小刚、小霞、青绿	
+maps/FightingDojo.asm:FightingDojoScheduleThursdayText#1	d365154175	Thursday: Bugsy,{BR}???, Morty	星期四：阿笔、？？？、松叶	
+maps/FightingDojo.asm:FightingDojoScheduleThursdayPalmerText#1	b947d6728f	Thursday: Bugsy,{BR}Palmer, Morty	星期四：阿笔、桄榔、松叶	
+maps/FightingDojo.asm:FightingDojoScheduleFridayText#1	d03cda94bf	Friday: Lt.Surge,{BR}???, Clair	星期五：马志士、？？？、小椿	
+maps/FightingDojo.asm:FightingDojoScheduleFridayYellowText#1	e2999a67d8	Friday: Lt.Surge,{BR}Yellow, Clair	星期五：马志士、小黄、小椿	

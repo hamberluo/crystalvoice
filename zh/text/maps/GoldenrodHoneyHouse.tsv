@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript#1	57c0e2e60a	My little brother{BR}takes Sweet Honey{PARA}and spreads it in{BR}tall grass.{PARA}#mon are{BR}enticed by it.{PARA}It tends to draw{BR}in #mon at the{PARA}same level as{BR}your own!{PARA}If you like it,{BR}I'm happy to sell{CONT}you some more.	我弟弟会拿甜甜蜜去，涂在高高的草丛里。{PARA}这样能把宝可梦引过来。{PARA}引来的宝可梦，等级往往跟自己的宝可梦差不多！{PARA}你喜欢的话，我很乐意再卖你一些。	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript.IntroText#1	89971af43e	My #mon is an{BR}expert at collect-{CONT}ing Sweet Honey.{PARA}I'll share some{BR}with you.	我的宝可梦是采甜甜蜜的高手。{PARA}分你一些吧。	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript.SellHoney#1	4bac05ed8a	Well, come again,{BR}honey!	好吧，下次再来哦，甜心！	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript.NotEnoughMoney#1	256aeea64d	You don't have{BR}enough money,{CONT}honey!	你的钱不够哦，甜心！	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript.SellText#1	a1205567b3	Would you like to{BR}buy some Sweet{PARA}Honey for attract-{BR}ing #mon?{CONT}Just ¥1000 each!	要不要买些甜甜蜜，用来引宝可梦？{PARA}一份只要¥1000！	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript.GoodbyeText#1	36c2bb22dc	Here you go,{BR}honey!	拿好哦，甜心！	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHousePokefanFScript.BagFullText#1	6f98271c0e	Oopsy! You have{BR}no room for it.	哎哟！你没有地方放了。	
+maps/GoldenrodHoneyHouse.asm:GoldenrodHoneyHouseButterfreeText#1	c695d06270	Butterfree: Freeh!	巴大蝶：呼哩——！	

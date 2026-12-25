@@ -1,0 +1,13 @@
+key	en_hash	en	zh	note
+maps/CeladonDeptStore4F.asm:PosterClerkText#1	885897abd4	Welcome! Would you{BR}like a poster?	欢迎光临！要不要来一张海报？	
+maps/CeladonDeptStore4F.asm:PosterClerkNoMoneyText#1	856856d082	You don't have{BR}enough money.	你的钱不够。	
+maps/CeladonDeptStore4F.asm:PosterClerkAlreadyBoughtText#1	01512f5be7	You bought that{BR}already.	这个你已经买过了。	
+maps/CeladonDeptStore4F.asm:BoughtMarillPosterText#1	a65e16c5ed	{PLAYER} bought{BR}Marill Poster.	{PLAYER}买了玛力露海报。	
+maps/CeladonDeptStore4F.asm:MarillPosterSentText#1	91a30e3c33	Marill Poster{BR}was sent home.	玛力露海报送到家里了。	
+maps/CeladonDeptStore4F.asm:BoughtClefairyPosterText#1	3a4d727ffe	{PLAYER} bought{BR}Clefairy Poster.	{PLAYER}买了皮皮海报。	
+maps/CeladonDeptStore4F.asm:ClefairyPosterSentText#1	ddfee477e9	Clefairy Poster{BR}was sent home.	皮皮海报送到家里了。	
+maps/CeladonDeptStore4F.asm:BoughtPikachuPosterText#1	744c269bc3	{PLAYER} bought{BR}Pikachu Poster.	{PLAYER}买了皮卡丘海报。	
+maps/CeladonDeptStore4F.asm:PikachuPosterSentText#1	3589569f73	Pikachu Poster{BR}was sent home.	皮卡丘海报送到家里了。	
+maps/CeladonDeptStore4F.asm:CeladonDeptStore4FSuperNerdText#1	bbd564696f	I'm here to buy{BR}Lovely Mail for{CONT}my girlfriend.	我来给女朋友买可爱邮件。	
+maps/CeladonDeptStore4F.asm:CeladonDeptStore4FYoungsterText#1	7da9f42669	This is the only{BR}place where you{PARA}can buy posters.{BR}I collect them!	只有这里才买得到海报。我一直在收集！	
+maps/CeladonDeptStore4F.asm:CeladonDeptStore4FDirectoryText#1	1922b1ffb8	Express Yourself{BR}With Gifts!{PARA}4F: Wiseman Gifts	用礼物表达心意吧！{PARA}4F：智者礼品	

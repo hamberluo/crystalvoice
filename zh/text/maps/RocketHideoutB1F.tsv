@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/RocketHideoutB1F.asm:RocketHideoutB1FBlackBeltRylan.SeenText#1	d91806f5ad	In Team Valor, we{BR}push our limits.{PARA}Strength is all{BR}that matters!	我们武勇队就是要挑战极限。{PARA}力量就是一切！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FBlackBeltRylan.Text#1	bf3cb6b15f	You've got guts…{PARA}Perhaps you should{BR}join Team Valor.	你很有胆量……{PARA}也许你该加入武勇队。	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FBlackBeltRylan.BeatenText#1	b9377b1c41	Your strength is{BR}superior…	你的力量更胜一筹……	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FScientistSanders#1	b8c8db282c	Leader Blanche ex-{BR}cels in strategy.{PARA}They decide where{BR}we are stationed.	布兰雪队长擅长谋略。{PARA}我们守在哪里，都由队长决定。	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FScientistSanders.SeenText#1	ca7bfc17ed	Team Mystic{BR}values strategy.{PARA}Only a strong mind{BR}could win here.	睿智队看重谋略。{PARA}只有头脑过人，才能在这里取胜。	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FScientistSanders.BeatenText#1	074b1e73bc	Your tactics are{BR}flawless!	你的战术无懈可击！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FPicnickerZane#1	ff0cf8e7e3	Spark would be{BR}impressed.{PARA}Let's see if you{BR}can keep going!	史帕克肯定会对你刮目相看的。{PARA}看看你还能走多远！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FPicnickerZane.SeenText#1	9cb4865d49	Team Instinct is{BR}all about trusting{CONT}your gut.{PARA}No time to think,{BR}just act!	灵犀队讲究的就是相信直觉。{PARA}没时间多想，动手就对了！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FPicnickerZane.BeatenText#1	da1b78d296	You've got that{BR}“spark”, alright.{PARA}Keep it alive!	你身上果然有“火花”。{PARA}别让它熄灭哦！	史帕克的名字 Spark 就是火花
+maps/RocketHideoutB1F.asm:RocketHideoutB1FBattleGirlSasha#1	b34e78d1ee	The flame of Valor{BR}burns within you.{PARA}Candela's trial{BR}will test your{CONT}limits.	武勇之火在你心中燃烧。{PARA}坎迪拉的试炼会考验你的极限。	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FBattleGirlSasha.SeenText#1	9a9104aaf8	Team Valor's all{BR}about passion and{CONT}taking risks.{PARA}Think you can{BR}match my in-{CONT}tensity?	武勇队讲的就是热情和冒险。{PARA}你觉得你的气势能跟我比吗？	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FBattleGirlSasha.BeatenText#1	8409843ae9	Your flame…{BR}Too bright!	你的火焰……太耀眼了！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FLassMavis#1	a455d2d3a5	Spark's battles{BR}are unpredictable.{PARA}Thats why I mix{BR}things up!	史帕克的对战总是出人意料。{PARA}所以我也要多变变花样！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FLassMavis.SeenText#1	6902d2a01c	My strategy?{PARA}Pure instinct and{BR}nothing more!	我的战术？{PARA}全凭直觉，没别的！	
+maps/RocketHideoutB1F.asm:RocketHideoutB1FLassMavis.BeatenText#1	568758a712	I guess your in-{BR}stinct is better{CONT}than mine.	看来你的直觉比我的更准。	

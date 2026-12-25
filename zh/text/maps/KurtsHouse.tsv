@@ -1,0 +1,27 @@
+key	en_hash	en	zh	note
+maps/KurtsHouse.asm:KurtsGranddaughter1#1	03866e4fec	The Slowpoke are{BR}gone… Were they{PARA}taken away by bad{BR}people?	呆呆兽都不见了……是被坏人带走了吗？	
+maps/KurtsHouse.asm:PokemonJournalProfWestwoodScript#1	04e45b34b2	#mon Journal{PARA}Special Feature:{BR}Prof.Westwood!{PARA}Prof.Westwood V{BR}teaches at Celadon{CONT}University.{PARA}His ancestor's re-{BR}search in 1925 led{PARA}to the development{BR}of modern #{CONT}Balls.	宝可梦日志{PARA}本期专题：西木博士！{PARA}西木博士五世，在玉虹大学任教。{PARA}他的先祖在1925年所做的研究，{PARA}促成了现代精灵球的诞生。	
+maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	676fbddc32	Hm? Who are you?{PARA}{PLAYER}, eh? You{BR}want me to make{CONT}some Balls?{PARA}Sorry, but that'll{BR}have to wait.{PARA}Do you know Team{BR}Rocket? Ah, don't{PARA}worry. I'll tell{BR}you anyhow.{PARA}Team Rocket's an{BR}evil gang that{PARA}uses #mon for{BR}their dirty work.{PARA}They're supposed{BR}to have disbanded{CONT}three years ago.{PARA}Anyway, they're at{BR}the well, cutting{PARA}off SlowpokeTails{BR}for sale!{PARA}So I'm going to{BR}go give them a{CONT}lesson in pain!{PARA}Hang on, Slowpoke!{BR}Old Kurt is on his{CONT}way!	嗯？你是谁？{PARA}你叫{PLAYER}啊？想让我给你做球？{PARA}抱歉，得先等一等。{PARA}你知道火箭队吗？算了，{PARA}不知道也没关系，我来告诉你。{PARA}火箭队是利用宝可梦干坏事的恶棍团伙。{PARA}三年前应该已经解散了才对。{PARA}可是他们现在就在井里，割下呆呆兽的尾巴拿去卖！{PARA}我这就去给他们一点颜色看看！{PARA}撑住啊，呆呆兽！老钢铁这就来救你们！	
+maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	92851428c3	Kurt: Hi, {PLAYER}!{PARA}You handled your-{BR}self like a real{CONT}hero at the well.{PARA}I like your style!{PARA}I would be honored{BR}to make Balls for{PARA}a trainer like{BR}you.{PARA}But first, you'll{BR}need Apricorns.{PARA}Here, take this{BR}Apricorn Box!	钢铁：嗨，{PLAYER}！{PARA}你在井里的表现，真像个大英雄。{PARA}我就喜欢你这股劲头！{PARA}能给你这样的训练家做球，是我的荣幸。{PARA}不过，得先有球果才行。{PARA}来，这个球果盒拿去吧！	
+maps/KurtsHouse.asm:KurtsHouseKurtBallsFromApricornsText#1	48ce0af7bd	Kurt: I make Balls{BR}from Apricorns.{PARA}Collect them from{BR}trees and bring{CONT}'em to me.{PARA}I'll make Balls{BR}out of them.	钢铁：我用球果来做球。{PARA}你从树上摘了球果，就拿来给我。{PARA}我会把它们做成球。	
+maps/KurtsHouse.asm:KurtsHouseKurtAskYouHaveAnApricornText#1	c729ab71bd	Kurt: You have an{BR}Apricorn for me?{PARA}Fine! I'll turn it{BR}into a Ball.	钢铁：你给我带球果来了？{PARA}好！我来把它做成球。	
+maps/KurtsHouse.asm:KurtsHouseKurtGetStartedText#1	950a6480ba	Kurt: I'll get{BR}started right now!	钢铁：我这就动手！	
+maps/KurtsHouse.asm:KurtsHouseKurtItWillTakeADayText#1	ab83e0daf9	Kurt: It'll take a{BR}while to make you{PARA}a Ball. Come back{BR}for it later.	钢铁：做一个球要花些时间。过些时候再来拿吧。	
+maps/KurtsHouse.asm:KurtsHouseKurtThatsALetdownText#1	e97ab6e8ac	Kurt: Oh…{BR}That's a letdown.	钢铁：唉……真扫兴。	
+maps/KurtsHouse.asm:KurtsHouseKurtDontBotherMeText#1	b079cc62fb	Kurt: I'm working!{BR}Don't bother me!	钢铁：我在干活！别来打扰我！	
+maps/KurtsHouse.asm:KurtsHouseKurtJustFinishedYourBallText#1	e2773a7225	Kurt: Ah, {PLAYER}!{BR}I just finished{CONT}your Ball. Here!	钢铁：哦，{PLAYER}！你的球刚刚做好。拿去！	
+maps/KurtsHouse.asm:KurtsHouseKurtTurnedOutGreatText#1	ae822b6d3b	Kurt: That turned{BR}out great.{PARA}Try catching{BR}#mon with it.	钢铁：这个球做得很好。{PARA}快拿它去捉宝可梦吧。	
+maps/KurtsHouse.asm:KurtsHouseKurtGranddaughterHelpingWorkFasterText#1	7d43197743	Kurt: Now that my{BR}granddaughter is{PARA}helping me, I can{BR}work much faster.	钢铁：现在有孙女帮忙，干活快多了。	
+maps/KurtsHouse.asm:KurtsHouseKurtWhatIsThatText#1	2b758eee5a	Wh-what is that?{PARA}I've never seen{BR}one before.{PARA}It looks a lot{BR}like a # Ball,{PARA}but it appears to{BR}be something else.{PARA}Let me check it{BR}for you.	这、这是什么？{PARA}我从来没见过这种东西。{PARA}样子很像精灵球，又好像不是。{PARA}我来帮你查一查吧。	
+maps/KurtsHouse.asm:KurtsHouseKurtImCheckingItNowText#1	b97cd7ce33	I'm checking it{BR}now.	我现在正在查。	
+maps/KurtsHouse.asm:KurtsHouseKurtAhHaISeeText#1	ae4fb3d4a7	Ah-ha! I see!{BR}So…	哦哦！原来如此！所以说……	
+maps/KurtsHouse.asm:KurtsHouseKurtThisBallStartedToShakeText#1	cc8893086e	{PLAYER}!{PARA}This Ball started{BR}to shake while I{CONT}was checking it.{PARA}There must be{BR}something to this!	{PLAYER}！{PARA}我查着查着，这颗球突然晃动起来了。{PARA}其中必有缘故！	
+maps/KurtsHouse.asm:KurtsGranddaughterLonelyText#1	245405399f	Grandpa's gone…{BR}I'm so lonely…	爷爷不在家……我好寂寞……	
+maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	38b3524102	The Slowpoke my{BR}dad gave me came{PARA}back! Its tail is{BR}growing back too!	爸爸送给我的呆呆兽回来了！{PARA}它的尾巴也开始长出来了！	
+maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	19493a5cbc	Dad works at Silph{BR}where he studies{CONT}# Balls.{PARA}I have to stay{BR}home with Grandpa{CONT}and Slowpoke.	爸爸在西尔佛公司研究精灵球。{PARA}所以我和爷爷、呆呆兽一起看家。	
+maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	543b5d3ea8	I get to help{BR}Grandpa now!{PARA}We'll make good{BR}Balls for you, so{CONT}please wait!	现在我可以帮爷爷的忙了！{PARA}我们会给你做出好球，请等一等哦！	
+maps/KurtsHouse.asm:KurtsGranddaughterFunText#1	e9cd4d8041	It's fun to make{BR}Balls!	做球真好玩！	
+maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	8f0c81e1ab	Grandpa's checking{BR}a Ball right now.{PARA}So I'm waiting{BR}till he's done.	爷爷正在查看一颗球。{PARA}所以我在等他弄完。	
+maps/KurtsHouse.asm:KurtsHouseSlowpokeText#1	0461d75613	Slowpoke: …{BR}Yawn?	呆呆兽：……哈欠？	
+maps/KurtsHouse.asm:KurtsHouseOakPhotoText#1	deb9ad9b86	…A young Prof.{BR}Oak?	……年轻时的大木博士？	
+maps/KurtsHouse.asm:KurtsHouseCelebiStatueText#1	07e00a56df	It's a statue of{BR}the forest's pro-{CONT}tector.	是森林守护神的雕像。	

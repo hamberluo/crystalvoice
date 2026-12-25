@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/BlackthornGym2F.asm:BlackthornGym2FBoulders.Fall#1	af14e64bfc	The boulder fell{BR}through!	大石头掉下去了！	
+maps/BlackthornGym2F.asm:GenericTrainerCooltrainermCody#1	bc186ae6e3	Members of our{BR}dragon-user clan{PARA}can use dragon{BR}#mon only after{PARA}our Master allows{BR}it.	我们龙之一族的人，{PARA}要得到师父的允许，才能使用龙宝可梦。	
+maps/BlackthornGym2F.asm:GenericTrainerCooltrainermCody.SeenText#1	0f5f6da8c8	It's not as if we{BR}all use Dragon-{CONT}type #mon.	我们也不是人人都用龙属性的宝可梦。	
+maps/BlackthornGym2F.asm:GenericTrainerCooltrainermCody.BeatenText#1	5ce44e692f	Rats! If only I{BR}had a dragon!	可恶！要是我有龙就好了！	
+maps/BlackthornGym2F.asm:GenericTrainerCooltrainerfFran#1	c7d443156b	Uh-oh… Clair is{BR}going to be mad…	糟了……小椿要生气了……	
+maps/BlackthornGym2F.asm:GenericTrainerCooltrainerfFran.SeenText#1	5adba7625a	I can't allow a{BR}nameless trainer{CONT}past me!{PARA}Clair would be{BR}livid if I did!	我不能放一个无名的训练家过去！{PARA}不然，小椿会大发雷霆的！	
+maps/BlackthornGym2F.asm:GenericTrainerCooltrainerfFran.BeatenText#1	9f88feef5b	Awww… I lost…	啊啊……我输了……	

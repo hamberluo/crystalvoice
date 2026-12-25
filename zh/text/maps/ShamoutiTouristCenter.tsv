@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/ShamoutiTouristCenter.asm:LarryScript.Done#1	6728c3b3bd	Now, I'd better{BR}get back to work.{PARA}If you'll excuse{BR}me.	好了，我该回去工作了。{PARA}先失陪了。	
+maps/ShamoutiTouristCenter.asm:LarryScript.RewardText#1	1ff5409afd	For me, the best{BR}part of traveling{PARA}is trying out the{BR}local dishes.{PARA}The restaurant{BR}nearby makes a{PARA}decadent dessert{BR}with Sweet Honey.{PARA}Let me share some{BR}with you.	对我来说，旅行最大的乐趣，{PARA}就是品尝当地的美食。{PARA}附近的餐厅有一道奢华的甜点，用的是甜甜蜜。{PARA}让我分一些给你吧。	
+maps/ShamoutiTouristCenter.asm:LarryScript.IntroText#1	0658968a59	Hello.{BR}I'm Larry.{PARA}My boss sent me{BR}out here on{PARA}business, but I{BR}may as well enjoy{PARA}myself while I'm{BR}at it.{PARA}I just ate at the{BR}Oasis Restaurant{CONT}in the hotel.{PARA}It whet my appe-{BR}tite for an even{CONT}stronger battle.{PARA}Care to join me?	你好。我叫青木。{PARA}老板派我来这里出差，{PARA}不过来都来了，不如顺便享受一下。{PARA}我刚在酒店的绿洲餐厅吃过饭。{PARA}这下胃口开了，想来一场更激烈的对战。{PARA}愿意陪我打一场吗？	
+maps/ShamoutiTouristCenter.asm:LarryScript.RematchText#1	a69fd29a5e	Hello again,{BR}{PLAYER}.{PARA}You already faced{BR}me, so I doubt{PARA}this will leave{BR}much of an impres-{CONT}sion on you.{PARA}In any case, shall{BR}we get started?	又见面了，{PLAYER}。{PARA}我们已经对战过了，{PARA}这次恐怕不会给你留下什么深刻的印象。{PARA}总之，我们开始吧？	
+maps/ShamoutiTouristCenter.asm:LarryScript.SeenText#1	451c68aba7	I, Larry, will be{BR}at your service.	在下青木，乐意奉陪。	
+maps/ShamoutiTouristCenter.asm:LarryScript.BeatenText#1	c6eae20b83	Well, I've had{BR}my fill…	好了，我已经饱了……	
+maps/ShamoutiTouristCenter.asm:LarryScript.RefusedText#1	a133f5cc89	Maybe another time{BR}when our schedules{CONT}align.	那就等我们都有空的时候，下次再说吧。	

@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/Route34IlexForestGate.asm:Route34IlexForestGateTeacher_GotSweetScent#1	6f1c8ef3b6	It's False Swipe.{PARA}It won't knock{BR}out wild #mon,{PARA}so they'll be{BR}easier to catch.	那是点到为止。{PARA}它不会把野生宝可梦打倒，捉起来就容易多了。	
+maps/Route34IlexForestGate.asm:Route34IlexForestGateTeacherText#1	0b5ed0f999	Oh, hello. You're{BR}making a #dex?{PARA}It must be hard to{BR}catch all those{CONT}#mon.{PARA}Here, take this{BR}TM.	哦，你好。你在填图鉴吗？{PARA}要捉那么多宝可梦，一定很辛苦吧。{PARA}来，这个招式学习器拿去吧。	
+maps/Route34IlexForestGate.asm:Route34IlexForestGateTeacher_ForestIsRestless#1	2a4df90334	Something's wrong{BR}in Ilex Forest…{PARA}You should stay{BR}away right now.	栎树林里好像不太对劲……{PARA}你现在最好别靠近。	
+maps/Route34IlexForestGate.asm:Route34IlexForestGateHeracrossText#1	794958cf6b	Heracross: Cross!	赫拉克罗斯：赫拉！	
+maps/Route34IlexForestGate.asm:Route34IlexForestGateLassText#1	ca3df81116	Did you see the{BR}shrine honoring{CONT}the protector?{PARA}It watches over{BR}the Forest from{CONT}across time.{PARA}I think that it{BR}must be a Grass-{CONT}type #mon.	你看到供奉守护神的神龛了吗？{PARA}它跨越时间，一直守护着这片森林。{PARA}我猜，它一定是草属性的宝可梦。	

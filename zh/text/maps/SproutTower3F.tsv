@@ -8,7 +8,7 @@ maps/SproutTower3F.asm:SproutTowerRivalOnlyCareAboutStrongText#1	261e499f0e	…{
 maps/SproutTower3F.asm:SproutTowerRivalUsedEscapeRopeText#1	60c3ab79c1	{RIVAL} used an{BR}Escape Rope!	{RIVAL}使用了离洞绳！	
 maps/SproutTower3F.asm:SageLiSeenText#1	df8e0207eb	So good of you to{BR}come here!{PARA}Sprout Tower is a{BR}place of training.{PARA}People and #mon{BR}test their bonds{PARA}to build a bright{BR}future together.{PARA}I am the final{BR}test.{PARA}Allow me to check{BR}the ties between{PARA}your #mon and{BR}you!	欢迎你来到这里！{PARA}喇叭芽之塔是修行之地。{PARA}人与宝可梦在此考验彼此的羁绊，一同开创光明的未来。{PARA}我就是最后的考验。{PARA}让我来看看，你和你的宝可梦之间的羁绊！	
 maps/SproutTower3F.asm:SageLiBeatenText#1	32004204cd	Ah, excellent!	啊，精彩！	
-maps/SproutTower3F.asm:SageLiTakeThisFlashText#1	09f378d21f	You and your #-{BR}mon should have{PARA}no problem using{BR}this move.{PARA}Take this Flash{BR}TM.	你和你的宝可梦，一定能用好这个招式。{PARA}收下这个闪光的招式学习器吧。	
+maps/SproutTower3F.asm:SageLiTakeThisFlashText#1	09f378d21f	You and your #-{BR}mon should have{PARA}no problem using{BR}this move.{PARA}Take this Flash{BR}TM.	你和你的宝可梦，一定能用好这个招式。{PARA}收下这个“闪光”招式学习器吧。	
 maps/SproutTower3F.asm:SageLiAfterBattleText#1	d8d6936da9	I hope you learn{BR}and grow from your{CONT}journey.	愿你在旅途中不断学习，不断成长。	
 maps/SproutTower3F.asm:SageJinSeenText#1	67b1bda692	I train to find{BR}enlightenment in{CONT}#mon!	我在修行，想从宝可梦身上找到开悟之道！	
 maps/SproutTower3F.asm:SageJinBeatenText#1	305582de90	My training is{BR}incomplete…	我的修行还不够……	

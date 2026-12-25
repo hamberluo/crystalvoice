@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+data/phone/text/alan_caller.asm:AlanGettingStrongerText#1	767dfb6c1d	My {RAM:wStringBuffer4}'s{BR}getting stronger,{PARA}exactly as I{BR}calculated!	我的{RAM:wStringBuffer4}越来越强了，{PARA}跟我计算的一模一样！	
+data/phone/text/alan_caller.asm:AlanDefeatedMonText#1	684ba6eb3e	By the way, we{BR}knocked out a wild{PARA}{RAM:wStringBuffer4} just{BR}the other day.{PARA}Studying up in{BR}advance worked!	对了，前几天我们打倒了野生的{RAM:wStringBuffer4}。{PARA}提前预习果然有用！	
+data/phone/text/alan_caller.asm:AlanLostAMonText#1	bbcb31c9b2	By the way, a wild{BR}{RAM:wStringBuffer4} escaped{CONT}on me yesterday.{PARA}A computational{BR}error on my part…	对了，昨天让野生的{RAM:wStringBuffer4}逃掉了。{PARA}是我计算失误……	
+data/phone/text/alan_caller.asm:AlanBattleRematchText#1	b699d4c815	I've studied quite{BR}a bit since then,{PARA}and I've gotten a{BR}lot better!{PARA}I'm hanging out on{BR}{RAM:wStringBuffer5}.{PARA}Can you come down{BR}for a battle?	那次以后，我学习了好多东西，{PARA}变得厉害多了！{PARA}我正在{RAM:wStringBuffer5}。{PARA}你能过来跟我对战吗？	
+data/phone/text/alan_caller.asm:AlanHangUpText#1	f7d5235c9a	See you later!	回头见！	
+data/phone/text/alan_caller.asm:AlanFoundItemText#1	9c7aa787e6	Hehehe, I picked{BR}up something nice!{PARA}You can have it!{BR}Why don't you come{PARA}to {RAM:wStringBuffer5}{BR}and pick it up?	嘿嘿嘿，我捡到好东西了！{PARA}可以送给你！要不要来{RAM:wStringBuffer5}拿？	
+data/phone/text/alan_caller.asm:AlanHaventPickedUpAnythingText#1	e1bb9f1590	I haven't picked{BR}up anything yet.{PARA}I'll call you if I{BR}find something.	我还什么都没捡到。{PARA}找到了东西，我会打给你的。	
+data/phone/text/alan_caller.asm:AlanReminderText#1	db61c1a93d	If we don't battle{BR}soon, I'll forget{CONT}my strategy!{PARA}I'm waiting on{BR}{RAM:wStringBuffer5}!	再不快点对战，我就要把战术忘光了！{PARA}我在{RAM:wStringBuffer5}等你！	
+data/phone/text/alan_caller.asm:AlanComePickUpGiftText#1	c6f4b5d776	I have to do my{BR}homework, so can{PARA}you come get your{BR}gift right away?{PARA}I'm waiting on{BR}{RAM:wStringBuffer5}!	我还得写作业呢，{PARA}你能不能马上来拿礼物？{PARA}我在{RAM:wStringBuffer5}等你！	

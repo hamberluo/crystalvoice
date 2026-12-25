@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+data/phone/text/gina_caller.asm:GinaGettingInSyncWithMonText#1	0dbf53e26c	My {RAM:wStringBuffer4} and{BR}I are getting more{PARA}in sync with each{BR}other.	我跟我的{RAM:wStringBuffer4}，越来越合拍了。	
+data/phone/text/gina_caller.asm:GinaDefeatedMonText#1	5794fc2e1a	We battled a wild{BR}{RAM:wStringBuffer4} and{PARA}managed to drop it{BR}in a close match.{PARA}We're getting into{BR}the groove!	我们跟野生的{RAM:wStringBuffer4}对战，{PARA}打得难分难解，最后总算赢了。{PARA}我们渐渐找到感觉了！	
+data/phone/text/gina_caller.asm:GinaLostAMonText#1	174492d805	But, you know?{PARA}I still haven't{BR}caught {RAM:wStringBuffer4}.{PARA}It's getting past{BR}frustrating…	可是，你知道吗？{PARA}我还是没捉到{RAM:wStringBuffer4}。{PARA}已经不只是着急了……	
+data/phone/text/gina_caller.asm:GinaBattleRematchText#1	1f410154ba	Would you be my{BR}practice partner{CONT}again sometime?{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}.{PARA}…Could you take it{BR}a little easier on{CONT}me next time?	可以再陪我练习一次吗？{PARA}我会在{RAM:wStringBuffer5}等你。{PARA}……下次能不能稍微手下留情一点？	
+data/phone/text/gina_caller.asm:GinaHangUpText#1	e43b97ab62	Bye! Let's chat{BR}again!	拜拜！下次再聊吧！	
+data/phone/text/gina_caller.asm:GinaRocketTakeoverRumorText#1	50953c9e60	Have you heard{BR}about Team Rocket?{PARA}They've taken over{BR}the Radio Tower in{CONT}Goldenrod.{PARA}Are the people{BR}inside safe?	你听说火箭队的事了吗？{PARA}他们把满金的电台占领了。{PARA}里面的人没事吧？	
+data/phone/text/gina_caller.asm:GinaFoundItemText#1	e6d5c0743e	I picked up some-{BR}thing nice today.{PARA}I want you to have{BR}it, so I called!{PARA}You will come for{BR}it, won't you?{PARA}{RAM:wStringBuffer5} is{BR}where I am.	今天，我捡到了一样好东西。{PARA}我想送给你，所以就打来了！{PARA}你会来拿的吧？{PARA}我在{RAM:wStringBuffer5}。	
+data/phone/text/gina_caller.asm:GinaHaventFoundAnythingYetText#1	cac0fb837a	Sorry, I haven't{BR}found anything{PARA}useful yet…{BR}I promise, if I{PARA}find anything, you{BR}can have it!	对不起，我还没找到什么有用的东西……{PARA}我保证，要是找到了什么，就送给你！	
+data/phone/text/gina_caller.asm:GinaReminderText#1	208f086c36	Oh, {PLAYER}!{BR}How soon can I{PARA}expect to see you{BR}for our battle?{PARA}Don't forget,{BR}{RAM:wStringBuffer5}!	啊，{PLAYER}！你什么时候能来跟我对战呀？{PARA}别忘了，在{RAM:wStringBuffer5}！	
+data/phone/text/gina_caller.asm:GinaComePickUpText#1	ca4b794bda	I'm getting really{BR}impatient, waiting{PARA}to give you my{BR}present!{PARA}Hurry over to{BR}{RAM:wStringBuffer5}!	我等着送你礼物，都快等不及了！{PARA}快到{RAM:wStringBuffer5}来！	

@@ -1,0 +1,20 @@
+key	en_hash	en	zh	note
+maps/Route42.asm:GenericTrainerHikerBenjamin#1	ac9def0510	Losing feels in-{BR}significant if you{PARA}look up at the big{BR}sky!	抬头看看辽阔的天空，输了也不算什么了！	
+maps/Route42.asm:GenericTrainerPokemaniacShane#1	ae39921dc6	You're working on{BR}a #dex?{PARA}Wow, you must know{BR}some pretty rare{CONT}#mon!{PARA}May I please see{BR}it. Please?	你在填图鉴啊？{PARA}哇，那你一定认识很多稀有的宝可梦！{PARA}能不能让我看看？求你了！	
+maps/Route42.asm:Route42LyraGreetingText#1	171337c4bd	Lyra: Hi, {PLAYER}!{PARA}What a coinci-{BR}dence. I was just{PARA}studying the eff-{BR}ects of the recent{PARA}avalanche on wild{BR}#mon.{PARA}So you're heading{BR}to Mahogany Town{PARA}for another Gym{BR}Badge?{PARA}Then I have a{BR}present for you!{PARA}But you'll have to{BR}beat me first!	琴音：嗨，{PLAYER}！{PARA}真巧啊！我正在调查，{PARA}前阵子的雪崩对野生宝可梦有什么影响。{PARA}你是要去卡吉镇拿下一枚道馆徽章吧？{PARA}那我有礼物要送你！{PARA}不过，你得先赢了我才行！	
+maps/Route42.asm:Route42LyraWinText#1	c20dd1d96c	You've earned this{BR}gift!	这份礼物，是你应得的！	
+maps/Route42.asm:Route42LyraLossText#1	8bd509d1fe	Better luck next{BR}time…	下次加油吧……	
+maps/Route42.asm:Route42LyraPresentText#1	6612fd76fe	Lyra: Wow, you're{BR}getting really{CONT}strong, {PLAYER}!{PARA}I'm sure you can{BR}beat the Mahogany{CONT}Gym Leader.{PARA}And then you can{BR}use this!	琴音：哇，{PLAYER}，你真是越来越强了！{PARA}你一定能打败卡吉道馆的馆主。{PARA}到时候，这个就能派上用场了！	
+maps/Route42.asm:Route42LyraWhirlpoolText#1	e8b7e1c70f	Lyra: That's{BR}Whirlpool.{PARA}Teach it to a{BR}#mon to get{CONT}across wild water.{PARA}I should get{BR}going. It was{PARA}nice seeing you,{BR}{PLAYER}!{PARA}Bye now!	琴音：那是潮旋。{PARA}教给宝可梦，就能渡过湍急的水面。{PARA}我也该走了。能见到你真开心，{PLAYER}！{PARA}拜拜！	
+maps/Route42.asm:FisherTully1SeenText#1	ddb8418a4b	Let me demonstrate{BR}the power of the{CONT}#mon I caught!	让你见识一下，我钓上来的宝可梦有多厉害！	
+maps/Route42.asm:FisherTully1BeatenText#1	6d497aafaa	What? That's not{BR}right.	什么？不应该啊。	
+maps/Route42.asm:FisherTullyAfterBattleText#1	0820145026	I want to become{BR}the trainer Champ{PARA}using the #mon{BR}I caught.{PARA}That's the best{BR}part of fishing!	我要靠自己钓上来的宝可梦，当上训练家冠军。{PARA}这才是钓鱼最大的乐趣！	
+maps/Route42.asm:HikerBenjaminSeenText#1	45fde4701d	Ah, it's good to{BR}be outside!{CONT}I feel so free!	啊，在户外真好！感觉好自由！	
+maps/Route42.asm:HikerBenjaminBeatenText#1	fdfd910dcb	Gahahah!	嘎哈哈！	
+maps/Route42.asm:PokemaniacShaneSeenText#1	419f4893a3	HEY!{PARA}This is my secret{BR}place! Get lost,{CONT}you outsider!	喂！{PARA}这里是我的秘密基地！外人快走开！	
+maps/Route42.asm:PokemaniacShaneBeatenText#1	efb5c159cb	I should have used{BR}my Moon Stone…	早知道就用月之石了……	
+maps/Route42.asm:Route42OfficerText#1	c690c6c7b2	Sorry, you can't{BR}come this way.{PARA}There's been an{BR}avalanche on{CONT}Mt.Mortar.{PARA}We're still clear-{BR}ing the rubble.	抱歉，这边不能通行。{PARA}擂钵山发生了雪崩。{PARA}我们还在清理落石。	
+maps/Route42.asm:Route42Sign1Text#1	b40f15db54	Route 42{PARA}Ecruteak City -{BR}Mahogany Town	42号道路{PARA}缘朱市～卡吉镇	
+maps/Route42.asm:MtMortarSign1Text#1	b73e82c84b	Mt.Mortar{PARA}Waterfall Cave{BR}Inside	擂钵山{PARA}内有瀑布洞窟	
+maps/Route42.asm:MtMortarSign2Text#1	b73e82c84b	Mt.Mortar{PARA}Waterfall Cave{BR}Inside	擂钵山{PARA}内有瀑布洞窟	
+maps/Route42.asm:Route42Sign2Text#1	b40f15db54	Route 42{PARA}Ecruteak City -{BR}Mahogany Town	42号道路{PARA}缘朱市～卡吉镇	

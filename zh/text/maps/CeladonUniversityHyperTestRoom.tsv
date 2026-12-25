@@ -1,0 +1,31 @@
+key	en_hash	en	zh	note
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.WrongAnswer#1	a499e09233	I'm sorry, that's{BR}incorrect!{PARA}You may try and{BR}retake the Hyper{CONT}Test tomorrow.	很遗憾，答错了！{PARA}你可以明天再来挑战极限测试。	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.GreetingText#1	6596458aa1	Prof.Westwood?{BR}That would be me.	找西木博士？我就是。	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.IntroText#1	a27cfe2d95	A researcher{BR}extraordinaire!{PARA}My findings are{BR}second to none.{PARA}No doubt I'll win{BR}a commendation{CONT}before long…	我是超一流的研究员！{PARA}我的研究成果无人能及。{PARA}用不了多久，我一定会得到表彰……	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.QuestionText#1	e75a5e5257	Ahem. What was{BR}that?{PARA}You came to take{BR}the Celadon Univ-{CONT}ersity Hyper Test?	咳咳。你说什么？{PARA}你是来参加玉虹大学极限测试的？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.BeginText#1	4273bef6da	Excellent!{PARA}The Hyper Test is{BR}a series of six{CONT}questions, testing{PARA}all of your senses{BR}under pressure!{PARA}If you pass, you'll{BR}receive a prize{PARA}worthy of our{BR}university!	好极了！{PARA}极限测试一共有六道题，{PARA}在压力之下考验你的所有感官！{PARA}通过的话，就能得到配得上我们大学的奖品！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.CorrectText#1	4dc6a9df67	Correct!	答对了！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question1IntroText#1	e678703fc9	Question 1:{BR}Look closely!	第1题：仔细看！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question1QuestionText#1	769296cf8e	What #mon's sil-{BR}houette is this?	这是哪只宝可梦的剪影？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question2IntroText#1	37edc2ae2f	Question 2:{BR}Listen carefully!	第2题：仔细听！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question2QuestionText#1	ccabd3052b	What #mon's cry{BR}is this?	这是哪只宝可梦的叫声？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question3IntroText#1	6e833ffac2	Question 3:	第3题：	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question3QuestionText#1	fd5dc38d6a	Which medicine{BR}tastes bitter?	哪种药吃起来是苦的？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question4IntroText#1	f91518151c	Question 4:	第4题：	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question4QuestionText#1	fcd57e6e04	Which #mon{BR}has Dry Skin?	哪只宝可梦有干燥皮肤特性？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question5IntroText#1	ec0c7ade51	Question 5:	第5题：	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question5QuestionText#1	f2903c4397	Which Berry{BR}smells blue?	哪种树果闻起来是蓝色的？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question6IntroText#1	724d8a4c1a	Question 6:{BR}Think wisely!	第6题：好好想想！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.Question6QuestionText#1	25215f00d4	Who is the most{BR}accomplished{CONT}professor?	成就最高的博士是谁？	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.CongratulationsText#1	3ae74cde06	Congratulations!{PARA}You passed the{BR}Hyper Test with{CONT}flying colors!{PARA}Here's your prize--{BR}a uniquely bred{PARA}Magikarp that{BR}knows Dragon Rage!	恭喜你！{PARA}你以优异的成绩通过了极限测试！{PARA}这是奖品，{PARA}一只经过特别培育、会用龙之怒的鲤鱼王！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.TestOverText#1	fd084298d9	Our students have{BR}the tenacity of a{PARA}Magikarp strugg-{BR}ling to evolve.{CONT}And so do you!	我们的学生，就像拼命想要进化的鲤鱼王一样顽强。{PARA}你也一样！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.PartyAndBoxFullText#1	cc85740cb6	Oh no! Your party{BR}and Box are full…	哎呀！你的队伍和盒子都满了……	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.RefusedText#1	b449cfc41d	Well, if you're{BR}certain.	好吧，你决定了就行。	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.AlreadyTookText#1	b708967b16	But you already{BR}attempted the test{CONT}today!{PARA}You may retake{BR}it tomorrow.	你今天已经参加过测试了！{PARA}明天可以再来挑战。	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomScientistText#1	8c343140cf	The Hyper Test is{BR}a rite of passage{PARA}for all Celadon{BR}University grad-{CONT}uates.{PARA}It tests all of{BR}their faculties to{CONT}the utmost!	每个玉虹大学的毕业生，都要过极限测试这一关。{PARA}它会把所有的能力都考验到极致！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin1Text#1	b1ce8bd5f9	I'll pass the Hyper{BR}Test before you!	我会比你先通过极限测试的！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin2Text#1	066b7ecad8	No, I'll pass the{BR}Hyper Test before{CONT}you!	不对，我才会比你先通过极限测试！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomMagikarpSign#1	d2917ff5c2	A Magikarp is{BR}swimming around.	有一只鲤鱼王在游来游去。	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomBookshelf1Text#1	cb1e272719	This book has a{BR}bookmark in it.{PARA}Someone's not done{BR}with it yet!	这本书里夹着书签。{PARA}看来还有人没读完！	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomBookshelf2Text#1	bee5f665df	It's a copy of{BR}Nintendo Power!{PARA}A Pikachu picture{BR}fills the front{CONT}cover.	这是一本《任天堂力量》！{PARA}封面上是大大的皮卡丘。	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomComputer#1	e2be581d45	There's a file on{BR}the desktop named{CONT}questions.txt.{PARA}Better not cheat!	桌面上有个文件，叫questions.txt。{PARA}还是别作弊了！	

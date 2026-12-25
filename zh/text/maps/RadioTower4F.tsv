@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/RadioTower4F.asm:RadioTower4FDJMaryScript#1	38853688aa	Mary: Why? Why do{BR}I have to suffer{CONT}through this?{PARA}Meowth, help me!	胡桃：为什么？为什么我要受这种罪？{PARA}喵喵，救救我！	ok DJ Mary is 胡桃
+maps/RadioTower4F.asm:RadioTower4FDJMaryScript.ClearedRockets#1	65ff31a5f5	Mary: It's just{BR}right for #mon{PARA}that know Fairy-{BR}type moves.	胡桃：它最适合会用妖精属性招式的宝可梦了。	ok DJ Mary is 胡桃
+maps/RadioTower4F.asm:GenericTrainerGruntM10#1	a5616b49e8	I don't believe{BR}it! I was beaten!	我不相信！我居然输了！	
+maps/RadioTower4F.asm:GenericTrainerProton1#1	886f30f108	You've earned my{BR}respect, so here's{CONT}some advice.{PARA}It's not too late.{BR}You can still turn{CONT}back.	你赢得了我的敬意，我就给你一个忠告。{PARA}现在还不晚。你还可以回头。	
+maps/RadioTower4F.asm:GenericTrainerGruntF4#1	ba4db945a5	I love my{BR}beautiful self!{PARA}Who cares about{BR}#mon?	我最爱美丽的自己！{PARA}谁管什么宝可梦啊？	
+maps/RadioTower4F.asm:GenericTrainerRocketScientistRich#1	fc70cf8493	Do you honestly{BR}believe you can{CONT}stop Team Rocket?	你真的以为，你能阻止火箭队吗？	
+maps/RadioTower4F.asm:RadioTower4FFisherText#1	c481526889	I listened to the{BR}radio while I was{CONT}at the ruins.{PARA}I heard a strange{BR}broadcast there.	我在遗迹的时候，听了收音机。{PARA}那里能收到一个奇怪的广播。	
+maps/RadioTower4F.asm:RadioTower4FDJMaryText_ClearedRockets#1	cb25bf6c18	Mary: Oh! You're{BR}my little savior!{PARA}Will you take this{BR}as my thanks?	胡桃：哦！你是我的小救星！{PARA}这是我的谢礼，你愿意收下吗？	ok DJ Mary is 胡桃
+maps/RadioTower4F.asm:RadioTower4FDJMaryText_After#1	53c26f8cd8	Mary: Please tune{BR}into me on Prof.{PARA}Oak's #mon Talk{BR}show.	胡桃：请收听《大木博士的宝可梦讲座》，{PARA}我在节目里等你哦。	ok DJ Mary is 胡桃
+maps/RadioTower4F.asm:RadioTowerMeowthText#1	ef2482f8b4	Meowth: Meowth…	喵喵：喵……	
+maps/RadioTower4F.asm:GruntM10SeenText#1	6da83b7cec	You plan to rescue{BR}the Director?{PARA}That won't be pos-{BR}sible because I'm{CONT}going to beat you!	你打算去救台长？{PARA}不可能，因为我会打败你！	
+maps/RadioTower4F.asm:GruntM10BeatenText#1	8737951c09	No! Unbelievable!	不！难以置信！	
+maps/RadioTower4F.asm:Proton1SeenText#1	a18c0adabb	Stop! I'm known as{BR}the Team Rocket{CONT}fortress!{PARA}You're not taking{BR}another step!	站住！我可是人称火箭队铜墙铁壁的男人！{PARA}一步也不会让你再往前走！	
+maps/RadioTower4F.asm:Proton1BeatenText#1	ef63f012ac	The fortress came{BR}down!	铜墙铁壁倒塌了！	
+maps/RadioTower4F.asm:GruntF4SeenText#1	bd0a6de80b	Don't I think{BR}#mon are cute?{PARA}I'll think my{BR}#mon are cute--{PARA}after they beat{BR}yours!	觉不觉得宝可梦可爱？{PARA}等我的宝可梦打败你的，我就会觉得它们可爱！	
+maps/RadioTower4F.asm:GruntF4BeatenText#1	758273ed51	Oh, no! They're so{BR}useless!	啊，不！它们太没用了！	
+maps/RadioTower4F.asm:RocketScientistRichSeenText#1	4042bf8dd3	Most excellent.{PARA}This Radio Tower{BR}will fulfill our{CONT}grand design.	妙极了。{PARA}有了这座广播塔，我们的宏伟计划就能实现。	
+maps/RadioTower4F.asm:RocketScientistRichBeatenText#1	6c8827fe64	Hmmm…{PARA}All grand plans{BR}come with snags.	唔……{PARA}再宏伟的计划，也难免出点岔子。	
+maps/RadioTower4F.asm:RadioTower4FProductionSignText#1	43464b9f63	4F Production	4F 制作部	
+maps/RadioTower4F.asm:RadioTower4FStudio2SignText#1	b852d8b6bd	4F Studio 2	4F 第2录音室	

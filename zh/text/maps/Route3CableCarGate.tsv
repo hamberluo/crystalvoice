@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/Route3CableCarGate.asm:Route3CableCarGateReceptionistScript.ReadyToGoUpText#1	48f2836cf3	The cable car is{BR}ready to go up.{PARA}Would you like{BR}to be on it?	上山的缆车可以出发了。{PARA}要搭乘吗？	
+maps/Route3CableCarGate.asm:Route3CableCarGateReceptionistScript.AnotherTimeText#1	b16858e3e7	Please ride with{BR}us another time.	欢迎下次再来搭乘。	
+maps/Route3CableCarGate.asm:Route3CableCarGateReceptionistScript.StepThisWayText#1	5aaaa824c1	Please step this{BR}way.	请往这边走。	
+maps/Route3CableCarGate.asm:Route3CableCarGateNurseScript.SkipIntro#1	9f845d025b	Your #mon{BR}are fully healed.	你的宝可梦已经完全恢复了。	
+maps/Route3CableCarGate.asm:Route3CableCarGateNurseScript.IntroText#1	8bef76d1bb	Hello!{BR}Welcome to our{CONT}#mon Ce--{PARA}Oops! Sorry,{BR}force of habit.{PARA}This used to be{BR}the #mon Center{CONT}where I worked.{PARA}It's a cable car{BR}station now,{CONT}but even so,	你好！欢迎来到宝可梦中……{PARA}哎呀！对不起，说习惯了。{PARA}这里以前是宝可梦中心，我就在这里工作。{PARA}现在变成了缆车站，不过呢，	
+maps/Route3CableCarGate.asm:Route3CableCarGateNurseScript.HealText#1	ca1b72be8f	I can heal your{BR}#mon to perfect{CONT}health.	我可以帮你把宝可梦完全治好。	
+maps/Route3CableCarGate.asm:Route3CableCarGatePokefanMText#1	adf91b7ffc	A few years ago{BR}I sold a weird-{PARA}colored Magikarp{BR}to this boy…{PARA}I thought there{BR}was something{CONT}wrong with it.{PARA}Turns out it was{BR}a rare shiny{CONT}#mon!{PARA}I could have made{BR}a lot more money!	几年前，我把一只颜色奇怪的鲤鱼王卖给一个男孩……{PARA}我还以为它有什么毛病呢。{PARA}原来那是稀有的异色宝可梦！{PARA}早知道就能多赚好多钱了！	
+maps/Route3CableCarGate.asm:Route3CableCarGateYoungsterText#1	357544ea43	Many trainers are{BR}on the mountain.{PARA}Many wild #mon{BR}too.{PARA}You never know who{BR}or what you'll en-{CONT}counter.	山上有很多训练家，{PARA}也有很多野生宝可梦。{PARA}谁也不知道会遇到什么人，什么宝可梦。	

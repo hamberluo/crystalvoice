@@ -64,6 +64,118 @@ data/text/common.asm:_ForYourMonSendsText#1	6a074288d0	For {RAM:wPlayerTrademonS
 data/text/common.asm:_OTSendsText#1	ace569e82b	{RAM:wOTTrademonSenderName} sends{BR}{RAM:wOTTrademonSpeciesName}.	{RAM:wOTTrademonSenderName}送来了{RAM:wOTTrademonSpeciesName}。	
 data/text/common.asm:_WillTradeText#1	c147ba6d25	{RAM:wOTTrademonSenderName} will{BR}trade {RAM:wOTTrademonSpeciesName}	{RAM:wOTTrademonSenderName}要用{RAM:wOTTrademonSpeciesName}	
 data/text/common.asm:_ForYourMonWillTradeText#1	7eee14e06e	for {RAM:wPlayerTrademonSenderName}'s{BR}{RAM:wPlayerTrademonSpeciesName}.	来交换{RAM:wPlayerTrademonSenderName}的{RAM:wPlayerTrademonSpeciesName}。	
+data/text/common.asm:_OPT_IntroText1#1	b106a9cb17	{BR}Mary: Prof.Oak's	{BR}胡桃：大木博士的	ok, one radio line; DJ Mary is 胡桃
+data/text/common.asm:_OPT_IntroText2#1	30dc5f61f6	{BR}#mon Talk!	{BR}宝可梦讲座！	break: one radio line
+data/text/common.asm:_OPT_IntroText3#1	0a13f503d8	{BR}With me, Mary!	{BR}由我胡桃主持！	ok, one radio line; DJ Mary is 胡桃
+data/text/common.asm:_OPT_OakText1#1	0d8aa287fa	{BR}Oak: {RAM:wMonOrItemNameBuffer}	{BR}大木博士：{RAM:wMonOrItemNameBuffer}	break: one radio line
+data/text/common.asm:_OPT_OakText2#1	7b3a536e65	{BR}may be seen around	{BR}可能会出现在	break: one radio line
+data/text/common.asm:_OPT_OakText3#1	01cab6a811	{BR}{RAM:wStringBuffer1}.	{BR}{RAM:wStringBuffer1}一带。	break: one radio line
+data/text/common.asm:_OPT_MaryText1#1	6e453cd812	{BR}Mary: {RAM:wStringBuffer1}'s	{BR}胡桃：{RAM:wStringBuffer1}呢，	ok, one radio line; DJ Mary is 胡桃
+data/text/common.asm:OPT_SweetAdorably#1	d09d4d84db	{BR}sweet and adorably	{BR}甜甜的，惹人怜爱，	break: one radio line
+data/text/common.asm:OPT_WigglySlickly#1	fb3e3e9c9f	{BR}wiggly and slickly	{BR}扭来扭去，滑溜溜的，	break: one radio line
+data/text/common.asm:OPT_AptlyNamed#1	b135447f52	{BR}aptly named and	{BR}名字起得真贴切，	break: one radio line
+data/text/common.asm:OPT_UndeniablyKindOf#1	b8de80896e	{BR}undeniably kind of	{BR}谁都没法否认，	break: one radio line
+data/text/common.asm:OPT_Unbearably#1	e868793693	{BR}so, so unbearably	{BR}实在让人受不了，	break: one radio line
+data/text/common.asm:OPT_WowImpressively#1	7d06537e58	{BR}wow, impressively	{BR}哇，太了不起了，	break: one radio line
+data/text/common.asm:OPT_AlmostPoisonously#1	1159501a6f	{BR}almost poisonously	{BR}简直像中了毒，	break: one radio line
+data/text/common.asm:OPT_Sensually#1	dc5baf003b	{BR}ooh, so sensually	{BR}哦哦，好有韵味，	break: one radio line
+data/text/common.asm:OPT_Mischievously#1	a6b6548c92	{BR}so mischievously	{BR}调皮得不得了，	break: one radio line
+data/text/common.asm:OPT_Topically#1	62d5f08d9b	{BR}so very topically	{BR}正是热门话题，	break: one radio line
+data/text/common.asm:OPT_Addictively#1	f59d6c56f4	{BR}sure addictively	{BR}看着看着就上瘾，	break: one radio line
+data/text/common.asm:OPT_LooksInWater#1	8fe6742fae	{BR}looks in water is	{BR}在水里的样子，	break: one radio line
+data/text/common.asm:OPT_EvolutionMustBe#1	8a3824245c	{BR}evolution must be	{BR}进化的时候肯定	break: one radio line
+data/text/common.asm:OPT_Provocatively#1	5277b8c7e2	{BR}provocatively	{BR}很会挑逗人心，	break: one radio line
+data/text/common.asm:OPT_FlippedOut#1	97976896e6	{BR}so flipped out and	{BR}一副疯癫的样子，	break: one radio line
+data/text/common.asm:OPT_HeartMeltingly#1	ac3fe57501	{BR}heart-meltingly	{BR}让人心都融化了，	break: one radio line
+data/text/common.asm:OPT_Cute#1	9f5ca0275d	{BR}cute.	{BR}很可爱。	break: one radio line
+data/text/common.asm:OPT_Weird#1	79ec2b5c35	{BR}weird.	{BR}很古怪。	break: one radio line
+data/text/common.asm:OPT_Pleasant#1	a82057cb54	{BR}pleasant.	{BR}很讨人喜欢。	break: one radio line
+data/text/common.asm:OPT_BoldSortOf#1	a84fcee367	{BR}bold, sort of.	{BR}算是很大胆吧。	break: one radio line
+data/text/common.asm:OPT_Frightening#1	b56fe0d55d	{BR}frightening.	{BR}很吓人。	break: one radio line
+data/text/common.asm:OPT_SuaveDebonair#1	f59401bf22	{BR}suave & debonair!	{BR}很潇洒，很有风度！	break: one radio line
+data/text/common.asm:OPT_Powerful#1	253be0bdb7	{BR}powerful.	{BR}很强大。	break: one radio line
+data/text/common.asm:OPT_Exciting#1	2020ad366a	{BR}exciting.	{BR}很让人兴奋。	break: one radio line
+data/text/common.asm:OPT_Groovy#1	00bbecb9f8	{BR}groovy!	{BR}很时髦！	break: one radio line
+data/text/common.asm:OPT_Inspiring#1	4166c6b37f	{BR}inspiring.	{BR}很鼓舞人心。	break: one radio line
+data/text/common.asm:OPT_Friendly#1	ac1044b81c	{BR}friendly.	{BR}很友好。	break: one radio line
+data/text/common.asm:OPT_HotHotHot#1	01fd28b32b	{BR}hot, hot, hot!	{BR}很火，很火，很火！	break: one radio line
+data/text/common.asm:OPT_Stimulating#1	0752263da2	{BR}stimulating.	{BR}很刺激。	break: one radio line
+data/text/common.asm:OPT_Guarded#1	ee5b47414b	{BR}guarded.	{BR}很有戒心。	break: one radio line
+data/text/common.asm:OPT_Lovely#1	236701edd6	{BR}lovely.	{BR}很迷人。	break: one radio line
+data/text/common.asm:OPT_Speedy#1	d8b5271c5b	{BR}speedy.	{BR}很敏捷。	break: one radio line
+data/text/common.asm:_OPT_PokemonChannelText#1	6c5ebe2dbf	#mon	宝可梦	
+data/text/common.asm:_BenIntroText1#1	9dd8156e59	{BR}Ben: #mon Music	{BR}阿本：宝可梦音乐	break: one radio line
+data/text/common.asm:_BenIntroText2#1	587cd42176	{BR}Channel! ♪	{BR}频道！♪	break: one radio line
+data/text/common.asm:_BenIntroText3#1	b9ff951c63	{BR}It's me, DJ Ben! ♪	{BR}我是DJ阿本！♪	break: one radio line
+data/text/common.asm:_FernIntroText1#1	deeb80703e	{BR}Fern: #music! ♪	{BR}阿蕨：宝可梦音乐！♪	break: one radio line
+data/text/common.asm:_FernIntroText2#1	7a16bcd27e	{BR}With DJ Fern! ♪	{BR}由DJ阿蕨为你主持！♪	break: one radio line
+data/text/common.asm:_BenFernText1#1	b3b92e8a32	{BR}Today's {DAY},	{BR}今天是{DAY}，	break: one radio line
+data/text/common.asm:_BenFernText2A#1	7a9c9cd3bb	{BR}so let's jam to	{BR}一起来嗨唱	break: one radio line
+data/text/common.asm:_BenFernText2B#1	b28596db11	{BR}so chill out to	{BR}放松一下，来听	break: one radio line
+data/text/common.asm:_BenFernText3A#1	ac44602cb0	{BR}#mon March!	{BR}宝可梦进行曲！	break: one radio line
+data/text/common.asm:_BenFernText3B#1	de21cc0576	{BR}#mon Lullaby!	{BR}宝可梦摇篮曲！	break: one radio line
+data/text/common.asm:_LC_Text1#1	de0ff82a3b	{BR}Reed: Yeehaw! How	{BR}里德：呀呼！	break: one radio line
+data/text/common.asm:_LC_Text2#1	90d4fd9b7c	{BR}y'all doin' now?	{BR}大家过得怎么样啊？	break: one radio line
+data/text/common.asm:_LC_Text3#1	6b5b1fb6a5	{BR}Whether you're up	{BR}不管你兴高采烈，	break: one radio line
+data/text/common.asm:_LC_Text4#1	657ba1a081	{BR}or way down low,	{BR}还是垂头丧气，	break: one radio line
+data/text/common.asm:_LC_Text5#1	51fe80dd8c	{BR}don't you miss the	{BR}都千万不要错过	break: one radio line
+data/text/common.asm:_LC_Text6#1	7f6aaeca2a	{BR}Lucky Number Show!	{BR}幸运数字秀！	break: one radio line
+data/text/common.asm:_LC_Text7#1	b4f535d81f	{BR}Today's Lucky	{BR}今天的幸运数字	break: one radio line
+data/text/common.asm:_LC_Text8#1	d44b81e215	{BR}Number is {PAUSE}{RAM:wStringBuffer1}!	{BR}是{PAUSE}{RAM:wStringBuffer1}！	break: one radio line
+data/text/common.asm:_LC_Text9#1	e33ea70993	{BR}I'll repeat that!	{BR}我再重复一遍！	break: one radio line
+data/text/common.asm:_LC_Text10#1	39c8d23a50	{BR}Match it and go to	{BR}号码对上了，就快来	break: one radio line
+data/text/common.asm:_LC_Text11#1	105aa47cd3	{BR}the Radio Tower!	{BR}电台吧！	break: one radio line
+data/text/common.asm:_LC_DragText1#1	3a34675ab9	{BR}…Repeating myself	{BR}……老是重复一样的话，	break: one radio line
+data/text/common.asm:_LC_DragText2#1	5e3790d01c	{BR}gets to be a drag…	{BR}真没劲啊……	break: one radio line
+data/text/common.asm:_PnP_Text1#1	19a7ebaebb	{BR}Places and People!	{BR}各地风物与人！	break: one radio line
+data/text/common.asm:_PnP_Text2#1	efee168842	{BR}Brought to you by	{BR}为你主持节目的，	break: one radio line
+data/text/common.asm:_PnP_Text3#1	943a98cf35	{BR}me, DJ Lily!	{BR}就是我，DJ莉莉！	break: one radio line
+data/text/common.asm:_PnP_Text4#1	6982fcb82d	{BR}{RAM:wStringBuffer2} {RAM:wStringBuffer1}	{BR}{RAM:wStringBuffer2}{RAM:wStringBuffer1}	whole: one radio line
+data/text/common.asm:_PnP_cute#1	4eeed2660f	{BR}is cute.	{BR}很可爱。	break: one radio line
+data/text/common.asm:_PnP_lazy#1	94ca2e52da	{BR}is sort of lazy.	{BR}有点懒洋洋的。	break: one radio line
+data/text/common.asm:_PnP_happy#1	575cd7f3bf	{BR}is always happy.	{BR}总是很开心。	break: one radio line
+data/text/common.asm:_PnP_noisy#1	7249b3c8e4	{BR}is quite noisy.	{BR}相当吵闹。	break: one radio line
+data/text/common.asm:_PnP_precocious#1	6e7728b9f7	{BR}is precocious.	{BR}很早熟。	break: one radio line
+data/text/common.asm:_PnP_bold#1	191178db66	{BR}is somewhat bold.	{BR}有几分大胆。	break: one radio line
+data/text/common.asm:_PnP_picky#1	834d71fbf9	{BR}is too picky!	{BR}太挑剔了！	break: one radio line
+data/text/common.asm:_PnP_sortofok#1	72c06cdbe8	{BR}is sort of OK.	{BR}还算过得去。	break: one radio line
+data/text/common.asm:_PnP_soso#1	43a47e49b7	{BR}is just so-so.	{BR}马马虎虎。	break: one radio line
+data/text/common.asm:_PnP_great#1	4fa15f13a1	{BR}is actually great.	{BR}其实很棒。	break: one radio line
+data/text/common.asm:_PnP_mytype#1	8012c8b65c	{BR}is just my type.	{BR}正合我的口味。	break: one radio line
+data/text/common.asm:_PnP_cool#1	4409839fc9	{BR}is so cool, no?	{BR}好帅，不是吗？	break: one radio line
+data/text/common.asm:_PnP_inspiring#1	36807bd468	{BR}is inspiring!	{BR}让人很受鼓舞！	break: one radio line
+data/text/common.asm:_PnP_weird#1	3cd540f933	{BR}is kind of weird.	{BR}有点古怪。	break: one radio line
+data/text/common.asm:_PnP_rightforme#1	eaa0f8b7d3	{BR}is right for me?	{BR}会不会很适合我？	break: one radio line
+data/text/common.asm:_PnP_odd#1	81177a74da	{BR}is definitely odd!	{BR}绝对很奇怪！	break: one radio line
+data/text/common.asm:_PnP_Text5#1	763de6d620	{BR}{RAM:wStringBuffer1}	{BR}{RAM:wStringBuffer1}	break: one radio line
+data/text/common.asm:_RocketRadioText1#1	6948917cb3	{BR}… …Ahem, we are	{BR}…… ……咳咳，我们是	break: one radio line
+data/text/common.asm:_RocketRadioText2#1	e3e4a267d9	{BR}Team Rocket!	{BR}火箭队！	break: one radio line
+data/text/common.asm:_RocketRadioText3#1	ee6710c5d1	{BR}After three years	{BR}经过3年的准备，	break: one radio line
+data/text/common.asm:_RocketRadioText4#1	4cabee40bb	{BR}of preparation, we	{BR}我们终于	break: one radio line
+data/text/common.asm:_RocketRadioText5#1	36e8806ae4	{BR}have risen again	{BR}从灰烬之中	break: one radio line
+data/text/common.asm:_RocketRadioText6#1	8d5c52ef5b	{BR}from the ashes!	{BR}重新站起来了！	break: one radio line
+data/text/common.asm:_RocketRadioText7#1	24a7139cd4	{BR}Giovanni! {PAUSE}Can you	{BR}坂木大人！{PAUSE}	break: one radio line
+data/text/common.asm:_RocketRadioText8#1	d24946cdc0	{BR}hear?{PAUSE} We did it!	{BR}听到了吗？{PAUSE}成功了！	break: one radio line
+data/text/common.asm:_RocketRadioText9#1	222a531877	{BR}{PAUSE}Where is our boss?	{BR}{PAUSE}老大在哪里呢？	break: one radio line
+data/text/common.asm:_RocketRadioText10#1	6302a96808	{BR}{PAUSE}Is he listening?	{BR}{PAUSE}他在听吗？	break: one radio line
+data/text/common.asm:_BuenaRadioText1#1	c863b7b001	{BR}Buena: Buena here!	{BR}葵妍：我是葵妍！	break: one radio line
+data/text/common.asm:_BuenaRadioText2#1	debfb9a3f4	{BR}Today's password!	{BR}今天的暗号！	break: one radio line
+data/text/common.asm:_BuenaRadioText3#1	82a4cce12e	{BR}Let me think… It's	{BR}让我想想……就是	break: one radio line
+data/text/common.asm:_BuenaRadioText4#1	4a478d64ef	{BR}{RAM:wStringBuffer1}!	{BR}{RAM:wStringBuffer1}！	break: one radio line
+data/text/common.asm:_BuenaRadioText5#1	4bd6b39a7f	{BR}Don't forget it!	{BR}千万别忘了哦！	break: one radio line
+data/text/common.asm:_BuenaRadioText6#1	ddf7687eaa	{BR}I'm in Goldenrod's	{BR}我就在满金的	break: one radio line
+data/text/common.asm:_BuenaRadioText7#1	c2b16440a6	{BR}Radio Tower!	{BR}电台里！	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText1#1	de8fc0c507	{BR}Buena: Oh my…	{BR}葵妍：哎呀……	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText2#1	ac182efb77	{BR}It's midnight! I	{BR}已经半夜12点了！	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText3#1	3bc8e92d91	{BR}have to shut down!	{BR}我得收工了！	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText4#1	66672f0d7f	{BR}Thanks for tuning	{BR}感谢各位	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText5#1	d64b5b6496	{BR}in to the end! But	{BR}一直听到最后！不过，	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText6#1	1c8ec13406	{BR}don't stay up too	{BR}可别熬夜	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText7#1	ced415951e	{BR}late! Presented to	{BR}熬得太晚哦！以上是	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText8#1	8e85adb5c4	{BR}you by DJ Buena!	{BR}DJ葵妍为你播出！	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText9#1	0ac1e52050	{BR}I'm outta here!	{BR}我先走啦！	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText10#1	c5bbfa92ec	{BR}…	{BR}……	break: one radio line
+data/text/common.asm:_BuenaOffTheAirText#1	3ed8b46e24	{BR}	{BR}	
 data/text/common.asm:Text_EnemyUsed#1	3b43112f7a	{ENEMY}{BR}used {RAM:wMonOrItemNameBuffer}!	{ENEMY}使用了{RAM:wMonOrItemNameBuffer}！	
 data/text/common.asm:Text_EnemyUsedOn#1	d32c25588d	{ENEMY}{BR}used {RAM:wMonOrItemNameBuffer}{CONT}on {RAM:wEnemyMonNickname}!	{ENEMY}对{RAM:wEnemyMonNickname}使用了{RAM:wMonOrItemNameBuffer}！	
 data/text/common.asm:_AskFloorElevatorText#1	ddec8e4e8d	Which floor?	要去几楼？	
@@ -167,8 +279,8 @@ data/text/common.asm:_ContainedMoveText#1	3c5c082cff	It contained{BR}{RAM:wStrin
 data/text/common.asm:_TMHMNotCompatibleText#1	66d904e73d	{RAM:wStringBuffer2} is{BR}not compatible{CONT}with {RAM:wStringBuffer1}.{PARA}It can't learn{BR}{RAM:wStringBuffer2}.	{RAM:wStringBuffer1}跟{RAM:wStringBuffer2}合不来。{PARA}它无法学会{RAM:wStringBuffer2}。	
 data/text/common.asm:_BadgeRequiredText#1	3f51610c70	Sorry! A new Badge{BR}is required.	对不起！需要新的徽章才能使用。	
 data/text/common.asm:_CantUseItemText#1	2b2a1f5cf2	Can't use that{BR}here.	这里不能使用。	
-data/text/common.asm:_UseCutText#1	79e56a9f92	{RAM:wStringBuffer2} used{BR}Cut!	{RAM:wStringBuffer2}使用了居合斩！	
-data/text/common.asm:_CutNothingText#1	3fb3d280ee	There's nothing to{BR}Cut here.	这里没有可以用居合斩砍的东西。	
+data/text/common.asm:_UseCutText#1	79e56a9f92	{RAM:wStringBuffer2} used{BR}Cut!	{RAM:wStringBuffer2}使用了居合劈！	
+data/text/common.asm:_CutNothingText#1	3fb3d280ee	There's nothing to{BR}Cut here.	这里没有可以用居合劈来砍的东西。	
 data/text/common.asm:_AskFlashText#1	bdc4b128ea	It's pitch black.{BR}Want to use Flash?	四周一片漆黑。要使用闪光吗？	
 data/text/common.asm:_BlindingFlashText#1	6f95736f6f	A blinding Flash{BR}lights the area!{WAIT}	耀眼的闪光照亮了四周！{WAIT}	
 data/text/common.asm:_UsedSurfText#1	606a22580c	{RAM:wStringBuffer2} used{BR}Surf!	{RAM:wStringBuffer2}使用了冲浪！	
@@ -201,13 +313,13 @@ data/text/common.asm:_RodNothingText#1	396220860e	Not even a nibble!{PARA}Keep f
 data/text/common.asm:_CantGetOffBikeText#1	748145eac3	You can't get off{BR}here!	这里不能下车！	
 data/text/common.asm:_GotOnBikeText#1	29a5061aff	{PLAYER} got on the{BR}{RAM:wStringBuffer2}.	{PLAYER}骑上了{RAM:wStringBuffer2}。	
 data/text/common.asm:_GotOffBikeText#1	6a97de120e	{PLAYER} got off{BR}the {RAM:wStringBuffer2}.	{PLAYER}从{RAM:wStringBuffer2}上下来了。	
-data/text/common.asm:_AskCutText#1	746715202d	This tree can be{BR}Cut!{PARA}Want to use Cut?	这棵树可以用居合斩砍倒！{PARA}要使用居合斩吗？	
-data/text/common.asm:_CanCutText#1	deeace2cc5	This tree can be{BR}Cut!	这棵树可以用居合斩砍倒！	
+data/text/common.asm:_AskCutText#1	746715202d	This tree can be{BR}Cut!{PARA}Want to use Cut?	这棵树用居合劈就能砍倒！{PARA}要使用居合劈吗？	
+data/text/common.asm:_CanCutText#1	deeace2cc5	This tree can be{BR}Cut!	这棵树用居合劈就能砍倒！	
 data/text/common.asm:_FoundItemText#1	d97045506a	{PLAYER} found{BR}{RAM:wStringBuffer3}!	{PLAYER}找到了{RAM:wStringBuffer3}！	
 data/text/common.asm:_GotTheItemText#1	4afbad91fa	{PLAYER} got{BR}the {RAM:wStringBuffer4}.	{PLAYER}得到了{RAM:wStringBuffer4}。	
 data/text/common.asm:_ReceivedTheBadgeText#1	650e076338	{PLAYER} received{BR}the {RAM:wStringBuffer4} Badge.	{PLAYER}得到了{RAM:wStringBuffer4}徽章。	
 data/text/common.asm:WhiteoutText#1	a5dfa2fd97	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} blacked{BR}out!	{PLAYER}已经没有能战斗的宝可梦了！{PARA}{PLAYER}眼前一黑！	
-data/text/common.asm:WhiteoutToWildText#1	98add7a4d2	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} panicked{BR}and dropped{CONT}¥{NUM:hMoneyTemp,3,7}…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!	{PLAYER}已经没有能战斗的宝可梦了！{PARA}{PLAYER}慌张得掉了¥{NUM:hMoneyTemp,3,7}……{PARA}………………{BR}………………{PARA}{PLAYER}眼前一黑！	break: two rows of dots
+data/text/common.asm:WhiteoutToWildText#1	98add7a4d2	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} panicked{BR}and dropped{CONT}¥{NUM:hMoneyTemp,3,7}…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!	{PLAYER}已经没有能战斗的宝可梦了！{PARA}{PLAYER}慌乱之中掉了¥{NUM:hMoneyTemp,3,7}……{PARA}………………{BR}………………{PARA}{PLAYER}眼前一黑！	break: two rows of dots
 data/text/common.asm:WhiteoutToTrainerText#1	b47b642837	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} paid{BR}¥{NUM:hMoneyTemp,3,7} to the{CONT}winner…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!	{PLAYER}已经没有能战斗的宝可梦了！{PARA}{PLAYER}付给了获胜者¥{NUM:hMoneyTemp,3,7}……{PARA}………………{BR}………………{PARA}{PLAYER}眼前一黑！	break: two rows of dots
 data/text/common.asm:ForfeitToTrainerText#1	db69210483	{PLAYER} forfeit-{BR}ed the battle…{PARA}{PLAYER} paid{BR}¥{NUM:hMoneyTemp,3,7} to the{CONT}winner…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!	{PLAYER}放弃了对战……{PARA}{PLAYER}付给了获胜者¥{NUM:hMoneyTemp,3,7}……{PARA}………………{BR}………………{PARA}{PLAYER}眼前一黑！	break: two rows of dots
 data/text/common.asm:_PoisonFaintText#1	425b7776c3	{RAM:wStringBuffer3}{BR}recovered from{CONT}its poisoning!	{RAM:wStringBuffer3}的毒解开了！	
@@ -295,7 +407,7 @@ data/text/common.asm:_OakRating08#1	10333b7505	Excellent! You{BR}seem to like co
 data/text/common.asm:_OakRating09#1	ba3a3b4be4	Some #mon only{BR}appear during{PARA}certain times of{BR}the day.	有些宝可梦，只在一天中的某些时段出现。	
 data/text/common.asm:_OakRating10#1	d1a5bab43f	Your #dex is{BR}filling up. Keep{CONT}up the good work!	你的图鉴越来越满了。继续加油！	
 data/text/common.asm:_OakRating11#1	580bc0f5a0	I'm impressed.{BR}You're evolving{PARA}#mon, not just{BR}catching them.	真让我佩服。你不只是捉宝可梦，还让它们进化了。	
-data/text/common.asm:_OakRating12#1	406346f26c	Have you met Kurt?{BR}His custom Balls{CONT}should help.	见过钢铁了吗？他做的特制精灵球一定能帮上忙。	
+data/text/common.asm:_OakRating12#1	406346f26c	Have you met Kurt?{BR}His custom Balls{CONT}should help.	见过钢铁师傅了吗？他做的特制精灵球一定能帮上忙。	
 data/text/common.asm:_OakRating13#1	56e85c090c	Wow. You've found{BR}more #mon than{PARA}the last #dex{BR}research project.	哇。你找到的宝可梦，比上一次图鉴研究计划还要多。	
 data/text/common.asm:_OakRating14#1	45ebc902fb	Are you trading{BR}your #mon?{PARA}It's tough to do{BR}this alone!	你有在交换宝可梦吗？{PARA}光靠自己可是很难的！	
 data/text/common.asm:_OakRating15#1	bf0fea23ab	Wow! You've hit{BR}200! Your #dex{CONT}is looking great!	哇！已经到200种了！你的图鉴真漂亮！	

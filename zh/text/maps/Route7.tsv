@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/Route7.asm:GenericTrainerBreederCarlene#1	6ce88ca280	I make my Smeargle{BR}Sketch a move,{PARA}then breed it{BR}to pass the move{CONT}down!{PARA}Isn't that smart?	我让图图犬用写生学会招式，{PARA}再让它生蛋，把招式传给孩子！{PARA}很聪明吧？	
+maps/Route7.asm:GenericTrainerBreederCarlene.SeenText#1	6926fd80f3	My team is bred{BR}to handle any{CONT}situation!	我的队伍是精心培育的，什么场面都能应付！	
+maps/Route7.asm:GenericTrainerBreederCarlene.BeatenText#1	f84501a73e	We couldn't{BR}handle you!	唯独应付不了你！	
+maps/Route7.asm:Route7Snorlax#1	8aa89e09b9	Snorlax is snoring{BR}peacefully…	卡比兽正睡得香甜，打着呼噜……	
+maps/Route7.asm:Route7Snorlax.AwakeText#1	056890773d	The #gear was{BR}placed near the{CONT}sleeping Snorlax…{PARA}…{PARA}Snorlax woke up!	把宝可装置放在了熟睡的卡比兽旁边……{PARA}……{PARA}卡比兽醒了！	
+maps/Route7.asm:Route7UndergroundPathSignText#1	0b949cc3e3	What's this flyer?{PARA}“Uncouth trainers{BR}have been holding{PARA}battles in the{BR}Underground Path.{PARA}Because of rising{BR}complaints by lo-{CONT}cal residents, the{CONT}Underground Path{CONT}has been sealed{CONT}indefinitely.”{PARA}-- Celadon Police	这张传单写着什么？{PARA}“有粗鲁的训练家在地下通道里对战。{PARA}因附近居民的投诉越来越多，{PARA}地下通道已无限期封闭。”{PARA}——玉虹警察局	
+maps/Route7.asm:Route7LockedDoorText#1	998f77a100	It's locked…	上锁了……	

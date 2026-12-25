@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/OlivineLighthouse2F.asm:GentlemanAlfredScript#1	ce088575b0	Up top is a #-{BR}mon that keeps the{CONT}Lighthouse lit.{PARA}But I hear that{BR}it's sick now and{PARA}can't be cured by{BR}ordinary medicine.	塔顶有一只宝可梦，一直点亮着这座光辉灯塔。{PARA}可是听说它现在病了，普通的药都治不好。	
+maps/OlivineLighthouse2F.asm:SailorHuey1SeenText#1	fb7dc5e1c3	Men of the sea are{BR}always spoiling{CONT}for a good fight!	海上男儿随时都想痛痛快快打一场！	
+maps/OlivineLighthouse2F.asm:SailorHuey1BeatenText#1	10543548d5	Urf!{BR}I lose!	呃啊！我输了！	
+maps/OlivineLighthouse2F.asm:GentlemanAlfredSeenText#1	bd126d5eca	Hm? This is no{BR}place for playing.	嗯？这里可不是玩耍的地方。	
+maps/OlivineLighthouse2F.asm:GentlemanAlfredBeatenText#1	4a48e59462	Ah! I can see that{BR}you're serious.	啊！看得出来，你是认真的。	
+maps/OlivineLighthouse2F.asm:GentlemanAlfredFinalText#1	714cac89e7	Up top is a #-{BR}mon that keeps the{CONT}Lighthouse lit.{PARA}You helped cure{BR}its sickness?{PARA}You've done us a{BR}real service!	塔顶有一只宝可梦，一直点亮着这座光辉灯塔。{PARA}是你帮忙治好了它的病？{PARA}你真是帮了我们大忙！	
+maps/OlivineLighthouse2F.asm:SailorHueyGiveProteinText#1	fa43f840f0	Man! You're as{BR}tough as ever!{PARA}Anyway, here's{BR}that medicine from{CONT}before.	哎呀！你还是那么厉害！{PARA}对了，这是上次说的那种药。	

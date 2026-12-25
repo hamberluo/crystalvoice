@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/Route39Barn.asm:Text_MoomooIsSick#1	364724ec20	Moomoo is sick…{PARA}She needs lots of{BR}healthy Berries.	哞哞生病了……{PARA}它需要很多有营养的树果。	
+maps/Route39Barn.asm:Text_WereFeedingMoomoo#1	b89aa0ef20	We're feeding{BR}Moomoo!	我们在给哞哞喂吃的！	
+maps/Route39Barn.asm:Text_WeakMoo#1	21349263d3	Miltank: …Moo…	大奶罐：……哞……	
+maps/Route39Barn.asm:Text_ItsCryIsWeak#1	34b25af078	Its cry is weak…	叫声很虚弱……	
+maps/Route39Barn.asm:MoomooHappyMooText#1	d2a54a0aca	Miltank: Mooo!	大奶罐：哞——！	
+maps/Route39Barn.asm:Text_AskGiveBerry#1	521ca4105d	Give an Oran or{BR}Sitrus Berry to{CONT}Miltank?	要给大奶罐喂橙橙果或文柚果吗？	
+maps/Route39Barn.asm:Text_GaveOranBerry#1	fedb36ce6e	{PLAYER} gave an{BR}Oran Berry to{CONT}Miltank.	{PLAYER}给大奶罐喂了橙橙果。	
+maps/Route39Barn.asm:Text_GaveSitrusBerry#1	51abb7fec6	{PLAYER} gave a{BR}Sitrus Berry to{CONT}Miltank.	{PLAYER}给大奶罐喂了文柚果。	
+maps/Route39Barn.asm:Text_LittleHealthier#1	ba5c01981d	Miltank became a{BR}little healthier!	大奶罐恢复了一点精神！	
+maps/Route39Barn.asm:Text_QuiteHealthy#1	9b8c4c5b69	Miltank became{BR}quite healthy!	大奶罐精神多了！	
+maps/Route39Barn.asm:Text_TotallyHealthy#1	bedb93ef7b	Miltank became{BR}totally healthy!	大奶罐完全恢复健康了！	
+maps/Route39Barn.asm:Text_NoBerries#1	6286df09d4	{PLAYER} has no{BR}Oran or Sitrus{CONT}Berries…	{PLAYER}没有橙橙果和文柚果……	
+maps/Route39Barn.asm:Text_RefusedToGiveBerry#1	e66e373b26	{PLAYER} wouldn't{BR}give a Berry.{PARA}Miltank looks sad.	{PLAYER}不肯给树果。{PARA}大奶罐看起来很难过。	
+maps/Route39Barn.asm:Route39BarnBucketText#1	f8cb6ec676	It's a bucket.	是一个水桶。	

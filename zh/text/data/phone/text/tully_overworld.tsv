@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/tully_overworld.asm:TullyAskNumber1Text#1	4becd01925	Hey, you're trying{BR}to be the ultimate{PARA}trainer too? Then{BR}we're comrades!{PARA}If I find any more{BR}items by the{PARA}water, I'll give{BR}you some.{PARA}Just give me your{BR}phone number.	嘿，你也想成为最强的训练家吗？{PARA}那我们就是同伴了！{PARA}要是我在水边又找到了道具，就分给你。{PARA}把你的电话号码给我就行。	
+data/phone/text/tully_overworld.asm:TullyAskNumber2Text#1	f7d755afe4	If I find any more{BR}items by the{PARA}water, I'll give{BR}you some.{PARA}Just give me your{BR}phone number.	要是我在水边又找到了道具，就分给你。{PARA}把你的电话号码给我就行。	
+data/phone/text/tully_overworld.asm:TullyNumberAcceptedText#1	4dd999f74e	You'll be hearing{BR}from me if I find{CONT}something good.	找到了好东西，我就打给你。	
+data/phone/text/tully_overworld.asm:TullyNumberDeclinedText#1	5510f576ae	Is that so? Then{BR}I'll just have to{CONT}use them myself.	这样啊？那我只好自己用了。	
+data/phone/text/tully_overworld.asm:TullyPhoneFullText#1	09d2818b3c	Your phone list is{BR}all filled up.{PARA}Come back if you{BR}make room for me.	你的电话簿全满了。{PARA}给我空出位置的话，再来找我吧。	
+data/phone/text/tully_overworld.asm:TullyRematchText#1	bdbd488024	I've been doing{BR}more than just{PARA}fishing since we{BR}last met.{PARA}You're in for a{BR}big surprise!	上次见面以后，我可不只是在钓鱼。{PARA}你会大吃一惊的！	
+data/phone/text/tully_overworld.asm:TullyGiftText#1	8de55a0a8e	Hey, there you{BR}are!{PARA}Here's a gift, as{BR}promised!	嘿，你来啦！{PARA}按照约定，这是送你的礼物！	
+data/phone/text/tully_overworld.asm:TullyPackFullText#1	55d1e1a4d6	Your Bag's full?{PARA}Come back later--{BR}that'll do it.	你的包包满了？{PARA}待会儿再来，就没问题了。	

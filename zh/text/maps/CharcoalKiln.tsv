@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/CharcoalKiln.asm:CharcoalKilnBoss#1	ae634acbe6	All the Slowpoke{BR}have disappeared{CONT}from the town.{PARA}The forest's pro-{BR}tector may be{CONT}angry with us…{PARA}It may be a bad{BR}omen. We should{CONT}stay in.	镇上的呆呆兽全都不见了。{PARA}说不定，是森林的守护神在生我们的气……{PARA}这怕是个凶兆。还是待在家里别出门吧。	
+maps/CharcoalKiln.asm:CharcoalKilnBoss.Text2#1	52cdb3d763	The Slowpoke have{BR}returned…{PARA}But my Apprentice{BR}hasn't come back{CONT}from Ilex Forest.{PARA}Where in the world{BR}is that lazy guy?	呆呆兽都回来了……{PARA}可我的徒弟还没从栎树林回来。{PARA}那个懒小子，到底跑到哪里去了？	
+maps/CharcoalKiln.asm:CharcoalKilnBoss.Text3#1	8447bd2869	You chased off{BR}Team Rocket and{PARA}went to Ilex{BR}Forest alone?{PARA}That takes guts!{BR}I like that. Come{CONT}train with us.	你赶跑了火箭队，还一个人进了栎树林？{PARA}真有胆量！我喜欢。来跟我们一起修炼吧。	
+maps/CharcoalKiln.asm:CharcoalKilnApprentice.Text1#1	cdef6ca37e	Where have all the{BR}Slowpoke gone?{PARA}Are they out play-{BR}ing somewhere?	呆呆兽都去哪里了呢？{PARA}是到什么地方玩去了吗？	
+maps/CharcoalKiln.asm:CharcoalKilnApprentice.Text2#1	b8b93942d5	I'm sorry--I for-{BR}got to thank you.{PARA}This is Charcoal{BR}that I made.{PARA}Fire-type #mon{BR}would be happy to{CONT}hold that.	对不起，我忘了谢谢你。{PARA}这是我烧的木炭。{PARA}给火属性的宝可梦带着，它们会很高兴的。	
+maps/CharcoalKiln.asm:CharcoalKilnApprentice.Text3#1	a3e9f4073a	The Slowpoke came{BR}back, and you even{CONT}found Farfetch'd.{PARA}You're the cool-{BR}est, man!	呆呆兽回来了，大葱鸭也是你帮忙找到的。{PARA}你真是太棒了！	
+maps/CharcoalKiln.asm:CharcoalKilnFarfetchdScript.Text#1	b50fd37203	Farfetch'd: Kwaa!	大葱鸭：嘎嘎！	
+maps/CharcoalKiln.asm:CharcoalKilnBucketText#1	f8cb6ec676	It's a bucket.	是一个水桶。	

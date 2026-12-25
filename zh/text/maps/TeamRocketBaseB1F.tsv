@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/TeamRocketBaseB1F.asm:GenericTrainerRocketScientistJed#1	58cf37309a	All right. I'll{BR}divulge a secret{CONT}about our hideout.{PARA}That thing on the{BR}floor up ahead is{CONT}a warp panel.{PARA}If you step on it,{BR}you'll be warped{PARA}back to the en-{BR}trance.	好吧。我就告诉你一个基地的秘密。{PARA}前面地板上的那个东西，是传送板。{PARA}踩上去，就会被传送回入口。	
+maps/TeamRocketBaseB1F.asm:GenericTrainerGruntM16#1	e8d0806f84	I don't even know{BR}where the traps{CONT}are planted.{PARA}You'll just have{BR}to collect your{CONT}courage and walk.	陷阱埋在哪里，连我都不知道。{PARA}你只能鼓起勇气往前走了。	
+maps/TeamRocketBaseB1F.asm:TeamRocketBaseB1FSecurityCamera#1	06a35d59cb	It's a Persian{BR}statue…{PARA}Its eyes are oddly{BR}shiny.	是一尊猫老大雕像……{PARA}它的眼睛闪着奇怪的光。	
+maps/TeamRocketBaseB1F.asm:TeamRocketBaseB1FSecretSwitch.SecretSwitchOff#1	00b3e2373f	The switch is{BR}turned off.	开关已经关掉了。	
+maps/TeamRocketBaseB1F.asm:CameraGrunt1SeenText#1	45f048f65f	Hey!{BR}Intruder alert!	喂！有人闯进来了！	
+maps/TeamRocketBaseB1F.asm:CameraGrunt1BeatenText#1	a9c9f19293	Dang… I failed…	可恶……没拦住……	
+maps/TeamRocketBaseB1F.asm:CameraGrunt2SeenText#1	2234d9ecab	It's my turn!{BR}There's no escape!	轮到我了！你逃不掉的！	
+maps/TeamRocketBaseB1F.asm:CameraGrunt2BeatenText#1	c881f727cc	Surveillance cams{BR}are in the #mon{CONT}statues.{PARA}We'll keep appear-{BR}ing until you trip{CONT}a secret switch.	宝可梦雕像里装了监视摄像头。{PARA}找不到秘密开关，我们就会一直冒出来。	
+maps/TeamRocketBaseB1F.asm:RocketScientistJedSeenText#1	de43fac983	This was once a{BR}ninja hideout.{PARA}There are traps to{BR}confound intruders{CONT}like you.	这里以前是忍者的藏身处。{PARA}到处都有陷阱，专门对付你这种闯进来的人。	
+maps/TeamRocketBaseB1F.asm:RocketScientistJedBeatenText#1	992cb7ae6a	I get it…	我明白了……	
+maps/TeamRocketBaseB1F.asm:GruntM16SeenText#1	e4e4f54779	Heheh. Feeling{BR}lucky, punk?{PARA}Go ahead, take{BR}another step.{PARA}We've got traps{BR}set in the floor!	嘿嘿。小鬼，觉得自己运气好吗？{PARA}来啊，再往前走一步试试。{PARA}地板上可是设了陷阱的！	
+maps/TeamRocketBaseB1F.asm:GruntM16BeatenText#1	df42ab0302	Kaboom!	轰隆！	
+maps/TeamRocketBaseB1F.asm:TeamRocketBaseB1FSecretSwitchText#1	9568f6ff6e	A secret switch!{BR}Better press it.	是秘密开关！按下去吧。	

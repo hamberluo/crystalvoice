@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/gaven_callee.asm:GavenAnswerPhoneText#1	2cf827e3a4	Hello, this is{BR}{RAM:wStringBuffer3} speaking…{PARA}Hi, {PLAYER}!{BR}Good morning!	喂，我是{RAM:wStringBuffer3}……{PARA}你好，{PLAYER}！早上好！	
+data/phone/text/gaven_callee.asm:GavenAnswerPhoneDayText#1	b18b5696e1	Hello, this is{BR}{RAM:wStringBuffer3} speaking…{PARA}Hi, {PLAYER}!	喂，我是{RAM:wStringBuffer3}……{PARA}你好，{PLAYER}！	
+data/phone/text/gaven_callee.asm:GavenAnswerPhoneNiteText#1	2adcef0a90	Hello, this is{BR}{RAM:wStringBuffer3} speaking…{PARA}Hi, {PLAYER}!{BR}Good evening!	喂，我是{RAM:wStringBuffer3}……{PARA}你好，{PLAYER}！晚上好！	
+data/phone/text/gaven_callee.asm:GavenGreetText#1	18800a685d	{PLAYER}, good{BR}morning!{PARA}It's me, {RAM:wStringBuffer3}.{BR}How are you doing?	{PLAYER}，早上好！{PARA}是我，{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/gaven_callee.asm:GavenGreetDayText#1	185aa9b9b9	Hi, {PLAYER}!{PARA}It's me, {RAM:wStringBuffer3}.{BR}How are you doing?	你好，{PLAYER}！{PARA}是我，{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/gaven_callee.asm:GavenGreetNiteText#1	f8b61db0d9	{PLAYER}, good{BR}evening!{PARA}It's me, {RAM:wStringBuffer3}.{BR}How are you doing?	{PLAYER}，晚上好！{PARA}是我，{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/gaven_callee.asm:GavenGenericText#1	230a8da019	How are your{BR}#mon doing?{PARA}My {RAM:wStringBuffer4}'s{BR}doing as great as{CONT}ever.{PARA}Let's keep at it{BR}and become #mon{CONT}Champs!	你的宝可梦怎么样？{PARA}我的{RAM:wStringBuffer4}跟平时一样棒。{PARA}我们都加油，成为宝可梦冠军吧！	

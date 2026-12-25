@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/Route38.asm:GenericTrainerBird_keeperToby#1	3271d6e2ba	I plan to train in{BR}the Yellow Forest{PARA}to teach my #-{BR}mon how to Fly.	我打算去黄色森林修炼，教我的宝可梦学会飞翔。	
+maps/Route38.asm:TrainerSailorHarry.Script#1	401bc3fcdb	All kinds of peo-{BR}ple around the{PARA}world live happily{BR}with #mon.	全世界各种各样的人，都和宝可梦一起幸福地生活着。	
+maps/Route38.asm:GenericTrainerBeautyValencia#1	85cac7c934	When I see #-{BR}mon, it seems to{CONT}soothe my nerves.	一看到宝可梦，我的心就平静下来了。	
+maps/Route38.asm:GenericTrainerBeautyOlivia#1	5aa8f5d278	Moomoo Milk is{BR}good for beauty{CONT}and health.{PARA}I like to buy a{BR}dozen bottles at{CONT}a time!	哞哞鲜奶又美容又健康。{PARA}我喜欢一次买上一打！	
+maps/Route38.asm:Bird_keeperTobySeenText#1	56a741caf1	Fly high into the{BR}sky, my beloved{CONT}bird #mon!	高高地飞上天空吧，我心爱的鸟宝可梦！	
+maps/Route38.asm:Bird_keeperTobyBeatenText#1	cabe124dac	I feel like just{BR}flying away now.	我现在只想飞得远远的。	
+maps/Route38.asm:SchoolboyChad1SeenText#1	144875ff04	Let me try some-{BR}thing I learned{CONT}today.	让我试试今天学到的东西。	
+maps/Route38.asm:SchoolboyChad1BeatenText#1	08a1520595	I didn't study{BR}enough, I guess.	看来是我学得还不够。	
+maps/Route38.asm:SchoolboyChadSoManyTestsText#1	66c0d12d4d	I have to take so{BR}many tests, I{PARA}don't have much{BR}time for #mon.{PARA}So when I do get{BR}to play, I really{CONT}concentrate.	我要考的试太多了，没什么时间陪宝可梦。{PARA}所以一有机会玩，我就特别专心。	
+maps/Route38.asm:LassDana1SeenText#1	f60339e893	You seem to be{BR}good at #mon.{PARA}If you are, how{BR}about giving me{CONT}some advice?	你好像对宝可梦很拿手。{PARA}那能不能给我一些建议呢？	
+maps/Route38.asm:LassDana1BeatenText#1	8ce30c0ab1	I see. So you can{BR}battle that way.	我懂了。原来还可以这样对战。	
+maps/Route38.asm:LassDanaMoomooMilkText#1	8fe813f773	I know something{BR}good!{PARA}Moomoo Farm's milk{BR}is famous for its{CONT}flavor.	我知道一件好事！{PARA}哞哞牧场的牛奶，味道可是出了名的好。	
+maps/Route38.asm:BeautyValenciaSeenText#1	27d6490062	Hi! Aren't you a{BR}cute trainer!{PARA}May I see your{BR}#mon?	嗨！好可爱的训练家！{PARA}能让我看看你的宝可梦吗？	
+maps/Route38.asm:BeautyValenciaBeatenText#1	3b06b0a121	I'm glad I got to{BR}see your #mon!	能看到你的宝可梦，真开心！	
+maps/Route38.asm:SailorHarrySeenText#1	c2603cc55f	I've been over-{BR}seas, so I know{PARA}about all sorts of{BR}#mon!	我去过国外，各种各样的宝可梦我都认识！	
+maps/Route38.asm:SailorHarryBeatenText#1	047af3eb6d	Your skill is{BR}world class!	你的实力是世界级的！	
+maps/Route38.asm:BeautyOliviaSeenText#1	325db306c4	Don't you think my{BR}#mon and I are{CONT}beautiful?	你不觉得我和我的宝可梦很美吗？	
+maps/Route38.asm:BeautyOliviaBeatenText#1	befc403efb	We drink Moomoo{BR}Milk every day.	我们每天都喝哞哞鲜奶哦。	
+maps/Route38.asm:Route38SignText#1	fc965111ce	Route 38{PARA}Olivine City -{BR}Ecruteak City	38号道路{PARA}浅葱市～缘朱市	
+maps/Route38.asm:Route38TrainerTipsText#1	ece5bb56a2	Trainer Tips{PARA}If a #mon is{BR}trying to evolve,{CONT}you can stop it.{PARA}Press the B But-{BR}ton during evolu-{CONT}tion.{PARA}That startles the{BR}#mon and stops{CONT}its evolution.	训练家小知识{PARA}宝可梦快要进化的时候，可以让它停下来。{PARA}在进化的过程中按B键，{PARA}宝可梦就会吓一跳，停止进化。	
+maps/Route38.asm:Route38AdvancedTipsText#1	3d526179b1	Advanced Tips!{PARA}Press Start in the{BR}PC Storage System{PARA}to quickly focus{BR}on the Box name!{PARA}You can change the{BR}name and theme of{CONT}each Box!{PARA}Press Select to{BR}change what the{PARA}A button does{BR}for #mon!	进阶小知识！{PARA}在电脑的寄放系统里按START键，{PARA}就能快速移到盒子的名字上！{PARA}每个盒子的名字和主题都可以更改！{PARA}按SELECT键，可以切换A键对宝可梦的操作！	

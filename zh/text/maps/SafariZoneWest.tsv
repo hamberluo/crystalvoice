@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/SafariZoneWest.asm:GenericTrainerLassDuplica#1	66efb5d44f	I'm really good at{BR}impressions!{PARA}Someday I'll become{BR}a Fuchsia Gym{PARA}Trainer and mimic{BR}Janine.	我最擅长模仿了！{PARA}总有一天，我要成为浅红道馆的训练家，模仿阿杏。	
+maps/SafariZoneWest.asm:GenericTrainerCamperAmos#1	900673a39e	I'll search far{BR}and wide for new{CONT}#mon.	我要走遍天涯海角，寻找新的宝可梦。	
+maps/SafariZoneWest.asm:GenericTrainerTamerBrett#1	da71fecd45	You have to com-{BR}mand #mon with{CONT}confidence.{PARA}Earning Badges can{BR}help with that.	指挥宝可梦的时候，要有自信。{PARA}得到徽章会有帮助的。	
+maps/SafariZoneWest.asm:LassDuplicaSeenText#1	46a986b9cb	To truly use{BR}Ditto, you must{CONT}know all #mon!	想真正用好百变怪，就得了解所有的宝可梦！	
+maps/SafariZoneWest.asm:LassDuplicaBeatenText#1	f76af6503d	I've got a lot{BR}to learn.	我要学的还有很多。	
+maps/SafariZoneWest.asm:CamperAmosSeenText#1	798637bf28	Plenty of #mon{BR}live in the Safari{CONT}Zone.{PARA}I'm here to catch{BR}'em all!	狩猎地带里有好多宝可梦。{PARA}我要把它们全都捉到！	
+maps/SafariZoneWest.asm:CamperAmosBeatenText#1	4054534207	I lost 'cause I{BR}have to train{CONT}them!	都怪我还没训练它们，才会输的！	
+maps/SafariZoneWest.asm:TamerBrettSeenText#1	470331b1c7	Do you know how to{BR}handle aggressive{CONT}#mon?	你知道怎么应付凶猛的宝可梦吗？	
+maps/SafariZoneWest.asm:TamerBrettBeatenText#1	49be142e6f	Yeah, you do!	嗯，你知道！	
+maps/SafariZoneWest.asm:SafariZoneWestAreaSignText#1	9e5324b56e	Safari Zone{BR}West Area	狩猎地带 西区	
+maps/SafariZoneWest.asm:SafariZoneWestRestHouseSignText#1	33f4aa3f8f	Rest House	休息小屋	
+maps/SafariZoneWest.asm:SafariZoneWestTrainerTips1SignText#1	5c37bc5fbf	Trainer Tips{PARA}Fire-type #mon{BR}cannot be burnt,{PARA}Electric types{BR}can't be paralyzed,{PARA}and Ice types can't{BR}be frozen solid.	训练家小知识{PARA}火属性宝可梦不会灼伤，{PARA}电属性不会麻痹，冰属性不会冰冻。	
+maps/SafariZoneWest.asm:SafariZoneWestTrainerTips2SignText#1	fcb50ba4ec	Trainer Tips{PARA}In a sandstorm,{BR}Rock-type #mon{PARA}get a boost to{BR}their Sp.Def.	训练家小知识{PARA}沙暴中，岩石属性宝可梦的特防会提高。	

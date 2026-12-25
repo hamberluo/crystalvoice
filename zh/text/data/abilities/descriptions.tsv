@@ -1,70 +1,156 @@
 key	en_hash	en	zh	note
+data/abilities/descriptions.asm:NoAbilityDescription#1	aff0b30ac2	Abilities are{NEXT}disabled.	特性已失效。	
+data/abilities/descriptions.asm:StenchDescription#1	6f71bec98a	May cause the foe{NEXT}to flinch.	有时会使对手畏缩。	
 data/abilities/descriptions.asm:DrizzleDescription#1	67ad88e817	Summons rain when{NEXT}switched in.	出场时，会将天气变为下雨。	
+data/abilities/descriptions.asm:SpeedBoostDescription#1	f76e3a8e45	Its Speed stat is{NEXT}gradually boosted.	速度会逐渐提高。	
+data/abilities/descriptions.asm:ShellArmorDescription#1	8af59400ce	Protects from{NEXT}critical hits.	不会被击中要害。	
 data/abilities/descriptions.asm:SturdyDescription#1	442b9404de	Cannot be knocked{NEXT}out with one hit.	不会被对手的招式一击打倒。	
 data/abilities/descriptions.asm:DampDescription#1	c8c3d81f03	Prevents self-{NEXT}destructing moves.	使谁都无法使用自爆类的招式。	
+data/abilities/descriptions.asm:LimberDescription#1	c030b5e3a2	Protects from{NEXT}paralysis.	不会陷入麻痹状态。	
 data/abilities/descriptions.asm:SandVeilDescription#1	d402166aa3	Boosts evasion in{NEXT}a sandstorm.	在沙暴中，闪避率会提高。	
 data/abilities/descriptions.asm:StaticDescription#1	484fc4e622	Contact may cause{NEXT}paralysis.	碰到它的对手有时会麻痹。	
+data/abilities/descriptions.asm:VoltAbsorbDescription#1	826ae59559	Restores HP if hit{NEXT}by Electric moves.	受到电属性的招式攻击时，会回复HP。	
 data/abilities/descriptions.asm:WaterAbsorbDescription#1	7f84843703	Restores HP if hit{NEXT}by Water moves.	受到水属性的招式攻击时，会回复HP。	
+data/abilities/descriptions.asm:ObliviousDescription#1	ce0b220687	Prevents it from{NEXT}being infatuated.	不会陷入着迷状态。	
+data/abilities/descriptions.asm:CloudNineDescription#1	f45435477f	Eliminates effects{NEXT}of weather.	使天气的影响消失。	
 data/abilities/descriptions.asm:CompoundEyesDescription#1	afc5b3ee29	Boosts the Poké-{NEXT}mon's accuracy.	自己招式的命中率会提高。	
 data/abilities/descriptions.asm:VitalSpiritDescription#1	5d1ded26b8	Prevents it from{NEXT}falling asleep.	不会陷入睡眠状态。	
+data/abilities/descriptions.asm:PastelVeilDescription#1	45d6a04b07	Prevents it from{NEXT}getting poisoned.	不会陷入中毒状态。	
 data/abilities/descriptions.asm:FlashFireDescription#1	0fd9abbb99	Boosts Fire moves{NEXT}if hit by one.	被火属性招式击中后，自己的火属性招式会变强。	
 data/abilities/descriptions.asm:ShieldDustDescription#1	e62504ed83	Blocks additional{NEXT}attack effects.	不会受到招式追加效果的影响。	
+data/abilities/descriptions.asm:OwnTempoDescription#1	1be144b031	Prevents it from{NEXT}becoming confused.	不会陷入混乱状态。	
+data/abilities/descriptions.asm:SuctionCupsDescription#1	94a112d1e3	Negates forced{NEXT}switch-outs.	不会被招式等强制换下场。	
 data/abilities/descriptions.asm:IntimidateDescription#1	61bfe15c8c	Lowers the foe's{NEXT}Attack stat.	出场时威吓对手，降低对手的攻击。	
 data/abilities/descriptions.asm:ShadowTagDescription#1	cfbd2805f5	Prevents the foe{NEXT}from escaping.	使对手无法逃走或替换。	
 data/abilities/descriptions.asm:LevitateDescription#1	1edb593a90	Gives immunity to{NEXT}Ground-type moves.	不会受到地面属性招式的攻击。	
+data/abilities/descriptions.asm:EffectSporeDescription#1	3f0d99bf82	Contact may cause{NEXT}Par, Psn, or Slp.	碰到它的对手有时会麻痹、中毒或睡着。	
+data/abilities/descriptions.asm:SynchronizeDescription#1	1b37ab8a4d	Passes Psn, Par,{NEXT}or Brn to foes.	会将中毒、麻痹或灼伤传给对手。	
 data/abilities/descriptions.asm:WhiteSmokeDescription#1	d56afb3308	Prevents foes from{NEXT}lowering stats.	能力不会被对手降低。	
 data/abilities/descriptions.asm:NaturalCureDescription#1	42b1825898	Switch-outs heal{NEXT}status problems.	换下场后，异常状态会治愈。	
 data/abilities/descriptions.asm:LightningRodDescription#1	a9aa5375d4	Electric moves{NEXT}boost Sp.Atk.	受到电属性招式攻击时，特攻会提高。	
 data/abilities/descriptions.asm:SereneGraceDescription#1	ce46eeae47	Boosts the rate of{NEXT}added effects.	招式更容易出现追加效果。	
 data/abilities/descriptions.asm:SwiftSwimDescription#1	b714a9b67e	Boosts its Speed{NEXT}in rain.	下雨时，速度会提高。	
 data/abilities/descriptions.asm:ChlorophyllDescription#1	4a3cf2f611	Boosts its Speed{NEXT}in sunshine.	晴天时，速度会提高。	
+data/abilities/descriptions.asm:IlluminateDescription#1	eb36debb2a	Raises the rate{NEXT}of wild #mon.	更容易遇到野生宝可梦。	
+data/abilities/descriptions.asm:TraceDescription#1	6f49ae7642	Copies the foe's{NEXT}Ability.	会复制对手的特性。	
+data/abilities/descriptions.asm:HugePowerDescription#1	0c3d43b0fa	Boosts its Attack{NEXT}stat.	攻击会提高。	
+data/abilities/descriptions.asm:PoisonPointDescription#1	ab95017c27	Contact may poison{NEXT}the foe.	碰到它的对手有时会中毒。	
 data/abilities/descriptions.asm:InnerFocusDescription#1	7dddb481d9	Protects it from{NEXT}flinching.	不会因为对手的攻击而畏缩。	
+data/abilities/descriptions.asm:MagmaArmorDescription#1	5466e7c57b	Prevents it from{NEXT}becoming frozen.	不会陷入冰冻状态。	
 data/abilities/descriptions.asm:WaterVeilDescription#1	d1b8d4032c	Prevents it from{NEXT}getting a burn.	不会陷入灼伤状态。	
+data/abilities/descriptions.asm:MagnetPullDescription#1	b1660567cc	Prevents escape by{NEXT}Steel-type foes.	使钢属性的对手无法逃走。	
 data/abilities/descriptions.asm:SoundproofDescription#1	69f2f14934	Gives immunity to{NEXT}sound-based moves.	不会受到声音类招式的影响。	
 data/abilities/descriptions.asm:RainDishDescription#1	b22c076dce	Gradually regains{NEXT}HP in rain.	下雨时，会慢慢回复HP。	
 data/abilities/descriptions.asm:SandStreamDescription#1	b31c26f51e	Summons sandstorm{NEXT}when switched in.	出场时，会刮起沙暴。	
+data/abilities/descriptions.asm:PressureDescription#1	9f8566d454	Raises the foe's{NEXT}PP usage.	对手使用招式时，会消耗更多PP。	
+data/abilities/descriptions.asm:ThickFatDescription#1	d05b62bcf9	Ups resistance to{NEXT}Fire and Ice.	不容易被火和冰属性招式所伤。	
 data/abilities/descriptions.asm:EarlyBirdDescription#1	8548d67583	Awakens quickly{NEXT}from sleep.	即使睡着了，也能很快醒来。	
 data/abilities/descriptions.asm:FlameBodyDescription#1	808db702b2	Contact may burn{NEXT}the foe.	碰到它的对手有时会灼伤。	
 data/abilities/descriptions.asm:RunAwayDescription#1	c41f80d7b5	Sure getaway from{NEXT}wild #mon.	一定能从野生宝可梦那里逃走。	
 data/abilities/descriptions.asm:KeenEyeDescription#1	29d1f45235	Prevents foes from{NEXT}lowering accuracy.	命中率不会被对手降低。	
+data/abilities/descriptions.asm:HyperCutterDescription#1	8b045b5666	Prevents foes from{NEXT}lowering Attack.	攻击不会被对手降低。	
 data/abilities/descriptions.asm:PickupDescription#1	01e9d2cac0	The #mon may{NEXT}pick up items.	宝可梦有时会捡来道具。	
 data/abilities/descriptions.asm:HustleDescription#1	7931ca2ef3	Boosts Attack, but{NEXT}lowers accuracy.	攻击会提高，但命中率会降低。	
 data/abilities/descriptions.asm:CuteCharmDescription#1	23ab492d02	Contact may cause{NEXT}infatuation.	碰到它的对手有时会着迷。	
+data/abilities/descriptions.asm:StickyHoldDescription#1	2b0d2f8f01	Protects it from{NEXT}item theft.	道具不会被对手夺走。	
 data/abilities/descriptions.asm:ShedSkinDescription#1	f4fb1fb764	May heal its own{NEXT}status problems.	有时会治愈自己的异常状态。	
 data/abilities/descriptions.asm:GutsDescription#1	c84dee12c0	Boosts Attack on{NEXT}status problems.	陷入异常状态时，攻击会提高。	
+data/abilities/descriptions.asm:MarvelScaleDescription#1	f74a655ab6	Boosts Defense on{NEXT}status problems.	陷入异常状态时，防御会提高。	
 data/abilities/descriptions.asm:LiquidOozeDescription#1	c93cd1f7d1	Damages foes using{NEXT}draining moves.	吸取它HP的对手反而会受到伤害。	
 data/abilities/descriptions.asm:OvergrowDescription#1	7ebbc1e24b	Boosts Grass moves{NEXT}in a pinch.	陷入危机时，草属性招式的威力会提高。	
 data/abilities/descriptions.asm:BlazeDescription#1	92404e6843	Boosts Fire moves{NEXT}in a pinch.	陷入危机时，火属性招式的威力会提高。	
 data/abilities/descriptions.asm:TorrentDescription#1	83a5236ea6	Boosts Water moves{NEXT}in a pinch.	陷入危机时，水属性招式的威力会提高。	
 data/abilities/descriptions.asm:SwarmDescription#1	f69c63c7ed	Boosts Bug moves{NEXT}in a pinch.	陷入危机时，虫属性招式的威力会提高。	
 data/abilities/descriptions.asm:RockHeadDescription#1	866ecf6c05	Protects it from{NEXT}recoil damage.	使用有反作用力的招式时，HP也不会减少。	
+data/abilities/descriptions.asm:DroughtDescription#1	87d2c89552	Summons sunlight{NEXT}when switched in.	出场时，会将天气变为大晴天。	
+data/abilities/descriptions.asm:ArenaTrapDescription#1	32c47bbaaf	Prevents the foe{NEXT}from fleeing.	使对手无法逃走。	
 data/abilities/descriptions.asm:TangledFeetDescription#1	b5cdda60e9	Boosts evasion if{NEXT}it is confused.	陷入混乱时，闪避率会提高。	
 data/abilities/descriptions.asm:MotorDriveDescription#1	874d83af0f	Electric moves{NEXT}boost Speed.	受到电属性招式攻击时，速度会提高。	
+data/abilities/descriptions.asm:RivalryDescription#1	d4bd3a26ce	Boosts damage to{NEXT}same-gender foes.	对同性对手造成的伤害会提高。	
+data/abilities/descriptions.asm:SteadfastDescription#1	3b796ac04d	Boosts Speed when{NEXT}it flinches.	每次畏缩时，速度会提高。	
+data/abilities/descriptions.asm:SnowCloakDescription#1	032f4560aa	Boosts evasion in{NEXT}hailstorms.	冰雹时，闪避率会提高。	
 data/abilities/descriptions.asm:GluttonyDescription#1	a824427d4c	Encourages early{NEXT}Berry use.	会比平时更早地吃掉树果。	
+data/abilities/descriptions.asm:AngerPointDescription#1	ab829189be	Maxes Attack after{NEXT}a critical hit.	被击中要害时，攻击会提高到最大。	
+data/abilities/descriptions.asm:UnburdenDescription#1	730cc38b3d	Boosts Speed when{NEXT}held item is lost.	失去携带的道具时，速度会提高。	
+data/abilities/descriptions.asm:DrySkinDescription#1	de6a2e36a1	Reduces HP in sun.{NEXT}Water restores HP.	大晴天时HP会减少，碰到水会回复HP。	
+data/abilities/descriptions.asm:DownloadDescription#1	26cf42dee8	Adjusts stats based{NEXT}on foe's defenses.	会根据对手的防御和特防，提高自己的能力。	
 data/abilities/descriptions.asm:IronFistDescription#1	b574b1e2af	Boosts power of{NEXT}punching moves.	拳类招式的威力会提高。	
+data/abilities/descriptions.asm:PoisonHealDescription#1	a84179fb57	Restores HP if{NEXT}it is poisoned.	中毒时，会回复HP。	
 data/abilities/descriptions.asm:AdaptabilityDescription#1	0e2aebb2f6	Powers up same-{NEXT}type moves.	与自身属性相同的招式威力会提高。	
+data/abilities/descriptions.asm:SkillLinkDescription#1	a5ff8bea56	Increases multi-{NEXT}strike move hits.	连续攻击的招式，命中次数会增加。	
+data/abilities/descriptions.asm:HydrationDescription#1	43eee581ed	Heals status{NEXT}problems in rain.	下雨时，异常状态会治愈。	
+data/abilities/descriptions.asm:SolarPowerDescription#1	1ec94a2641	Boosts Sp.Atk but{NEXT}lowers HP in sun.	大晴天时特攻会提高，但HP会减少。	
 data/abilities/descriptions.asm:QuickFeetDescription#1	fa674d40ad	Boosts Speed with{NEXT}status problems.	陷入异常状态时，速度会提高。	
 data/abilities/descriptions.asm:SniperDescription#1	ce8b70460b	Powers up critical{NEXT}hits.	击中要害时，威力会变得更强。	
+data/abilities/descriptions.asm:MagicGuardDescription#1	f1590a97ef	Only takes damage{NEXT}from attacks.	不会受到攻击以外的伤害。	
 data/abilities/descriptions.asm:NoGuardDescription#1	715469af36	Ensures attacks by{NEXT}or against it hit.	双方的招式都必定会命中。	
+data/abilities/descriptions.asm:TechnicianDescription#1	37129108f3	Powers up its{NEXT}weaker moves.	威力较低的招式会变强。	
 data/abilities/descriptions.asm:LeafGuardDescription#1	db4e9774af	Prevents status{NEXT}problems in sun.	晴天时，不会陷入异常状态。	
 data/abilities/descriptions.asm:MoldBreakerDescription#1	3e5b5ee8e7	Moves disregard{NEXT}the foe's ability.	使用招式时，不受对手特性的妨碍。	
 data/abilities/descriptions.asm:SuperLuckDescription#1	184e9479a1	Boosts the rate{NEXT}of critical hits.	招式更容易击中要害。	
+data/abilities/descriptions.asm:AftermathDescription#1	adbb67fbdb	Damages the foe on{NEXT}fainting.	濒死时，会对对手造成伤害。	
 data/abilities/descriptions.asm:AnticipationDescription#1	b64f274187	Senses the foe's{NEXT}dangerous moves.	能察觉到对手拥有的危险招式。	
+data/abilities/descriptions.asm:ForewarnDescription#1	de3bcbae6a	Determines the{NEXT}foe's moves.	能看穿对手拥有的招式。	
 data/abilities/descriptions.asm:UnawareDescription#1	09188b57a5	Ignores the foe's{NEXT}stat changes.	会无视对手能力的变化。	
 data/abilities/descriptions.asm:TintedLensDescription#1	40937dd5d7	Powers up not very{NEXT}effective moves.	效果不好的招式威力会提高。	
+data/abilities/descriptions.asm:SolidRockDescription#1	b206d0ce8a	Reduces super{NEXT}effective damage.	受到效果绝佳的攻击时，伤害会减少。	
+data/abilities/descriptions.asm:ScrappyDescription#1	ed00612ad8	Enables moves to{NEXT}hit Ghost-types.	招式能打中幽灵属性的对手。	
+data/abilities/descriptions.asm:IceBodyDescription#1	dddc5c0d0e	Gradually regains{NEXT}HP in hail.	冰雹时，会慢慢回复HP。	
+data/abilities/descriptions.asm:SnowWarningDescription#1	d61975b66a	Summons hailstorm{NEXT}when switched in.	出场时，会降下冰雹。	
 data/abilities/descriptions.asm:HoneyGatherDescription#1	387122649a	The #mon may{NEXT}find Sweet Honey.	宝可梦有时会找来甜甜蜜。	
 data/abilities/descriptions.asm:FriskDescription#1	703e87ec83	Checks the foe's{NEXT}held item.	出场时，能看穿对手携带的道具。	
+data/abilities/descriptions.asm:RecklessDescription#1	640de34d16	Powers up moves{NEXT}that recoil.	有反作用力的招式威力会提高。	
+data/abilities/descriptions.asm:BadDreamsDescription#1	49edb07b7b	Reduces a sleeping{NEXT}foe's HP.	会减少睡着的对手的HP。	
+data/abilities/descriptions.asm:PickpocketDescription#1	6644e34494	Steals foe's item{NEXT}when contacted.	被对手碰到时，会偷走对手的道具。	
 data/abilities/descriptions.asm:SheerForceDescription#1	fcdfd56453	Removes effects to{NEXT}increase damage.	失去追加效果，换来更强的招式威力。	
+data/abilities/descriptions.asm:ContraryDescription#1	5e5f60d8c7	Inverts the effect{NEXT}of stat changes.	能力变化的效果会颠倒。	
 data/abilities/descriptions.asm:UnnerveDescription#1	be33851ba3	Prevents foes from{NEXT}eating Berries.	使对手紧张得无法吃下树果。	
+data/abilities/descriptions.asm:DefiantDescription#1	19e770c5f7	Boosts Attack when{NEXT}stats are lowered.	能力被降低时，攻击会提高。	
 data/abilities/descriptions.asm:CursedBodyDescription#1	841b5353e7	May disable a move{NEXT}used on it.	受到攻击时，有时会封住对手的招式。	
 data/abilities/descriptions.asm:WeakArmorDescription#1	9d68df4568	Physical attacks{NEXT}trade Def for Spe.	受到物理攻击时，防御降低，速度提高。	
+data/abilities/descriptions.asm:LightMetalDescription#1	8ffa03dfe8	Halves the Poké-{NEXT}mon's weight.	自身的体重会减半。	
+data/abilities/descriptions.asm:MultiscaleDescription#1	74e119675a	Reduces damage{NEXT}when HP is full.	HP全满时，受到的伤害会减少。	
+data/abilities/descriptions.asm:HarvestDescription#1	8f48881838	May recreate a{NEXT}Berry after use.	有时会重新长出用掉的树果。	
+data/abilities/descriptions.asm:MoodyDescription#1	e22456388b	Raises a stat and{NEXT}lowers another.	会提高一项能力，并降低另一项能力。	
+data/abilities/descriptions.asm:OvercoatDescription#1	c9b7b95f36	Protects it from{NEXT}weather damage.	不会受到天气造成的伤害。	
+data/abilities/descriptions.asm:PoisonTouchDescription#1	0a05794f58	May poison the foe{NEXT}on contact.	碰到对手时，有时会使对手中毒。	
+data/abilities/descriptions.asm:RegeneratorDescription#1	629a453aa3	Restores HP when{NEXT}withdrawn.	换下场时，会回复HP。	
 data/abilities/descriptions.asm:BigPecksDescription#1	df1924af6e	Prevents foes from{NEXT}lowering Defense.	防御不会被对手降低。	
+data/abilities/descriptions.asm:SandRushDescription#1	09a684d8af	Boosts Speed in{NEXT}a sandstorm.	沙暴时，速度会提高。	
+data/abilities/descriptions.asm:WonderSkinDescription#1	1b0473ee9f	Makes status moves{NEXT}miss more often.	变化招式更不容易命中自己。	
+data/abilities/descriptions.asm:AnalyticDescription#1	f138eed65a	Boosts move power{NEXT}when moving last.	最后出招时，招式威力会提高。	
+data/abilities/descriptions.asm:ImposterDescription#1	bb4fa26069	Transforms itself{NEXT}into the foe.	会变身成眼前的对手。	
 data/abilities/descriptions.asm:InfiltratorDescription#1	87adbd312d	Attacks bypass the{NEXT}foe's barriers.	能穿过对手的屏障进行攻击。	
 data/abilities/descriptions.asm:MoxieDescription#1	4ec5589d13	Boosts Attack when{NEXT}knocking out foes.	打倒对手后，攻击会提高。	
+data/abilities/descriptions.asm:JustifiedDescription#1	f798961340	Boosts Attack when{NEXT}hit by Dark moves.	受到恶属性招式攻击时，攻击会提高。	
 data/abilities/descriptions.asm:RattledDescription#1	ff4ebeafb0	Dark, Ghost or Bug{NEXT}moves boost Speed.	被恶、幽灵、虫属性招式击中时，速度会提高。	
+data/abilities/descriptions.asm:MagicBounceDescription#1	c9687c7fa4	Reflects status-{NEXT}changing moves.	会把变化招式反弹回去。	
+data/abilities/descriptions.asm:SapSipperDescription#1	fe87894122	Boosts Attack when{NEXT}hit by Grass.	受到草属性招式攻击时，攻击会提高。	
+data/abilities/descriptions.asm:PranksterDescription#1	c78c3d8668	Gives priority to{NEXT}a status move.	能够先使出变化招式。	
 data/abilities/descriptions.asm:SandForceDescription#1	355f400837	Ups Rock, Ground,{NEXT}and Steel in sand.	沙暴中，岩石、地面、钢属性招式会变强。	
+data/abilities/descriptions.asm:IronBarbsDescription#1	6320873571	Hurts foes who{NEXT}make contact.	碰到它的对手会受到伤害。	
+data/abilities/descriptions.asm:FurCoatDescription#1	77032762ab	Halves damage from{NEXT}physical moves.	受到的物理招式伤害会减半。	
 data/abilities/descriptions.asm:BulletproofDescription#1	b31d0c770f	Protects from ball{NEXT}and bomb moves.	不会受到球和弹类招式的攻击。	
 data/abilities/descriptions.asm:CompetitiveDescription#1	f56c3edbea	Boosts Sp.Atk on{NEXT}stat reduction.	能力被降低时，特攻会提高。	
+data/abilities/descriptions.asm:MegaLauncherDescription#1	314ecab5d7	Powers up aura{NEXT}and pulse moves.	波动和波导类招式的威力会提高。	
+data/abilities/descriptions.asm:ToughClawsDescription#1	acf204f656	Boosts moves that{NEXT}makes contact.	接触类招式的威力会提高。	
+data/abilities/descriptions.asm:PixilateDescription#1	ba3772f8dd	Normal-type moves{NEXT}become Fairy-type.	一般属性招式会变为妖精属性。	
+data/abilities/descriptions.asm:ParentalBondDescription#1	be54a22928	Parent and child{NEXT}attack together.	父母和孩子会一起攻击。	
+data/abilities/descriptions.asm:BerserkDescription#1	74039f9489	Boosts Sp.Atk when{NEXT}damaged over half.	因攻击HP降到一半以下时，特攻会提高。	
+data/abilities/descriptions.asm:SlushRushDescription#1	1560f24d62	Boosts Speed in{NEXT}a hailstorm.	冰雹时，速度会提高。	
+data/abilities/descriptions.asm:GalvanizeDescription#1	ff24ac93eb	Normal-type moves{NEXT}become Electric.	一般属性招式会变为电属性。	
+data/abilities/descriptions.asm:CorrosionDescription#1	076f3dbd5a	Foes of any type{NEXT}can be poisoned.	任何属性的对手都能使其中毒。	
 data/abilities/descriptions.asm:FluffyDescription#1	46516eaefc	Resists contact,{NEXT}but weak to Fire.	不容易被接触类招式所伤，但怕火。	
+data/abilities/descriptions.asm:TanglingHairDescription#1	2221452c3f	Contact may lower{NEXT}the foe's Speed.	碰到它的对手，速度有时会降低。	
+data/abilities/descriptions.asm:GorillaTacticsDescription#1	4abeac25ad	Boosts Attack, but{NEXT}allows one move.	攻击会提高，但只能使出一种招式。	
+data/abilities/descriptions.asm:NeutralizingGasDescription#1	63f3cbc3b5	Suppresses all{NEXT}other Abilities.	使其他所有宝可梦的特性失效。	
+data/abilities/descriptions.asm:QuickDrawDescription#1	0156042ba1	Moves first{NEXT}occasionally.	偶尔能够先行动。	
 data/abilities/descriptions.asm:WindRiderDescription#1	1437210be3	Gives immunity to{NEXT}wind-based moves.	不会受到风类招式的攻击。	
+data/abilities/descriptions.asm:SteelySpiritDescription#1	0427fa9f8f	Boosts Steel-type{NEXT}moves.	钢属性招式的威力会提高。	
+data/abilities/descriptions.asm:PerishBodyDescription#1	85222ce41c	Contact causes Pe-{NEXT}rish Song status.	双方接触后，会陷入终焉之歌的状态。	
+data/abilities/descriptions.asm:ScreenCleanerDescription#1	6355e8eeec	Removes screens{NEXT}when switched in.	出场时，会清除屏障。	
+data/abilities/descriptions.asm:CudChewDescription#1	efc250ffcd	Eats a Berry again{NEXT}after first use.	吃过一次的树果，还能再吃一次。	
+data/abilities/descriptions.asm:SharpnessDescription#1	bd491c7a09	Boosts power of{NEXT}slicing moves.	切割类招式的威力会提高。	
+data/abilities/descriptions.asm:ArmorTailDescription#1	06815a7d02	Stops foes using{NEXT}priority moves.	使对手无法使出先制招式。	
+data/abilities/descriptions.asm:MindsEyeDescription#1	1323b0dbd3	Bypass evasion and{NEXT}Ghost immunity.	无视对手的闪避率，也能打中幽灵属性。	
 data/abilities/descriptions.asm:MegaSolDescription#1	cb06a38437	Uses moves as if{NEXT}harsh sun is up.	使用招式时，效果如同大晴天。	

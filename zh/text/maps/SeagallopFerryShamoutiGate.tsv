@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiWhichIslandText#1	e3c3523c10	Welcome back!{BR}Where to now?	欢迎回来！接下来要去哪里？	
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiToVermilionQuestionText#1	4d161dedd2	Ready to head back{BR}to Vermilion City?	准备回枯叶市了吗？	
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiDepartureText#1	ee19e1ec03	All right!{PARA}All aboard the{BR}Seagallop Ferry!	好嘞！{PARA}海鸥号渡轮，请上船！	
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiIslandRefusedText#1	792575196e	I'll be waiting{BR}right here.	我就在这里等你。	
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	9db2d75afc	I'm here to greet{BR}the tourists.{PARA}Have a nice stay!	我是来迎接游客的。{PARA}祝你在这里玩得开心！	

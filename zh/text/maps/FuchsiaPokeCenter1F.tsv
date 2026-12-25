@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/FuchsiaPokeCenter1F.asm:PokemonJournalJanineScript#1	2ea1c99687	#mon Journal{PARA}Special Feature:{BR}Leader Janine!{PARA}Janine was said to{BR}be a fan of the{PARA}#mon zoo in{BR}Fuchsia City{CONT}as a child.	宝可梦日志{PARA}本期专题：道馆馆主阿杏！{PARA}据说阿杏小时候，很喜欢去浅红市的宝可梦动物园。	
+maps/FuchsiaPokeCenter1F.asm:JanineImpersonatorScript.Text1#1	2ef4da21ca	I'm Janine! Hocus-{BR}pocus… Poof!	我是阿杏！{PARA}变变变……嘭！	
+maps/FuchsiaPokeCenter1F.asm:JanineImpersonatorScript.Text2#1	64cc4f8cb4	See? I look just{BR}like her now!	看！我现在跟她长得一模一样了！	
+maps/FuchsiaPokeCenter1F.asm:FuchsiaPokeCenter1FCooltrainerMText#1	1ca50767a0	Hey! You have a{BR}brand new kind of{CONT}#dex.{PARA}Did Prof.Oak give{BR}that to you?	嘿！你的图鉴是全新的型号啊。{PARA}是大木博士给你的吗？	
+maps/FuchsiaPokeCenter1F.asm:FuchsiaPokeCenter1FCooltrainerFText#1	ea67957507	I got quite a{BR}shock at the Gym.{PARA}There were all{BR}these girls who{CONT}looked identical.	我在道馆里吓了一大跳。{PARA}那里的女孩子全都长得一模一样。	

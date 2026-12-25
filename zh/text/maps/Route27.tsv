@@ -1,0 +1,32 @@
+key	en_hash	en	zh	note
+maps/Route27.asm:Route27VeteranfScript.AfterText2#1	ce327d9a18	Good luck! Say{BR}hello to Lance{CONT}for me.	祝你好运！替我向阿渡问好。	
+maps/Route27.asm:Route27VeteranfScript.IntroText#1	5c5de17c62	Hm! If you're here,{BR}then you must be{PARA}heading for the{BR}#mon League.{PARA}Want to train{BR}with me?{PARA}Then beat everyone{BR}else on Routes 26{CONT}and 27.{PARA}I'll wait for you{BR}here.	嗯！你既然来到这里，一定是要去宝可梦联盟吧。{PARA}想跟我一起修炼吗？{PARA}那就把26号道路和27号道路上的其他人全都打败。{PARA}我在这里等你。	
+maps/Route27.asm:Route27VeteranfScript.QuestionText#1	90e5b86a09	Hm. You beat the{BR}rest faster than{CONT}I expected.{PARA}Let's train.	嗯。你打败他们的速度，比我预想的要快。{PARA}来修炼吧。	
+maps/Route27.asm:Route27VeteranfScript.RefusedText#1	1feb6d0eaf	It's OK.{BR}I can wait.	没关系，我可以等。	
+maps/Route27.asm:Route27VeteranfScript.SeenText#1	23bee4f986	My #mon are{BR}all wearing{CONT}Choice Specs.{PARA}They may look{BR}weird, but they{CONT}are powerful.	我的宝可梦，全都戴着讲究眼镜。{PARA}样子也许有点怪，但是它们很强。	
+maps/Route27.asm:Route27VeteranfScript.BeatenText#1	73ed066961	You're ready for{BR}the #mon{CONT}League, I'm sure!	我敢肯定，你已经可以去宝可梦联盟了！	
+maps/Route27.asm:Route27VeteranfScript.AfterText1#1	6366469280	Choice Specs will{BR}boost a #mon's{CONT}Special Attack,{PARA}but it can only{BR}use one move.{PARA}Take a pair{BR}yourself.	讲究眼镜会提高宝可梦的特攻，{PARA}但是只能使用一种招式。{PARA}你也拿一副去吧。	
+maps/Route27.asm:GenericTrainerPsychicGilbert#1	8c62a19a4c	With your skills,{BR}you'll do well at{CONT}the League.{PARA}That's what my{BR}premonition says.	凭你的实力，在联盟一定会有好成绩。{PARA}我的预感是这么说的。	
+maps/Route27.asm:GenericTrainerCooltrainermBlake#1	4a482902f9	If you prevail on{BR}this harsh trek,{PARA}the truth will be{BR}revealed!{PARA}Heh, sorry, I just{BR}wanted to say{CONT}something cool.	若能在这险峻的旅途中取胜，真相便会揭晓！{PARA}嘿，抱歉，我就是想说句帅气的话。	
+maps/Route27.asm:GenericTrainerAceDuoJakeandbri1#1	8a58cd1980	Jake: A good{BR}trainer can recog-{PARA}nize other good{BR}trainers.	杰克：优秀的训练家，一眼就能认出别的优秀训练家。	
+maps/Route27.asm:GenericTrainerAceDuoJakeandbri2#1	e4ffc1b406	Bri: Good trainers{BR}also know how to{PARA}fight alongside{BR}each other.	布丽：优秀的训练家，还懂得如何并肩作战。	
+maps/Route27.asm:GenericTrainerCooltrainerfMegan#1	0d57d8b60b	I'm checking out{BR}pre- and post-{CONT}evolution #mon.{PARA}Evolution really{BR}does make #mon{CONT}stronger.{PARA}But evolved forms{BR}also learn moves{CONT}later on.	我在对比进化前和进化后的宝可梦。{PARA}进化真的能让宝可梦变强。{PARA}不过，进化以后，学会招式也会更晚。	
+maps/Route27.asm:Route27FisherHeyText#1	d5887f98b5	Hey!	喂！	
+maps/Route27.asm:Route27FisherText#1	f2086afa78	Do you know what{BR}you just did?{PARA}You've taken your{BR}first step into{CONT}Kanto.{PARA}Check your #-{BR}gear Map and see.	你知道自己刚刚做了什么吗？{PARA}你踏出了走进关都的第一步。{PARA}打开宝可装置的地图看看吧。	
+maps/Route27.asm:CooltrainermBlakeSeenText#1	d4ddd09661	You look pretty{BR}strong.{CONT}Let me battle you!	你看起来挺强的。跟我对战吧！	
+maps/Route27.asm:CooltrainermBlakeBeatenText#1	a3a13b1e3c	Yow!	哇！	
+maps/Route27.asm:AceDuoJakeandbri1SeenText#1	7124015471	Jake: Hm? You're{BR}good, aren't you?	杰克：嗯？你很厉害吧？	
+maps/Route27.asm:AceDuoJakeandbri1BeatenText#1	02cc5a588a	Jake: Just as I{BR}thought!	杰克：果然不出我所料！	
+maps/Route27.asm:AceDuoJakeandbri2SeenText#1	705a76f2da	Bri: The two of{BR}us together are{CONT}unstoppable!	布丽：我们两个在一起，谁都挡不住！	
+maps/Route27.asm:AceDuoJakeandbri2BeatenText#1	691cc3435e	Bri: Our teamwork{BR}wasn't enough…	布丽：看来我们的配合还不够……	
+maps/Route27.asm:CooltrainerfReena1SeenText#1	4bcaf74357	You shouldn't{BR}underestimate the{PARA}wild #mon in{BR}these parts.	你可不要小看这一带的野生宝可梦。	
+maps/Route27.asm:CooltrainerfReena1BeatenText#1	eea4050f6d	Oh! You're much{BR}too strong!	哎呀！你太强了！	
+maps/Route27.asm:CooltrainerfReenaAfterBattleText#1	c31e0aa6ea	You're just a kid,{BR}but you're not to{PARA}be underestimated{BR}either.	你虽然只是个孩子，但是也不能小看呢。	
+maps/Route27.asm:CooltrainerfMeganSeenText#1	52eead5d5c	It's rare to see{BR}anyone come here.{PARA}Are you training{BR}on your own?	很少有人会到这里来。{PARA}你是一个人在修炼吗？	
+maps/Route27.asm:CooltrainerfMeganBeatenText#1	d5937b7a4e	Oh! You're really{BR}strong!	哎呀！你真的很强！	
+maps/Route27.asm:PsychicGilbertSeenText#1	7c6664ce74	Don't say a thing!{PARA}Let me guess what{BR}you're thinking.{PARA}Mmmmmmm…{PARA}I got it! You're{BR}on the #mon{CONT}League challenge!	什么都别说！{PARA}让我猜猜你在想什么。{PARA}唔唔唔……{PARA}我知道了！你要去挑战宝可梦联盟！	
+maps/Route27.asm:PsychicGilbertBeatenText#1	ecece662c4	You're too much!	你太厉害了！	
+maps/Route27.asm:Bird_keeperJose1SeenText#1	6d4c88a806	Tweet! Tweet!{BR}Tetweet!	啾！啾！啾啾啾！	
+maps/Route27.asm:Bird_keeperJose1BeatenText#1	a67e19f42f	Tweet!	啾！	
+maps/Route27.asm:BirdKeeperJose2AfterBattleText#1	8188743f85	Bird Keepers like{BR}me mimic bird{PARA}whistles to com-{BR}mand #mon.	像我这样的养鸟人，会模仿鸟叫声来指挥宝可梦。	
+maps/Route27.asm:TohjoFallsSignText#1	dedba90a9e	Tohjo Falls{PARA}The Link Between{BR}Kanto and Johto	都城瀑布{PARA}连接关都与城都的地方	

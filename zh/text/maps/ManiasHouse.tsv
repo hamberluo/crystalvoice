@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/ManiasHouse.asm:ManiaScript.refusetotakeshuckie#1	5dee65b8bc	Oh, no… What'll{BR}I do if he comes{CONT}back?	哎呀，不是吧……那家伙要是又来了怎么办？	
+maps/ManiasHouse.asm:ManiaScript.wrong#1	c953ba7b56	Hey, you don't{BR}have my #mon{CONT}with you.	喂，你没有把我的宝可梦带来啊。	
+maps/ManiasHouse.asm:ManiaScript.refused#1	79c7e91309	Oh, no, no… That's{BR}the same as being{CONT}robbed.	啊，不行，不行……这不就跟被抢了一样嘛。	
+maps/ManiasHouse.asm:ManiaScript.nothingleft#1	cc929214c0	If I take my #-{BR}mon back, what are{PARA}you going to use{BR}in battle?	要是我把宝可梦带走了，你拿什么来对战呢？	
+maps/ManiasHouse.asm:ManiaScript.default_postevent#1	8a0bd31455	For #mon, hap-{BR}piness is being{PARA}with a person who{BR}treats them well.	对宝可梦来说，能跟善待自己的人在一起就是幸福。	
+maps/ManiasHouse.asm:ManiaText_AskLookAfterShuckie#1	af54bf0fb9	I, I'm in shock!{PARA}A guy about your{BR}age with piercing{PARA}eyes and long hair{BR}came in.{PARA}He scared me into{BR}giving him my{CONT}prized #mon!{PARA}I still have one{BR}left, but what if{CONT}he comes back?{PARA}You look strong.{BR}Could you look{PARA}after my #mon{BR}for a while?	我、我吓坏了！{PARA}有个跟你差不多大、眼神凶狠的长发家伙闯了进来。{PARA}他吓唬我，逼我交出了心爱的宝可梦！{PARA}我还剩下一只，可他要是又来了怎么办？{PARA}你看起来很厉害。能帮我照顾一阵子宝可梦吗？	
+maps/ManiasHouse.asm:ManiaText_TakeCareOfShuckie#1	36b0efcdfa	Oh, thank you!{PARA}Take good care of{BR}it, please!	哦，谢谢你！{PARA}请好好照顾它哦！	
+maps/ManiasHouse.asm:ManiaText_GotShuckie#1	98a9c11c31	{PLAYER} received a{BR}#mon.	{PLAYER}得到了一只宝可梦。	
+maps/ManiasHouse.asm:ManiaText_ShuckieSentToPC#1	569d9ad832	The #mon was{BR}sent to {RAM:wStringBuffer1}.	宝可梦被传送到了{RAM:wStringBuffer1}。	
+maps/ManiasHouse.asm:ManiaText_PartyAndBoxFull#1	ecb8b84e01	Your #mon party{BR}and Box are full.	队伍和盒子都满了。	ok
+maps/ManiasHouse.asm:ManiaText_CanIHaveMyMonBack#1	a0220e5f4b	Hi! How's my #-{BR}mon?{PARA}I think I'm safe{BR}now, so may I have{CONT}it back?	嗨！我的宝可梦还好吗？{PARA}我想应该没事了，能把它还给我吗？	
+maps/ManiasHouse.asm:ManiaText_ThankYou#1	0d137bff0f	Thank you!	谢谢你！	
+maps/ManiasHouse.asm:ManiaText_ShuckieLikesYou#1	901bd92289	My #mon has{BR}come to like you.{PARA}All right, you{BR}should keep it.{PARA}But promise to{BR}be good to it!	我的宝可梦已经喜欢上你了。{PARA}好吧，它就归你了。{PARA}不过你要答应我，一定要好好待它！	

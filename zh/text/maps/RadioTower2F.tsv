@@ -1,0 +1,44 @@
+key	en_hash	en	zh	note
+maps/RadioTower2F.asm:RadioTower2FTeacherScript#1	57876351ef	Lullabies on the{BR}radio may make{CONT}#mon sleep.	听了广播里的摇篮曲，宝可梦说不定会睡着哦。	
+maps/RadioTower2F.asm:GenericTrainerGruntM4#1	801b560341	We won't let you{BR}ruin our plans{CONT}for our comeback!	我们要卷土重来，不会让你毁掉这个计划！	
+maps/RadioTower2F.asm:GenericTrainerGruntM5#1	4a9ea650b2	We're not always{BR}evil. We just do{CONT}whatever we like.	我们也不是一直都在做坏事。{PARA}只是想做什么就做什么。	
+maps/RadioTower2F.asm:GenericTrainerGruntM6#1	cbf14593dd	Our Executives are{BR}trying to take{CONT}this place over.{PARA}They have some big{BR}plan. I wonder{CONT}what that is?	干部们打算占领这里。{PARA}好像有什么大计划。到底是什么呢？	
+maps/RadioTower2F.asm:GenericTrainerGruntF2#1	73c6cb7a1c	You beat me, and{BR}I won't forget it!	居然赢了我，我可不会忘记的！	
+maps/RadioTower2F.asm:RadioTower2FSuperNerdText#1	06ead48479	You can listen to{BR}the radio any-{CONT}where. Tune in!	广播在哪里都能听到。快来收听吧！	
+maps/RadioTower2F.asm:RadioTower2FRockerText#1	9205e45437	I have a radio{BR}interview to pro-{PARA}mote my latest{BR}song.{PARA}I've performed in{BR}front of big{CONT}crowds before,{PARA}but boy am I{BR}nervous.	我来上电台访谈，宣传我的新歌。{PARA}我也在很多观众面前表演过，{PARA}可还是紧张得不得了。	
+maps/RadioTower2F.asm:RadioTower2FTeacherText_Rockets#1	e739ca45fd	Why would they{BR}want to take over{CONT}the Radio Tower?	他们为什么要占领广播塔呢？	
+maps/RadioTower2F.asm:RadioTowerJigglypuffText#1	e1dc4f33c7	Jigglypuff:{BR}Jiggly…	胖丁：胖～丁……	
+maps/RadioTower2F.asm:RadioTower2FBlackBelt1Text#1	dd7ed4b8c6	Sorry. Authorized{BR}personnel only{CONT}beyond this point.{PARA}It wasn't that way{BR}before.{PARA}There's something{BR}wrong with the{CONT}Director…	抱歉，前面只有工作人员才能进去。{PARA}以前不是这样的。{PARA}台长好像有点不对劲……	
+maps/RadioTower2F.asm:RadioTower2FBlackBelt2Text#1	25e9058b66	Feel free to look{BR}around anywhere.{PARA}The Director is{BR}nice again, just{CONT}as he was before.	到处都可以随便参观。{PARA}台长又变回以前那个和气的人了。	
+maps/RadioTower2F.asm:GruntM4SeenText#1	ed9ac4e66f	Three years ago,{BR}Team Rocket was{CONT}forced to disband.{PARA}But we're making a{BR}comeback here!	三年前，火箭队被迫解散。{PARA}但是，我们要在这里东山再起！	
+maps/RadioTower2F.asm:GruntM4BeatenText#1	c6355f3203	Gwah! Don't get{BR}cute!	呜哇！别得意忘形！	
+maps/RadioTower2F.asm:GruntM5SeenText#1	a796df0e32	We're Team Rocket,{BR}the exploiters of{CONT}#mon!{PARA}We love being{BR}evil! Scared?	我们是火箭队，专门榨取宝可梦！{PARA}我们最爱干坏事！怕了吧？	
+maps/RadioTower2F.asm:GruntM5BeatenText#1	54afae225f	You think you're a{BR}hero?	你以为自己是英雄吗？	
+maps/RadioTower2F.asm:GruntM6SeenText#1	eaf6624445	Hey, hey! Keep out{BR}of our way!	喂，喂！别来碍事！	
+maps/RadioTower2F.asm:GruntM6BeatenText#1	8f834a67da	Arggh. I give up.	呃啊。我认输。	
+maps/RadioTower2F.asm:GruntF2SeenText#1	e0703c2ed3	Hahaha!{PARA}How boring.{BR}It was far too{PARA}easy to take over{BR}this place!{PARA}Come on, keep me{BR}amused!	哈哈哈！{PARA}真无聊。占领这里也太容易了！{PARA}来，陪我解解闷！	
+maps/RadioTower2F.asm:GruntF2BeatenText#1	212f33d9a1	Wh-who are you?	你、你到底是谁？	
+maps/RadioTower2F.asm:RadioTower2FBuenaShowIntroductionText#1	fa47b0fae7	Buena: Hi! I'm{BR}Buena!{PARA}Do you know about{BR}a radio program{CONT}called Password?{PARA}If you can tell me{BR}the password from{PARA}the program, you{BR}will earn points.{PARA}Save up those{BR}points and trade{PARA}them to that sweet{BR}young lady over{PARA}there for some{BR}choice prizes!{PARA}Here you go!{PARA}It's your very own{BR}point card!	葵妍：嗨！我是葵妍！{PARA}你知道一个叫《葵妍的暗号》的广播节目吗？{PARA}只要告诉我节目里说的暗号，就能得到点数哦。{PARA}把点数攒起来，交给那边那位可爱的姐姐，{PARA}就能换到很棒的奖品！{PARA}来，给你！{PARA}这是你专属的点数卡！	
+maps/RadioTower2F.asm:RadioTower2FBuenaTuneInToMyShowText#1	4514878490	Buena: Tune in to{BR}my Password Show!	葵妍：要收听我的暗号节目哦！	
+maps/RadioTower2F.asm:RadioTower2FBuenaDoYouKnowPasswordText#1	f7031c1a02	Buena: Hi!{BR}Did you tune in to{CONT}my radio show?{PARA}Do you remember{BR}today's password?	葵妍：嗨！你听我的广播节目了吗？{PARA}还记得今天的暗号吗？	
+maps/RadioTower2F.asm:RadioTower2FBuenaJoinTheShowText#1	f086f580c1	Buena: Oh, wow!{BR}Thank you!{PARA}What was your name{BR}again?{PARA}…{PLAYER}, OK!{PARA}Come on, {PLAYER}.{BR}Join the show.	葵妍：哇，太好了！谢谢你！{PARA}你叫什么名字来着？{PARA}……{PLAYER}，好的！{PARA}来吧，{PLAYER}，一起来上节目！	
+maps/RadioTower2F.asm:RadioTower2FBuenaEveryoneSayPasswordText#1	155824debf	Buena: Everyone{BR}ready?{PARA}I want to hear you{BR}shout out today's{PARA}password for{BR}{PLAYER}!	葵妍：大家准备好了吗？{PARA}为了{PLAYER}，请大声喊出今天的暗号！	
+maps/RadioTower2F.asm:RadioTower2FBuenaComeBackAfterListeningText#1	2e2bbd2067	Buena: Come back{BR}after you listen{PARA}to my show, OK?{BR}Catch ya later!	葵妍：听了我的节目再来，好吗？回头见！	
+maps/RadioTower2F.asm:RadioTower2FBuenaAlreadyPlayedText#1	609ca6043e	Buena: Sorry…{PARA}You get just one{BR}chance each day.{PARA}Come back tomorrow{BR}for another try!	葵妍：抱歉哦……{PARA}一天只有一次机会。{PARA}明天再来挑战吧！	
+maps/RadioTower2F.asm:RadioTower2FBuenaCorrectAnswerText#1	88e779b58f	Buena: YIPPEE!{BR}That's right!{PARA}You did tune in!{BR}I'm so happy!{PARA}You earned one{BR}point! Congrats!	葵妍：呀呼！答对了！{PARA}你真的听了呀！我好高兴！{PARA}你得到了1点！恭喜！	
+maps/RadioTower2F.asm:RadioTower2FBuenaDidYouForgetText#1	1ae4c8ede0	Buena: Aww…{BR}That's not it…{PARA}Did you forget the{BR}password?	葵妍：哎呀……不是这个……{PARA}你忘记暗号了吗？	
+maps/RadioTower2F.asm:RadioTower2FBuenaThanksForComingText#1	b0fd912325	Buena: Yup! Our{BR}contestant was{PARA}{PLAYER}.{BR}Thanks for coming!{PARA}I hope all you{BR}listeners will{PARA}come too!{BR}I'll be waiting!	葵妍：好！今天的挑战者是{PLAYER}。{PARA}谢谢你来参加！{PARA}各位听众也一起来玩吧！我等着你们哦！	
+maps/RadioTower2F.asm:RadioTower2FBuenaPasswordIsHelpText#1	e7a8d5ce87	Buena: Huh?{BR}Today's password?{PARA}HELP, of course!	葵妍：咦？今天的暗号？{PARA}当然是“救命”啦！	
+maps/RadioTower2F.asm:RadioTower2FBuenaCardIsFullText#1	7ffe045cfa	Buena: Your Blue{BR}Card's full.{PARA}Trade it in for a{BR}fabulous prize!	葵妍：你的蓝卡集满了。{PARA}去换超棒的奖品吧！	
+maps/RadioTower2F.asm:RadioTower2FBuenaTuneInAfterSixText#1	eb966a88e4	Buena: Tune in to{BR}Password every{PARA}night from five{BR}to midnight!{PARA}Tune in, then drop{BR}in for a visit!	葵妍：每天傍晚5点到半夜12点，{PARA}都能听到《葵妍的暗号》！{PARA}听了节目，就过来玩哦！	
+maps/RadioTower2F.asm:RadioTower2FBuenaNoBlueCardText#1	bee11adf67	Buena: Oh? You{BR}forgot to bring{CONT}your Blue Card?{PARA}I can't give you{BR}points if you{CONT}don't have it.	葵妍：哦？你忘了带蓝卡吗？{PARA}没有蓝卡，我就不能给你点数了。	
+maps/RadioTower2F.asm:RadioTower2FBuenaOfferPhoneNumberText#1	50dbcc42c3	Buena: Oh! Your{BR}Blue Card reached{PARA}{CALC:BLUE_CARD_POINT_CAP} points today!{BR}That's so wild!{PARA}Hmm… There isn't a{BR}prize for hitting{CONT}{CALC:BLUE_CARD_POINT_CAP} points, but…{PARA}You came by so{BR}often, {PLAYER}.{PARA}I'll make you a{BR}special deal!{PARA}How would you like{BR}my phone number?	葵妍：啊！今天，你的蓝卡集满{CALC:BLUE_CARD_POINT_CAP}点了！太厉害了！{PARA}嗯……虽然集满{CALC:BLUE_CARD_POINT_CAP}点并没有奖品……{PARA}可是{PLAYER}，你来得这么勤快，{PARA}我要给你一份特别优待！{PARA}想不想要我的电话号码？	
+maps/RadioTower2F.asm:RadioTower2FBuenaOfferNumberAgainText#1	6fb31e8e7f	Buena: {PLAYER},{BR}do you want to{PARA}register my phone{BR}number?	葵妍：{PLAYER}，要记下我的电话号码吗？	
+maps/RadioTower2F.asm:RadioTower2FRegisteredBuenasNumberText#1	511d959fa6	{PLAYER} registered{BR}Buena's number.	{PLAYER}记下了葵妍的号码。	
+maps/RadioTower2F.asm:RadioTower2FBuenaCallMeText#1	3453449e7d	Buena: I look{BR}forward to hearing{CONT}from you!	葵妍：我等你的电话哦！	
+maps/RadioTower2F.asm:RadioTower2FBuenaSadRejectedText#1	814462f324	Buena: Aww… It's a{BR}special prize…	葵妍：唉……这可是特别奖呢……	
+maps/RadioTower2F.asm:RadioTower2FBuenaYourPhoneIsFullText#1	839d1fe80f	Buena: {PLAYER},{BR}your phone list{PARA}has no room left{BR}for me…	葵妍：{PLAYER}，你的电话簿里，{PARA}已经没有我的位置了……	
+maps/RadioTower2F.asm:RadioTower2FBuenaReceptionistNoCardText#1	a4393f32d8	You can't trade in{BR}points without{CONT}your Blue Card.{PARA}Don't forget your{BR}Blue Card!	没有蓝卡，就不能兑换点数。{PARA}别忘了带蓝卡哦！	
+maps/RadioTower2F.asm:RadioTower2FSalesSignText#1	a3f6c708b9	2F Sales	2F 营业部	
+maps/RadioTower2F.asm:RadioTower2FOaksPKMNTalkSignText#1	65f19e76cf	Prof.Oak's #mon{BR}Talk{PARA}The Hottest Show{BR}on the Air!	大木博士的宝可梦讲座{PARA}现在最火热的节目！	
+maps/RadioTower2F.asm:RadioTower2FPokemonRadioSignText#1	5778737755	Anywhere, Anytime{BR}#mon Radio	随时随地，宝可梦广播	

@@ -1,0 +1,41 @@
+key	en_hash	en	zh	note
+maps/Route41.asm:Route41MarlonScript.IntroText#1	085ac55871	Marlon: Uihaa!{PARA}Sup, so you're{BR}{PLAYER}!{PARA}The name's Marlon,{BR}man of the sea!{PARA}Me 'n' my #mon{BR}swam here from{CONT}the Unova region!	西子伊：哟哈！{PARA}嗨，你就是{PLAYER}吧！{PARA}我叫西子伊，是大海的男人！{PARA}我和我的宝可梦，是从合众地区一路游过来的！	
+maps/Route41.asm:Route41MarlonScript.ChallengeText#1	68a743f4fe	You look strong!{BR}Shoots!{PARA}We should totally{BR}have a battle!	看你挺强的嘛！不错不错！{PARA}我们一定得来一场对战！	
+maps/Route41.asm:Route41MarlonScript.RematchText#1	1fc8bc5eba	Ohoho! 'Sup,{BR}{PLAYER}!{PARA}So I'm facing{BR}you again!{PARA}You're gonna get{BR}swept away,{CONT}fo' sho'!	哦嚯嚯！嗨，{PLAYER}！{PARA}又要跟你交手啦！{PARA}这次，你绝对会被海浪卷走的！	
+maps/Route41.asm:Route41MarlonScript.RefusedText#1	b3fa2e501e	Aw, man!	哎呀，真扫兴！	
+maps/Route41.asm:Route41MarlonScript.SeenText#1	4a5e5d8b2d	Right on,{BR}let's roll!	好嘞，上吧！	
+maps/Route41.asm:Route41MarlonScript.BeatenText#1	039c9a2ed5	You totally rocked{BR}that!{PARA}You got this Trai-{BR}ner thing down!	你打得太漂亮了！{PARA}当训练家，你真有一套！	
+maps/Route41.asm:Route41MarlonScript.AfterText#1	f7242fae09	You don't just{BR}look strong, you're{CONT}strong fo' reals!{PARA}Eh, I was swept{BR}away, too!	你不只是看起来强，是真的强啊！{PARA}哎呀，被卷走的居然是我！	
+maps/Route41.asm:GenericTrainerSwimmerfKaylee#1	660bfb7c63	There's supposed{BR}to be a big #-{CONT}mon deep beneath{CONT}Whirl Islands.{PARA}I wonder what it{BR}could be?	听说漩涡岛的深处，有一只巨大的宝可梦。{PARA}会是什么呢？	
+maps/Route41.asm:GenericTrainerSwimmerfSusie#1	a7412cff38	Wasn't there a hit{BR}song about a boy{CONT}riding a Lapras?	以前是不是有首很红的歌，{PARA}唱的是一个男孩骑着拉普拉斯？	
+maps/Route41.asm:GenericTrainerSwimmerfDenise#1	86744808d9	A sunburn is the{BR}worst for skin.{PARA}But I don't use a{BR}sunblock.{PARA}I won't pollute{BR}the water.	晒伤对皮肤最不好了。{PARA}但是我不涂防晒霜。{PARA}因为我不想污染海水。	
+maps/Route41.asm:GenericTrainerSwimmerfKara#1	d7481c423b	I heard roars from{BR}deep inside the{CONT}Islands.	我听见岛的深处传来了吼声。	
+maps/Route41.asm:GenericTrainerSwimmerfWendy#1	6af73a57e2	The clusters of{BR}Staryu light up{CONT}at the same time.{PARA}It's so beautiful,{BR}it's scary.	成群的海星星会同时发光。{PARA}美得让人有点害怕。	
+maps/Route41.asm:GenericTrainerSwimmermCharlie#1	3edd1e8a1c	Isn't it relaxing{BR}just floating like{CONT}this?	就这样漂着，是不是很放松？	
+maps/Route41.asm:GenericTrainerSwimmermGeorge#1	34546d955a	It's so far to{BR}Cianwood.{PARA}But it's no easy{BR}return trip to{CONT}Olivine either.{PARA}What should I do?	离湛蓝市还好远啊。{PARA}可是要回浅葱市，也没那么容易。{PARA}我该怎么办呢？	
+maps/Route41.asm:GenericTrainerSwimmermBerke#1	d5ec7b53fd	It was a dark and{BR}stormy night…{PARA}I saw this giant{BR}#mon flying{CONT}from the islands.{PARA}It was scattering{BR}feathers from its{CONT}silver wings.	那是一个漆黑的暴风雨之夜……{PARA}我看见一只巨大的宝可梦，从岛上飞了出来。{PARA}它银色的翅膀，一路撒下了羽毛。	
+maps/Route41.asm:GenericTrainerSwimmermKirk#1	4e72f1f842	The currents keep{BR}me from reaching{CONT}that island.	海流太急，我到不了那座岛。	
+maps/Route41.asm:GenericTrainerSwimmermMathew#1	ee267c3ed4	A secret about{BR}Whirl Islands…{PARA}It's pitch-black{BR}inside!	告诉你漩涡岛的一个秘密……{PARA}里面一片漆黑！	
+maps/Route41.asm:GenericTrainerSwimmermLewis#1	e0711c08b5	It takes knowledge{BR}and experience{PARA}to not get lost{BR}in the water.	要想在水里不迷路，得有知识和经验才行。	
+maps/Route41.asm:SwimmermCharlieSeenText#1	af9fec6b3f	The water's warm{BR}here. I'm loose{CONT}and limber.{PARA}Sure, I'll take{BR}you on!	这里的水好暖和，我浑身都舒展开了。{PARA}行，我来陪你打一场！	
+maps/Route41.asm:SwimmermCharlieBeatenText#1	9cf2a93a88	Yikes! I've got{BR}prune skin!	哎呀！皮肤都泡皱了！	
+maps/Route41.asm:SwimmermGeorgeSeenText#1	5b57a2fb67	I'm a bit tired.{BR}If I win, lend me{CONT}your #mon.	我有点累了。要是我赢了，把你的宝可梦借给我吧。	
+maps/Route41.asm:SwimmermGeorgeBeatenText#1	97db087098	Pant, pant…	呼，呼……	
+maps/Route41.asm:SwimmermBerkeSeenText#1	825b4b2d18	See those islands{BR}that are blocked{CONT}by whirlpools?{PARA}There just has to{BR}be a secret!	看见那些被漩涡挡住的岛了吗？{PARA}那里一定藏着什么秘密！	
+maps/Route41.asm:SwimmermBerkeBeatenText#1	20cda46d6f	What's the secret{BR}to your strength?	你这么强，有什么秘密吗？	
+maps/Route41.asm:SwimmermKirkSeenText#1	a7ac473266	The waves are wild{BR}here.{PARA}They tire you out{BR}while you swim.	这里的浪很猛。{PARA}游着游着就没力气了。	
+maps/Route41.asm:SwimmermKirkBeatenText#1	b09aba1434	I'm beat!	我累趴下了！	
+maps/Route41.asm:SwimmermMathewSeenText#1	55d4d2cd10	Are you seeking{BR}the secrets of{CONT}Whirl Islands?	你也在探寻漩涡岛的秘密吗？	
+maps/Route41.asm:SwimmermMathewBeatenText#1	ef36bcede6	Ooh, you've got{BR}great endurance!	哦，你的耐力真不错！	
+maps/Route41.asm:SwimmermLewisSeenText#1	e22c656452	I feel right at{BR}home in the sea!	海里就跟我自己家一样自在！	
+maps/Route41.asm:SwimmermLewisBeatenText#1	904cd2620a	Beaten in my own{BR}home?	居然在自己家里输了？	
+maps/Route41.asm:SwimmerfKayleeSeenText#1	ab3e86cb84	I'm on my way to{BR}Whirl Islands.{PARA}I'm going explor-{BR}ing with friends.	我正要去漩涡岛。{PARA}我要和朋友们一起去探险。	
+maps/Route41.asm:SwimmerfKayleeBeatenText#1	74f05c5f80	Is that how you do{BR}it?	原来要这样打啊？	
+maps/Route41.asm:SwimmerfSusieSeenText#1	bcce62d1de	You look so ele-{BR}gant, riding your{CONT}#mon.	你骑着宝可梦的样子，真优雅啊。	
+maps/Route41.asm:SwimmerfSusieBeatenText#1	525669ca46	I'm crushed…	我大受打击……	
+maps/Route41.asm:SwimmerfDeniseSeenText#1	e874ab428f	The weather is so{BR}beautiful, I'm in{CONT}a daze!	天气太好了，我都看得出神了！	
+maps/Route41.asm:SwimmerfDeniseBeatenText#1	8904cb5afb	Ohhh!	哦——！	
+maps/Route41.asm:SwimmerfKaraSeenText#1	bc65b74478	If you need to{BR}rest, just tread{CONT}water.{PARA}You'll get your{BR}wind back, so you{PARA}can keep on going{BR}strong.	想休息的时候，就踩踩水。{PARA}等缓过气来，就又能精力充沛地往前游了。	
+maps/Route41.asm:SwimmerfKaraBeatenText#1	3e269bb613	Oh! You have more{BR}energy than I do.	哦！你比我还有精神。	
+maps/Route41.asm:SwimmerfWendySeenText#1	9d13e0669d	At night, Staryu{BR}gather near the{CONT}water's surface.	到了晚上，海星星会聚集到水面附近。	
+maps/Route41.asm:SwimmerfWendyBeatenText#1	b8a2d84d52	Oh, dear…	哎呀，天哪……	

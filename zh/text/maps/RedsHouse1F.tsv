@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+maps/RedsHouse1F.asm:RedsMom#1	c785388b83	Hi!{PARA}Red's been away{BR}for a long time.{PARA}He hasn't called{BR}either, so I have{PARA}no idea where he{BR}is or what he's{CONT}been doing.{PARA}They say that no{BR}word is proof that{PARA}he's doing fine,{BR}but I do worry{CONT}about him.	你好！{PARA}赤红已经很久没有回家了。{PARA}他也没打电话来，所以我不知道他在哪里，在做什么。{PARA}人家说没有消息就是好消息，{PARA}可我还是很担心他。	
+maps/RedsHouse1F.asm:RedsMom.Text2#1	c13044d7a7	I worry about Red{BR}getting hurt or{PARA}sick, but he's a{BR}boy. I'm proud{PARA}that he is doing{BR}what he wants to{CONT}do.	我怕赤红会受伤，会生病，不过他毕竟是男孩子嘛。{PARA}他能做自己想做的事，我为他感到骄傲。	
+maps/RedsHouse1F.asm:RedsHouse1FTVScript#1	da9763faf3	They have programs{BR}that aren't shown{CONT}in Johto…	正在播城都看不到的节目……	

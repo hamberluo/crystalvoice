@@ -1,0 +1,37 @@
+key	en_hash	en	zh	note
+maps/NationalPark.asm:GenericTrainerBugManiacLou#1	090699a7f1	I used to be just{BR}a Bug Catcher,{PARA}but I evolved into{BR}a Bug Maniac!	我以前只是个捕虫少年，现在已经进化成昆虫狂了！	
+maps/NationalPark.asm:GenericTrainerSchoolgirlEliza#1	c3a24dfd60	I don't care!{BR}I still love{CONT}Oddish.	我不管！我还是最爱走路草。	
+maps/NationalPark.asm:GenericTrainerSchoolboyJohnny#1	d88b7e4e71	Yeah, well, I{BR}still prefer{CONT}Bellsprout.	哼，我还是更喜欢喇叭芽。	
+maps/NationalPark.asm:GenericTrainerPokefanmWilliam#1	1637c1701b	I lost the battle,{BR}but my #mon win{PARA}the prize for{BR}being most lovely.	对战是输了，{PARA}可是要比谁最可爱，得奖的一定是我的宝可梦。	
+maps/NationalPark.asm:PokefanfBeverly1Script.NoMarill#1	83dc74ba4e	My friend keeps a{BR}Marill!{PARA}I find them very{BR}endearing.{PARA}Oh, I wish for a{BR}Marill of my own…	我朋友养了一只玛力露！{PARA}它们真是惹人疼爱。{PARA}唉，我也好想有一只自己的玛力露啊……	
+maps/NationalPark.asm:GenericTrainerLassKrise#1	5e6fb281ae	I thought you were{BR}staring at me{CONT}because I'm cute!	我还以为你盯着我看，是因为我可爱呢！	
+maps/NationalPark.asm:NationalParkLassText#1	cde729d477	Look! Check out my{BR}bag!{PARA}I pinned my Badges{BR}onto it.	看！看我的包包！{PARA}我把徽章都别在上面了。	
+maps/NationalPark.asm:NationalParkPokefanFText#1	803bd952fb	This is Mail I got{BR}from my daughter.{CONT}It cheers me up.	这是女儿寄给我的邮件。看着它，我就有精神了。	
+maps/NationalPark.asm:NationalParkTeacher1Text#1	93186cd508	Pay attention,{BR}please!{PARA}…Oops, I have to{BR}quit thinking like{PARA}a teacher all the{BR}time.{PARA}You must be a{BR}#mon trainer.{PARA}Since you're work-{BR}ing so hard, I{PARA}want you to have{BR}this.	请注意听讲！{PARA}……哎呀，不能老是用当老师的那一套来想事情。{PARA}你一定是宝可梦训练家吧。{PARA}看你这么努力，这个就送给你吧。	
+maps/NationalPark.asm:NationalParkTeacher1Text_GotQuickClaw#1	77deb1fbcd	Let a #mon hold{BR}that Quick Claw.{PARA}Sometimes it will{BR}strike first{CONT}during battle.	让宝可梦带上那个先制之爪吧。{PARA}对战的时候，有时能抢先出招。	
+maps/NationalPark.asm:SchoolgirlElizaSeenText#1	5b6526641b	Oddish is just{BR}the cutest!{PARA}Don't you agree?	走路草是最可爱的！{PARA}你不觉得吗？	
+maps/NationalPark.asm:SchoolgirlElizaBeatenText#1	f210f4dc5d	My poor Oddish…	我可怜的走路草……	
+maps/NationalPark.asm:SchoolboyJohnnySeenText#1	9e52a5a044	Bellsprout is just{BR}the coolest!{PARA}Aren't I right?	喇叭芽是最帅的！{PARA}我说得没错吧？	
+maps/NationalPark.asm:SchoolboyJohnnyBeatenText#1	2b97e50ea3	Bellsprout, no…	喇叭芽，不……	
+maps/NationalPark.asm:NationalParkTeacher2Text#1	e3d358fa89	Those kids should{BR}battle inside the{CONT}grass.{PARA}They're disturbing{BR}my quiet walk…	那些孩子要对战，就该到草地里面去。{PARA}我想安安静静地散个步，都被他们打扰了……	
+maps/NationalPark.asm:NationalParkPersianText#1	e339d80e68	Persian: Fufushaa!	猫老大：呼呼喵！	
+maps/NationalPark.asm:NationalParkGameboyKidText#1	e68d32119c	I'm studying my{BR}#dex.{PARA}I want to collect{BR}a living #-{PARA}dex with one of{BR}each #mon.	我正在研究图鉴。{PARA}我想把每种宝可梦都收集一只，{PARA}凑成一本活生生的图鉴。	
+maps/NationalPark.asm:SchoolboyJack1SeenText#1	bbd4207cc4	The world of{BR}#mon is deep.{PARA}There are still{BR}lots of things we{CONT}don't know.{PARA}But I know more{BR}than you do!	宝可梦的世界很深奥。{PARA}还有很多我们不知道的事情。{PARA}不过，我知道的比你多！	
+maps/NationalPark.asm:SchoolboyJack1BeatenText#1	774d392e2c	Wha-wha-what?	什、什、什么？	
+maps/NationalPark.asm:SchoolboyJackTradeMonText#1	9f41193692	There is a lot{BR}to learn.{PARA}For example…{PARA}There are {CALC:NUM_TMS} kinds{BR}of TMs.{PARA}Traded #mon{BR}level up faster.	要学的东西有很多。{PARA}比如说……{PARA}招式学习器有{CALC:NUM_TMS}种。{PARA}交换来的宝可梦升级更快。	
+maps/NationalPark.asm:PokefanfBeverly1SeenText#1	dd5ca7322b	My #mon are{BR}simply darling.{PARA}Let me tell you{BR}how proud my{CONT}darlings make me.	我的宝可梦真是可爱极了。{PARA}让我告诉你，这些宝贝让我多自豪。	
+maps/NationalPark.asm:PokefanfBeverly1BeatenText#1	03548cf4fd	I can beat you in{BR}pride, but…	论自豪我不会输给你，可是……	
+maps/NationalPark.asm:PokefanBeverlyCuteMonText#1	6c4b239c3b	I must say, your{BR}#mon are quite{CONT}cute, too.	不得不说，你的宝可梦也相当可爱呢。	
+maps/NationalPark.asm:PokefanmWilliamSeenText#1	fc444e21ed	We adore our #-{BR}mon, even if they{CONT}dislike us.{PARA}That's what being{BR}a fan is about.	就算宝可梦不喜欢我们，我们也爱它们。{PARA}这才叫发烧友。	
+maps/NationalPark.asm:PokefanmWilliamBeatenText#1	8b73d68f78	M-my #mon!	我、我的宝可梦！	
+maps/NationalPark.asm:LassKriseSeenText#1	42f6fde71d	Hello? Why are you{BR}staring at me?{PARA}Oh, a battle?	喂？你盯着我看干什么？{PARA}哦，要对战？	
+maps/NationalPark.asm:LassKriseBeatenText#1	20ad9d8a59	…Hmmm…	……唔……	
+maps/NationalPark.asm:BugManiacLouSeenText#1	484f442815	Nobody can beat{BR}my passion for{CONT}bug #mon!	说到对虫宝可梦的热情，谁也比不过我！	
+maps/NationalPark.asm:BugManiacLouBeatenText#1	32a1cbcb6b	How can this be?!	怎么会这样？！	
+maps/NationalPark.asm:OfficermKeithSeenText#1	2eace321b3	Halt! What are{BR}you doing out{CONT}this late?	站住！这么晚了，你在外面干什么？	
+maps/NationalPark.asm:OfficermKeithWinText#1	301f2240a1	You know how to{BR}defend yourself!	看来你很会保护自己嘛！	
+maps/NationalPark.asm:OfficermKeithAfterText#1	0bd8e40be2	The park stays{BR}open at night,{PARA}because Officers{BR}like me keep it{CONT}safe!	公园晚上也开放。{PARA}因为有我这样的警察守护着大家的安全！	
+maps/NationalPark.asm:OfficermKeithDaytimeText#1	12dfa8a79b	Enjoying the{BR}park, are you?{PARA}Always take a{BR}#mon with you{PARA}if you go in the{BR}tall grass!	在公园玩得开心吗？{PARA}要进高高的草丛，一定要带上宝可梦哦！	
+maps/NationalPark.asm:NationalParkRelaxationSquareText#1	ec46a007fd	Relaxation Square{BR}National Park	休闲广场{PARA}自然公园	
+maps/NationalPark.asm:NationalParkBattleNoticeText#1	3a16b899b6	What is this{BR}notice?{PARA}Please battle only{BR}in the grass.{PARA}National Park{BR}Warden's Office	这张告示写着什么？{PARA}请只在草地里对战。{PARA}自然公园管理处	ok the park office
+maps/NationalPark.asm:NationalParkTrainerTipsText#1	a1348a6a42	Trainer Tips{PARA}#mon become{BR}happier from{PARA}haircuts, bless-{BR}ings, photographs,{CONT}and other treats.	训练家小知识{PARA}理发、祝福、拍照，还有其他各种享受，{PARA}都会让宝可梦更开心。	

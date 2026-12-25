@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/SilphCo2F.asm:SilphCo2FEmployee1Script.Text1#1	a67235d47d	You traveled here{BR}from Johto?{PARA}Since you came{BR}such a long way,{PARA}have this neat{BR}little souvenir.	你是从城都来的吗？{PARA}难得你大老远跑来，这个小小的纪念品送给你。	
+maps/SilphCo2F.asm:SilphCo2FEmployee1Script.Text2#1	7c778ab026	It's Silph Co.'s{BR}latest product.{PARA}It's not for sale{BR}anywhere yet.	这是西尔佛公司的最新产品。{PARA}现在哪里都还没有卖。	
+maps/SilphCo2F.asm:SilphCo2FSilphEmployee2Text#1	bd2486dabd	We used to use{BR}teleporters to get{PARA}around, but they{BR}were disabled.{PARA}Good thing I'm on{BR}the second floor!	我们以前在公司里走动，靠的是传送装置，{PARA}现在都停用了。{PARA}幸好我在二楼！	
+maps/SilphCo2F.asm:SilphCo2FScientist1Text#1	27b7bfd77b	We're always work-{BR}ing on new TMs.{PARA}Some have been{BR}discontinued, but{PARA}others are so pop-{BR}ular that they{PARA}haven't changed in{BR}over 30 years!	我们一直在开发新的招式学习器。{PARA}有些已经停产了，{PARA}有些却大受欢迎，三十多年都没变过！	
+maps/SilphCo2F.asm:SilphCo2FScientist2Text#1	fdc66940ef	I'm coding! Don't{BR}break my concen-{CONT}tration!	我在写程序！别让我分心！	
+maps/SilphCo2F.asm:SilphCo2FDeptSignText#1	a87df88477	Silph Co. 2F{BR}Software Dev.	西尔佛公司2F{PARA}软件开发部	
+maps/SilphCo2F.asm:SilphCo2FPrinterText#1	838caaa0a4	It's a printer.	是一台打印机。	

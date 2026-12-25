@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/CeladonDeptStore1F.asm:CeladonDeptStore1FReceptionistText#1	b290b17e42	Hello! Welcome to{BR}Celadon Dept.{CONT}Store!{PARA}The directory is{BR}on the wall.	你好！欢迎光临玉虹百货公司！{PARA}楼层介绍在墙上。	
+maps/CeladonDeptStore1F.asm:CeladonDeptStore1FGentlemanText#1	308ff7eb3f	This Dept.Store is{BR}part of the same{PARA}chain as the one{BR}in Goldenrod City.{PARA}They were both{BR}renovated at the{CONT}same time.	这家百货公司，跟满金市的那家是同一家连锁店。{PARA}两家是同时翻新的。	
+maps/CeladonDeptStore1F.asm:CeladonDeptStore1FTeacherText#1	bc472b689d	This is my first{BR}time here.{PARA}It's so big…{PARA}I'm afraid I'll{BR}get lost.	我是第一次来这里。{PARA}好大啊……{PARA}我怕自己会迷路。	
+maps/CeladonDeptStore1F.asm:CeladonDeptStore1FDirectoryText#1	0b83053241	1F: Service{BR}    Counter{PARA}2F: Trainer's{BR}    Market{PARA}3F: Tech Shop{PARA}4F: Wiseman Gifts{PARA}5F: Drug Store{PARA}6F: Rooftop{BR}    Square	1F：服务台{PARA}2F：训练家市场{PARA}3F：科技商店{PARA}4F：智者礼品{PARA}5F：药品店{PARA}6F：屋顶广场	

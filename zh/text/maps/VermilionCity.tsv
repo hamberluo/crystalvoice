@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/VermilionCity.asm:VermilionSnorlax#1	8aa89e09b9	Snorlax is snoring{BR}peacefully…	卡比兽正睡得香甜，打着呼噜……	
+maps/VermilionCity.asm:VermilionGymBadgeGuy#1	d622aacd35	Skilled trainers{BR}gather in Kanto.{PARA}Gym Leaders are{BR}especially strong.{PARA}They won't be easy{BR}to defeat.	关都聚集着很多厉害的训练家。{PARA}道馆馆主更是特别强。{PARA}想打败他们，可没那么容易。	
+maps/VermilionCity.asm:VermilionGymBadgeGuy.SomeBadges#1	10ca08067b	You've started to{BR}collect Kanto Gym{CONT}Badges?{PARA}Don't you agree{BR}that the trainers{CONT}here are tough?	你开始收集关都的道馆徽章了？{PARA}你不觉得这里的训练家很强吗？	
+maps/VermilionCity.asm:VermilionGymBadgeGuy.MostBadges#1	080629201e	I guess you'll be{BR}finished with your{PARA}conquest of Kanto{BR}Gyms soon.{PARA}Let me know if{BR}you get all eight{CONT}Badges.	看来过不了多久，你就能征服关都的道馆了。{PARA}要是八枚徽章都拿到手，就来告诉我。	
+maps/VermilionCity.asm:VermilionMachokeOwnerScript#1	239e0d9ec3	My #mon{BR}prepared the land{PARA}to construct that{BR}huge building!{PARA}It's quite a shame{BR}that the public{CONT}can't enter yet…	我的宝可梦为建造那座大楼平整了土地！{PARA}可惜，现在一般人还不能进去……	
+maps/VermilionCity.asm:VermilionCitySuperNerd2Script#1	3fdfd27509	The Battle Factory{BR}is brand-new!{PARA}But it draws a{BR}huge amount of{CONT}power…{PARA}With the Power{BR}Plant offline,{CONT}it's useless!	对战工厂是全新的！{PARA}可是它非常耗电……{PARA}无人发电厂停着，它就派不上用场！	
+maps/VermilionCity.asm:VermilionCityBadgeGuyBattleEdgeText#1	07d9765927	Having a variety{BR}of #mon types{PARA}should give you an{BR}edge in battle.{PARA}I'm sure the Kanto{BR}Gym Badges will{CONT}help you.	拥有各种属性的宝可梦，对战时会更有优势。{PARA}关都的道馆徽章，一定会帮到你。	
+maps/VermilionCity.asm:LawrenceOverheardText#1	bf0237b9cc	…So the legendary{BR}#mon was not{CONT}on that island…{PARA}I must continue my{BR}search elsewhere…	……看来，那只传说的宝可梦不在那座岛上……{PARA}只能去别的地方继续找了……	
+maps/VermilionCity.asm:LawrenceIntroText#1	5835e89f60	Lawrence: Please{BR}excuse me for{CONT}bumping into you.{PARA}I'm in a hurry to{BR}complete my{CONT}collection.{PARA}My name is{BR}Lawrence III.{PARA}And you're the{BR}League Champion?{PARA}…Well, appearances{BR}can be deceiving.{PARA}Legendary #mon{BR}have always been{CONT}my passion.{PARA}I took the Seagal-{BR}lop Ferry here to{PARA}Shamouti Island,{BR}but did not find{CONT}the one I sought.{PARA}Oh, you've encoun-{BR}tered #mon out{CONT}of Johto's legends?{PARA}Then our paths may{BR}cross again as{CONT}fellow collectors.{PARA}But I really must{BR}be on my way.{CONT}Farewell!	吉尔露太：请原谅，我撞到你了。{PARA}我急着去完成我的收藏。{PARA}我的名字是吉尔露太三世。{PARA}你就是联盟冠军？{PARA}……看来，人不可貌相。{PARA}传说的宝可梦，一直是我的热爱。{PARA}我坐海鸥号渡轮去了亚西亚岛，却没找到想要的那只。{PARA}哦，你遇到过城都传说中的宝可梦？{PARA}那么，同为收藏家，我们说不定还会再见面。{PARA}不过我真的得走了。告辞！	ok
+maps/VermilionCity.asm:VermilionCityTeacherText#1	2cd548bfad	Vermilion Port is{BR}Kanto's seaside{CONT}gateway.{PARA}Luxury liners from{BR}around the world{CONT}dock here.	枯叶港是关都通往大海的门户。{PARA}世界各地的豪华客轮都会停靠在这里。	
+maps/VermilionCity.asm:VermilionMachokeOwnerText#1	60a4da3568	My #mon{BR}prepared the land{PARA}to construct that{BR}huge building!{PARA}It was a Machop{BR}three years ago,{PARA}but the effort{BR}made it evolve!	我的宝可梦为建造那座大楼平整了土地！{PARA}三年前它还是腕力，这番努力让它进化了！	
+maps/VermilionCity.asm:VermilionMachokeText#1	c85e764baf	Machoke: Guooh{BR}gogogoh!	豪力：嗬嗬，咕嗬！	
+maps/VermilionCity.asm:VermilionCitySuperNerdText#1	7a534ded58	There are eight{BR}Gyms in Kanto.{PARA}That big building{BR}is Vermilion's{CONT}#mon Gym.	关都有八个道馆。{PARA}那座大楼，就是枯叶市的宝可梦道馆。	
+maps/VermilionCity.asm:VermilionCitySuperNerd2Text#1	98f713cbb2	The Battle Factory{BR}is brand-new, but{PARA}trainers are al-{BR}ready arriving{PARA}from distant{BR}regions to take{CONT}its challenge!	对战工厂是全新的，{PARA}不过已经有远方的训练家赶来挑战了！	
+maps/VermilionCity.asm:VermilionCityOfficerFText#1	67e891a43c	Sorry, the Battle{BR}Factory is closed{PARA}until the Power{BR}Plant is up and{CONT}running again.	抱歉，无人发电厂恢复运转之前，对战工厂暂停开放。	
+maps/VermilionCity.asm:VermilionCitySailorText#1	99855d287b	Nothing beats{BR}good sea air!	没有什么比新鲜的海风更好了！	
+maps/VermilionCity.asm:VermilionCityRadioNearSnorlaxText#1	056890773d	The #gear was{BR}placed near the{CONT}sleeping Snorlax…{PARA}…{PARA}Snorlax woke up!	把宝可装置放在了熟睡的卡比兽旁边……{PARA}……{PARA}卡比兽醒了！	
+maps/VermilionCity.asm:VermilionCityBadgeGuyAllBadgesText#1	2436222794	Congratulations!{PARA}You got all the{BR}Kanto Gym Badges.{PARA}I've got a reward{BR}for your efforts.	恭喜你！{PARA}你集齐了关都所有的道馆徽章。{PARA}我有份奖励，要送给努力的你。	
+maps/VermilionCity.asm:VermilionCitySignText#1	3d07cdf9a1	Vermilion City{PARA}The Port of{BR}Exquisite Sunsets	枯叶市{PARA}夕阳美不胜收的港口	
+maps/VermilionCity.asm:VermilionGymSignText#1	d3b77219e4	Vermilion City{BR}#mon Gym{CONT}Leader: Lt.Surge{PARA}The Lightning{BR}American	枯叶市宝可梦道馆{BR}馆主：马志士{PARA}闪电般的美国人	break: sign, two lines
+maps/VermilionCity.asm:PokemonFanClubSignText#1	c760c1bdc9	#mon Fan Club{PARA}All #mon Fans{BR}Welcome!	宝可梦发烧友俱乐部{PARA}欢迎所有的宝可梦发烧友！	
+maps/VermilionCity.asm:VermilionCityDiglettsCaveSignText#1	14e3054b1b	Diglett's Cave	地鼠洞穴	
+maps/VermilionCity.asm:VermilionCityPortSignText#1	5e383d909e	Vermilion Port{BR}Entrance	枯叶港入口	
+maps/VermilionCity.asm:VermilionCityAdvancedTipsSignText#1	6e338393b6	Advanced Tips!{PARA}Your Trainer Card{BR}has room to show{CONT}sixteen Badges!	进阶小知识！{PARA}训练家卡片上，最多能展示十六枚徽章！	
+maps/VermilionCity.asm:VermilionCityBattleFactorySignText#1	be122b9ac1	Battle Factory{PARA}Win it All with{BR}Rental #mon!	对战工厂{PARA}用租借来的宝可梦赢得一切！	

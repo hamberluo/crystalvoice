@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/todd_overworld.asm:ToddAskNumber1Text#1	e2b777ddc7	From here, I can{BR}see Goldenrod's{PARA}Dept.Store. They{BR}have bargain sales{PARA}up on the rooftop{BR}every so often.{PARA}Could I get your{BR}phone number?{PARA}I'll call you when{BR}they have a sale.	从这里，可以看到满金百货公司。{PARA}那里的屋顶上，时不时会办大减价。{PARA}可以告诉我你的电话号码吗？{PARA}大减价的时候，我就打给你。	
+data/phone/text/todd_overworld.asm:ToddAskNumber2Text#1	66c7846511	If you give me{BR}your number, I'll{PARA}call you when they{BR}have a sale.	告诉我你的电话号码，{PARA}大减价的时候，我就打给你。	
+data/phone/text/todd_overworld.asm:ToddNumberAcceptedText#1	8b352280fd	I check Goldenrod{BR}Dept.Store every{PARA}day, so I know{BR}when there's a{CONT}sale.	我每天都去满金百货公司看看，{PARA}所以什么时候大减价，我都知道。	
+data/phone/text/todd_overworld.asm:ToddNumberDeclinedText#1	d782714f79	Anyway…{PARA}If you're short on{BR}money, take down{CONT}my number.{PARA}I'll call you when{BR}there's a sale.	总之……{PARA}要是手头紧，就记下我的号码吧。{PARA}大减价的时候，我会打给你的。	
+data/phone/text/todd_overworld.asm:ToddPhoneFullText#1	f66ba8ae13	Your phone doesn't{BR}have enough memory{CONT}for more numbers.	你的电话簿存不下更多号码了。	
+data/phone/text/todd_overworld.asm:ToddRematchText#1	942fef93dc	I waited for you!{BR}I even cut back my{PARA}shopping to raise{BR}my #mon better!	我一直在等你！{PARA}为了把宝可梦培育得更好，我连购物都减少了！	

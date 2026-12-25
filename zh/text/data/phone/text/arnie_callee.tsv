@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/arnie_callee.asm:ArnieAnswerPhoneText#1	911064a6b9	Yeah, hello.{BR}This is {RAM:wStringBuffer3}.{PARA}…Huh, {PLAYER}? Yo!	喂，你好。我是{RAM:wStringBuffer3}。{PARA}……咦，{PLAYER}？哟！	
+data/phone/text/arnie_callee.asm:ArnieAnswerPhoneDayText#1	2db179448d	Yeah, hello, you{BR}got {RAM:wStringBuffer3}.{PARA}…Huh, {PLAYER}? Yo!	喂，你好，这里是{RAM:wStringBuffer3}。{PARA}……咦，{PLAYER}？哟！	
+data/phone/text/arnie_callee.asm:ArnieAnswerPhoneNiteText#1	2db179448d	Yeah, hello, you{BR}got {RAM:wStringBuffer3}.{PARA}…Huh, {PLAYER}? Yo!	喂，你好，这里是{RAM:wStringBuffer3}。{PARA}……咦，{PLAYER}？哟！	
+data/phone/text/arnie_callee.asm:ArnieGreetText#1	da8f540b20	Yeah, hello?{BR}{RAM:wStringBuffer3} calling.{PARA}What are you up{BR}to, {PLAYER}?	喂？我是{RAM:wStringBuffer3}。{PARA}{PLAYER}，你在忙什么呢？	
+data/phone/text/arnie_callee.asm:ArnieGreetDayText#1	29597279b5	Yeah, hello?{BR}{RAM:wStringBuffer3} calling.{PARA}Where are you now,{BR}{PLAYER}?	喂？我是{RAM:wStringBuffer3}。{PARA}{PLAYER}，你现在在哪里？	
+data/phone/text/arnie_callee.asm:ArnieGreetNiteText#1	c46d70e3f8	Yeah, hello?{BR}{RAM:wStringBuffer3} calling.{PARA}Are you awake now,{BR}{PLAYER}?	喂？我是{RAM:wStringBuffer3}。{PARA}{PLAYER}，你还醒着吗？	
+data/phone/text/arnie_callee.asm:ArnieGenericText#1	9ec6716da5	I bet your #mon{BR}are a lot stronger{CONT}than before.	你的宝可梦肯定比以前强多了吧。	

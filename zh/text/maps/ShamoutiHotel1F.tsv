@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FReceptionistText#1	2429fcaa20	Welcome to the{BR}Shamouti Hotel.{PARA}I'm afraid our{BR}rooms are all{CONT}booked, but please{PARA}visit our deluxe{BR}Oasis Restaurant.	欢迎光临亚西亚酒店。{PARA}很抱歉，客房都已经订满了，{PARA}不过欢迎光顾我们的豪华餐厅绿洲餐厅。	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FArtistScript.Text1#1	8b08fe2d93	No matter where{BR}you go, {TRENDY}{PARA}is the coolest{BR}thing around!{CONT}Isn't that so?	不管走到哪里，{PARA}{TRENDY}都是最酷的！{PARA}你说是不是？	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FArtistScript.Text2#1	a0758201ff	What?! {TRENDY}{BR}isn't the coolest{CONT}thing around?{PARA}Well, what is the{BR}coolest thing{CONT}these days?	什么？！{TRENDY}不是最酷的？{PARA}那么，现在最酷的是什么？	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FArtistScript.Text3#1	14489bd83c	Oh, yeah! I've got{BR}it now!{PARA}{TRENDY} is{BR}totally the best{CONT}thing ever!	哦，对啊！我明白了！{PARA}{TRENDY}绝对是最棒的！	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FArtistScript.Text4#1	df4b1128d5	{TRENDY} is the{BR}hip and happening{CONT}thing right now!	现在最流行、最火爆的就是{TRENDY}！	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FArtistScript.Text5#1	9accad0636	You know it!{BR}I just can't get{CONT}enough of{CONT}{TRENDY}!	你果然懂！{PARA}我怎么都迷不够{TRENDY}！	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FCooltrainermText#1	7b504b6de5	So {TRENDY} is{BR}the hot new thing?{CONT}That's so cool!	原来现在流行{TRENDY}啊？{PARA}真酷！	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FLadyText#1	44c3913c8d	Have you ever{BR}found a Bottle Cap{CONT}while fishing?{PARA}In Alola, where I'm{BR}from, there's a man{PARA}who will “Hyper{BR}Train” your #-{CONT}mon--bringing out{PARA}its full poten-{BR}tial--just for a{CONT}Bottle Cap.	你钓鱼的时候，有没有钓到过王冠？{PARA}我的家乡阿罗拉有位男士，只要给他一个王冠，{PARA}就会为你的宝可梦进行“极限特训”，{PARA}激发出全部潜力。	
+maps/ShamoutiHotel1F.asm:ShamoutiHotel1FYoungsterText#1	86433b97d2	I heard that{BR}{TRENDY} is “in”{CONT}right now!	听说现在正流行{TRENDY}！	
+maps/ShamoutiHotel1F.asm:ShamoutiHotelRestaurantSignText#1	c9d3fa83bf	Oasis Restaurant	绿洲餐厅	

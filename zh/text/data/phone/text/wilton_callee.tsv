@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/wilton_callee.asm:WiltonAnswerPhoneText#1	313ca0f504	Hello, you have{BR}reached {RAM:wStringBuffer3}…{PARA}Ah, {PLAYER}.	喂，这里是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}啊。	
+data/phone/text/wilton_callee.asm:WiltonAnswerPhoneDayText#1	85f08e3acc	Hello, you have{BR}reached {RAM:wStringBuffer3}…{PARA}Ah, {PLAYER}, is{BR}it?	喂，这里是{RAM:wStringBuffer3}……{PARA}哦，是{PLAYER}吧？	
+data/phone/text/wilton_callee.asm:WiltonAnswerPhoneNiteText#1	a2f3666d91	Hello, you have{BR}reached {RAM:wStringBuffer3}…{PARA}Ah, if it isn't{BR}{PLAYER}.	喂，这里是{RAM:wStringBuffer3}……{PARA}哦，这不是{PLAYER}嘛。	
+data/phone/text/wilton_callee.asm:WiltonGreetText#1	93289ef61e	Ah, it's {RAM:wStringBuffer3}…{PARA}Have you got a{BR}moment?	哦，我是{RAM:wStringBuffer3}……{PARA}你有空吗？	
+data/phone/text/wilton_callee.asm:WiltonGreetDayText#1	a382c67772	Ah, it's {RAM:wStringBuffer3}…{PARA}Can you talk now?	哦，我是{RAM:wStringBuffer3}……{PARA}现在方便说话吗？	
+data/phone/text/wilton_callee.asm:WiltonGreetNiteText#1	dd443fd383	Ah, it's {RAM:wStringBuffer3}…{PARA}Sorry for calling{BR}so late.	哦，我是{RAM:wStringBuffer3}……{PARA}这么晚打给你，不好意思。	
+data/phone/text/wilton_callee.asm:WiltonGenericText#1	089b37280b	Have your #mon{BR}grown any?{PARA}My {RAM:wStringBuffer4} has{BR}grown quite a bit.	你的宝可梦有长大吗？{PARA}我的{RAM:wStringBuffer4}长大了不少。	

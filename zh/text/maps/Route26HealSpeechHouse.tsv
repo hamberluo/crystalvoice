@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+maps/Route26HealSpeechHouse.asm:Route26HealHouseTeacherScript#1	73c08dc0bb	There!{PARA}Your #mon are{BR}looking good!{PARA}Keep at it!	好了！{PARA}你的宝可梦看起来精神多了！{PARA}继续加油吧！	
+maps/Route26HealSpeechHouse.asm:Route26HealHouseRestAWhileText#1	126d9305ad	Your #mon look{BR}a little tired.{PARA}You should rest{BR}them a while.	你的宝可梦看起来有点累了。{PARA}让它们休息一会儿吧。	

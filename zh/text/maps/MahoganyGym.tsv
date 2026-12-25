@@ -1,0 +1,23 @@
+key	en_hash	en	zh	note
+maps/MahoganyGym.asm:MahoganyGymPryceScript.FightDone#1	f5eca794a1	That TM contains{BR}Avalanche.{PARA}It deals more{BR}damage if the user{CONT}was hurt first.{PARA}It demonstrates{BR}the harshness of{CONT}winter.	那个招式学习器里是雪崩。{PARA}如果使用者先受了伤，造成的伤害就会更大。{PARA}它体现了冬天的严酷。	
+maps/MahoganyGym.asm:GenericTrainerSkierRoxanne#1	7aeb8d6486	If you don't skate{BR}with precision,{PARA}you won't get far{BR}in this Gym.	在这座道馆里，滑得不够准，可走不了多远。	
+maps/MahoganyGym.asm:GenericTrainerSkierClarissa#1	57aa20c195	I shouldn't have{BR}been bragging{CONT}about my skiing…	我不该炫耀自己的滑雪技术的……	
+maps/MahoganyGym.asm:GenericTrainerBoarderRonald#1	e9665560ca	I think there's a{BR}move a #mon{PARA}can use while it's{BR}frozen.	我记得有一种招式，宝可梦被冻住了也能用。	
+maps/MahoganyGym.asm:GenericTrainerBoarderBrad#1	f9cb017ea6	This Gym is great.{BR}I love boarding{CONT}with my #mon!	这座道馆太棒了。我最喜欢跟我的宝可梦一起滑雪！	
+maps/MahoganyGym.asm:GenericTrainerBoarderDouglas#1	13bd6a0cfa	The secret behind{BR}Pryce's power…{PARA}He meditates under{BR}a waterfall daily{PARA}to strengthen his{BR}mind and body.	柳伯强大的秘密……{PARA}就是每天在瀑布下冥想，锻炼身心。	
+maps/MahoganyGym.asm:MahoganyGymGuyScript#1	c93e6ddca2	Pryce is a veteran{BR}who has trained{PARA}#mon for some{BR}50 years.{PARA}He's said to be{BR}good at freezing{PARA}opponents with{BR}ice-type moves.{PARA}That means you{BR}should melt him{PARA}with your burning{BR}ambition!	柳伯是一位老将，训练宝可梦已经有50年左右了。{PARA}据说他擅长用冰属性的招式，把对手冻住。{PARA}也就是说，你要用燃烧的斗志来融化他！	
+maps/MahoganyGym.asm:PryceText_Intro#1	1f604bee81	#mon have many{BR}experiences in{PARA}their lives, just{BR}like we do.{PARA}I, too, have seen{BR}and suffered much{CONT}in my life.{PARA}Since I am your{BR}elder, let me show{CONT}you what I mean.{PARA}I have been with{BR}#mon since{PARA}before you were{BR}born.{PARA}I do not lose{BR}easily.{PARA}I, Pryce--the{BR}winter trainer--{PARA}shall demonstrate{BR}my power!	宝可梦在它们的一生中，{PARA}会经历许多事情，和我们人类一样。{PARA}我这一生，也见过许多，吃过许多苦。{PARA}我比你年长，就让我来教教你吧。{PARA}在你出生之前，我就已经和宝可梦在一起了。{PARA}我可不会轻易输掉。{PARA}我，冬之训练家柳伯，就让你见识一下我的实力！	
+maps/MahoganyGym.asm:PryceText_Impressed#1	832bd36c14	Ah, I am impressed{BR}by your prowess.{PARA}With your strong{BR}will, I know you{PARA}will overcome all{BR}life's obstacles.{PARA}You are worthy of{BR}this Badge!	嗯，你的本领令我佩服。{PARA}有这样坚强的意志，人生中的一切难关，你一定都能克服。{PARA}你配得上这枚徽章！	
+maps/MahoganyGym.asm:PryceText_GlacierBadgeSpeech#1	abdd6f522d	That Badge will{BR}let your #mon{PARA}use Whirlpool to{BR}cross whirlpools.{PARA}And this… This is{BR}a gift from me!	有了那枚徽章，你的宝可梦就能用潮旋，渡过漩涡了。{PARA}还有这个……这是我送你的礼物！	
+maps/MahoganyGym.asm:PryceText_CherishYourPokemon#1	a93c88d6e8	When the ice and{BR}snow melt, spring{CONT}arrives.{PARA}You and your #-{BR}mon will be to-{PARA}gether for many{BR}years to come.{PARA}Cherish your time{BR}together!	冰雪消融，春天就会到来。{PARA}从今往后，你还会和你的宝可梦相伴许多年。{PARA}要珍惜在一起的时光！	
+maps/MahoganyGym.asm:BoarderRonaldSeenText#1	9ae82c0bb2	I'll freeze your{BR}#mon, so you{CONT}can't do a thing!	我要冻住你的宝可梦，让你什么都做不了！	
+maps/MahoganyGym.asm:BoarderRonaldBeatenText#1	6634a392d8	Darn. I couldn't{BR}do a thing.	可恶。什么都做不了的是我。	
+maps/MahoganyGym.asm:BoarderBradSeenText#1	be4e135acd	This Gym has a{BR}slippery floor.{PARA}It's fun, isn't{BR}it?{PARA}But hey--we're{BR}not playing games{CONT}here!	这座道馆的地板滑溜溜的，很好玩吧？{PARA}不过，我们可不是在这里玩游戏！	
+maps/MahoganyGym.asm:BoarderBradBeatenText#1	982759e480	Do you see how{BR}serious we are?	现在知道我们有多认真了吧？	
+maps/MahoganyGym.asm:BoarderDouglasSeenText#1	e25ed5b6d3	I know Pryce's{BR}secret.	我知道柳伯的秘密。	
+maps/MahoganyGym.asm:BoarderDouglasBeatenText#1	9ec0da6e8f	OK. I'll tell you{BR}Pryce's secret.	好吧。我就把柳伯的秘密告诉你。	
+maps/MahoganyGym.asm:SkierRoxanneSeenText#1	58bb626d54	To get to Pryce,{BR}our Gym Leader,{PARA}you need to think{BR}before you skate.	想到我们的馆主柳伯那里去，滑出去之前得先动动脑筋。	
+maps/MahoganyGym.asm:SkierRoxanneBeatenText#1	5837f16ff1	I wouldn't lose to{BR}you in skiing!	比滑雪的话，我可不会输给你！	
+maps/MahoganyGym.asm:SkierClarissaSeenText#1	da04e19b03	Check out my{BR}parallel turn!	看我的平行转弯！	
+maps/MahoganyGym.asm:SkierClarissaBeatenText#1	a45eb0d276	No! You made me{BR}wipe out!	不！你害我摔倒了！	
+maps/MahoganyGym.asm:MahoganyGymGuyWinText#1	991606e312	Pryce is some-{BR}thing, but you're{CONT}something else!{PARA}That was a hot{BR}battle that{PARA}bridged the gen-{BR}eration gap!	柳伯确实厉害，不过你更不得了！{PARA}真是一场跨越代沟的火热对战！	

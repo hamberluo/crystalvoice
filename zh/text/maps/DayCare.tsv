@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/DayCare.asm:DayCareLyraHelloText#1	2738cc8dca	Lyra: Grandma!{PARA}Let me introduce{BR}my friend.{PARA}This is {PLAYER}!{PARA}Grandma: Ah ha.{PARA}This is your{BR}{RAM:wStringBuffer3}… friend.{PARA}I see. Hmm.	琴音：奶奶！{PARA}给你介绍一下我的朋友。{PARA}这是{PLAYER}！{PARA}奶奶：哦哦。{PARA}这就是你的{RAM:wStringBuffer3}……朋友啊。{PARA}原来如此。嗯嗯。	
+maps/DayCare.asm:DayCareLyraProtestText#1	139da851af	Lyra: What?{BR}Grandma…!{PARA}What are you{BR}talking about?{PARA}{PLAYER} just{BR}lives nearby…{PARA}Grandma: Hahaha.{BR}I know, I know.{PARA}You must be sure{BR}{RAM:wStringBuffer4}'s talented.{PARA}Right, {PLAYER}?{BR}Come and see us{CONT}any time!	琴音：什么？奶奶……！{PARA}你在说什么呀？{PARA}{PLAYER}只是住在我家附近……{PARA}奶奶：哈哈哈。我知道，我知道。{PARA}你一定觉得{RAM:wStringBuffer4}很有天分吧。{PARA}对吧，{PLAYER}？随时来看我们哦！	
+maps/DayCare.asm:DayCareLyraGoodbyeText#1	937bbfdd9d	Lyra: Well, I'd{BR}better go now…{CONT}See ya!	琴音：那……我该走了……回头见！	
+maps/DayCare.asm:DayCareLyraForgotText#1	c92cb6e006	Lyra: Oh!{BR}I almost forgot!{PARA}Here! This is my{BR}#gear number!	琴音：啊！差点忘了！{PARA}给你！这是我的宝可装置号码！	
+maps/DayCare.asm:GotLyrasNumberText#1	12262fa341	{PLAYER} got Lyra's{BR}phone number.	{PLAYER}记下了琴音的电话号码。	
+maps/DayCare.asm:DayCareLyraHasInfoText#1	d2807b0430	Call me any time{BR}you want!{PARA}Grandma and Grand-{BR}pa taught me a lot{PARA}about raising{BR}#mon, and I'd{PARA}like to share it{BR}with you.	想打电话的时候，随时都可以打给我！{PARA}奶奶和爷爷教了我很多培育宝可梦的知识，{PARA}我想跟你分享。	
+maps/DayCare.asm:DayCareLyraEmbarassedText#1	8c28c36077	Lyra: Grandma!{PARA}Don't you say{BR}anything.{PARA}We're both train-{BR}ers, and we're{PARA}supposed to ex-{BR}change numbers.{CONT}That's all.	琴音：奶奶！{PARA}不许说话。{PARA}我们都是训练家，交换号码是应该的。就是这样。	
+maps/DayCare.asm:Text_GrampsLookingForYou#1	ff833d9e88	Gramps was looking{BR}for you.	老头子刚才在找你呢。	
+maps/DayCare.asm:DayCareManText_GiveOddEgg#1	82c146f624	I'm the Day-Care{BR}Man.{PARA}Do you know about{BR}Eggs?{PARA}I was raising{BR}#mon with my{CONT}wife, you see.{PARA}We were shocked to{BR}find an Egg!{PARA}How incredible is{BR}that?{PARA}Well, wouldn't you{BR}like this Egg?{PARA}Then fine, this is{BR}yours to keep!	我是培育屋的爷爷。{PARA}你知道蛋吗？{PARA}我跟老伴一起培育宝可梦的时候啊，{PARA}居然发现了一颗蛋，把我们吓了一跳！{PARA}你说神奇不神奇？{PARA}怎么样，想不想要这颗蛋？{PARA}好，那这颗就送给你了！	
+maps/DayCare.asm:DayCareText_GotOddEgg#1	432e31ed85	{PLAYER} received{BR}the Odd Egg!	{PLAYER}得到了奇怪的蛋！	
+maps/DayCare.asm:DayCareText_DescribeOddEgg#1	028fd48b70	I found that when{BR}I was caring for{PARA}someone's #mon{BR}before.{PARA}But the trainer{BR}didn't want the{PARA}Egg, so I'd kept{BR}it around.	这是以前帮人照看宝可梦的时候发现的。{PARA}可是那个训练家不要这颗蛋，我就一直留着。	
+maps/DayCare.asm:DayCareLadyText_GiveLyrasEgg#1	fd276a6e14	Hello, dear.{PARA}Lyra told me this{BR}Egg was a gift for{CONT}you. Here you go!	你好呀，孩子。{PARA}琴音说，这颗蛋是送给你的礼物。来，拿去吧！	
+maps/DayCare.asm:DayCareLadyText_DescribeLyrasEgg#1	7f94486bfc	That Egg came from{BR}her first #mon.{PARA}She must really{BR}trust you as a{CONT}trainer.	那颗蛋，是她的第一只宝可梦生的。{PARA}看来她真的很信任你这个训练家。	
+maps/DayCare.asm:DayCareText_PartyAndBoxFull#1	5885095f3c	You have no room{BR}for this, even in{CONT}your Box.	你没有地方放它了，连盒子都满了。	

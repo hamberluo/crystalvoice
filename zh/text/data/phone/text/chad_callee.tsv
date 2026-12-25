@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/chad_callee.asm:ChadAnswerPhoneText#1	cfecd127e4	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Hi, {PLAYER}!{BR}Good morning!	喂，我是{RAM:wStringBuffer3}……{PARA}你好，{PLAYER}！早上好！	
+data/phone/text/chad_callee.asm:ChadAnswerPhoneDayText#1	66d4b33d0a	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Hi, {PLAYER}, good{BR}day!	喂，我是{RAM:wStringBuffer3}……{PARA}你好，{PLAYER}！	
+data/phone/text/chad_callee.asm:ChadAnswerPhoneNiteText#1	0ba49afc5f	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Hi, {PLAYER}, good{BR}evening!	喂，我是{RAM:wStringBuffer3}……{PARA}你好，{PLAYER}！晚上好！	
+data/phone/text/chad_callee.asm:ChadGreetText#1	d993076e15	Hi, {PLAYER}, good{BR}morning!{PARA}It's {RAM:wStringBuffer3}.{BR}How are you?	你好，{PLAYER}，早上好！{PARA}我是{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/chad_callee.asm:ChadGreetDayText#1	039d210fee	Hi, {PLAYER}, good{BR}day!{PARA}It's {RAM:wStringBuffer3}.{BR}How are you?	你好，{PLAYER}！{PARA}我是{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/chad_callee.asm:ChadGreetNiteText#1	8fd4ebf593	Hi, {PLAYER}, good{BR}evening!{PARA}It's {RAM:wStringBuffer3}.{BR}How are you?	你好，{PLAYER}，晚上好！{PARA}我是{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/chad_callee.asm:ChadGenericText#1	760de411e1	How are your{BR}#mon doing?{PARA}You know Prof.Oak,{BR}so of course your{CONT}#mon are fine!{PARA}My #mon are{BR}doing well too.{PARA}But then, I am{BR}trying to become a{PARA}#mon professor,{BR}so that shouldn't{CONT}be a big surprise.	你的宝可梦怎么样？{PARA}你认识大木博士，宝可梦当然没问题啦！{PARA}我的宝可梦也很好。{PARA}不过，我可是立志要当宝可梦博士的，{PARA}所以这也没什么好奇怪的。	

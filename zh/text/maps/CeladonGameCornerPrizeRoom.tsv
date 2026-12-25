@@ -1,0 +1,13 @@
+key	en_hash	en	zh	note
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_notenoughcoins#1	60b473a426	You don't have{BR}enough coins.	你的代币不够。	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomGentlemanText#1	1f51e95a16	I wanted Porygon,{BR}but I was short by{CONT}100 coins…	我想要多边兽，可是还差100枚代币……	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomPharmacistText#1	9e86f5dd30	Whew…{PARA}I've got to stay{BR}calm and cool…{PARA}I can't lose my{BR}cool, or I'll lose{CONT}all my money…	呼……{PARA}我得保持冷静……{PARA}一急起来，钱就会输光的……	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_PrizeVendorIntroText#1	b4df29e61d	Welcome!{PARA}We exchange your{BR}coins for fabulous{CONT}prizes!	欢迎光临！{PARA}我们用你的代币，兑换超棒的奖品！	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_AskWhichPrizeText#1	b02948cf72	Which prize would{BR}you like?	想要哪个奖品？	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_ConfirmPurchaseText#1	400f46f56b	OK, so you wanted{BR}a {RAM:wStringBuffer3}?	好的，你想要{RAM:wStringBuffer3}，对吗？	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_ConfirmTMPurchaseText#1	c9d64dd6fb	OK, so you wanted{BR}{RAM:wStringBuffer3}?	好的，你想要{RAM:wStringBuffer3}，对吗？	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_HereYouGoText#1	a60580adf2	Here you go!	给你！	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_AlreadyHaveTMText#1	3f9026205f	You already have{BR}that TM.	这个招式学习器你已经有了。	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_NotEnoughRoomText#1	b84a56059c	Wait, no, you have{BR}no room for it.{PARA}I'll return your{BR}coins back to you.	等等，不行，你带不下了。{PARA}我把代币还给你。	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_ComeAgainText#1	af4687c304	Oh. Please come{BR}back with coins!	哦。请带着代币再来吧！	
+maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_NoCoinCaseText#1	fded3a797f	Oh? You don't have{BR}a Coin Case.	哦？你没有代币盒啊。	

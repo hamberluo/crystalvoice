@@ -1,0 +1,13 @@
+key	en_hash	en	zh	note
+maps/Route32PokeCenter1F.asm:PokemonJournalKurtScript#1	56793c3874	#mon Journal{PARA}Special Feature:{BR}Craftsman Kurt!{PARA}Kurt does not let{BR}anyone near while{PARA}he is making #{BR}Balls except his{PARA}granddaughter{BR}Maizie.	宝可梦日志{PARA}本期专题：工匠钢铁！{PARA}钢铁制作精灵球的时候，{PARA}除了孙女梅西，谁都不许靠近。	
+maps/Route32PokeCenter1F.asm:Route32Pokecenter1FFishingGuruScript.IntroText#1	5b6249ce97	This is a great{BR}fishing spot.{PARA}You saw people{BR}fishing? How{CONT}about you?{PARA}Would you like one{BR}of my Rods?	这里是钓鱼的好地方。{PARA}看到有人在钓鱼了吧？你呢？{PARA}要不要拿一根我的钓竿？	
+maps/Route32PokeCenter1F.asm:Route32Pokecenter1FFishingGuruScript.YesText#1	d501cd8226	Heh, that's good{BR}to hear.{PARA}Now you're an{BR}angler too!	嘿，太好了。你也是钓鱼人啦！	
+maps/Route32PokeCenter1F.asm:Route32Pokecenter1FFishingGuruScript.AfterText#1	c05f969b40	Fishing is great!{PARA}If there's water,{BR}be it the sea or a{PARA}stream, try out{BR}your Rod.	钓鱼真是太棒了！{PARA}只要有水，不管是大海还是小河，都甩一竿试试吧。	
+maps/Route32PokeCenter1F.asm:Route32Pokecenter1FFishingGuruScript.NoText#1	467c30c35c	Oh. That's rather{BR}disappointing…	哦。真叫人失望……	
+maps/Route32PokeCenter1F.asm:Route32Pokecenter1FFishingGuruScript.DoneText#1	b9a12adb5a	Yo, kid. How are{BR}they biting?	哟，孩子。钓得怎么样啊？	
+maps/Route32PokeCenter1F.asm:Route32PokeCenter1FPokefanMScript.Continue#1	f08c645e5d	This Ball easily{BR}catches #mon{CONT}hooked on a Rod!{PARA}Kurt of Azalea{BR}Town made it from{CONT}an Apricorn.{PARA}Apricorns,{BR}hourrah!	这种球，很容易捉到用钓竿钓起来的宝可梦！{PARA}是桧皮镇的钢铁用球果做的。{PARA}球果万岁！	
+maps/Route32PokeCenter1F.asm:Route32PokeCenter1FPokefanMScript.Text1#1	940d59276d	Bonjour. How are{BR}you? Do you know{CONT}about Apricorns?	Bonjour。你好吗？{PARA}你知道球果吗？	
+maps/Route32PokeCenter1F.asm:Route32PokeCenter1FPokefanMScript.Text2#1	f772a09a21	Non? What a waste!{BR}I will show you{PARA}how great Apri-{BR}corns are!	Non？太可惜了！让我告诉你，球果有多棒！	
+maps/Route32PokeCenter1F.asm:Route32PokeCenter1FPokefanMScript.Text3#1	49ec5d9f4a	Youpi! Way to go!{BR}I feel so great,{PARA}I want to give you{BR}this!	太好啦！打得漂亮！我现在心情好极了，{PARA}这个想送给你！	
+maps/Route32PokeCenter1F.asm:Route32PokeCenter1FPokefanMScript.Text5#1	06960230c9	Kurt is the hero{BR}of every Apricorn{CONT}collector.{PARA}Apricorns,{BR}hourrah!	钢铁是所有球果收集者心中的英雄。{PARA}球果万岁！	
+maps/Route32PokeCenter1F.asm:Route32Pokecenter1FCooltrainerFText#1	ee11c9355b	What should I make{BR}my #mon hold?{PARA}Maybe an item that{BR}increases Attack{CONT}power…	该给我的宝可梦带什么好呢？{PARA}要不就带能提升攻击的道具……	

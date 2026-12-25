@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/FarawayIslandSouth.asm:SeagallopFerryFarawayToVermilionQuestionText#1	4d161dedd2	Ready to head back{BR}to Vermilion City?	准备回枯叶市了吗？	
+maps/FarawayIslandSouth.asm:SeagallopFerryFarawayToVermilionText#1	ee19e1ec03	All right!{PARA}All aboard the{BR}Seagallop Ferry!	好嘞！{PARA}海鸥号渡轮，请上船！	
+maps/FarawayIslandSouth.asm:SeagallopFerryFarawayIslandRefusedText#1	792575196e	I'll be waiting{BR}right here.	我就在这里等你。	
+maps/FarawayIslandSouth.asm:FarawayIslandSouthLawrenceText1#1	b09eb10c7d	Lawrence: Well,{BR}this certainly is{PARA}a pleasure, though{BR}an unexpected one.{PARA}I came here to{BR}remember how my{CONT}collection began…{PARA}with a Mew carving{BR}found on this very{CONT}island.{PARA}…I have been{BR}thinking about our{CONT}last battle.{PARA}I want to under-{BR}stand the bond{PARA}you have with your{BR}collection.{PARA}Will you battle{BR}me again?	吉尔露太：哎呀，真是荣幸，虽然有些出乎意料。{PARA}我来这里，是为了回忆我的收藏是怎样开始的……{PARA}一切都始于在这座岛上发现的一尊梦幻雕像。{PARA}……我一直在回想我们上次的对战。{PARA}我想弄明白，你和你的收藏之间有着怎样的羁绊。{PARA}能再跟我对战一次吗？	
+maps/FarawayIslandSouth.asm:FarawayIslandSouthLawrenceYesText#1	70340c9086	Excellent!	太好了！	
+maps/FarawayIslandSouth.asm:FarawayIslandSouthLawrenceNoText#1	8ebe05b29d	…Very well.	……也罢。	
+maps/FarawayIslandSouth.asm:FarawayIslandSouthLawrenceBeatenText#1	3559ec4bf0	You beat me once{BR}again…	我又输给你了……	
+maps/FarawayIslandSouth.asm:FarawayIslandSouthLawrenceText2#1	514f8d9ea6	Lawrence: …I see.{BR}I still have far{CONT}to go before I{PARA}can build an even{BR}better collection.{PARA}Farewell.	吉尔露太：……原来如此。{PARA}要建立更出色的收藏，我还有很长的路要走。{PARA}再会。	
+maps/FarawayIslandSouth.asm:FarawayIslandSouthSignText#1	f258c5f297	The writing is{BR}fading as if it{PARA}was written a long{BR}time ago…{PARA}“…ber, 6th day{PARA}If any human…sets{BR}foot here…{CONT}again…et it be a{CONT}kindhearted pers…{PARA}…ith that hope,{BR}I depar…{PARA}…ji”	字迹已经模糊，好像是很久以前写下的……{PARA}“……月6日{PARA}倘若有人……再次踏上此地……{PARA}愿那是心地善良之……{PARA}……怀着这样的希望，我就此离……{PARA}……士”	落款 …ji 是 Fuji（富士）的残字

@@ -9,8 +9,8 @@ maps/VioletCity.asm:VioletCityCooltrainerM1Text#1	70568447db	Hey, you're a{BR}#m
 maps/VioletCity.asm:VioletCityCooltrainerFText#1	d811fae92c	Bellsprout is a{BR}popular #mon{CONT}in this town.{PARA}It doesn't do well{BR}against our Gym{CONT}Leader, though…	喇叭芽是这座城市里很受欢迎的宝可梦。{PARA}不过，对上我们的道馆馆主就不太行了……	
 maps/VioletCity.asm:VioletCityGrampsText#1	e762dbf300	Falkner, from the{BR}Violet #mon{PARA}Gym, is a fine{BR}trainer!{PARA}He inherited his{BR}father's gym and{PARA}has done a great{BR}job with it.	桔梗道馆的阿速，是个很出色的训练家！{PARA}他继承了父亲的道馆，管理得非常好。	
 maps/VioletCity.asm:VioletCityYoungsterText#1	4359f241ca	I saw a wiggly{BR}tree up ahead!{PARA}If you touch it,{BR}it squirms and{CONT}dances! Cool!	我看到前面有一棵扭来扭去的树！{PARA}一碰它，它就会扭动着跳起舞来！真有意思！	
-maps/VioletCity.asm:VioletCityFisherText#1	d1cbada13a	How does such a{BR}wobbly building{PARA}survive an earth-{BR}quake? I must be{CONT}missing something.	那么摇摇晃晃的塔，地震的时候怎么不会倒呢？真搞不懂。	
-maps/VioletCity.asm:VioletCityCooltrainerM2Text#1	e02398579e	We care about the{BR}traditional build-{CONT}ings around here.{PARA}Even the # Mart{BR}and #mon Center{PARA}are painted som-{BR}berly to blend in.	我们很珍惜这里的传统建筑。{PARA}就连友好商店和宝可梦中心，也刷成了朴素的颜色，好融入周围。	
+maps/VioletCity.asm:VioletCityFisherText#1	d1cbada13a	How does such a{BR}wobbly building{PARA}survive an earth-{BR}quake? I must be{CONT}missing something.	那么摇摇晃晃的塔，地震的时候怎么不会倒呢？{PARA}真搞不懂。	
+maps/VioletCity.asm:VioletCityCooltrainerM2Text#1	e02398579e	We care about the{BR}traditional build-{CONT}ings around here.{PARA}Even the # Mart{BR}and #mon Center{PARA}are painted som-{BR}berly to blend in.	我们很珍惜这里的传统建筑。{PARA}就连友好商店和宝可梦中心，也刷成了朴素的颜色，{PARA}好跟周围融为一体。	
 maps/VioletCity.asm:VioletCitySignText#1	e6322c51b1	Violet City{PARA}The City of{BR}Nostalgic Scents	桔梗市{PARA}飘着怀旧香气的城市	
 maps/VioletCity.asm:VioletGymSignText#1	872aa3f820	Violet City{BR}#mon Gym{CONT}Leader: Falkner{PARA}The Elegant Master{BR}of Flying #mon	桔梗市宝可梦道馆{BR}馆主：阿速{PARA}优雅的飞行宝可梦高手	break: sign, two lines
 maps/VioletCity.asm:SproutTowerSignText#1	2a120c6c38	Sprout Tower{PARA}Experience the{BR}Way of #mon	喇叭芽之塔{PARA}体会宝可梦之道	

@@ -1,0 +1,29 @@
+key	en_hash	en	zh	note
+maps/SaffronGym.asm:SaffronGymSabrinaScript.FightDone#1	63e9e36944	TM29 is Psychic.{PARA}It may lower the{BR}target's Sp.Def.{PARA}You will become a{BR}celebrated and{CONT}beloved Champion!	招式学习器29里是精神强念。{PARA}有时会降低对手的特防。{PARA}你会成为受人敬仰、受人喜爱的冠军！	
+maps/SaffronGym.asm:GenericTrainerMediumDoris#1	f35cfa054b	Darn! I forgot{BR}that I predicted I{CONT}would lose to you.	可恶！我忘了，我预言过自己会输给你。	
+maps/SaffronGym.asm:GenericTrainerPsychicLeon#1	4285b44cb8	Sabrina's power is{BR}greater than mine!	娜姿的力量比我更强！	
+maps/SaffronGym.asm:GenericTrainerPsychicJared#1	7f1e1cc1c5	Karate King, the{BR}master of the{PARA}Fighting Dojo, was{BR}just destroyed by{CONT}Sabrina.	格斗道场的主人空手道大王，{PARA}刚才也被娜姿打得一败涂地。	
+maps/SaffronGym.asm:GenericTrainerHexManiacLuna#1	ebf818ec9a	Alakazam is a pow-{BR}erful #mon,{PARA}so Hex Maniacs use{BR}its name for{CONT}powerful spells.	胡地是很强大的宝可梦，{PARA}所以灵异迷用它的名字，来念强力的咒语。	
+maps/SaffronGym.asm:GenericTrainerHexManiacNatalie#1	5f0be714a2	Maybe I'm not cut{BR}out to be a Hex{CONT}Maniac…	也许我不适合当灵异迷……	
+maps/SaffronGym.asm:GenericTrainerPsychicFranklin#1	7df74645a6	You made your soul{BR}stronger, not just{CONT}your abilities.	你变强的不只是能力，还有灵魂。	
+maps/SaffronGym.asm:GenericTrainerMediumRebecca#1	bc05b46938	What is the source{BR}of your power?	你的力量源自哪里？	
+maps/SaffronGym.asm:SaffronGymGuyScript#1	50c6f45b74	Yo, Champ in{BR}making!{PARA}A trainer as{BR}skilled as you{PARA}doesn't need to be{BR}told how to deal{PARA}with Psychic-type{BR}#mon, right?{PARA}I expect great{BR}things from you!{PARA}Good luck!	哟，未来的冠军！{PARA}像你这么厉害的训练家，{PARA}怎么对付超能力属性的宝可梦，应该不用我教了吧？{PARA}我很看好你！祝你好运！	
+maps/SaffronGym.asm:SabrinaIntroText#1	6f7de502a0	Sabrina: I knew{BR}you were coming…{PARA}Three years ago I{BR}had a vision of{CONT}your arrival.{PARA}You're after my{BR}Badge.{PARA}I don't enjoy bat-{BR}tling, but it's my{PARA}duty as a Leader{BR}to confer Badges{PARA}on anyone who has{BR}proven themselves{CONT}worthy.{PARA}Since you wish it,{BR}I will show you my{CONT}psychic powers!	娜姿：我就知道你会来……{PARA}三年前，我就在预见中看到了你的到来。{PARA}你是为了我的徽章而来的吧。{PARA}我并不喜欢对战。{PARA}但把徽章授予证明了自己的人，是馆主的职责。{PARA}既然你希望如此，就让你见识一下我的超能力！	
+maps/SaffronGym.asm:SabrinaWinLossText#1	e7380d38a6	Sabrina: Your{BR}power…{PARA}It far exceeds{BR}what I foresaw…{PARA}Maybe it isn't{BR}possible to fully{PARA}predict what the{BR}future holds…{PARA}OK, you win. You{BR}earned yourself{CONT}the Soul Badge.	娜姿：你的力量……{PARA}远远超出了我预见的程度……{PARA}也许，未来是无法完全预知的……{PARA}好吧，你赢了。你有资格拿走金色徽章。	
+maps/SaffronGym.asm:SabrinaMarshBadgeText#1	3902442b7e	Sabrina: I failed{BR}to accurately pre-{PARA}dict your power.{BR}That means your{PARA}power is beyond my{BR}psychic ability.{PARA}You deserve this{BR}TM, too!	娜姿：我没能准确预知你的力量。{PARA}也就是说，你的力量超越了我的超能力。{PARA}你也有资格拿到这个招式学习器！	
+maps/SaffronGym.asm:SabrinaFightDoneText#1	036700bdb8	Sabrina: Your love{BR}for your #mon{PARA}overwhelmed my{BR}psychic power…{PARA}The power of love,{BR}I think, is also a{PARA}kind of psychic{BR}power…	娜姿：你对宝可梦的爱，胜过了我的超能力……{PARA}我想，爱的力量，也是一种超能力吧……	
+maps/SaffronGym.asm:MediumDorisSeenText#1	a7451dcc83	Fufufufu…{BR}I see it clearly.{PARA}I can see into{BR}your soul!	呼呼呼呼……看清楚了。{PARA}我能看穿你的灵魂！	
+maps/SaffronGym.asm:MediumDorisBeatenText#1	2253a0dcf9	Though I read you,{BR}I still lost…	明明看透了你，我却还是输了……	
+maps/SaffronGym.asm:PsychicLeonSeenText#1	916ede1818	You cannot resist{BR}my psychic power!	你抵挡不住我的超能力！	
+maps/SaffronGym.asm:PsychicLeonBeatenText#1	a9f44a0d08	My prediction was{BR}inaccurate…	我的预言不准……	
+maps/SaffronGym.asm:PsychicJaredSeenText#1	09c4bfb482	The Fighting Dojo{BR}next door was once{CONT}this city's Gym.	隔壁的格斗道场，以前是这座城市的道馆。	
+maps/SaffronGym.asm:PsychicJaredBeatenText#1	074834a2f8	I was no match…	我不是对手……	
+maps/SaffronGym.asm:HexManiacLunaSeenText#1	828a7beb20	Abra, Kadabra,{BR}Alakazam!	凯西、勇基拉、胡地！	
+maps/SaffronGym.asm:HexManiacLunaBeatenText#1	314f7caa3c	My curse failed?	我的诅咒失败了？	
+maps/SaffronGym.asm:HexManiacNatalieSeenText#1	1cb091aeea	Let us do battle!{BR}Mwahaha!	来对战吧！哇哈哈！	
+maps/SaffronGym.asm:HexManiacNatalieBeatenText#1	430a949b5c	Mwaha--cough!	哇哈……咳咳！	
+maps/SaffronGym.asm:PsychicFranklinSeenText#1	acf98d5346	Psychic power is{BR}the power of your{CONT}soul.	超能力，就是灵魂的力量。	
+maps/SaffronGym.asm:PsychicFranklinBeatenText#1	45670211d7	Your soul has more{BR}power than mine!	你的灵魂比我的更有力量！	
+maps/SaffronGym.asm:MediumRebeccaSeenText#1	0281080b9e	The power of all{BR}those you defeated{CONT}comes to me!	你打败过的那些人的力量，都来到我身上了！	
+maps/SaffronGym.asm:MediumRebeccaBeatenText#1	36e211c305	Strong…{BR}Far too strong…	好强……实在太强了……	
+maps/SaffronGym.asm:SaffronGymGuyWinText#1	d8543a757a	That was another{BR}fantastic battle!	又是一场精彩的对战！	

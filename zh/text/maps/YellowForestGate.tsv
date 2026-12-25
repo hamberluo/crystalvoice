@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/YellowForestGate.asm:YellowForestGateNurseScript#1	b0afa83bce	All done!{PARA}Your #mon{BR}are fully healed.	好了！{PARA}你的宝可梦全都恢复健康了。	
+maps/YellowForestGate.asm:YellowForestGateOfficerText#1	f968a83476	There are rare{BR}#mon in{CONT}Yellow Forest!{PARA}Don't forget to{BR}bring # Balls!{PARA}That guy is sell-{BR}ing some spares.	黄色森林里有稀有的宝可梦！{PARA}别忘了带上精灵球！{PARA}那边那个人有多出来的，正在卖呢。	
+maps/YellowForestGate.asm:YellowForestGateNurseText#1	706651be9d	Your #mon look{BR}worn out.{PARA}Let me heal them{BR}for you.	你的宝可梦看起来累坏了。{PARA}我来帮它们治疗吧。	
+maps/YellowForestGate.asm:YellowForestGateChanseyText#1	1fe509746c	Chansey: Sii!	吉利蛋：吉——！	

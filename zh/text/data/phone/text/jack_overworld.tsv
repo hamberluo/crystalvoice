@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/jack_overworld.asm:JackAskNumber1Text#1	8f7d9e2ce6	Your knowledge is{BR}impressive!{PARA}I like that!{PARA}Want to trade{BR}battle tips?{PARA}I'll phone if I{BR}get good info.{PARA}Would you tell me{BR}your number?	你懂得真多！{PARA}我很欣赏你！{PARA}要不要互相交流对战的窍门？{PARA}打听到有用的消息，我就打给你。{PARA}可以告诉我你的电话号码吗？	
+data/phone/text/jack_overworld.asm:JackAskNumber2Text#1	6134fa19a0	Want to trade{BR}battle tips?{PARA}I'll phone if I{BR}get good info.{PARA}Would you tell me{BR}your number?	要不要互相交流对战的窍门？{PARA}打听到有用的消息，我就打给你。{PARA}可以告诉我你的电话号码吗？	
+data/phone/text/jack_overworld.asm:JackNumberAcceptedText#1	68661dc8f5	I'll call you if I{BR}hear anything!	听到什么消息，我就打给你！	
+data/phone/text/jack_overworld.asm:JackNumberDeclinedText#1	3fa2c41303	Oh, OK. Too bad…{PARA}Well, if you ever{BR}want my number,{CONT}come see me, OK?	啊，好吧。真可惜……{PARA}那么，想要我的号码的时候，就来找我，好吗？	
+data/phone/text/jack_overworld.asm:JackPhoneFullText#1	93cb72ff83	Oh?{BR}Your phone's full.{PARA}It can't register{BR}my number.	哎呀？你的电话簿满了。{PARA}存不了我的号码。	
+data/phone/text/jack_overworld.asm:JackRematchText#1	44b9651b06	Hi, I was waiting{BR}for you to show!{PARA}Let's get started{BR}right away!	嗨，我一直在等你来！{PARA}我们马上开始吧！	

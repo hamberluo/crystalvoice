@@ -1,0 +1,25 @@
+key	en_hash	en	zh	note
+maps/GoldenrodDeptStoreRoof.asm:Binoculars1#1	9c0b374812	These binoculars{BR}let me see far{PARA}away. Maybe I can{BR}see my own house.{PARA}Is it the one with{BR}the green roof?	用这副望远镜，能看到很远的地方。{PARA}说不定能看见我家。{PARA}是那栋绿色屋顶的房子吗？	
+maps/GoldenrodDeptStoreRoof.asm:Binoculars2#1	1d2f3ab3ad	Hey! Some trainers{BR}are battling on{CONT}the road!{PARA}A #mon fired a{BR}flurry of leaves!{PARA}That makes me feel{BR}like battling{CONT}right now!	啊！路上有训练家在对战！{PARA}有只宝可梦放出了漫天的叶子！{PARA}看得我现在就想对战了！	
+maps/GoldenrodDeptStoreRoof.asm:Binoculars3#1	5e24f53456	A Fisher caught a{BR}lot of Magikarp…{PARA}They're Splashing{BR}at the same time!{PARA}Look at the water{BR}going everywhere!	有个垂钓者钓上来好多鲤鱼王……{PARA}它们一起跃起了！{PARA}看，水花溅得到处都是！	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofPokefanFText#1	92ff1555df	Whew, I'm tired.{PARA}I sometimes come{BR}up to the rooftop{PARA}to take a break{BR}from shopping.	呼，好累。{PARA}逛街逛累了，我有时会到顶楼来歇一歇。	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherText#1	05d16a2f99	Pardon? Who says{BR}an adult can't get{CONT}into this?{PARA}I'm going to be{BR}back every day to{PARA}collect all the{BR}dolls!	什么？谁说大人就不能迷上这个？{PARA}我要每天都来，把玩偶全部集齐！	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherDuplicateText#1	8b6a480b95	This one is a{BR}duplicate. Here,{CONT}you can have it.	这个重复了。来，送给你吧。	
+maps/GoldenrodDeptStoreRoof.asm:GotVoltorbDollText#1	66c7ccc150	{PLAYER} received{BR}Voltorb Doll.	{PLAYER}得到了霹雳电球玩偶。	
+maps/GoldenrodDeptStoreRoof.asm:VoltorbDollSentText#1	be8055a9cf	Voltorb Doll{BR}was sent home.	霹雳电球玩偶送到家里了。	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherCatchEmAllText#1	956a138b45	I heard there are{BR}30 kinds of dolls.	听说一共有30种玩偶。	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTwinText#1	4662ad8138	They have bargain{BR}sales here every{CONT}so often.	这里时不时会有大减价哦。	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdOhWowText#1	c433ec874d	Oh, wow!	哦，哇！	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText#1	7d2a54ae95	Will you quit{BR}bothering me?	别来烦我，行不行？	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofPokefanMText#1	340461f603	There's something{BR}I really want, but{PARA}I don't have the{BR}necessary cash…{PARA}Maybe I'll sell{BR}off the Berries{CONT}I've collected…	我有一样特别想要的东西，可是钱不够……{PARA}要不把收集的树果卖掉吧……	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTeacherText#1	6bc78fddae	Oh, everything is{BR}so cheap!{PARA}I bought so much,{BR}my Bag's crammed!	哎呀，什么都好便宜！{PARA}买得太多，包包都塞满了！	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofBugCatcherText#1	7f8ab1397e	My #mon always{BR}get paralyzed or{PARA}poisoned when the{BR}chips are down…{PARA}So I came to buy{BR}some Full Heal.{PARA}I wonder if{BR}there's any left?	我的宝可梦一到紧要关头，不是麻痹就是中毒……{PARA}所以我来买万灵药。{PARA}不知道还有没有剩的？	
+maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineText#1	5c8f89d14e	A vending machine{BR}for #mon dolls!	是卖宝可梦玩偶的自动贩卖机！	
+maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineNoMoneyText#1	08533a0fa5	It costs too much!	太贵了！	
+maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineAlreadyBoughtText#1	959bcea0e6	It's a duplicate!	重复了！	
+maps/GoldenrodDeptStoreRoof.asm:BoughtJigglypuffDollText#1	ed9f582171	{PLAYER} bought{BR}Jigglypuff Doll.	{PLAYER}买下了胖丁玩偶。	
+maps/GoldenrodDeptStoreRoof.asm:JigglypuffDollSentText#1	c112d126d3	Jigglypuff Doll{BR}was sent home.	胖丁玩偶送到家里了。	
+maps/GoldenrodDeptStoreRoof.asm:BoughtDittoDollText#1	3f9a7137c1	{PLAYER} bought{BR}Ditto Doll.	{PLAYER}买下了百变怪玩偶。	
+maps/GoldenrodDeptStoreRoof.asm:DittoDollSentText#1	9e0a535ea2	Ditto Doll{BR}was sent home.	百变怪玩偶送到家里了。	
+maps/GoldenrodDeptStoreRoof.asm:BoughtMeowthDollText#1	39d09c80b9	{PLAYER} bought{BR}Meowth Doll.	{PLAYER}买下了喵喵玩偶。	
+maps/GoldenrodDeptStoreRoof.asm:MeowthDollSentText#1	b96beec2d0	Meowth Doll{BR}was sent home.	喵喵玩偶送到家里了。	

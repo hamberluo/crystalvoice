@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/DimCave5F.asm:DimCave5FSetUpStoneTable.Boulder#1	33f16ee1d0	The boulder fell{BR}through.	大石头掉下去了。	
+maps/DimCave5F.asm:DimCave5FRileyScript.ChallengeText#1	741541b57d	…You are?{PARA}OK, you're{BR}{PLAYER}.{PARA}I'm Riley. I'm a{BR}trainer, yes.{PARA}I own a mine like{BR}this one, so it's{CONT}a good training{CONT}spot for me.{PARA}If you'd like, we{BR}could have a{CONT}battle.	……你是？{PARA}是吗，你叫{PLAYER}。{PARA}我是亚玄。对，我是个训练家。{PARA}我有一座跟这里很像的矿山，所以这里很适合我修行。{PARA}愿意的话，我们来对战一场吧。	
+maps/DimCave5F.asm:DimCave5FRileyScript.YesText#1	c05fdd6a8a	We're pulling out{BR}all the stops to{PARA}put your #mon{BR}down.	我们会全力以赴，打倒你的宝可梦。	
+maps/DimCave5F.asm:DimCave5FRileyScript.NoText#1	c4f4f15255	Oh, all right.{BR}Then we'll continue{CONT}training here.	哦，好吧。那我们就继续在这里修行。	
+maps/DimCave5F.asm:DimCave5FRileyScript.BeatenText#1	3d5fc05a0f	At times we bat-{BR}tle, and sometimes{CONT}we team up.{PARA}It's great how{BR}trainers can{CONT}interact.	有时对战，有时并肩作战。{PARA}训练家之间能这样交流，真好。	
+maps/DimCave5F.asm:DimCave5FRileyScript.ItemText#1	86a8a2aeee	Know your enemy.{PARA}If you know your{BR}opponent's #mon{CONT}and moves, your{PARA}chances of winning{BR}are much improved.{PARA}But strengthening{BR}your own team is{CONT}also important.{PARA}This will help you{BR}to do so.	要了解对手。{PARA}知道对手的宝可梦和招式，获胜的机会就会大大提高。{PARA}不过，锻炼自己的队伍也很重要。{PARA}这个应该能帮到你。	
+maps/DimCave5F.asm:DimCave5FRileyScript.GoodbyeText#1	466598d91a	Battling with you{BR}was very enjoy-{CONT}able.{PARA}I intend to test{BR}my skills in the{CONT}Battle Tower now.{PARA}Let's meet again!{PARA}Take care on the{BR}way out.	跟你对战非常愉快。{PARA}接下来，我打算去对战塔试试自己的实力。{PARA}后会有期！{PARA}出去的路上小心。	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdFoote#1	e8600acaf3	Save one life or{BR}save five?{PARA}As a #mon{BR}trainer, you may{PARA}have the power to{BR}save all six!	是救一个，还是救五个？{PARA}身为宝可梦训练家，你说不定有力量救下全部六个！	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdFoote.SeenText#1	3f39300c9c	I have a conundrum{BR}for you!{PARA}Would you push one{BR}#mon in front{PARA}of a mine cart to{BR}save five?	我有个难题要考考你！{PARA}为了救五只宝可梦，你会把一只推到矿车前面吗？	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdFoote.BeatenText#1	0e7d01a52c	You answered{BR}without words…{CONT}How Zen!	你不用言语就回答了我……真有禅意！	
+maps/DimCave5F.asm:GenericTrainerEngineerHoward#1	efa6cc6934	Water flows south{BR}from Cerulean Cape{PARA}and follows a{BR}steady course to{CONT}the Power Plant.	水从华蓝岬向南流，一路平稳地流到无人发电厂。	
+maps/DimCave5F.asm:GenericTrainerEngineerHoward.SeenText#1	47a934b56e	This waterfall{BR}provides energy{CONT}throughout Kanto!	这条瀑布，为整个关都提供能源！	
+maps/DimCave5F.asm:GenericTrainerEngineerHoward.BeatenText#1	6da1fe44f2	No! A blackout…	不！停电了……	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdDave#1	c58f45af4d	You need a mining{BR}pick to mine.{PARA}But you can't get{BR}them around here.	要采矿，就得有矿镐。{PARA}可是这附近弄不到。	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdDave.SeenText#1	72af0c2888	I've maxed out my{BR}mining, jeweling,{PARA}smelting, and{BR}crafting skills!	我的采矿、宝石加工、冶炼和制作技能，全都练满了！	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdDave.BeatenText#1	eae7ec1ca0	But not{BR}battling…	唯独没练对战……	

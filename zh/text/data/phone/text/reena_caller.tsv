@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/reena_caller.asm:ReenaMonsIsAPerfectMatchText#1	4c231819f3	Listen, dear…{PARA}Do you recall my{BR}{RAM:wStringBuffer4}?{PARA}Yes, exactly. That{BR}lovely {RAM:wStringBuffer4}.{PARA}Wouldn't you agree{BR}it's a perfect{CONT}match for me?	你听我说……{PARA}还记得我的{RAM:wStringBuffer4}吗？{PARA}对，就是它。那只漂亮的{RAM:wStringBuffer4}。{PARA}你不觉得，它跟我是绝配吗？	
+data/phone/text/reena_caller.asm:ReenaDefeatedMonText#1	30117918d8	Have I ever faced{BR}a wild {RAM:wStringBuffer4}?{PARA}You need to ask?{PARA}{RAM:wStringBuffer4} I've{BR}beaten on numerous{CONT}occasions!	我有没有跟野生的{RAM:wStringBuffer4}交过手？{PARA}这还用问吗？{PARA}{RAM:wStringBuffer4}啊，我都打败过好多次了！	
+data/phone/text/reena_caller.asm:ReenaLostAMonText#1	ec342b4f4f	Have I ever failed{BR}to catch a wild{CONT}#mon?{PARA}You need to ask?{PARA}I would never fail{BR}to catch a wild{PARA}{RAM:wStringBuffer4}…{BR}Oh! Never mind!	我有没有让野生的宝可梦跑掉过？{PARA}这还用问吗？{PARA}我怎么可能捉不到野生的{RAM:wStringBuffer4}……{PARA}啊！没、没什么！	
+data/phone/text/reena_caller.asm:ReenaBattleRematchText#1	2d80a162d3	We are going to{BR}battle!{PARA}The place shall be{BR}{RAM:wStringBuffer5}!{PARA}Don't make me{BR}wait! Got it?	我们来对战！{PARA}地点就在{RAM:wStringBuffer5}！{PARA}不许让我等！听到了吗？	
+data/phone/text/reena_caller.asm:ReenaHangUpText#1	4f6d17ee85	Fine, you may go.	好了，你可以挂了。	
+data/phone/text/reena_caller.asm:ReenaForwardText#1	cec6f8ae46	Don't be too proud{BR}just because you{PARA}happened to beat{BR}me…{PARA}It was a fluke!	别因为碰巧赢了我，就得意忘形……{PARA}那只是侥幸！	
+data/phone/text/reena_caller.asm:ReenaHurryText#1	9c6a8d33fd	What are you{BR}doing?{PARA}I told you that{BR}the place was{PARA}{RAM:wStringBuffer5}!{BR}Don't try to run!	你在干什么？{PARA}我不是说了吗，地点是{RAM:wStringBuffer5}！{PARA}别想逃！	

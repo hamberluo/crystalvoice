@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/Route12South.asm:GenericTrainerFisherMartin#1	4490e2cf10	I'm too impatient{BR}for fishing…	我太没耐心了，不适合钓鱼……	
+maps/Route12South.asm:FisherMartinSeenText#1	d1183e7b61	Patience is the{BR}key to both fish-{CONT}ing and #mon.	不管是钓鱼还是培养宝可梦，关键都是耐心。	
+maps/Route12South.asm:FisherMartinBeatenText#1	a82ba25f27	Gwaaah!	咕哇啊啊！	
+maps/Route12South.asm:GenericTrainerFisherStephen#1	0b0756fbb1	Have you checked{BR}out Kanto's radio{PARA}programs? We get a{BR}good variety here.	你听过关都的电台节目吗？{PARA}这里能收到的节目可多了。	
+maps/Route12South.asm:FisherStephenSeenText#1	b5da14a5a6	I feel so content,{BR}fishing while lis-{CONT}tening to some{CONT}tunes on my radio.	一边听收音机里的歌一边钓鱼，真是心满意足。	
+maps/Route12South.asm:FisherStephenBeatenText#1	1edcab8e0f	My stupid radio{BR}distracted me!	都怪这破收音机害我分心！	
+maps/Route12South.asm:GenericTrainerFisherBarney#1	80a1e2df55	I think electric-{BR}ity is the most{PARA}important thing in{BR}our daily lives.{PARA}If it weren't,{BR}people wouldn't{PARA}have made such a{BR}fuss when the{PARA}Power Plant went{BR}out of commission.	我觉得电才是我们日常生活中最重要的东西。{PARA}不然无人发电厂停工的时候，{PARA}大家也不会闹成那样。	
+maps/Route12South.asm:FisherBarneySeenText#1	6877019f58	What's most impor-{BR}tant in our every-{CONT}day lives?	我们的日常生活中，最重要的是什么？	
+maps/Route12South.asm:FisherBarneyBeatenText#1	fe4304a552	The answer is{BR}coming up next!	答案马上揭晓！	
+maps/Route12South.asm:GenericTrainerFisherKyler#1	044f101177	Really? Rather{BR}than always catch-{CONT}ing new #mon,{PARA}it's good to train{BR}them?	真的吗？与其老是抓新的宝可梦，{PARA}不如好好培养它们？	
+maps/Route12South.asm:GenericTrainerFisherKyler.SeenText#1	38d5e5bd09	#mon battles{BR}lure people in!	宝可梦对战能让人上钩！	
+maps/Route12South.asm:GenericTrainerFisherKyler.BeatenText#1	e3c1487859	My #mon bucket{BR}is empty!	我的宝可梦桶空了！	
+maps/Route12South.asm:GenericTrainerBird_keeperJustin#1	251ef7035e	Since the wind has{BR}changed, I'll lay{CONT}low…	风向变了，我还是先老实待着吧……	
+maps/Route12South.asm:GenericTrainerBird_keeperJustin.SeenText#1	0c7b86fde1	Huh? The wind has{BR}changed direction!	咦？风向变了！	
+maps/Route12South.asm:GenericTrainerBird_keeperJustin.BeatenText#1	a9e2273ab1	Phew…	呼……	
+maps/Route12South.asm:GenericTrainerBird_keeperGail#1	a27234f370	Chuun-Chuun?{BR}Chunchun!	啾啾？啾啾！	
+maps/Route12South.asm:GenericTrainerBird_keeperGail.SeenText#1	baa2b5d54e	BASABASABASA-{BR}BASABASA!	吧沙吧沙吧沙吧沙！	
+maps/Route12South.asm:GenericTrainerBird_keeperGail.BeatenText#1	f16a3ddb01	Pyopyopyopyo…	啵唷啵唷啵唷……	
+maps/Route12South.asm:GenericTrainerCoupleVicandtara1#1	fa9ba484fe	Vic: Tara already{BR}saw me humiliated…	维克：我丢脸的样子，已经被塔拉看见了……	
+maps/Route12South.asm:GenericTrainerCoupleVicandtara1.SeenText#1	81d1a83f00	Vic: All right!{BR}I'll be able to{CONT}show off for Tara!	维克：好！可以在塔拉面前好好表现一下了！	
+maps/Route12South.asm:GenericTrainerCoupleVicandtara1.BeatenText#1	bfc559aefe	Vic: Oh no, my{BR}plans!	维克：糟糕，我的计划！	
+maps/Route12South.asm:GenericTrainerCoupleVicandtara2#1	cfa4a4588d	Tara: Even though{BR}my boyfriend lost,{CONT}he's still wonder-{CONT}ful.	塔拉：就算男朋友输了，他还是那么帅。	
+maps/Route12South.asm:GenericTrainerCoupleVicandtara2.SeenText#1	6d493e4bf6	Tara: I love to{BR}look at my boy-{CONT}friend's face while{CONT}he's battling!	塔拉：我最喜欢看男朋友对战时的脸了！	
+maps/Route12South.asm:GenericTrainerCoupleVicandtara2.BeatenText#1	47ad8f79b8	Tara: Oh no,{BR}oh no…	塔拉：糟了，糟了……	
+maps/Route12South.asm:Route12SignText#1	e969a4b0c4	Route 12{PARA}North to Lavender{BR}Town	12号道路{PARA}北：紫苑镇	

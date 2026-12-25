@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+maps/Route18Gate.asm:Route17Route18GateOfficerText#1	89b3432b43	Cycling Road{BR}starts going{CONT}uphill here.	从这里开始，自行车道就是上坡了。	
+maps/Route18Gate.asm:Route17Route18GateCannotPassText#1	3722506df7	Hang on! Don't you{BR}have a Bicycle?{PARA}The Cycling Road{BR}is beyond here.{PARA}You have to have a{BR}Bicycle to go on.	等一下！你是不是没有自行车？{PARA}前面就是自行车道。{PARA}没有自行车，不能往前走。	

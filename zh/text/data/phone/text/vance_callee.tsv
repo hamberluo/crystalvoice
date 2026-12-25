@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/vance_callee.asm:VanceAnswerPhoneText#1	9d09f4cd50	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Morning, {PLAYER}!{PARA}Are you using bird{BR}#mon?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}早上好，{PLAYER}！{PARA}你有在用鸟宝可梦吗？	
+data/phone/text/vance_callee.asm:VanceAnswerPhoneDayText#1	1ea4fc8112	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Hi, {PLAYER}!{PARA}Are your bird{BR}#mon flying?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}你好，{PLAYER}！{PARA}你的鸟宝可梦在飞吗？	
+data/phone/text/vance_callee.asm:VanceAnswerPhoneNiteText#1	0cede9cc42	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Evening, {PLAYER}!{BR}Are you letting{PARA}your bird #mon{BR}see some action?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}晚上好，{PLAYER}！{PARA}你有让鸟宝可梦上场活跃吗？	
+data/phone/text/vance_callee.asm:VanceGreetText#1	5dc59bf647	Good morning,{BR}{PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Good morning!	早上好，{PLAYER}！{PARA}我是{RAM:wStringBuffer3}！早上好！	
+data/phone/text/vance_callee.asm:VanceGreetDayText#1	e445ed3303	Hi, {PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Remember me?	你好，{PLAYER}！{PARA}我是{RAM:wStringBuffer3}！还记得我吗？	
+data/phone/text/vance_callee.asm:VanceGreetNiteText#1	b32148c115	Good evening,{BR}{PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Are you free now?	晚上好，{PLAYER}！{PARA}我是{RAM:wStringBuffer3}！你现在有空吗？	
+data/phone/text/vance_callee.asm:VanceGenericText#1	c7a27c6af6	Are you and your{BR}#mon fine?{PARA}My {RAM:wStringBuffer4}{BR}looks like it will{PARA}get tough enough{BR}to face and beat{PARA}the legendary bird{BR}#mon!	你跟你的宝可梦还好吗？{PARA}我的{RAM:wStringBuffer4}啊，{PARA}看来能强到去挑战传说中的鸟宝可梦，还能打赢它们！	

@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/liz_callee.asm:LizAnswerPhoneText#1	9b53e0116b	Hello, {RAM:wStringBuffer3}{BR}speaking.{PARA}Oh, {PLAYER}.{BR}Good morning.	喂，我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}。早上好。	
+data/phone/text/liz_callee.asm:LizAnswerPhoneDayText#1	e63facc935	Hello, {RAM:wStringBuffer3}{BR}speaking.{PARA}Oh, {PLAYER}.{BR}How are you?	喂，我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}。你好吗？	
+data/phone/text/liz_callee.asm:LizAnswerPhoneNiteText#1	24ec195e41	Hello, {RAM:wStringBuffer3}{BR}speaking.{PARA}Oh, {PLAYER}.{BR}Good evening.	喂，我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}。晚上好。	
+data/phone/text/liz_callee.asm:LizGreetText#1	1bdf15579b	Good morning,{BR}{PLAYER}.{PARA}This is {RAM:wStringBuffer3}.{BR}Were you sleeping?	早上好，{PLAYER}。{PARA}我是{RAM:wStringBuffer3}。你刚才在睡觉吗？	
+data/phone/text/liz_callee.asm:LizGreetDayText#1	8e8eeaeff6	Hi, {PLAYER}.{BR}This is {RAM:wStringBuffer3}.{PARA}How are things{BR}going for you?	你好，{PLAYER}。我是{RAM:wStringBuffer3}。{PARA}最近过得怎么样？	
+data/phone/text/liz_callee.asm:LizGreetNiteText#1	f70959fa40	Good evening,{BR}{PLAYER}.{PARA}This is {RAM:wStringBuffer3}.{BR}Are you awake?	晚上好，{PLAYER}。{PARA}我是{RAM:wStringBuffer3}。你还醒着吗？	
+data/phone/text/liz_callee.asm:LizGenericText#1	85695939d3	I had some time,{BR}so I called you.{PARA}So anyway, how are{BR}your #mon?{PARA}Me, I take my{BR}{RAM:wStringBuffer4} to the{PARA}#mon Center in{BR}Violet every day,{PARA}so it's doing just{BR}fantastic!{PARA}I'm friends with{BR}the receptionist!	我闲着没事，所以就打给你啦。{PARA}对了，你的宝可梦怎么样？{PARA}我嘛，每天都带着{RAM:wStringBuffer4}，{PARA}去桔梗市的宝可梦中心，{PARA}所以它的状态好得不得了！{PARA}我跟那里的接待员是好朋友哦！	

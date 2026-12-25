@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/dana_overworld.asm:DanaAskNumber1Text#1	5e3ff462f2	You're really good{BR}at #mon!{PARA}Boys give me items{BR}after battles, but{PARA}sometimes they{BR}give me too much.{PARA}Next time, I can{BR}share some if you{PARA}want. Let me get{BR}your phone number.	你真的很会用宝可梦呢！{PARA}对战完了，男孩子会送我道具，{PARA}不过有时候送得太多了。{PARA}你想要的话，下次可以分给你。{PARA}把你的电话号码告诉我吧。	
+data/phone/text/dana_overworld.asm:DanaAskNumber2Text#1	82760caf05	I'll share my{BR}gifts with you.{PARA}Let me get your{BR}phone number.	我可以把收到的礼物分给你。{PARA}把你的电话号码告诉我吧。	
+data/phone/text/dana_overworld.asm:DanaNumberAcceptedText#1	33ebf49a9b	Next time a boy{BR}gives me something{PARA}after a battle,{BR}I'll share some!{PARA}Does that make me{BR}bad?	下次对战完，有男孩子送我东西的话，我就分给你！{PARA}我这样是不是很坏呀？	
+data/phone/text/dana_overworld.asm:DanaNumberDeclinedText#1	e39717b5b1	Aww, you don't{BR}want anything?{PARA}But it's all for{BR}free…	啊，你什么都不想要吗？{PARA}可是，全都不用钱哦……	
+data/phone/text/dana_overworld.asm:DanaPhoneFullText#1	240ab294fb	But your phone's{BR}out of memory!	可是，你的电话簿存满了呀！	
+data/phone/text/dana_overworld.asm:DanaRematchText#1	9b5f2de879	You're really{BR}late!{PARA}I'm eager to get{BR}going!	你来得真慢！{PARA}我都等不及要开始了！	
+data/phone/text/dana_overworld.asm:DanaGiftText#1	daa2d8c4c6	Hi! Are you here{BR}for your gift?{PARA}This should really{BR}make your day!	嗨！你是来拿礼物的吗？{PARA}收到这个，你一定会很高兴的！	
+data/phone/text/dana_overworld.asm:DanaPackFullText#1	4ef4e0c287	Where are you{BR}going to put this?{PARA}I'll keep it, so{BR}come get it later!	这个你要放到哪里呀？{PARA}我先帮你收着，待会儿再来拿哦！	

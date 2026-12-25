@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/todd_callee.asm:ToddAnswerPhoneText#1	ddd9deb88e	Yes? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Hey, {PLAYER}!	喂？我是{RAM:wStringBuffer3}。{PARA}嘿，{PLAYER}！	
+data/phone/text/todd_callee.asm:ToddAnswerPhoneDayText#1	b974838e49	Yes? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}This must be{BR}{PLAYER}.	喂？我是{RAM:wStringBuffer3}。{PARA}你一定是{PLAYER}吧。	
+data/phone/text/todd_callee.asm:ToddAnswerPhoneNiteText#1	d0c5ad1b4d	Yes? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Ah, {PLAYER}!	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}！	
+data/phone/text/todd_callee.asm:ToddGreetText#1	b930356be0	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}{PLAYER}, right?	你好，我是{RAM:wStringBuffer3}。{PARA}是{PLAYER}吧？	
+data/phone/text/todd_callee.asm:ToddGreetDayText#1	f4dc5f1504	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}{PLAYER}, what are{BR}you doing?	你好，我是{RAM:wStringBuffer3}。{PARA}{PLAYER}，你在做什么呢？	
+data/phone/text/todd_callee.asm:ToddGreetNiteText#1	fdc339b944	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}{PLAYER}, sorry to{BR}call you so late.	你好，我是{RAM:wStringBuffer3}。{PARA}{PLAYER}，这么晚打给你，真不好意思。	
+data/phone/text/todd_callee.asm:ToddGenericText#1	ea08b354af	How do you raise{BR}your #mon?{PARA}I do all sorts{BR}of things, like{PARA}leaving them in{BR}Day-Care and{PARA}toughening them up{BR}with items.	你是怎么培育宝可梦的？{PARA}我试过各种各样的办法，{PARA}比如寄放在培育屋，或者用道具让它们变强。	

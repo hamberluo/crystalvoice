@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	48c7e0f614	Til: I can tell{BR}what my sister and{PARA}my #mon are{BR}thinking.	蒂儿：姐姐在想什么，{PARA}宝可梦在想什么，我都知道。	
+maps/Route37.asm:GenericTrainerTwinsToriandtil2#1	0d9a267c6f	Tori: We share the{BR}same feelings as{CONT}our #mon.	朵莉：我们和宝可梦心意相通。	
+maps/Route37.asm:GenericTrainerPsychicGreg#1	a3f721e84f	Putting #mon to{BR}sleep or paralyz-{CONT}ing them are good{CONT}battle techniques.	让宝可梦睡着，或者陷入麻痹，{PARA}都是很好的对战技巧。	
+maps/Route37.asm:SunnyScript.MetSunny#1	db74385ac0	Sunny: That thing…{PARA}Um…{PARA}…What was it now…{PARA}…{PARA}Oh! I remember{BR}now!{PARA}A #mon that{BR}knows Electric{PARA}moves should hold{BR}it.{PARA}My sis Monica said{BR}it powers up{CONT}Electric moves!	星琪天：那个……{PARA}呃……{PARA}……是什么来着……{PARA}……{PARA}哦！我想起来了！{PARA}会用电属性招式的宝可梦，应该带着它。{PARA}星琪怡姐姐说，它能提升电属性招式的威力！	
+maps/Route37.asm:SunnyNotSundayScript#1	8cfc6cb9a9	Sunny: Isn't today{BR}Sunday?{CONT}Um… I forgot!	星琪天：今天不是星期天吗？呃……我忘了！	
+maps/Route37.asm:GenericTrainerBeautyCallie#1	9d8dce5c37	Wow, you're cute{BR}and skilled too!	哇，你又可爱又厉害！	
+maps/Route37.asm:TrainerBeautyCassandra.Script#1	fea123e841	People like you{BR}are skilled even{PARA}though they're{BR}young…	像你这样的人，年纪轻轻就这么厉害……	
+maps/Route37.asm:TwinsToriandtil1SeenText#1	585c7fcccb	Til: Tori and I{BR}are in this to-{CONT}gether!	蒂儿：朵莉和我，是一起上的哦！	
+maps/Route37.asm:TwinsToriandtil2BeatenText#1	c91a988b2f	Til & Tori: Nnn… A{BR}little too strong.	蒂儿和朵莉：呜呜……有一点点太强了。	ok names joined with 和
+maps/Route37.asm:TwinsToriandtil2SeenText#1	39392774df	Tori: Til and I{BR}are in this to-{CONT}gether!	朵莉：蒂儿和我，是一起上的哦！	
+maps/Route37.asm:PsychicGregSeenText#1	4fa3ed813b	#mon can't do a{BR}thing if they are{CONT}asleep.{PARA}I'll show you how{BR}scary that is!	睡着的宝可梦，什么也做不了。{PARA}让你见识一下，那有多可怕！	
+maps/Route37.asm:PsychicGregBeatenText#1	9844c9e6b9	I lost. That's{BR}pretty sad…	我输了。真难过……	
+maps/Route37.asm:MeetSunnyText#1	7e7749e4c7	Sunny: Hi!{PARA}I'm Sunny of Sun-{BR}day, meaning it's{CONT}Sunday today!	星琪天：嗨！{PARA}我是星期天的星琪天，所以今天就是星期天！	
+maps/Route37.asm:SunnyGivesGiftText#1	00b405f795	I was told to give{BR}you this if I saw{CONT}you!	他们叫我见到你的话，就把这个给你！	
+maps/Route37.asm:SunnySundayText#1	67ae1df19b	Sunny: My sisters{BR}and brothers are{CONT}Monica, Tuscany,{CONT}Wesley, Arthur,{CONT}Frieda and Santos.{PARA}They're all older{BR}than me!	星琪天：我的哥哥姐姐有星琪怡、星琪儿、星琪山、{PARA}星琪思、星琪舞，还有星琪柳。{PARA}他们都比我大！	
+maps/Route37.asm:BeautyCallieSeenText#1	9a60007ca1	Oh, you're a cute{BR}little trainer!{PARA}Why don't you{BR}battle me?	哦，好可爱的小训练家！{PARA}来跟我对战吧？	
+maps/Route37.asm:BeautyCallieBeatenText#1	547d85afd9	You're good…	你真行……	
+maps/Route37.asm:BeautyCassandraSeenText#1	3c4e2c6c8a	Hey hey there,{BR}you young trainer!{PARA}Won't you battle{BR}with me?	嘿，嘿，那边的小训练家！{PARA}不跟我对战一场吗？	
+maps/Route37.asm:BeautyCassandraBeatenText#1	7aed030eeb	Wow, you're strong…	哇，你好强……	
+maps/Route37.asm:Route37SignText#1	3a33465282	Route 37	37号道路	

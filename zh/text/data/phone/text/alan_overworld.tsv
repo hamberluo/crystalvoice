@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	dd3d439202	Reading textbooks{BR}is worthwhile{CONT}every so often.{PARA}When I'm reading{BR}and walking, I{CONT}have to look down.{PARA}So I notice items{BR}on the ground.{PARA}Next time I find{BR}something, I'll{CONT}give it to you.{PARA}May I have your{BR}phone number?	偶尔看看课本，还是很有好处的。{PARA}我边走路边看书的时候，眼睛得往下看，{PARA}所以会发现掉在地上的道具。{PARA}下次找到什么，就送给你吧。{PARA}能告诉我你的电话号码吗？	
+data/phone/text/alan_overworld.asm:AlanAskNumber2Text#1	1c125c7501	If I find some-{BR}thing, it's yours.{PARA}So may I have your{BR}phone number?	我要是找到什么，就送给你。{PARA}所以，能告诉我你的电话号码吗？	
+data/phone/text/alan_overworld.asm:AlanNumberAcceptedText#1	a90e00603d	I'll call you as{BR}soon as I find{PARA}something. You can{BR}count on it!	一找到东西，我就打给你。{PARA}包在我身上！	
+data/phone/text/alan_overworld.asm:AlanNumberDeclinedText#1	5c8b077cab	Oh… I thought it{BR}would be a good{PARA}break to call you{BR}when I'm studying…	啊……我还以为学习的时候，{PARA}跟你打打电话，正好可以休息一下……	
+data/phone/text/alan_overworld.asm:AlanPhoneFullText#1	9b10b883fa	There's no room{BR}for my number.	没有地方存我的号码了。	
+data/phone/text/alan_overworld.asm:AlanRematchText#1	1575252a5e	I waited around{BR}for you!{PARA}I'm thoroughly{BR}prepared today!	我一直在等你呢！{PARA}今天我可是准备得万无一失！	
+data/phone/text/alan_overworld.asm:AlanGiftText#1	417496f594	This, this! This{BR}is yours! Ta-da!	这个，就是这个！送给你的！锵锵！	
+data/phone/text/alan_overworld.asm:AlanPackFullText#1	07d8060b37	Whoops!{PARA}You can't carry{BR}any more items!{PARA}I'll hold it until{BR}next time.	哎呀！{PARA}你拿不下更多道具了！{PARA}我先替你保管，下次再给你。	

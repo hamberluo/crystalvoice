@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/CinnabarLab.asm:CinnabarLabRoom1SignText#1	3812567dc0	Cloning Room	克隆室	
+maps/CinnabarLab.asm:CinnabarLabRoom2SignText#1	616446d137	Cybernetics Room	仿生机械室	
+maps/CinnabarLab.asm:CinnabarLabRoom3SignText#1	e56ffdb694	Storage Room	储藏室	
+maps/CinnabarLab.asm:CinnabarLabRoom4SignText#1	88b73d0a1d	Project Amber{BR}Testing Room{PARA}ABSOLUTELY NO{BR}ENTRY WITHOUT{CONT}LEVEL 5 CLEARANCE	琥珀计划 实验室{PARA}没有5级权限者，严禁入内	
+maps/CinnabarLab.asm:CinnabarLabLockedDoorText#1	998f77a100	It's locked…	上锁了……	
+maps/CinnabarLab.asm:CinnabarLabContinueTestingText#1	07c647d8f5	Continue the{BR}tests. Your{PARA}creation has per-{BR}formed very well{CONT}so far, Dr.Fu--	继续测试。{PARA}到目前为止，你的造物表现得非常好，富……	
+maps/CinnabarLab.asm:CinnabarLabGiovanniWhoAreYouText#1	3f5693528f	Who are you?!{BR}You aren't part{CONT}of Team Rocket.{PARA}Are you a spy for{BR}the police?{PARA}…Fine. You want to{BR}know about Team{CONT}Rocket's business?{CONT}I'll show you.{PARA}The world's most{BR}powerful #mon…	你是什么人？！你不是火箭队的。{PARA}难道是警方的探子？{PARA}……也罢。{PARA}想知道火箭队在做什么？{PARA}我就让你见识见识。{PARA}世界上最强大的宝可梦……	
+maps/CinnabarLab.asm:CinnabarLabGiovanniAttackText#1	eb022f2e75	Giovanni: Attack!	坂木：攻击！	
+maps/CinnabarLab.asm:CinnabarLabGiovanniBeatenText#1	2eefd0a3f8	Giovanni: What?!{BR}Impossible!	坂木：什么？！不可能！	
+maps/CinnabarLab.asm:CinnabarLabGiovanniAfterText#1	c5f8825073	Giovanni: How was{BR}a kid like you{PARA}able to beat the{BR}perfect #mon?{PARA}It was created to{BR}fight for me!{PARA}It shouldn't be{BR}this useless!	坂木：你这样的小鬼，怎么可能打败完美的宝可梦？{PARA}它是为了替我战斗才创造出来的！{PARA}不应该这么没用！	
+maps/CinnabarLab.asm:CinnabarLabMewtwoText#1	a0bbe36338	???: Myuu!	???：咪呜！	
+maps/CinnabarLab.asm:CinnabarLabGiovanniStopText#1	28db396a92	Giovanni: Stop{BR}this now!	坂木：马上给我住手！	
+maps/CinnabarLab.asm:CinnabarLabCelebiText#1	e35c8c137c	Celebi: Biii!	时拉比：哔咿咿！	

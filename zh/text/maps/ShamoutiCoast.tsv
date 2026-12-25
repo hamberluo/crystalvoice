@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/ShamoutiCoast.asm:GenericTrainerArtistRin#1	d332f4f9b0	There's a strange{BR}sense of power{CONT}from the islands.{PARA}I want to capture{BR}that in my paint-{CONT}ing.	那几座岛屿散发着一股奇异的力量。{PARA}我想把那种感觉画进画里。	
+maps/ShamoutiCoast.asm:GenericTrainerArtistRin.SeenText#1	54683b307d	I'm painting the{BR}three islands!{PARA}Please don't block{BR}my view!	我正在画那三座岛！{PARA}请不要挡住我的视线！	
+maps/ShamoutiCoast.asm:GenericTrainerArtistRin.BeatenText#1	7827ff61f7	I can't paint and{BR}battle at the same{CONT}time.	我没办法一边画画一边对战。	
+maps/ShamoutiCoast.asm:TrainerSwimmerfMarina.Script#1	56d99488ce	If I were stran-{BR}ded on a desert{CONT}island, I'd take…{PARA}my #mon, of{BR}course!	要是我被困在荒岛上，我会带……{PARA}当然是我的宝可梦啦！	
+maps/ShamoutiCoast.asm:TrainerSwimmerfMarina.SeenText#1	0a1a29be5c	If you were stran-{BR}ded on a desert{CONT}island, what three{PARA}things would you{BR}bring?	要是你被困在荒岛上，你会带哪三样东西？	
+maps/ShamoutiCoast.asm:TrainerSwimmerfMarina.BeatenText#1	6879b9dfbe	Washed away with-{BR}out a paddle!	我被冲走了，连支桨都没有！	
+maps/ShamoutiCoast.asm:GenericTrainerFisherDallas#1	80b737494e	No matter where I{BR}fish, I just keep{PARA}reeling in Bottle{BR}Caps.{PARA}It's driving me{BR}nuts!	不管在哪里钓鱼，钓上来的都是王冠。{PARA}我都快疯了！	
+maps/ShamoutiCoast.asm:GenericTrainerFisherDallas.SeenText#1	d2cc6b948e	Gah! Not another{BR}one!	啊！怎么又是这个！	
+maps/ShamoutiCoast.asm:GenericTrainerFisherDallas.BeatenText#1	acb0fd9cfe	Huh? Oh, not you--{BR}you're fine.	咦？哦，我不是说你，你没事。	
+maps/ShamoutiCoast.asm:GenericTrainerSightseerfPilar#1	b2a55ce158	¡Qué fuertes son{BR}tus #mon!{PARA}Debes de haber{BR}viajado un montón{PARA}para tener tanta{BR}experiencia.	¡Ay！你的宝可梦真厉害！{PARA}你一定去过很多地方旅行，才会这么有经验。	西班牙语游客，保留一点西班牙语
+maps/ShamoutiCoast.asm:GenericTrainerSightseerfPilar.SeenText#1	67ab9b9a09	¡Hola! He venido{BR}hasta acá desde{CONT}muy lejos.{PARA}¿Qué tal si{BR}combatimos?	¡Hola！我是大老远来到这里的。{PARA}来对战一场怎么样？	西班牙语游客，保留一点西班牙语
+maps/ShamoutiCoast.asm:GenericTrainerSightseerfPilar.BeatenText#1	6b87368b14	Pensé que duraría{BR}más…	我还以为能多撑一会儿呢……	
+maps/ShamoutiCoast.asm:GenericTrainerSightseersCyandvi1#1	a2b21b7428	Cy: TODO	赛伊：待制作	开发中的占位文字
+maps/ShamoutiCoast.asm:GenericTrainerSightseersCyandvi1.SeenText#1	a2b21b7428	Cy: TODO	赛伊：待制作	开发中的占位文字
+maps/ShamoutiCoast.asm:GenericTrainerSightseersCyandvi1.BeatenText#1	a2b21b7428	Cy: TODO	赛伊：待制作	开发中的占位文字
+maps/ShamoutiCoast.asm:GenericTrainerSightseersCyandvi2#1	1c09de73b8	Vi: TODO	薇：待制作	开发中的占位文字
+maps/ShamoutiCoast.asm:GenericTrainerSightseersCyandvi2.SeenText#1	1c09de73b8	Vi: TODO	薇：待制作	开发中的占位文字
+maps/ShamoutiCoast.asm:GenericTrainerSightseersCyandvi2.BeatenText#1	1c09de73b8	Vi: TODO	薇：待制作	开发中的占位文字
+maps/ShamoutiCoast.asm:TrainerSwimmermAshe.Script#1	098061b1a8	I couldn't swim at{BR}all a while ago.{PARA}Now I do it so{BR}much it's hard to{PARA}remember what I{BR}did before. Haha!	不久以前，我还完全不会游泳。{PARA}现在天天游，都快想不起来以前在干什么了。哈哈！	
+maps/ShamoutiCoast.asm:TrainerSwimmermAshe.SeenText#1	8a31e62cca	Swimming? Me?{BR}Yeah, I dig it.	游泳？我？嗯，我可喜欢了。	
+maps/ShamoutiCoast.asm:TrainerSwimmermAshe.BeatenText#1	87382110f9	I have that sink-{BR}ing feeling…	有种往下沉的感觉……	

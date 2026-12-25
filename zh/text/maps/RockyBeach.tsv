@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/RockyBeach.asm:RockyBeachSign1Text#1	9b39c1e5c9	Rocky Beach	岩石海滩	
+maps/RockyBeach.asm:RockyBeachSign2Text#1	8f537d4e78	Noisy Forest{BR}Ahead{PARA}Thru to{BR}Shrine Ruins	前方喧闹森林{PARA}可通往神社遗迹	
+maps/RockyBeach.asm:GenericTrainerSightseermBlaise#1	6291c39a76	Je fais le tour{BR}du monde avec mon{CONT}#mon.	Oui，我正带着宝可梦环游世界呢。	法国游客，保留一点法语
+maps/RockyBeach.asm:GenericTrainerSightseermBlaise.SeenText#1	13aa3e9515	Allons-y!	Allons-y！我们开始吧！	法国游客，保留一点法语
+maps/RockyBeach.asm:GenericTrainerSightseermBlaise.BeatenText#1	c01ef304aa	Sacre bleu!	Sacre bleu！我的天哪！	法国游客，保留一点法语
+maps/RockyBeach.asm:GenericTrainerBeautyIoana#1	cc2f07cf86	I have a naturally{BR}pale complexion,{PARA}so I have to be{BR}careful in the{CONT}sun.	我天生皮肤白，晒太阳得小心。	
+maps/RockyBeach.asm:GenericTrainerBeautyIoana.SeenText#1	49243290a2	I come here every{BR}year to work on{CONT}my tan.	我每年都来这里晒日光浴。	
+maps/RockyBeach.asm:GenericTrainerBeautyIoana.BeatenText#1	0fa82614f2	I just got{BR}burned!	我被烤焦了！	
+maps/RockyBeach.asm:GenericTrainerSightseerfKamila#1	9d97ddad3d	Alola is an archi-{BR}pelago located far{CONT}away from here.{PARA}You should visit{BR}it someday!	阿罗拉是一片群岛，离这里非常遥远。{PARA}有机会一定要去看看！	
+maps/RockyBeach.asm:GenericTrainerSightseerfKamila.SeenText#1	7c404dd141	Alola!{PARA}That's how we greet{BR}each other in my{CONT}region.	阿罗拉！{PARA}在我的家乡，我们就是这样打招呼的。	
+maps/RockyBeach.asm:GenericTrainerSightseerfKamila.BeatenText#1	2b7e7ad087	Cheehoo! You're{BR}pretty good!	唷呼——！你挺厉害的嘛！	
+maps/RockyBeach.asm:GenericTrainerAromaLadyHeather#1	d01b07c5d6	I studied flower{BR}arranging with{PARA}Erika at Celadon{BR}University.{PARA}She praised this{BR}island for its{CONT}local fauna.	我在玉虹大学跟莉佳学插花。{PARA}她称赞过这座岛上的生物。	
+maps/RockyBeach.asm:GenericTrainerAromaLadyHeather.SeenText#1	1c436d101b	A deep red flower{BR}grows all over{CONT}this island.{PARA}Have you noticed?	这座岛上到处开着深红色的花。{PARA}你注意到了吗？	
+maps/RockyBeach.asm:GenericTrainerAromaLadyHeather.BeatenText#1	284b141ee9	A lovely battle,{BR}but what about{CONT}the flowers?	真是一场精彩的对战，不过那些花呢？	
+maps/RockyBeach.asm:GenericTrainerBreederBrenda#1	1d40636d2e	To hatch an Egg,{BR}you have to walk{CONT}a lot.{PARA}Where better than{BR}sunny Shamouti?	想孵蛋，就得多走路。{PARA}还有哪里比阳光明媚的亚西亚岛更合适呢？	
+maps/RockyBeach.asm:GenericTrainerBreederBrenda.SeenText#1	4ba23f074f	The key to good{BR}#mon breeding{PARA}is a good enviro-{BR}nment.{PARA}There's no place{BR}better than here!	想把宝可梦培育好，关键是要有好的环境。{PARA}没有比这里更好的地方了！	
+maps/RockyBeach.asm:GenericTrainerBreederBrenda.BeatenText#1	4f8ef3a5e0	Your #mon are{BR}well-bred.	你的宝可梦培育得真好。	
+maps/RockyBeach.asm:GenericTrainerSwimmermEzra#1	3ef3bea9a2	I like to go scuba{BR}diving here.{PARA}It's so amazing to{BR}breathe while{CONT}underwater!	我喜欢在这里潜水。{PARA}能在水下呼吸，真是太神奇了！	
+maps/RockyBeach.asm:GenericTrainerSwimmermEzra.SeenText#1	33954055fa	Have you ever won-{BR}dered what it's{PARA}like to breathe{BR}underwater?	你有没有想过，在水下呼吸是什么感觉？	
+maps/RockyBeach.asm:GenericTrainerSwimmermEzra.BeatenText#1	16c2df03ec	Ran out of air!	氧气用光了！	
+maps/RockyBeach.asm:RockyBeachWilhomenaScript.Text1#1	91d4ef6921	Oh, no. Oh, no…{PARA}My poor little{BR}Pikablu is miss-{CONT}ing.{PARA}No… It couldn't{BR}have gone into{CONT}Noisy Forest.{PARA}It could wander{BR}around for weeks{PARA}and never find its{BR}way home…{PARA}Oh, what should I{BR}do…?{PARA}Sob… Sob…{BR}Waaaaah!	啊，怎么办，怎么办……{PARA}我可怜的小皮卡布鲁不见了。{PARA}不……它不会跑进喧闹森林里了吧。{PARA}要是在里面转上好几个星期，{PARA}也找不到回家的路……{PARA}哎呀，我该怎么办才好……？{PARA}呜……呜……哇啊啊！	

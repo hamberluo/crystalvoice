@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/IlexForestAzaleaGate.asm:ProfOaksAide1Script.Explain#1	00418d05a9	That Exp.Share{BR}helps a #mon{PARA}gain experience{BR}without even{CONT}battling.{PARA}Use it to com-{BR}plete the #dex!	带着学习装置的宝可梦，不参加对战也能得到经验值。{PARA}用它来完成图鉴吧！	
+maps/IlexForestAzaleaGate.asm:ProfOaksAide1Script.NoRoom#1	3fc8a624e2	Oh! I see you{BR}don't have any{CONT}room for this.	哦！你好像没有地方放这个了。	
+maps/IlexForestAzaleaGate.asm:IlexForestAzaleaGateOfficerText#1	8aa4c2bc7b	Ilex Forest is{BR}big. Be careful!{CONT}Don't get lost.	栎树林很大。要小心，别迷路了。	
+maps/IlexForestAzaleaGate.asm:IlexForestAzaleaGateGrannyText#1	56ea03440f	The Forest is{BR}watched over by{CONT}its protector.{PARA}Stay out of{BR}mischief!	这片森林有守护神在看着。{PARA}可别调皮捣蛋哦！	
+maps/IlexForestAzaleaGate.asm:ProfOaksAide1HiText#1	4ffcbb0e39	Hello there! I'm{BR}Prof.Oak's aide.{PARA}If you caught 15{BR}kinds of #mon,{PARA}I'm supposed to{BR}give you an item.{PARA}So, {PLAYER},{BR}have you caught{PARA}at least 15 kinds{BR}of #mon?	你好！我是大木博士的助手。{PARA}博士让我把一件道具，送给捉到15种宝可梦的人。{PARA}那么，{PLAYER}，你捉到至少15种宝可梦了吗？	
+maps/IlexForestAzaleaGate.asm:ProfOaksAide1UhOhText#1	112cbdd97b	Let's see…{BR}Uh-oh! You've only{PARA}caught {NUM:wTempDexOwn,2,3} kinds{BR}of #mon.{PARA}Come back and see{BR}me when you catch{CONT}15 kinds.	我看看……哎呀！你才捉到{NUM:wTempDexOwn,2,3}种宝可梦。{PARA}等捉到15种，再来找我吧。	
+maps/IlexForestAzaleaGate.asm:ProfOaksAide1HereYouGoText#1	39c37348d3	Let's see…{BR}Great job! You've{PARA}caught {NUM:wTempDexOwn,2,3} kinds{BR}of #mon.{PARA}Congratulations!{BR}Here you go!	我看看……真厉害！你已经捉到{NUM:wTempDexOwn,2,3}种宝可梦了。{PARA}恭喜你！这个给你！	

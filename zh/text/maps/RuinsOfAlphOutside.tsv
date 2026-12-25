@@ -1,0 +1,20 @@
+key	en_hash	en	zh	note
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideFisherText2#1	155418044c	The ruins hide a{BR}huge secret!{PARA}…I think…	这处遗迹藏着天大的秘密！{PARA}……大概吧……	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideYoungster1Script#1	ef147821f3	There are many{BR}kinds of Unown, so{PARA}we use them for{BR}our secret codes.	未知图腾有很多种，所以我们用它们来当暗号。	
+maps/RuinsOfAlphOutside.asm:GenericTrainerPsychicNathan#1	664596a5c0	I like thinking{BR}here.	我喜欢在这里想事情。	
+maps/RuinsOfAlphOutside.asm:GenericTrainerSuperNerdStan#1	495fb637f4	The ruins are from{BR}about 1,500 years{CONT}ago.{PARA}Nobody knows who{BR}built them.{PARA}It's also not{BR}known if the #-{CONT}mon statues have{CONT}any meaning.{PARA}It's all one big{BR}mystery…	这处遗迹大约有1500年的历史。{PARA}谁也不知道是什么人建的。{PARA}那些宝可梦雕像有没有含义，同样没人知道。{PARA}一切都是个谜……	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideScientistText#1	e8e0fdd5a7	Hm? That's a #-{BR}dex, isn't it?{CONT}May I see it?{PARA}There are so many{BR}kinds of #mon.{PARA}Hm? What's this?{PARA}What is this{BR}#mon?{PARA}It looks like the{BR}strange writing on{PARA}the walls of the{BR}ruins.{PARA}If those drawings{BR}are really #-{CONT}mon, there should{CONT}be many more.{PARA}I know! Let me up-{BR}grade your #-{CONT}dex. Follow me.	嗯？那是宝可梦图鉴吧？能给我看看吗？{PARA}宝可梦的种类真多啊。{PARA}嗯？这是什么？{PARA}这是什么宝可梦？{PARA}看起来很像遗迹墙上的奇怪文字。{PARA}要是那些图案真的是宝可梦，{PARA}应该还有更多种才对。{PARA}有了！我来给你的图鉴升级。跟我来吧。	
+maps/RuinsOfAlphOutside.asm:SuperNerdStanSeenText#1	cb37dce2ba	What do you want?{BR}I'm studying--{CONT}don't disturb me!	有什么事吗？我在做研究，别打扰我！	
+maps/RuinsOfAlphOutside.asm:SuperNerdStanBeatenText#1	dd7bda8f2c	Sorry…{BR}I'm frustrated by{PARA}our lack of real{BR}understanding…	抱歉……我们对这里了解得太少，害得我心里烦躁……	
+maps/RuinsOfAlphOutside.asm:PsychicNathanSeenText#1	a946c3cbfe	Hmmm… This is a{BR}strange place.	唔……这个地方真奇怪。	
+maps/RuinsOfAlphOutside.asm:PsychicNathanBeatenText#1	6f60aa8fc5	…	……	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideMysteryChamberSignText#1	a156264527	Mystery Stone{BR}Panel Chamber	神秘石板室	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideMysteriousHallSignText#1	6c5678421b	Mysterious Hall{PARA}Please watch{BR}your step.	神秘大厅{PARA}请小心脚下。	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphSignText#1	d0020a6f9c	Ruins of Alph{BR}Visitors Welcome	阿露福遗迹{PARA}欢迎参观	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphResearchCenterSignText#1	fce57c56d4	Ruins of Alph{BR}Research Center{PARA}The Authority On{BR}The Ruins of Alph	阿露福遗迹研究中心{PARA}阿露福遗迹研究的权威	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphAdvancedTipsSignText#1	668bfaa4f3	Advanced Tips!{PARA}The #dex is a{BR}powerful tool!{PARA}Its Area map shows{BR}a yellow icon if a{PARA}#mon can be{BR}found right where{CONT}you are!	进阶小知识！{PARA}图鉴是非常厉害的工具！{PARA}要是能在当前地点找到那种宝可梦，{PARA}分布地图上就会显示黄色图标！	
+maps/RuinsOfAlphOutside.asm:MapRuinsofAlphOutsideSealedCaveSign#1	3d75c7c5d0	There's a door-{BR}shaped groove in{CONT}the rock.	岩石上有一个门形的凹槽。	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideFisherText1#1	e20058b296	While exploring{BR}the ruins, we{PARA}suddenly noticed{BR}an odd presence.{PARA}We all got scared{BR}and ran away.{PARA}You should be{BR}careful too.	我们探索遗迹的时候，突然感到一股奇怪的气息。{PARA}大家都吓得逃了出来。{PARA}你也小心点吧。	
+maps/RuinsOfAlphOutside.asm:RuinsOfAlphOutsideYoungster2Text#1	26d9a4a32c	A… H… E… A… D…{BR}Hmm…{PARA}What?{PARA}I'm decoding this{BR}message!	A……H……E……A……D……嗯……{PARA}什么？{PARA}我正在解读这段文字呢！	
+maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax1Text#1	d575cbd715	That sounded like{BR}it came from over{CONT}here…	声音好像是从这边传来的……	
+maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	428304fe3d	Incredible!{PARA}Another chamber{BR}was hidden here{CONT}all this time!{PARA}We could spend{BR}years studying it!{PARA}…Although, that{BR}was quite a loud{CONT}earthquake.{PARA}Could another{BR}chamber have{PARA}opened up far{BR}away from here?{PARA}I must go tell{BR}my colleagues{CONT}about this!	不可思议！{PARA}原来这里一直藏着另一间石室！{PARA}够我们研究好几年了！{PARA}……不过，刚才的地震声音可真大。{PARA}会不会在很远的地方，也有石室打开了？{PARA}我得赶快告诉同事们！	

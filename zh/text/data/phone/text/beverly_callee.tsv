@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/beverly_callee.asm:BeverlyAnswerPhoneText#1	cd02cd8c1a	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}Oh! Good morning,{BR}{PLAYER}.	喂，我是{RAM:wStringBuffer3}。{PARA}哎呀！早上好，{PLAYER}。	
+data/phone/text/beverly_callee.asm:BeverlyAnswerPhoneDayText#1	4da13aa555	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}Oh! Good day,{BR}{PLAYER}.	喂，我是{RAM:wStringBuffer3}。{PARA}哎呀！你好，{PLAYER}。	
+data/phone/text/beverly_callee.asm:BeverlyAnswerPhoneNiteText#1	9acbfb2f10	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}Oh! Good evening,{BR}{PLAYER}.	喂，我是{RAM:wStringBuffer3}。{PARA}哎呀！晚上好，{PLAYER}。	
+data/phone/text/beverly_callee.asm:BeverlyGreetText#1	370a3851b0	Hello, {PLAYER}.{BR}Good morning.{PARA}This is {RAM:wStringBuffer3}.{BR}Were you asleep?	喂，{PLAYER}，早上好。{PARA}我是{RAM:wStringBuffer3}。你刚才还在睡吗？	
+data/phone/text/beverly_callee.asm:BeverlyGreetDayText#1	2d7c5cd1b3	Hi, {PLAYER}.{BR}This is {RAM:wStringBuffer3}.{PARA}How are you doing?	你好，{PLAYER}。我是{RAM:wStringBuffer3}。{PARA}最近还好吗？	
+data/phone/text/beverly_callee.asm:BeverlyGreetNiteText#1	364fd5753c	Hi, {PLAYER}.{BR}This is {RAM:wStringBuffer3}.{PARA}Were you awake?	你好，{PLAYER}。我是{RAM:wStringBuffer3}。{PARA}你还没睡吧？	
+data/phone/text/beverly_callee.asm:BeverlyGenericText#1	5b0015397e	Keeping your{BR}#mon happy?{PARA}My {RAM:wStringBuffer4} is{BR}healthy. It eats a{CONT}lot every day.	你的宝可梦过得开心吗？{PARA}我家{RAM:wStringBuffer4}很健康，每天都吃得很多。	

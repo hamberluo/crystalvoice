@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/BluesHouse1F.asm:DaisyScript#1	b564c049af	Daisy: Hi! My kid{BR}brother is the Gym{PARA}Leader in Viridian{BR}City.{PARA}But he goes out{BR}of town so often,{PARA}it causes problems{BR}for the trainers.	奈奈美：你好！我弟弟是常青市的道馆馆主。{PARA}不过他老是往外跑，训练家们都很头疼呢。	
+maps/BluesHouse1F.asm:DaisyScript.Massage#1	70f2124b1f	Daisy: There you{BR}go! All done.{PARA}See? Doesn't it{BR}look nice?{PARA}It's such a cute{BR}#mon.	奈奈美：来，梳理好了。{PARA}你看，是不是很漂亮？{PARA}真是只可爱的宝可梦。	
+maps/BluesHouse1F.asm:DaisyScript.IntroText#1	4b84d58ec6	Daisy: Hi! Good{BR}timing. I'm about{CONT}to have some tea.{PARA}Would you like to{BR}join me?{PARA}Oh, your #mon{BR}are a bit dirty.{PARA}Would you like me{BR}to groom one?	奈奈美：你好！来得正好，我正要喝茶。{PARA}要不要一起来？{PARA}哎呀，你的宝可梦有点脏了。{PARA}要不要我帮其中一只梳理一下？	
+maps/BluesHouse1F.asm:DaisyScript.After#1	c207d49d58	Daisy: I always{BR}have tea around{PARA}this time. Come{BR}join me.	奈奈美：我总是在这个时候喝茶。{PARA}来跟我一起喝吧。	
+maps/BluesHouse1F.asm:DaisyScript.NoMassage#1	44f42bc830	Daisy: You don't{BR}want to have one{PARA}groomed? OK, we'll{BR}just have tea.	奈奈美：不用梳理吗？{PARA}好吧，那我们就只喝茶吧。	
+maps/BluesHouse1F.asm:DaisyScript.QuestionText#1	84db01b795	Daisy: Which one{BR}should I groom?	奈奈美：要给哪只梳理呢？	
+maps/BluesHouse1F.asm:DaisyScript.OkayText#1	e4f6494071	Daisy: OK, I'll{BR}get it looking{CONT}nice in no time.	奈奈美：好，我马上就让它变得漂漂亮亮的。	
+maps/BluesHouse1F.asm:DaisyScript.LooksContentText#1	5f22d5d8fa	{RAM:wStringBuffer3} looks{BR}content.	{RAM:wStringBuffer3}看起来心满意足。	
+maps/BluesHouse1F.asm:DaisyScript.EggMassage#1	eab9c0178d	Daisy: Oh, sorry.{BR}I honestly can't{CONT}groom an Egg.	奈奈美：啊，对不起。{PARA}蛋我实在没办法梳理。	

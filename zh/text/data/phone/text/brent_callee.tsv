@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/brent_callee.asm:BrentAnswerPhoneText#1	d2d4322f26	Yes? {RAM:wStringBuffer3} here…{PARA}Ah, {PLAYER}. What{BR}can I do for you?	喂？我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}啊。找我有什么事？	
+data/phone/text/brent_callee.asm:BrentAnswerPhoneDayText#1	d2d4322f26	Yes? {RAM:wStringBuffer3} here…{PARA}Ah, {PLAYER}. What{BR}can I do for you?	喂？我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}啊。找我有什么事？	
+data/phone/text/brent_callee.asm:BrentAnswerPhoneNiteText#1	d2d4322f26	Yes? {RAM:wStringBuffer3} here…{PARA}Ah, {PLAYER}. What{BR}can I do for you?	喂？我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}啊。找我有什么事？	
+data/phone/text/brent_callee.asm:BrentGreetText#1	e8b78915dd	Hiya, {PLAYER}. How{BR}are you doing?{PARA}Hey! It's me,{BR}{RAM:wStringBuffer3}.	嗨，{PLAYER}。你还好吗？{PARA}喂！是我啊，{RAM:wStringBuffer3}。	
+data/phone/text/brent_callee.asm:BrentGreetDayText#1	09e89c0f4b	Hiya, {PLAYER}, how{BR}are you doing?{PARA}Hey, it's me,{BR}{RAM:wStringBuffer3}.	嗨，{PLAYER}，你还好吗？{PARA}喂，是我啊，{RAM:wStringBuffer3}。	
+data/phone/text/brent_callee.asm:BrentGreetNiteText#1	09e89c0f4b	Hiya, {PLAYER}, how{BR}are you doing?{PARA}Hey, it's me,{BR}{RAM:wStringBuffer3}.	嗨，{PLAYER}，你还好吗？{PARA}喂，是我啊，{RAM:wStringBuffer3}。	
+data/phone/text/brent_callee.asm:BrentGenericText#1	58610ec912	Oh yeah, I saw you{BR}coming out of a{PARA}#mon Center the{BR}other day.{PARA}You heal your{BR}#mon regularly,{PARA}don't you?{BR}I'm impressed.{PARA}Heh, my {RAM:wStringBuffer4}{BR}is so tough, it{PARA}doesn't need to go{BR}to #mon Centers{CONT}often. Heheh!	对了，前几天我看见你从宝可梦中心出来。{PARA}你经常给宝可梦治疗，对吧？真了不起。{PARA}嘿，我的{RAM:wStringBuffer4}可结实了，{PARA}不用老往宝可梦中心跑。嘿嘿！	

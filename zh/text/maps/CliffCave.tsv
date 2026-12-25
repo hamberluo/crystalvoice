@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/CliffCave.asm:GenericTrainerGruntM22#1	2cdd043037	No wonder you{BR}were able to{CONT}reach here.	难怪你能走到这里。	
+maps/CliffCave.asm:GruntM22SeenText#1	3217a63cd8	Hey! You got past{BR}the guards!	喂！你居然过了守卫那一关！	
+maps/CliffCave.asm:GruntM22BeatenText#1	464e9937e5	Aieee!	呀啊啊！	
+maps/CliffCave.asm:CliffCaveRocketText#1	333296f111	Don't just wander{BR}around during a{CONT}Team Rocket{CONT}operation!	火箭队正在执行任务，别在这里晃来晃去！	

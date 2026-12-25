@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/Route2South.asm:GenericTrainerBug_maniacRob#1	a714194f2f	I'm going to look{BR}for stronger bug{CONT}#mon.	我要去找更强的虫宝可梦。	
+maps/Route2South.asm:GenericTrainerBug_maniacDoug#1	31b7ed446c	Bug #mon squish{BR}like plush toys{PARA}when you squeeze{BR}their bellies.{PARA}I love how they{BR}feel!	捏一捏虫宝可梦的肚子，{PARA}软绵绵的，就像毛绒玩具一样。{PARA}那种手感我太喜欢了！	
+maps/Route2South.asm:Bug_maniacRobSeenText#1	69b8e1de7d	My bug #mon are{BR}tough. Prepare to{CONT}lose!	我的虫宝可梦很强。等着输吧！	
+maps/Route2South.asm:Bug_maniacRobBeatenText#1	ef1e6274db	I was whipped…	被打得落花流水……	
+maps/Route2South.asm:Bug_maniacDougSeenText#1	f673e033dc	Why don't girls{BR}like bug #mon?	为什么女孩子不喜欢虫宝可梦呢？	
+maps/Route2South.asm:Bug_maniacDougBeatenText#1	f9da77e4d6	No good!	不行啊！	
+maps/Route2South.asm:Route2SignText#1	a3d529c361	Route 2{PARA}Viridian City -{BR}Pewter City	2号道路{PARA}常青市～深灰市	

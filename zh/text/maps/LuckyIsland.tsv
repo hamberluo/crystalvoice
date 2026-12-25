@@ -1,0 +1,23 @@
+key	en_hash	en	zh	note
+maps/LuckyIsland.asm:GenericTrainerFisherHall#1	03f0bfe666	You just don't{BR}appreciate my{CONT}sense of humor.	你就是不懂我的幽默感。	
+maps/LuckyIsland.asm:GenericTrainerFisherHall.SeenText#1	bdb43ea794	Dopefish lives!	呆呆鱼万岁！	Dopefish lives! 老游戏的彩蛋
+maps/LuckyIsland.asm:GenericTrainerFisherHall.BeatenText#1	d4c8621da1	Swim swim hungry,{BR}swim swim hungry!	游啊游，肚子饿！{PARA}游啊游，肚子饿！	
+maps/LuckyIsland.asm:GenericTrainerBakerMargaret#1	6eff39da9b	I'm eggs-hausted.	我累得像个散了黄的蛋。	eggs-hausted，改成蛋的双关
+maps/LuckyIsland.asm:GenericTrainerBakerMargaret.SeenText#1	901e6aaf34	If an egg tumbles{BR}downhill, does{PARA}that make it an{BR}eggroll?	蛋从山坡上滚下来，是不是就成了蛋卷？	
+maps/LuckyIsland.asm:GenericTrainerBakerMargaret.BeatenText#1	38b0e25a54	Guess I'm the{BR}eggroll now.	看来现在我才是那个蛋卷。	
+maps/LuckyIsland.asm:GenericTrainerBakerOlga#1	0b7375fb91	The first step to{BR}healthy living is{PARA}to eat a good{BR}breakfast.	健康生活的第一步，就是好好吃早餐。	
+maps/LuckyIsland.asm:GenericTrainerBakerOlga.SeenText#1	ec08c0dfb4	Hey, you!{BR}Do you eat a good{CONT}breakfast every{CONT}day?	喂，你！你每天都有好好吃早餐吗？	
+maps/LuckyIsland.asm:GenericTrainerBakerOlga.BeatenText#1	aeec0d35fe	Wow! Looks like{BR}you do.	哇！看来你有。	
+maps/LuckyIsland.asm:GenericTrainerArtistReina#1	393259c9b7	I'll add a happy{BR}little tree to{CONT}cover that up.	在这里加一棵快乐的小树，把它盖住吧。	鲍勃·鲁斯的名言
+maps/LuckyIsland.asm:GenericTrainerArtistReina.SeenText#1	cb08e2ed69	This sunny meadow{BR}will make a lovely{CONT}painting!	这片阳光灿烂的草地，一定能画成一幅漂亮的画！	
+maps/LuckyIsland.asm:GenericTrainerArtistReina.BeatenText#1	09cfecc4a6	My brush slipped!	我的画笔打滑了！	
+maps/LuckyIsland.asm:GenericTrainerArtistAlina#1	b53a5be84f	I wonder what{BR}caused this island{CONT}to appear?	这座岛到底是怎么出现的呢？	
+maps/LuckyIsland.asm:GenericTrainerArtistAlina.SeenText#1	ed0b5831ea	This island hardly{BR}ever appears.{PARA}I was so lucky to{BR}find it!	这座岛难得出现一次。{PARA}能找到它，我真是太幸运了！	
+maps/LuckyIsland.asm:GenericTrainerArtistAlina.BeatenText#1	94fe94973a	My luck ran out…	我的好运用完了……	
+maps/LuckyIsland.asm:GenericTrainerSightseersLiandsu1#1	39d8e6d70e	Li: Su and I keep{BR}arguing about{CONT}this.	小李：我和小苏老是为这个争个不停。	ok 这里的 Li 是观光客小李
+maps/LuckyIsland.asm:GenericTrainerSightseersLiandsu1.SeenText#1	3bec710c06	Li: What came{BR}first?{PARA}The #mon or{BR}the Egg?	小李：是先有宝可梦，{PARA}还是先有蛋？	ok 这里的 Li 是观光客小李
+maps/LuckyIsland.asm:GenericTrainerSightseersLiandsu1.BeatenText#1	3d55e85f66	Li: I say it's the{BR}#mon!	小李：我说是先有宝可梦！	ok 这里的 Li 是观光客小李
+maps/LuckyIsland.asm:GenericTrainerSightseersLiandsu2#1	8e83f419e9	Su: Are there any{BR}#mon that don't{CONT}come from Eggs?	小苏：有不是从蛋里孵出来的宝可梦吗？	
+maps/LuckyIsland.asm:GenericTrainerSightseersLiandsu2.SeenText#1	0b787ffb4d	Su: What came{BR}first?{PARA}The #mon or{BR}the Egg?	小苏：是先有宝可梦，{PARA}还是先有蛋？	
+maps/LuckyIsland.asm:GenericTrainerSightseersLiandsu2.BeatenText#1	80655bf8bb	Su: I think the{BR}Egg came first!	小苏：我觉得是先有蛋！	
+maps/LuckyIsland.asm:LuckyIslandLuckyEgg.Text#1	1c10d2f99c	{PLAYER} found{BR}Lucky Egg!	{PLAYER}找到了幸运蛋！	

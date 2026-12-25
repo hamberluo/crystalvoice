@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/SlowpokeWellB1F.asm:GenericTrainerGruntM29#1	9205e6babb	Sure, we've been{BR}hacking the tails{PARA}off Slowpoke and{BR}selling them.{PARA}Everything we do{BR}is for profit.{PARA}That's right!{BR}We're Team Rocket,{PARA}and we'll do any-{BR}thing for money!	没错，就是我们割下呆呆兽的尾巴拿去卖。{PARA}我们做什么都是为了赚钱。{PARA}就是这样！我们是火箭队，为了钱什么都干！	
+maps/SlowpokeWellB1F.asm:GenericTrainerGruntM2#1	fd69140aee	We need the money,{BR}but selling Slow-{CONT}pokeTails?{PARA}It's tough being a{BR}Rocket Grunt!	我们是缺钱，可居然要卖呆呆兽的尾巴？{PARA}火箭队手下也不好当啊！	
+maps/SlowpokeWellB1F.asm:GenericTrainerGruntF1#1	c0a07e080e	SlowpokeTails{BR}grow back fast!{PARA}What's wrong with{BR}selling them?	呆呆兽的尾巴很快就会再长出来！{PARA}拿去卖有什么不对？	
+maps/SlowpokeWellB1F.asm:KurtLeaveSlowpokeWellText#1	bf7b3ce3ea	Kurt: Way to go,{BR}{PLAYER}!{PARA}Team Rocket has{BR}taken off.{PARA}My back's better{BR}too. Let's get out{CONT}of here.	钢铁：干得好，{PLAYER}！{PARA}火箭队夹着尾巴逃了。{PARA}我的腰也好多了。我们出去吧。	
+maps/SlowpokeWellB1F.asm:GruntM29SeenText#1	9f82458299	Darn! I was stand-{BR}ing guard up top{PARA}when some old coot{BR}yelled at me.{PARA}He startled me so{BR}much that I fell{CONT}down here.{PARA}I think I'll vent{BR}my anger by taking{CONT}it out on you!	可恶！我本来在上面放哨，突然有个老头子冲我大吼。{PARA}吓得我一头栽了下来。{PARA}正好拿你出出气！	
+maps/SlowpokeWellB1F.asm:GruntM29BeatenText#1	6fbc7325e4	Arrgh! This is NOT{BR}my day!	呃啊！今天真倒霉！	
+maps/SlowpokeWellB1F.asm:Proton2SeenText#1	1547734d62	What do you want?{PARA}I'm known as the{BR}scariest and{PARA}cruelest guy in{BR}Team Rocket…{PARA}If you interrupt{BR}our work, don't{CONT}expect any mercy!	你想干什么？{PARA}我可是人称火箭队里最可怕、最冷酷的男人……{PARA}要是敢妨碍我们工作，就别指望我手下留情！	
+maps/SlowpokeWellB1F.asm:Proton2BeatenText#1	15a70ce6a3	You did OK today,{BR}but wait till next{CONT}time!	今天算你走运，下次可就没这么好过了！	
+maps/SlowpokeWellB1F.asm:TrainerProton2WhenTalkText#1	ba8df303d5	Yeah, Team Rocket{BR}was broken up{CONT}three years ago.{PARA}But we continued{BR}our activities{CONT}underground.{PARA}Now you can have{BR}fun watching us{CONT}stir up trouble!	没错，火箭队在三年前解散了。{PARA}但我们一直在地下继续活动。{PARA}接下来，你就好好欣赏我们兴风作浪吧！	
+maps/SlowpokeWellB1F.asm:GruntM2SeenText#1	be6548a1a3	Quit taking Slow-{BR}pokeTails?{PARA}If we obeyed you,{BR}Team Rocket's rep{CONT}would be ruined!	叫我们别再割呆呆兽的尾巴？{PARA}听了你的话，火箭队的名声不就毁了！	
+maps/SlowpokeWellB1F.asm:GruntM2BeatenText#1	773c73cf03	Just…{BR}Too strong…	实在……太强了……	
+maps/SlowpokeWellB1F.asm:GruntF1SeenText#1	5a383488bd	Stop taking Tails?{PARA}Yeah, just try to{BR}defeat all of us!	别再割尾巴？{PARA}行啊，有本事就把我们全打败！	
+maps/SlowpokeWellB1F.asm:GruntF1BeatenText#1	2f715bab79	You rotten brat!	你这个臭小鬼！	
+maps/SlowpokeWellB1F.asm:SlowpokeWellB1FSlowpokeWithMailText#1	f8a0e8fa6a	A Slowpoke with{BR}its tail cut off…{PARA}Huh? It has Mail.{BR}Read it?	被割掉尾巴的呆呆兽……{PARA}咦？它带着一封邮件。要看吗？	
+maps/SlowpokeWellB1F.asm:SlowpokeWellB1FSlowpokeMailText#1	b5a700cfa6	{PLAYER} read the{BR}Mail.{PARA}Be good and look{BR}after the house{PARA}with Grandpa and{BR}Slowpoke.{PARA}Love, Dad	{PLAYER}读了邮件。{PARA}要乖乖的，和爷爷、呆呆兽一起好好看家哦。{PARA}爱你的爸爸	
+maps/SlowpokeWellB1F.asm:SlowpokeWellB1FTaillessSlowpokeText#1	84af453b47	A Slowpoke with{BR}its tail cut off…	被割掉尾巴的呆呆兽……	

@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/liz_overworld.asm:LizAskNumber1Text#1	b7c1dab2c0	Oh? You're on a{BR}big journey to see{CONT}the sights? Neat!{PARA}Let's be friends!{BR}Can I have your{CONT}phone number?{PARA}I want to hear{BR}about everything{CONT}you've seen!	哦？你在到处旅行，看风景啊？真好！{PARA}我们交个朋友吧！可以告诉我你的电话号码吗？{PARA}我想听你讲讲路上看到的一切！	
+data/phone/text/liz_overworld.asm:LizAskNumber2Text#1	c82dbde4e9	Let's be friends!{BR}Can I have your{CONT}phone number?{PARA}I want to hear{BR}about everything{CONT}you've seen!	我们交个朋友吧！可以告诉我你的电话号码吗？{PARA}我想听你讲讲路上看到的一切！	
+data/phone/text/liz_overworld.asm:LizNumberAcceptedText#1	1c8d9dcaa3	I'll telephone you{BR}if I hear anything{CONT}interesting.	听到什么有趣的事，我就打电话给你。	
+data/phone/text/liz_overworld.asm:LizNumberDeclinedText#1	326a9d0ce1	Aww… You won't be{BR}my friend?	啊……你不愿意跟我做朋友吗？	
+data/phone/text/liz_overworld.asm:LizPhoneFullText#1	d459d08312	Wait! Your phone{BR}list is filled up!	等等！你的电话簿满了！	
+data/phone/text/liz_overworld.asm:LizRematchText#1	2fefde6571	You're late! Let's{BR}get started now!	你来晚了！我们马上开始吧！	

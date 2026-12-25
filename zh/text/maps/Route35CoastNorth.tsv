@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/Route35CoastNorth.asm:GenericTrainerLassRose#1	8bb22f69fb	You hurt my poor{BR}worldly #mon!{PARA}I demand that you{BR}heal them at a{CONT}#mon Center!	你伤到了我那些见过世面的宝可梦，真可怜！{PARA}快到宝可梦中心，把它们治好！	
+maps/Route35CoastNorth.asm:LassRoseSeenText#1	2f5f5de530	I collected these{BR}#mon from all{CONT}around the world!	这些宝可梦，是我从世界各地收集来的！	
+maps/Route35CoastNorth.asm:LassRoseBeatenText#1	8f6c164d0d	Oh no!{BR}I went around the{CONT}world for these!	啊，不！我为了它们，可是跑遍了全世界！	
+maps/Route35CoastNorth.asm:Route35CoastNorthAdvancedTipsSignText#1	d8b9f4a9d1	Advanced Tips!{PARA}You can cast a{BR}fishing line even{PARA}from a Surfing{BR}#mon's back!	进阶小知识！{PARA}骑在冲浪的宝可梦背上，也可以钓鱼！	

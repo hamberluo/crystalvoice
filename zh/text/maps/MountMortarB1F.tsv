@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+maps/MountMortarB1F.asm:MountMortarB1FTutorDefenseCurlScript.TutorRefused#1	1470b6c9db	I'll be right here{BR}waiting.	我就在这里等着。	
+maps/MountMortarB1F.asm:MountMortarB1FTutorDefenseCurlScript.NoSilverLeaf#1	175092f03f	Shucks, you don't{BR}have a Silver{CONT}Leaf.	哎呀，你没有银色叶子。	
+maps/MountMortarB1F.asm:MountMortarB1FTutorDefenseCurlScript.TeachMove#1	6fb1b9aef0	There! Now your{BR}#mon can use{CONT}Defense Curl!	好了！这下你的宝可梦学会变圆了！	
+maps/MountMortarB1F.asm:MountMortarB1FKiyoGotTyrogueText#1	49d9450ec6	Tyrogue is a{BR}Fighting-type.{PARA}It evolves into a{BR}tougher #mon.{PARA}Keep up the hard{BR}work. I'll keep{CONT}training too.{PARA}Farewell!	无畏小子是格斗属性的。{PARA}它会进化成更厉害的宝可梦。{PARA}继续努力吧。我也会继续修炼的。{PARA}再见！	
+maps/MountMortarB1F.asm:MountMortarB1FHikerText#1	84269cd37f	My #mon used{BR}Brick Break on a{PARA}boulder, but it{BR}was undamaged.{PARA}It turned out to{BR}be a Geodude that{CONT}used Defense Curl!	我的宝可梦对着大石头使出劈瓦，结果它毫发无伤。{PARA}原来，那是一只用了变圆的小拳石！	
+maps/MountMortarB1F.asm:Text_MountMortarB1FTutorDefenseCurl#1	c3d8efb568	I can teach your{BR}#mon to use{PARA}Defense Curl for{BR}one Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学会变圆。	
+maps/MountMortarB1F.asm:Text_MountMortarB1FTutorQuestion#1	b144740304	Should I teach{BR}your #mon{CONT}Defense Curl?	要让我教你的宝可梦变圆吗？	
+maps/MountMortarB1F.asm:MountMortarB1FKiyoIntroText#1	aaef17957f	Hey!{PARA}I am the Karate{BR}King!{PARA}I train alone here{BR}in the dark!{PARA}You!{BR}Battle with me!{PARA}Hwaaarggh!	喂！{PARA}我就是空手道大王！{PARA}我独自在这黑暗中修炼！{PARA}你！跟我对战！{PARA}喝啊啊啊！	
+maps/MountMortarB1F.asm:MountMortarB1FKiyoWinText#1	b5ce771831	Waaaarggh!{BR}I'm beaten!	哇啊啊啊！我输了！	
+maps/MountMortarB1F.asm:MountMortarB1FTyrogueRewardText#1	05cc6e5f7e	I… I'm crushed…{PARA}My training is{BR}still not enough…{PARA}But a loss is a{BR}loss. I admit it.{PARA}As proof that you{BR}defeated me, I'll{PARA}give you a rare{BR}fighting #mon.	我……我被彻底打败了……{PARA}我的修炼还是不够……{PARA}但是输了就是输了，我承认。{PARA}作为你打败我的证明，我送你一只稀有的格斗宝可梦。	
+maps/MountMortarB1F.asm:MountMortarB1FKiyoFullPartyAndBoxText#1	0f02e1a95f	You have no room{BR}in your party{BR}or Box!	你的队伍和盒子都没有空位了！	

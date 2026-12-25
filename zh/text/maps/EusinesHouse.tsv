@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/EusinesHouse.asm:CeladonEusine.OwnSuicune#1	2af7827af0	If you catch even{BR}one, I hope that{CONT}you'll inform me.{PARA}I'm counting on{BR}you, {PLAYER}!	哪怕只捉到一只，也希望你能告诉我。{PARA}拜托你了，{PLAYER}！	
+maps/EusinesHouse.asm:EusinesHouseGrampsScript#1	5dd6286b14	My grandson Eusine{BR}is on another{CONT}adventure.{PARA}He left to visit{BR}Bell Tower in{CONT}Ecruteak City.	我的孙子水京又出门冒险去了。{PARA}他说要去缘朱市的铃铛塔看看。	
+maps/EusinesHouse.asm:EusinesHouseGrampsScript.Home#1	04c8627591	My grandson came{BR}home!{CONT}I'm overjoyed!	我的孙子回家了！真是太高兴了！	
+maps/EusinesHouse.asm:EusinesHouseGrampsScript.Searching#1	363877b38d	My grandson Eusine{BR}is in Johto,{PARA}searching far and{BR}wide for Suicune.{PARA}I taught him all{BR}about the legend-{CONT}ary #mon!	我的孙子水京正在城都四处奔波，寻找水君。{PARA}传说的宝可梦，可都是我教给他的！	
+maps/EusinesHouse.asm:ReceivedAbraDollText#1	f3a7206d8c	{PLAYER} received{BR}Abra Doll.	{PLAYER}得到了凯西玩偶。	
+maps/EusinesHouse.asm:AbraDollSentHomeText#1	9c1c83f04c	Abra Doll{BR}was sent home.	凯西玩偶送到家里了。	
+maps/EusinesHouse.asm:CeladonEusineText1#1	83243587db	Eusine: Hi!{PARA}I'm back visiting{BR}my hometown.{PARA}It's been quite a{BR}while.	水京：嗨！{PARA}我回老家来看看。{PARA}真是好久没回来了。	
+maps/EusinesHouse.asm:EusineLeavesCeladonText#1	d658db8fc8	{PLAYER}, have you{BR}heard?{PARA}There have been{BR}fresh rumors of a{PARA}rainbow-colored{BR}#mon appearing{CONT}at Bell Tower.{PARA}I've just had my{BR}party healed, so{PARA}now I'm headed to{BR}Ecruteak.{PARA}I'll be seeing{BR}you, {PLAYER}!	{PLAYER}，你听说了吗？{PARA}最近又有传闻，说铃铛塔出现了彩虹色的宝可梦。{PARA}我刚让宝可梦们恢复好，现在就要去缘朱市。{PARA}再见了，{PLAYER}！	
+maps/EusinesHouse.asm:EusineNoBeastsText#1	0a5161a768	Oh, by the way,{BR}{PLAYER}.{PARA}Have you caught{BR}the legendary{CONT}beast #mon?{PARA}………………{PARA}OK…{PARA}Let me give you{BR}my research notes.	哦，对了，{PLAYER}。{PARA}你捉到那几只传说的圣兽宝可梦了吗？{PARA}…………{PARA}好吧……{PARA}我把我的研究笔记给你看看。	
+maps/EusinesHouse.asm:EusineShowsRaikouText#1	f64eafb9c7	This is Raikou:	这是雷公：	
+maps/EusinesHouse.asm:EusineShowsEnteiText#1	48e7094931	This is Entei:	这是炎帝：	
+maps/EusinesHouse.asm:EusineShowsSuicuneText#1	c2dee874db	This, of course,{BR}is Suicune:	而这个，当然就是水君：	
+maps/EusinesHouse.asm:EusinesHouseGrampsThankYouGiftText#1	cba2f1eff9	My grandson Eusine{BR}called.{PARA}He's doing well.{BR}I'm happy for him!{PARA}Thank you for{BR}checking on me,{CONT}{PLAYER}!{PARA}Please take this{BR}to show my{CONT}appreciation.	我的孙子水京打电话来了。{PARA}他过得很好，真替他高兴！{PARA}谢谢你来看我，{PLAYER}！{PARA}这是我的一点心意，请收下吧。	
+maps/EusinesHouse.asm:EusinesHouseGrampsEusineTravelingWorldText#1	b6ff0cd3b7	Eusine is out{BR}traveling the{CONT}world.{PARA}I'm so proud of{BR}him!	水京正在周游世界。{PARA}他真是我的骄傲！	

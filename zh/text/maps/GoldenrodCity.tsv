@@ -1,0 +1,42 @@
+key	en_hash	en	zh	note
+maps/GoldenrodCity.asm:MoveTutor.TeachMove#1	417768a447	Wahahah!{BR}Good day, kid!	哇哈哈！再见啦，孩子！	
+maps/GoldenrodCity.asm:MoveTutor.NotEnoughMoney#1	fb7262e411	…You don't have{BR}enough coins here…	……你的代币不够啊……	
+maps/GoldenrodCity.asm:GoldenrodCityCooltrainerF1Script#1	ece1bdaaaa	Is that man in{BR}black dressed up{PARA}like a Team Rocket{BR}member? How silly!	那个穿黑衣服的人，是在扮火箭队吗？真傻！	
+maps/GoldenrodCity.asm:GoldenrodCityCooltrainerF2Script#1	675ef74490	I came here on the{BR}Magnet Train.{PARA}Time to do some{BR}shopping!	我是坐磁浮列车来的。{PARA}要好好逛街购物啦！	
+maps/GoldenrodCity.asm:GoldenrodCityYoungster2Script#1	83742b2524	Have you been to{BR}the Museum?{PARA}It's full of cool{BR}exhibits!	你去过博物馆了吗？{PARA}里面有好多很棒的展品！	
+maps/GoldenrodCity.asm:GoldenrodCityPokefanMText#1	a94d626d61	They built the new{BR}Radio Tower to{PARA}replace the old,{BR}creaky one.{PARA}Now it transmits{BR}every #gear{PARA}broadcast in{BR}Johto.	以前的塔又旧又晃，所以他们建了新的广播塔。{PARA}现在，城都所有的宝可装置广播，都从那里发出。	
+maps/GoldenrodCity.asm:GoldenrodCityYoungster1Text#1	15fcd78bbb	I know there's a{BR}new bike shop, but{PARA}I can't find it{BR}anywhere.	我知道这里新开了一家自行车店，{PARA}可是到处都找不到。	
+maps/GoldenrodCity.asm:GoldenrodCityCooltrainerF1Text_ClearedRadioTower#1	70e0acc7d8	Was that man in{BR}black really part{PARA}of Team Rocket? I{BR}can't believe it!	那个穿黑衣服的人，真的是火箭队的？{PARA}我简直不敢相信！	
+maps/GoldenrodCity.asm:GoldenrodCityCooltrainerF2Text#1	f8f9c0f663	The Radio Tower in{BR}Goldenrod City is{CONT}a landmark.{PARA}They're running a{BR}promotional cam-{CONT}paign right now.{PARA}They'll modify{BR}your #gear,{PARA}so it can also{BR}serve as a radio.	满金市的广播塔，是这里的地标。{PARA}他们现在正在做宣传活动。{PARA}会帮你改装宝可装置，让它也能当收音机用。	
+maps/GoldenrodCity.asm:GoldenrodCityCooltrainerFOlivineText#1	79deb90434	I came here on{BR}the S.S.Aqua.{PARA}It's slower than{BR}the Magnet Train,{CONT}but more scenic.	我是坐水流号来的。{PARA}虽然比磁浮列车慢，但沿途的风景更好。	
+maps/GoldenrodCity.asm:GoldenrodCityYoungster2Text#1	1c2ed48970	E-he-he-he…{PARA}I got in trouble{BR}for playing in the{PARA}basement of the{BR}Dept.Store.	嘿嘿嘿嘿……{PARA}我在百货公司的地下室玩，结果挨骂了。	
+maps/GoldenrodCity.asm:GoldenrodCityLassText#1	728729998a	The man at that{BR}house rates your{CONT}#mon names.{PARA}He can help rename{BR}your #mon too.{PARA}He liked all of{BR}my nicknames, even{CONT}the silly ones!	住在那栋房子里的人，会评价你宝可梦的名字。{PARA}也可以帮你给宝可梦改名。{PARA}我取的昵称他全都喜欢，连那些搞怪的也是！	
+maps/GoldenrodCity.asm:GoldenrodCityGrampsText#1	a4b486847d	Whew! This is one{BR}big town. I don't{PARA}know where any-{BR}thing is.	哎呀！这座城市可真大，{PARA}什么东西在哪里，我全都搞不清楚。	
+maps/GoldenrodCity.asm:GoldenrodCityRocketScoutText1#1	c10fa53c3b	So this is the{BR}Radio Tower…	原来这就是广播塔……	
+maps/GoldenrodCity.asm:GoldenrodCityRocketScoutText2#1	5ecfeb1542	What do you want,{BR}you pest? Scram!	干什么，讨厌的小鬼？滚开！	
+maps/GoldenrodCity.asm:GoldenrodCityRocket1Text#1	99616a631c	Stay out of the{BR}way! Beat it!	别挡路！走开！	
+maps/GoldenrodCity.asm:GoldenrodCityRocket2Text#1	e6f3215d34	Take over the{BR}Radio Tower…{PARA}What? It's none of{BR}your business!	占领广播塔……{PARA}什么？关你什么事！	
+maps/GoldenrodCity.asm:GoldenrodCityRocket3Text#1	a2f0964d30	#mon? They're{BR}nothing more than{PARA}tools for making{BR}money!	宝可梦？不过是赚钱的工具罢了！	
+maps/GoldenrodCity.asm:GoldenrodCityRocket4Text#1	2a976a7f74	Our dream will{BR}soon come true…{PARA}It was such a long{BR}struggle…	我们的梦想，马上就要实现了……{PARA}熬了这么久，真不容易……	
+maps/GoldenrodCity.asm:GoldenrodCityRocket5Text#1	c45ebe5a12	Hey, brat! You{BR}don't belong here!{CONT}Get lost!	喂，小鬼！这里不是你该来的地方！快滚！	
+maps/GoldenrodCity.asm:GoldenrodCityRocket6Text#1	f512cdd53e	Come taste the{BR}true terror of{CONT}Team Rocket!	来尝尝火箭队真正的恐怖吧！	
+maps/GoldenrodCity.asm:GoldenrodCityGymLassText#1	7bc3cc1486	Whitney isn't here{BR}right now.{PARA}She bolted out of{BR}here and shouted,{PARA}“I have got to get{BR}a Radio Card!”	小茜现在不在这里。{PARA}她喊着“我一定要拿到收音机卡！”，{PARA}一溜烟冲出去了。	
+maps/GoldenrodCity.asm:GoldenrodCityStationSignText#1	28f2d3c0a1	Goldenrod City{BR}Station	满金市车站	
+maps/GoldenrodCity.asm:GoldenrodCityRadioTowerSignText#1	becad953f6	Goldenrod City{BR}Radio Tower	满金市广播塔	
+maps/GoldenrodCity.asm:GoldenrodDeptStoreSignText#1	49dc6727a0	Full Selection of{BR}#mon Goods!{PARA}Goldenrod City{BR}Dept.Store	宝可梦用品，应有尽有！{PARA}满金市百货公司	
+maps/GoldenrodCity.asm:GoldenrodGymSignText#1	d945160b26	Goldenrod City{BR}#mon Gym{CONT}Leader: Whitney{PARA}The Incredibly{BR}Pretty Girl!	满金市宝可梦道馆{BR}馆主：小茜{PARA}可爱得不得了的女孩！	break: sign, two lines
+maps/GoldenrodCity.asm:GoldenrodCitySignText#1	acbe5f7c82	Goldenrod City{PARA}The Festive City{BR}of Opulent Charm	满金市{PARA}繁华热闹的金碧之城	
+maps/GoldenrodCity.asm:GoldenrodCityBikeShopSignText#1	787b40f80f	The World is a{BR}Cycle Path!{PARA}Miracle Cycle	世界就是自行车道！{PARA}奇迹自行车	
+maps/GoldenrodCity.asm:GoldenrodCityGameCornerSignText#1	35f70ae589	Your Playground!{PARA}Goldenrod City{BR}Game Corner	你的游乐天地！{PARA}满金市游戏城	
+maps/GoldenrodCity.asm:GoldenrodCityNameRaterSignText#1	ebfbd07db9	Name Rater{PARA}Get Your #mon{BR}Nicknames Rated	取名鉴定师{PARA}为你的宝可梦鉴定昵称	
+maps/GoldenrodCity.asm:GoldenrodCityUndergroundSignText#1	030572611a	Underground{BR}Entrance	地下通道入口	
+maps/GoldenrodCity.asm:PokeComCenterSignText#1	9fefc4f5e3	Connect the World!{BR}#Com Center	连接世界！{PARA}宝可梦通信中心	
+maps/GoldenrodCity.asm:GoldenrodCityFlowerShopSignText#1	742a0be3cf	Blooming Beautiful{BR}Flower Shop	花开正美{PARA}花店	
+maps/GoldenrodCity.asm:GoldenrodMuseumSignText#1	6517319667	Goldenrod Museum{BR}Grand Opening!{PARA}Explore the{BR}history of Johto!	满金博物馆隆重开幕！{PARA}来探索城都的历史吧！	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorAskTeachAMoveText#1	c2242f42e2	I can teach your{BR}#mon amazing{PARA}moves if you'd{BR}like.{PARA}Should I teach a{BR}new move?	你愿意的话，我可以教你的宝可梦厉害的招式。{PARA}要学新招式吗？	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorAsk4000CoinsOkayText#1	88edd61001	It will cost you{BR}200 coins. OK?	要花200枚代币。可以吗？	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorAwwButTheyreAmazingText#1	5856565e1f	Aww… But they're{BR}amazing…	唉……可是真的很厉害啊……	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorWhichMoveShouldITeachText#1	66e3c99522	Wahahah! You won't{BR}regret it!{PARA}Which move should{BR}I teach?	哇哈哈！你不会后悔的！{PARA}要学哪个招式？	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorHmTooBadText#1	e701cfe11a	Hm, too bad. I'll{BR}have to get some{CONT}cash from home…	唔，真可惜。我得回家去拿点钱来……	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText#1	f0510ec23b	If you understand{BR}what's so amazing{PARA}about this move,{BR}you've made it as{CONT}a trainer.	要是你明白这个招式厉害在哪里，{PARA}就算是个合格的训练家了。	
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorBButText#1	fdcec21c44	B-but…	可、可是……	

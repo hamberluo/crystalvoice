@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/CeladonGameCorner.asm:CeladonGameCornerRichBoyTobin.SeenText#1	43cf466701	What're you doing{BR}snooping around{CONT}here?{PARA}You better not be{BR}messing with Team{CONT}Valor!	你在这里鬼鬼祟祟地干什么？{PARA}你最好别来招惹武勇队！	
+maps/CeladonGameCorner.asm:CeladonGameCornerRichBoyTobin.BeatenText#1	2e9bf3994a	I didn't see that{BR}coming…	真没想到会这样……	
+maps/CeladonGameCorner.asm:CeladonGameCornerRichBoyTobin.AfterText#1	db7d7845f7	Fine! There's{BR}nothing here{CONT}anyway!{PARA}The poster? Ha!{BR}It's just decor!	好吧！反正这里什么也没有！{PARA}海报？哈！那只是装饰！	
+maps/CeladonGameCorner.asm:CeladonGameCornerReceptionistText#1	afa4f1ad21	Welcome!{PARA}You may exchange{BR}your coins for{PARA}fabulous prizes{BR}next door.	欢迎光临！{PARA}你可以在隔壁，用代币兑换超棒的奖品。	
+maps/CeladonGameCorner.asm:CeladonGameCornerPokefanMText#1	733f5ebcbf	The slot machines{BR}are all state of{CONT}the art.	这些老虎机，全都是最新型的。	
+maps/CeladonGameCorner.asm:CeladonGameCornerTeacherText#1	51cf956537	It's this machine{BR}I want.{PARA}It cleaned me out{BR}yesterday, so it{PARA}should pay out{BR}today.	我要的就是这台机器。{PARA}昨天它把我的钱吃得一干二净，今天应该会吐出来了。	
+maps/CeladonGameCorner.asm:CeladonGameCornerFishingGuruText#1	20a54653a0	I think this slot{BR}machine will pay{CONT}out…{PARA}The odds vary{BR}among machines.	我觉得这台老虎机快要中了……{PARA}每台机器的中奖率都不一样。	
+maps/CeladonGameCorner.asm:CeladonGameCornerFisherText1#1	f76178993f	Gahahaha!{PARA}The coins just{BR}keep popping out!{PARA}Hm? What, kid? You{BR}want to play?{PARA}I'll share my luck{BR}with you!	嘎哈哈哈！{PARA}代币一直往外掉，停不下来！{PARA}嗯？怎么了，小朋友？你想玩吗？{PARA}我把好运分给你！	
+maps/CeladonGameCorner.asm:CeladonGameCornerFisherText2#1	9a8e760f9e	Gahahaha!{PARA}It makes me feel{BR}good to do nice{PARA}things for other{BR}people!	嘎哈哈哈！{PARA}帮了别人的忙，自己心情也好！	
+maps/CeladonGameCorner.asm:CeladonGameCornerFisherNoCoinCaseText#1	5f6f1f2c02	Hey, you don't{BR}have a Coin Case.{PARA}How am I supposed{BR}to give you any{CONT}coins, kid?	喂，你没有代币盒啊。{PARA}这叫我怎么给你代币呢，小朋友？	
+maps/CeladonGameCorner.asm:CeladonGameCornerFisherFullCoinCaseText#1	26d9bd0dc2	Hey, your Coin{BR}Case is full, kid.{PARA}You must be riding{BR}a winning streak{CONT}too.	喂，小朋友，你的代币盒满了啊。{PARA}你一定也是手气正旺吧。	
+maps/CeladonGameCorner.asm:CeladonGameCornerReceived18CoinsText#1	a7df646add	{PLAYER} received{BR}18 Coins!	{PLAYER}得到了18枚代币！	
+maps/CeladonGameCorner.asm:FisherOfferText#1	4ecb6bb9e2	Hm? What, kid? You{BR}still want to{CONT}play?{PARA}I know! I'll let{BR}you play for 50{CONT}coins.{PARA}How about it?	嗯？怎么了，小朋友？还想玩吗？{PARA}有了！给我50枚代币，我就让你玩。{PARA}怎么样？	
+maps/CeladonGameCorner.asm:FisherNotEnoughText#1	e5c8e39852	Hey, your Coin{BR}Case is almost{CONT}empty, kid.{PARA}Your luck must{BR}be running dry.	喂，小朋友，你的代币盒快空了啊。{PARA}看来你的好运要用完了。	
+maps/CeladonGameCorner.asm:CeladonGymGuyText#1	f4e1122e74	Hey! Champ in{BR}making!{PARA}Are you playing{BR}the slots too?{PARA}I'm trying to get{BR}enough coins for a{CONT}prize #mon.{PARA}But I don't have{BR}enough coins yet…	嘿！未来的冠军！{PARA}你也在玩老虎机吗？{PARA}我想攒够代币，换一只奖品宝可梦。{PARA}不过代币还不够……	
+maps/CeladonGameCorner.asm:CeladonGameCornerGrampsText#1	6bd8ec3a86	Hmmm… The odds are{BR}surely better for{PARA}Pikachu's line,{BR}but… What to do?	嗯……押皮卡丘那一排，中奖率肯定更高，{PARA}可是……怎么办呢？	
+maps/CeladonGameCorner.asm:CeladonGameCornerPosterScript.AlreadyPushedText#1	90742a6484	The switch has{BR}already been{CONT}pushed.	开关已经按过了。	
+maps/CeladonGameCorner.asm:CeladonGameCornerPosterScript.PushSwitchText#1	178c6c7d52	Hey!{PARA}A switch behind{BR}the poster?!{CONT}Let's push it!	咦！{PARA}海报后面有个开关？按下去吧！	
+maps/CeladonGameCorner.asm:CeladonGameCornerLighterText#1	847ca8e9a5	There's a lighter{BR}here.	这里有一个打火机。	
+maps/CeladonGameCorner.asm:CeladonGameCornerSodaCanText#1	bc72d07d34	A can of soda…{PARA}Someone must be{BR}coming back…{PARA}Huh? It's empty!	有一罐汽水……{PARA}一定是有人会回来……{PARA}咦？是空的！	

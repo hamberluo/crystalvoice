@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/GoldenrodDeptStore4F.asm:GoldenrodDeptStore4FCooltrainerMText#1	e2df063516	Hey. I love strong{BR}#mon.{PARA}I feed them Pro-{BR}tein to crank up{CONT}their Attack.	嘿。我喜欢强壮的宝可梦。{PARA}我喂它们攻击增强剂，把攻击提上去。	
+maps/GoldenrodDeptStore4F.asm:GoldenrodDeptStore4FBugCatcherText#1	773bea677f	There are four{BR}#mon that{PARA}evolve if exposed{BR}to a Linking Cord:{PARA}Machoke, Graveler,{BR}Kadabra, and{CONT}Haunter!	有四种宝可梦，用了联系绳就会进化：{PARA}豪力、隆隆石、勇基拉，还有鬼斯通！	
+maps/GoldenrodDeptStore4F.asm:GoldenrodDeptStore4FGameboyKidText#1	1aad7a056d	Some #mon{BR}evolve only{PARA}when they hold{BR}a certain item.{PARA}I know of four:{BR}Poliwhirl, Onix,{PARA}Slowpoke and, um,{BR}Scyther.{PARA}I heard there are{BR}others too.	有些宝可梦，要带着特定的道具才会进化。{PARA}我知道四种：蚊香君、大岩蛇、呆呆兽，{PARA}还有，呃，飞天螳螂。{PARA}听说还有别的呢。	
+maps/GoldenrodDeptStore4F.asm:GoldenrodDeptStore4FDirectoryText#1	7e738080c1	Let Us Pump Up{BR}Your #mon!{PARA}4F Medicine Box	让你的宝可梦精力充沛！{PARA}4F 药品柜	ok Medicine Box

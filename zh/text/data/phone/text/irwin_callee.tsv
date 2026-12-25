@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/irwin_callee.asm:IrwinAnswerPhoneText#1	582a2231b4	Hello? {RAM:wStringBuffer3}{BR}here…{PARA}Hey, {PLAYER}!	喂？我是{RAM:wStringBuffer3}……{PARA}嘿，{PLAYER}！	
+data/phone/text/irwin_callee.asm:IrwinAnswerPhoneDayText#1	592904aba3	Hello? {RAM:wStringBuffer3}{BR}here…{PARA}Wow, {PLAYER}!	喂？我是{RAM:wStringBuffer3}……{PARA}哇，{PLAYER}！	
+data/phone/text/irwin_callee.asm:IrwinAnswerPhoneNiteText#1	7ce0b95194	Hello? {RAM:wStringBuffer3}{BR}here…{PARA}Yippee, {PLAYER}!	喂？我是{RAM:wStringBuffer3}……{PARA}太好啦，是{PLAYER}！	
+data/phone/text/irwin_callee.asm:IrwinGreetText#1	f2b5503269	Uh, hello.{BR}{PLAYER}?{PARA}It's your pal,{BR}{RAM:wStringBuffer3}!	呃，喂？{PLAYER}吗？{PARA}我是你的朋友{RAM:wStringBuffer3}呀！	
+data/phone/text/irwin_callee.asm:IrwinGreetDayText#1	4d2fd9e096	Uh, hello,{BR}{PLAYER}?{PARA}It's your buddy{BR}{RAM:wStringBuffer3}!	呃，喂，{PLAYER}吗？{PARA}我是你的好朋友{RAM:wStringBuffer3}呀！	
+data/phone/text/irwin_callee.asm:IrwinGreetNiteText#1	e520c12c79	Uh, hello,{BR}{PLAYER}?{PARA}It's your sidekick{BR}{RAM:wStringBuffer3}!	呃，喂，{PLAYER}吗？{PARA}我是你的小跟班{RAM:wStringBuffer3}呀！	

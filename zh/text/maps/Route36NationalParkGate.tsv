@@ -1,0 +1,25 @@
+key	en_hash	en	zh	note
+maps/Route36NationalParkGate.asm:BugCatchingContestant1BScript#1	efad2a2eea	Don: Wow, you beat{BR}me. You're pretty{CONT}good.	树泰：哇，输给你了。你挺厉害的嘛。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant2BScript#1	4ce4bf4e59	Lou: I envy you.{BR}I just couldn't{CONT}do it this time.	小卢：真羡慕你。这次我怎么也不行。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant3BScript#1	af1683c07e	Nick: Well done!{BR}I'm going to raise{CONT}my #mon better.	尼克：真有你的！我要把我的宝可梦培育得更好。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant4BScript#1	6bbeaccec2	William: You're{BR}the winner? What{CONT}did you catch?	威廉：你就是冠军？你捉到了什么？	
+maps/Route36NationalParkGate.asm:BugCatchingContestant5BScript#1	f2077ec750	Benny: Congrats!{BR}You have earned my{CONT}respect!	本尼：恭喜你！我很佩服你！	
+maps/Route36NationalParkGate.asm:BugCatchingContestant6BScript#1	38372124af	Barry: That #-{BR}mon you caught…{CONT}it's awesome!	巴里：你捉到的那只宝可梦……太棒了！	
+maps/Route36NationalParkGate.asm:BugCatchingContestant7BScript#1	c4cf0e9a19	Cindy: You won?{BR}That's great!{PARA}Do you feel like{BR}looking for bug{CONT}#mon with me?	辛迪：你赢了？太好了！{PARA}要不要跟我一起去找虫宝可梦？	
+maps/Route36NationalParkGate.asm:BugCatchingContestant8BScript#1	0dc694caff	Josh: I… I can't{BR}believe I lost at{CONT}bug-catching…	运胜：捉虫宝可梦，我、我居然会输……	
+maps/Route36NationalParkGate.asm:BugCatchingContestant9BScript#1	50a2f726fb	Johnny: Next time,{BR}I'm going to win.	强尼：下次赢的就是我。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant10BScript#1	abb1a9c654	Kipp: Could you{BR}give me some tips?{PARA}I want to study{BR}your style.	基普：能不能教我几招？{PARA}我想研究一下你的风格。	
+maps/Route36NationalParkGate.asm:Route36NationalParkGateOfficer1WaitHereForAnnouncementText#1	91346e4005	OK. Please wait{BR}here for the{PARA}announcement of{BR}the winners.	好的。请在这里等待公布优胜者。	
+maps/Route36NationalParkGate.asm:Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText#1	2dc1d6f596	Some #mon can{BR}only be seen in{CONT}the Park.	有些宝可梦，只有在公园里才能看到。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant1BStillCompetingText#1	6477162e3e	Don: Luck plays a{BR}big part in this.{PARA}You never know{BR}what #mon will{CONT}appear.	树泰：这个比赛，运气很重要。{PARA}谁也不知道会出现什么宝可梦。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant2BStillCompetingText#1	9e4885e7dd	Lou: Maybe you win{BR}with big #mon?	小卢：说不定宝可梦个头大，就能赢？	
+maps/Route36NationalParkGate.asm:BugCatchingContestant3BStillCompetingText#1	b9229f7bc9	Nick: Maybe you{BR}get a higher score{PARA}for a #mon of{BR}an unusual color.	尼克：说不定颜色特别的宝可梦，分数会更高。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant4BStillCompetingText#1	75bed05cd6	William: Well, I'm{BR}satisfied because{PARA}I caught a #mon{BR}that I wanted.	威廉：嗯，捉到了想要的宝可梦，我很满足。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant5BStillCompetingText#1	8eb54d5121	Benny: I caught a{BR}Scyther before,{CONT}but I didn't win.	本尼：我以前捉到过飞天螳螂，可还是没有赢。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant6BStillCompetingText#1	6be315536c	Barry: It's easier{BR}to win if you get{PARA}a high-level bug{BR}#mon.{PARA}But I think they{BR}also consider some{CONT}other points.	巴里：捉到等级高的虫宝可梦，就更容易赢。{PARA}不过，我想他们还会看别的方面。	
+maps/Route36NationalParkGate.asm:BugCatchingContestant7BStillCompetingText#1	9d40807b1a	Cindy: I really{BR}love bug #mon!	辛迪：我真的好喜欢虫宝可梦！	
+maps/Route36NationalParkGate.asm:BugCatchingContestant8BStillCompetingText#1	d1f2c56927	Josh: I heard that{BR}somebody won with{CONT}a Caterpie!	运胜：听说有人用绿毛虫赢过！	
+maps/Route36NationalParkGate.asm:BugCatchingContestant9BStillCompetingText#1	1e4e4279e4	Johnny: Darn.{BR}I thought I would{CONT}score higher…	强尼：可恶。还以为分数会更高呢……	
+maps/Route36NationalParkGate.asm:BugCatchingContestant10BStillCompetingText#1	1722f0e584	Kipp: I study a{BR}lot, but that's{PARA}not good enough to{BR}win.	基普：我研究了很多，可是光靠研究赢不了。	
+maps/Route36NationalParkGate.asm:Route36NationalParkGateOfficer1WellHoldPrizeText#1	dbfad9e2c9	Uh-oh… Your Bag{BR}is full.{PARA}We'll hold on to{BR}your prize, but{CONT}only for today.{PARA}Please make room,{BR}then come see me.	哎呀……你的包包满了。{PARA}奖品先由我们保管，不过只限今天。{PARA}请腾出地方，再来找我。	
+maps/Route36NationalParkGate.asm:Route36NationalParkGateOfficer1HeresThePrizeText#1	c04195d64e	{PLAYER}?{PARA}Here's the prize{BR}we were holding{CONT}for you.	是{PLAYER}吗？{PARA}这是我们替你保管的奖品。	

@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/SilphCo1F.asm:SilphCoOfficerScript#1	c154068c7d	Only employees are{BR}permitted to go{CONT}upstairs.{PARA}The main power{BR}isn't working,{PARA}and the CEO wants{BR}high security in{PARA}case of an{BR}emergency.{PARA}We learned our{BR}lesson about that{CONT}three years ago.	只有员工才能上楼。{PARA}现在主电源断了，{PARA}社长为了以防万一，下令严加戒备。{PARA}三年前的那件事，已经给过我们教训了。	
+maps/SilphCo1F.asm:SilphCoOfficerScript.OfficerScriptAfterPowerRestored#1	491b9498a7	You're responsible{BR}for restoring the{CONT}power supply?{PARA}Thank you! Now{BR}R&D can continue.{PARA}Feel free to take{BR}a tour upstairs.	是你让电源恢复的吗？{PARA}谢谢你！这下研发工作可以继续了。{PARA}请随意上楼参观。	
+maps/SilphCo1F.asm:SilphCoReceptionistText#1	1e6fd89b24	Welcome. This is{BR}Silph Co.'s Head{CONT}Office Building.	欢迎光临。这里是西尔佛公司总部大楼。	
+maps/SilphCo1F.asm:SilphCo1FGentlemanText#1	6ebb33ee99	I have an appoint-{BR}ment with the{PARA}chief engineer{BR}here at Silph Co.	我跟西尔佛公司的总工程师约好了见面。	
+maps/SilphCo1F.asm:SilphCo1FCooltrainerfText#1	a3241e75ba	I'm trying to{BR}pluck up the{CONT}courage to ask{PARA}the receptionist{BR}out on a date.{PARA}Just as soon as{BR}she's done on the{CONT}phone…	我正在鼓起勇气，想约前台小姐出去约会。{PARA}只要等她打完电话……	
+maps/SilphCo1F.asm:SilphCoElevatorText#1	0d3df7f4c4	Out Of Order	故障停用	

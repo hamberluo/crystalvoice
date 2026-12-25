@@ -109,7 +109,9 @@ def problems(root, has_glyph):
         t.en = e.en
         if r["en_hash"] != e.hash:
             yield f"{where}: stale, the English is now {e.en!r} ({e.hash})"
-        for problem in text.problems(t, {**r, "en_hash": t.hash}, terms, words, has_glyph):
+        # the entry stands beside the Pokémon's own name, and is too short to say "Pokémon" each time
+        others = [term for term in terms if term[0] != "#mon" and term[0] not in r["key"]]
+        for problem in text.problems(t, {**r, "en_hash": t.hash}, others, words, has_glyph):
             yield f"{where}: {problem}"
         pages = text.layout(r["zh"], words).split("{PARA}")
         if len(pages) != 2:

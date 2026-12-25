@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/MountMoonB2F.asm:GenericTrainerYoungsterJosh#1	8a0f55aa40	With that team of{BR}#mon, you must{PARA}have explored a{BR}lot of places.{PARA}Getting lost is{BR}your everyday{CONT}fare, huh?	你有那样的宝可梦队伍，一定去过很多地方吧。{PARA}迷路对你来说，是家常便饭吧？	
+maps/MountMoonB2F.asm:GenericTrainerBird_keeperMick#1	975e9b8ce8	Birds of a feather{BR}flock together.{PARA}I should go hang{BR}out with other{PARA}Bird Keepers some-{BR}where sensible.	物以类聚，鸟以群分。{PARA}我还是找个像样的地方，跟别的养鸟人待在一起吧。	
+maps/MountMoonB2F.asm:GenericTrainerHexManiacEsther#1	b04b59b188	Magic mirror,{BR}great and wise,{PARA}failed to see my{BR}swift demise.	魔镜魔镜虽英明，{PARA}没照出我败得这么干净。	
+maps/MountMoonB2F.asm:GenericTrainerCooltrainermConnor#1	9965d1fda4	Style and charm{BR}go hand in hand.{PARA}They're the cool-{BR}est combination.	气派和魅力缺一不可。{PARA}这可是最帅的组合。	
+maps/MountMoonB2F.asm:GenericTrainerSuperNerdMiguel#1	7a9144360a	Maybe if I had{BR}an Aerodactyl…	要是我有化石翼龙的话……	
+maps/MountMoonB2F.asm:YoungsterJoshSeenText#1	87695b2705	You came to ex-{BR}plore the cave,{CONT}right?{PARA}Be careful, you{BR}may get lost.	你是来洞窟里探险的吧？{PARA}小心哦，可能会迷路的。	
+maps/MountMoonB2F.asm:YoungsterJoshBeatenText#1	0134eaef8b	You're not lost{BR}at all.	你根本就没有迷路。	
+maps/MountMoonB2F.asm:Bird_keeperMickSeenText#1	eaee706abb	I'm not sure why{BR}I came here.{PARA}My birds can't fly{BR}in this cave!	我也不知道为什么要来这里。{PARA}我的鸟宝可梦在洞窟里飞不起来！	
+maps/MountMoonB2F.asm:Bird_keeperMickBeatenText#1	aaa4826c5f	Yeah, this was a{BR}bad idea.	是啊，来这里真是失策。	
+maps/MountMoonB2F.asm:HexManiacEstherSeenText#1	910913f99f	Mirror, mirror,{BR}on the wall,{PARA}who will throw{BR}their # Ball?	魔镜魔镜墙上挂，{PARA}谁会把精灵球扔下？	
+maps/MountMoonB2F.asm:HexManiacEstherBeatenText#1	5faf97709c	You will!	就是你呀！	
+maps/MountMoonB2F.asm:CooltrainermConnorSeenText#1	3924f5d80b	You've either got{BR}it or you don't.	有的人天生就行，有的人就是不行。	
+maps/MountMoonB2F.asm:CooltrainermConnorBeatenText#1	b72d819d07	Whoa!{BR}You've got it!	哇！你就是行的那种！	
+maps/MountMoonB2F.asm:SuperNerdMiguelSeenText#1	eef412bcb5	I found these{BR}fossils and re-{CONT}vived them!{PARA}Now they're both{BR}mine!	我找到这些化石，让它们复活了！{PARA}现在两只都是我的！	
+maps/MountMoonB2F.asm:SuperNerdMiguelBeatenText#1	5b5d87a5fe	My fossils were{BR}crushed!	我的化石被打得粉碎！	

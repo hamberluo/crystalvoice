@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+data/phone/text/brent_caller.asm:BrentRareTradeText#1	d8257ddadc	Oh yeah, I got an{BR}extremely rare{PARA}#mon in a trade{BR}a while back.{PARA}Do you want to{BR}know what it is?{PARA}Hehe, I'm keeping{BR}it a secret!	对了，前阵子我换来了一只非常稀有的宝可梦。{PARA}想知道是什么吗？{PARA}嘿嘿，这是秘密！	
+data/phone/text/brent_caller.asm:BrentDefeatedMonText#1	efc3178455	Oh yeah, I took{BR}down this wild{PARA}{RAM:wStringBuffer4}.{BR}It wasn't rare{PARA}enough to bother{BR}catching.	对了，我打倒了一只野生的{RAM:wStringBuffer4}。{PARA}不算稀有，懒得去捉。	
+data/phone/text/brent_caller.asm:BrentLostAMonText#1	f305f5e7b6	Oh yeah, I saw a{BR}rare #mon about{CONT}an hour ago.{PARA}It was my first{BR}sighting. But I{PARA}didn't have any{BR}# Balls…{PARA}Would Bill laugh{BR}at my mistakes?	对了，大概一小时前，我看到了一只稀有的宝可梦。{PARA}我还是头一回看到。{PARA}可是，我身上一个精灵球都没有……{PARA}正辉会不会笑话我啊？	
+data/phone/text/brent_caller.asm:BrentBattleRematchText#1	a06eef206a	You've got time{BR}like usual, right?{PARA}Feel like having a{BR}battle?{PARA}It'll be a chance{BR}to see my rare{PARA}#mon. It'll be{BR}worth your time!{PARA}You know where--{BR}{RAM:wStringBuffer5}.	你还是跟平时一样有空吧？{PARA}想不想来场对战？{PARA}正好可以看看我稀有的宝可梦。不会让你白来的！{PARA}地方你知道的，{RAM:wStringBuffer5}。	
+data/phone/text/brent_caller.asm:BrentHangUpText#1	1f1f5ec41e	So that's it then.	那就先这样吧。	
+data/phone/text/brent_caller.asm:BrentFatherGossipText#1	b18607ac53	Did you know…?{BR}Bill's father is{PARA}supposed to be a{BR}great #Maniac.	你知道吗……？{PARA}听说正辉的爸爸也是个很厉害的怪兽狂。	
+data/phone/text/brent_caller.asm:BrentGrandpaGossipText#1	c05e0d4b21	Did you know…?{BR}Apparently Bill's{PARA}grandpa isn't a{BR}#Maniac.	你知道吗……？听说正辉的爷爷倒不是怪兽狂。	
+data/phone/text/brent_caller.asm:BrentGoldenrodGossipText#1	4154147f74	Did you know…?{BR}Bill's originally{CONT}from Goldenrod.	你知道吗……？正辉的老家在满金。	
+data/phone/text/brent_caller.asm:BrentRoute25GossipText#1	7cc875b63d	Did you know…?{BR}Bill evidently{PARA}lives on Route 25{BR}in Kanto.	你知道吗……？听说正辉住在关都的25号道路。	
+data/phone/text/brent_caller.asm:BrentAbraGossipText#1	1be52b4047	Did you know…?{BR}Abra was the first{PARA}#mon that Bill{BR}ostensibly caught.	你知道吗……？{PARA}听说正辉第一只捉到的宝可梦是凯西。	
+data/phone/text/brent_caller.asm:BrentSisterGossipText#1	fbae5142a5	Did you know…?{BR}Bill's younger{PARA}sister apparently{BR}can't wink.	你知道吗……？听说正辉的妹妹不会眨单眼。	
+data/phone/text/brent_caller.asm:BrentMilkGossipText#1	4b445ac9db	Did you know…?{BR}Bill supposedly{PARA}hates milk and{BR}can't drink it.	你知道吗……？听说正辉讨厌牛奶，一口都喝不下。	
+data/phone/text/brent_caller.asm:BrentBattlingGossipText#1	177402fc69	Did you know…?{BR}Evidently, Bill{PARA}isn't very good at{BR}battling.	你知道吗……？听说正辉不太擅长对战。	
+data/phone/text/brent_caller.asm:BrentFlowerShopGossipText#1	437fe75930	Did you know…?{BR}Bill appears to{PARA}like the lady at{BR}the Flower Shop.	你知道吗……？正辉好像喜欢花店的姐姐。	
+data/phone/text/brent_caller.asm:BrentKimonoGirlGossipText#1	8086497dca	Did you know…?{BR}Bill's mother is{PARA}said to have been{BR}a Kimono Girl.	你知道吗……？听说正辉的妈妈以前是和服女孩。	
+data/phone/text/brent_caller.asm:BrentSorryImTooBusyText#1	73942020e5	You wanted to hear{BR}about Bill?{PARA}Sorry, but I'm too{BR}busy for you.{PARA}I'll call when I{BR}have time.	想听正辉的事？{PARA}抱歉，我现在很忙，没空陪你。{PARA}等我有空了再打给你。	
+data/phone/text/brent_caller.asm:BrentReminderText#1	424f7e28d6	You want to see my{BR}rare #mon.{PARA}Hurry over to{BR}{RAM:wStringBuffer5}.	你想看我稀有的宝可梦吧。{PARA}快到{RAM:wStringBuffer5}来。	

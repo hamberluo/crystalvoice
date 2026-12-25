@@ -1,0 +1,25 @@
+key	en_hash	en	zh	note
+maps/CianwoodGym.asm:CianwoodGymSetUpStoneTable.BlockWaterfall#1	6259f469cc	The boulders{BR}blocked the{CONT}waterfall!	大石头把瀑布堵住了！	
+maps/CianwoodGym.asm:CianwoodGymChuckScript.FightDone#1	53813c88ef	That is Dynamic-{BR}Punch.{PARA}It doesn't always{BR}hit, but when it{PARA}does, it causes{BR}confusion!	那是爆裂拳。{PARA}虽然不一定打得中，但只要打中，就能让对手混乱！	
+maps/CianwoodGym.asm:GenericTrainerBlackbeltYoshi#1	860061c3db	You seem to have a{BR}strong bond with{CONT}your #mon too!	你和你的宝可梦之间，好像也有很深的羁绊！	
+maps/CianwoodGym.asm:GenericTrainerBlackbeltLao#1	8070ffafc7	Fighting #mon{BR}are afraid of psy-{CONT}chics…	格斗宝可梦最怕超能力了……	
+maps/CianwoodGym.asm:GenericTrainerBlackbeltNob#1	b3c544e9a9	I lost!{BR}I'm speechless!	输了！我无话可说！	
+maps/CianwoodGym.asm:GenericTrainerBlackbeltLung#1	93493c4356	My #mon lost…{BR}My… my pride is{CONT}shattered…	我的宝可梦输了……我的……我的自尊碎了一地……	
+maps/CianwoodGym.asm:ChuckIntroText1#1	fef03774af	WARRGH!{PARA}The water pound-{BR}ing right onto my{CONT}head…{PARA}Why did you stop{BR}the waterfall?{PARA}You just spoiled{BR}my training!{PARA}Let me tell you,{BR}I'm tough!{PARA}My #mon will{BR}crush stones and{CONT}shatter bones!{PARA}Watch this!	哇啊啊！{PARA}瀑布正好砸在我的头顶上……{PARA}你干吗把瀑布停了？{PARA}我的修炼全让你毁了！{PARA}我告诉你，我可是很强的！{PARA}我的宝可梦能碎石断骨！{PARA}看好了！	
+maps/CianwoodGym.asm:ChuckIntroText2#1	0915555616	Chuck: Urggh!{BR}…{PARA}Oooarrgh!	阿四：唔呃！……{PARA}喝啊啊啊！	
+maps/CianwoodGym.asm:ChuckIntroText3#1	7ba36eba65	There! Scared now,{BR}are you?{PARA}What?{BR}It has nothing to{PARA}do with #mon?{BR}That's true!{PARA}Come on. We shall{BR}do battle!	怎么样！怕了吧？{PARA}什么？这跟宝可梦没关系？说得也对！{PARA}来吧，一决胜负！	
+maps/CianwoodGym.asm:ChuckLossText#1	3dd2f78d1a	Wha? Huh?{BR}I lost?{PARA}How about that!{BR}You're worthy of{CONT}the Storm Badge!	什么？咦？我输了？{PARA}真有你的！你配得上这枚打击徽章！	
+maps/CianwoodGym.asm:ChuckExplainBadgeText#1	28a753c2cb	The Storm Badge{BR}lets your #mon{PARA}Fly to any city{BR}or town you've{CONT}already been to.{PARA}Here, take this{BR}too!	有了打击徽章，你的宝可梦就能用飞翔，{PARA}飞到你去过的任何城镇。{PARA}来，这个也拿去！	
+maps/CianwoodGym.asm:ChuckAfterText#1	f414ff650d	WAHAHAH! I enjoyed{BR}battling you!{PARA}But a loss is a{BR}loss!{PARA}From now on, I'm{BR}going to train 24{CONT}hours a day!	哇哈哈！跟你对战真痛快！{PARA}不过输了就是输了！{PARA}从今天起，我要一天修炼24小时！	
+maps/CianwoodGym.asm:BlackbeltYoshiSeenText#1	db5a4c9f6d	My #mon and I{BR}are bound togeth-{CONT}er by friendship.{PARA}Our bond will{BR}never be broken!	我和宝可梦因友情而相连。{PARA}我们的羁绊永远不会断！	
+maps/CianwoodGym.asm:BlackbeltYoshiBeatenText#1	51decf7175	This isn't real!	这不是真的！	
+maps/CianwoodGym.asm:BlackbeltLaoSeenText#1	430c3e66d0	We martial artists{BR}fear nothing!	我们习武之人，什么都不怕！	
+maps/CianwoodGym.asm:BlackbeltLaoBeatenText#1	65a567859c	That's shocking!	太让人震惊了！	
+maps/CianwoodGym.asm:BlackbeltNobSeenText#1	c67d3bcade	Words are useless.{BR}Let your fists do{CONT}the talking!	多说无用，用拳头来说话！	
+maps/CianwoodGym.asm:BlackbeltNobBeatenText#1	6f60aa8fc5	…	……	
+maps/CianwoodGym.asm:BlackbeltLungSeenText#1	1ba580ec98	My raging fists{BR}will shatter your{CONT}#mon!	我狂怒的拳头，会把你的宝可梦打得粉碎！	
+maps/CianwoodGym.asm:BlackbeltLungBeatenText#1	a47d129e25	I got shattered!	粉碎的是我自己！	
+maps/CianwoodGym.asm:CianwoodGymBlackBeltText#1	50ad523283	The Gym guide is{BR}too scared of us{CONT}to stay here.{PARA}What a wimp!	道馆的向导太怕我们，不敢待在这里。{PARA}真是胆小鬼！	
+maps/CianwoodGym.asm:CianwoodGymChuckTrainingText#1	ba631f5103	He's so into his{BR}training that he{CONT}doesn't notice you.	他修炼得太入神，没有注意到有人来了。	
+maps/CianwoodGym.asm:CianwoodGymBoulderText#1	d340cddc38	The boulder is{BR}blocking the{CONT}waterfall.	大石头把瀑布堵住了。	
+maps/CianwoodGym.asm:CianwoodGymChucksBoulderText#1	2b61548226	The boulder is{BR}too heavy to move.	这块大石头太重了，推不动。	

@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/DimCave3F.asm:DimCave3FSetUpStoneTable.Boulder#1	33f16ee1d0	The boulder fell{BR}through.	大石头掉下去了。	
+maps/DimCave3F.asm:GenericTrainerEngineerHugo#1	4357d5e9ca	The noise of that{BR}mine cart gave me{CONT}a scare.{PARA}You always have to{BR}stay alert for a{CONT}cave-in here.	刚才那辆矿车的声音，把我吓了一跳。{PARA}在这里，要时刻提防塌方。	
+maps/DimCave3F.asm:GenericTrainerEngineerHugo.SeenText#1	5f83c7a8e1	Cave-in!	塌方啦！	
+maps/DimCave3F.asm:GenericTrainerEngineerHugo.BeatenText#1	fcfd037496	Oh, you just{BR}pushed a boulder!	哦，你只是推了一块大石头！	
+maps/DimCave3F.asm:GenericTrainerBlackbeltTakeo#1	375a62e356	All I want is to{BR}train in peace.	我只想安安静静地修行。	
+maps/DimCave3F.asm:GenericTrainerBlackbeltTakeo.SeenText#1	817ea1650c	I'm training here{BR}alone with my{CONT}#mon.{PARA}Leave at once!	我和我的宝可梦，独自在这里修行。{PARA}马上离开！	
+maps/DimCave3F.asm:GenericTrainerBlackbeltTakeo.BeatenText#1	113e1fe285	Clearly I need{BR}more training…	看来我的修行还不够……	
+maps/DimCave3F.asm:GenericTrainerHikerFloyd#1	814341be69	I am SO lost in{BR}here!{PARA}I should stick to{BR}hiking outdoors.	我完全迷路了！{PARA}以后还是只在外面登山好了。	
+maps/DimCave3F.asm:GenericTrainerHikerFloyd.SeenText#1	baced9a385	This cave makes me{BR}so ANGRY!{PARA}I'll battle to let{BR}off some steam!	这个洞窟真让人火大！{PARA}我要对战一场，消消气！	
+maps/DimCave3F.asm:GenericTrainerHikerFloyd.BeatenText#1	6901956475	I got beat down by{BR}a kid!	居然被一个小鬼打败了！	
+maps/DimCave3F.asm:DimCave3FPokefanmScript#1	6f3f31c63f	What?! Do you{BR}have a map?	什么？你有地图？	
+maps/DimCave3F.asm:DimCave3FPokefanmScript.QuestionText#1	3766ffd059	Are you lost?	你迷路了吗？	
+maps/DimCave3F.asm:DimCave3FPokefanmScript.YesText#1	0757c138d4	Me too!{PARA}The Power Plant{BR}messes with my{PARA}compass, and I{BR}don't have a map.	我也是！{PARA}无人发电厂干扰了我的指南针，我又没有地图。	

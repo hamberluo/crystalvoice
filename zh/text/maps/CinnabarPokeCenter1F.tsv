@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+maps/CinnabarPokeCenter1F.asm:PokemonJournalBlaineScript#1	9607c0c4ce	#mon Journal{PARA}Special Feature:{BR}Leader Blaine!{PARA}Blaine is said to{BR}only remove his{PARA}shades when he is{BR}thinking up new{CONT}riddles.	宝可梦日志{PARA}本期专题：馆主夏伯！{PARA}据说夏伯只有在想新谜题时，{PARA}才会摘下墨镜。	
+maps/CinnabarPokeCenter1F.asm:CinnabarPokeCenter1FCooltrainerfText#1	8c86c08131	Cinnabar Gym's{BR}Blaine apparently{PARA}lives alone in the{BR}Seafoam Islands{CONT}cave…	听说红莲道馆的夏伯一个人住在双子岛的洞窟里……	
+maps/CinnabarPokeCenter1F.asm:CinnabarPokeCenter1FFisherText#1	aeaf061490	It's been a year{BR}since the volcano{CONT}erupted.	火山喷发已经过去一年了。	

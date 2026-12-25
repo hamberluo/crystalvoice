@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/PsychicInversHouse.asm:PsychicInverGreetingText#1	cb57f8af72	Oh. I wasn't ex-{BR}pecting a visitor{CONT}here. Hmm…{PARA}Shall we have a{BR}rather strange{CONT}battle?{PARA}I call this an{BR}Inverse Battle!{PARA}What do you think?{BR}Would you care to{CONT}try an Inverse{CONT}Battle?	哦，没想到会有客人来。嗯……{PARA}要不要来一场有点奇怪的对战？{PARA}我管它叫反转对战！{PARA}怎么样？要试试反转对战吗？	
+maps/PsychicInversHouse.asm:PsychicInverNoText#1	7e94cadc99	Oh, I see… That's{BR}too bad.{PARA}If you change your{BR}mind, come again.	哦，这样啊……真可惜。{PARA}要是改变主意了，就再来吧。	
+maps/PsychicInversHouse.asm:PsychicInverYesText#1	c05cce7ab1	Super effective{BR}moves will not be{CONT}very effective,{CONT}and vice-versa.	效果绝佳的招式会变得效果不理想，反过来也一样。	
+maps/PsychicInversHouse.asm:PsychicInverBeatenText#1	972958e3a1	That battle may{BR}have tired me out{PARA}even more than my{BR}#mon…	刚才的对战，说不定我比宝可梦还累……	
+maps/PsychicInversHouse.asm:InverseBattle0PointRewardText#1	6cd5146156	I'm not sure if{BR}you understand{CONT}Inverse Battles…	你到底懂不懂反转对战，我不太确定……	
+maps/PsychicInversHouse.asm:InverseBattle1_3PointRewardText#1	31908a8cd0	You understand{BR}Inverse Battles…	你懂得反转对战……	
+maps/PsychicInversHouse.asm:InverseBattle4_6PointRewardText#1	22203135ad	You understand{BR}Inverse Battles{CONT}pretty well.	你对反转对战相当了解。	
+maps/PsychicInversHouse.asm:InverseBattle7_9PointRewardText#1	05060a8034	You understand{BR}Inverse Battles{CONT}perfectly!	你对反转对战了如指掌！	
+maps/PsychicInversHouse.asm:InverseBattle10PointRewardText#1	de9f615a63	You're an expert at{BR}Inverse Battles.{PARA}I'm no match for{BR}you.	你是反转对战的高手。{PARA}我可比不上你。	
+maps/PsychicInversHouse.asm:PsychicInverZeroRewardText#1	a91170d727	Still, I'll give{BR}you a little some-{CONT}thing, so be sure{CONT}to come try again!	不过，还是送你一点小东西吧。{PARA}一定要再来挑战哦！	
+maps/PsychicInversHouse.asm:PsychicInverRewardText#1	9e459f8184	I've got a little{BR}something for an{CONT}opponent like you!{PARA}Here! Take it!	你这样的对手，我得送点小东西才行！{PARA}来，拿去吧！	
+maps/PsychicInversHouse.asm:PsychicInverTomorrowText#1	e9526fd970	This strange power{BR}that reverses type{CONT}matchups…{PARA}I can't use it very{BR}often.{PARA}Please come back{BR}tomorrow.	这种能反转属性相克的奇异力量……{PARA}我不能常常使用。{PARA}请明天再来吧。	
+maps/PsychicInversHouse.asm:PsychicInversHouseHexManiacText#1	e4aa42c85e	My brother has a{BR}mysterious power!{PARA}He can reverse{BR}type matchups!{CONT}It's really crazy!{PARA}Super effective{BR}and not very eff-{CONT}moves get swapped!	我弟弟有一种神秘的力量！{PARA}他能把属性相克反过来！真的很不得了！{PARA}效果绝佳和效果不理想的招式，会互相对调！	

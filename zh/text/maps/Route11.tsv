@@ -1,0 +1,31 @@
+key	en_hash	en	zh	note
+maps/Route11.asm:GenericTrainerYoungsterOwen#1	02e3cb882e	I fought fair and{BR}square with honor.{PARA}I don't regret{BR}this at all.	我堂堂正正地打了一场。{PARA}一点也不后悔。	
+maps/Route11.asm:YoungsterOwenSeenText#1	59c5cad681	There's no cheat-{BR}ing in #mon.{PARA}Let's keep it fair{BR}and square!	宝可梦对战可不能作弊。{PARA}来场光明正大的较量吧！	
+maps/Route11.asm:YoungsterOwenBeatenText#1	8b25321e7e	Huh? How did this{BR}happen?	咦？怎么会这样？	
+maps/Route11.asm:GenericTrainerYoungsterJason#1	52e9e76743	I'm going to catch{BR}more #mon in{CONT}the grass.	我要去草丛里抓更多的宝可梦。	
+maps/Route11.asm:YoungsterJasonSeenText#1	811a28a541	It itches and{BR}tickles a bit when{PARA}I wear shorts in{BR}the grass.	穿着短裤走进草丛，腿上又刺又痒。	
+maps/Route11.asm:YoungsterJasonBeatenText#1	909278bc41	Aiyaaah!{BR}I got stomped!	哎呀呀！被打得落花流水！	
+maps/Route11.asm:GenericTrainerYoungsterAlfie#1	341bfc65b7	Everything's more{BR}fun when it's a{CONT}competition.	不管什么事，比一比就更有意思了。	
+maps/Route11.asm:GenericTrainerYoungsterAlfie.SeenText#1	46545cceaf	Three, two, one,{BR}GO!	三、二、一，开始！	
+maps/Route11.asm:GenericTrainerYoungsterAlfie.BeatenText#1	cdf5533db5	Game, set, match.	这场比赛，到此为止。	
+maps/Route11.asm:GenericTrainerPsychicHerman#1	767390415a	…{PARA}I lost while I had{BR}my eyes closed…	……{PARA}我闭着眼睛就输了……	
+maps/Route11.asm:PsychicHermanBeatenText#1	6f60aa8fc5	…	……	
+maps/Route11.asm:GenericTrainerPsychicFidel#1	ec29f506ac	Strength in con-{BR}viction…{PARA}You're strong be-{BR}cause you believe{CONT}in your #mon.	坚信的力量……{PARA}你之所以强大，是因为你相信自己的宝可梦。	
+maps/Route11.asm:PsychicFidelSeenText#1	b47036d0b3	I can see it…{PARA}Everything to see{BR}about you…	我看见了……{PARA}你的一切，我都看得见……	
+maps/Route11.asm:PsychicFidelBeatenText#1	4322d9a48b	I couldn't foresee{BR}your power…	你的实力，我没能预见到……	
+maps/Route11.asm:GenericTrainerPsychicUri#1	8306c34c64	Prof.Oak won't{BR}give me a #dex.{CONT}I wonder why?	大木博士不肯给我图鉴。这是为什么呢？	
+maps/Route11.asm:GenericTrainerPsychicUri.SeenText#1	a647c6e449	It happened one{BR}morning--a boy{CONT}with ESP awoke in{PARA}bed transformed{BR}into Kadabra!	那是某天早上的事……{PARA}有个会超能力的少年一觉醒来，{PARA}发现自己在床上变成了勇基拉！	
+maps/Route11.asm:GenericTrainerPsychicUri.BeatenText#1	df627ee27a	Urban legend?{BR}What's that?	都市传说？那是什么？	
+maps/Route11.asm:GenericTrainerEngineerBernie#1	b82e866a14	Spread the word{BR}to save energy!	节约用电，请多多宣传！	
+maps/Route11.asm:GenericTrainerEngineerBernie.SeenText#1	7bc3c663f8	Careful!{BR}I'm laying down{CONT}some cables!	小心！我正在铺电缆呢！	
+maps/Route11.asm:GenericTrainerEngineerBernie.BeatenText#1	2054f16533	That was{BR}electric!	这一战，真是电力十足！	
+maps/Route11.asm:GenericTrainerEngineerCamden#1	865f0b0f28	Building a bridge{BR}and building a{CONT}team of #mon{PARA}both require know-{BR}ledge and skill.	造桥也好，培养宝可梦队伍也好，都需要知识和技术。	
+maps/Route11.asm:GenericTrainerEngineerCamden.SeenText#1	db5437023e	I learned engin-{BR}eering at Celadon{CONT}University!	我在玉虹大学学过工程！	
+maps/Route11.asm:GenericTrainerEngineerCamden.BeatenText#1	8ea15610c6	Shut down!	停机了！	
+maps/Route11.asm:GenericTrainerGuitaristmRoger#1	b4ab753eb4	Don't give in{BR}without a fight!	不要不战而降！	
+maps/Route11.asm:GenericTrainerGuitaristmRoger.SeenText#1	6175c7a19b	Strangers passing{BR}in the street,{PARA}by chance two{BR}separate glances{CONT}meet!	街头擦肩而过的陌生人，偶然间四目相对！	Pink Floyd《Echoes》歌词
+maps/Route11.asm:GenericTrainerGuitaristmRoger.BeatenText#1	0d917d1bc1	Shine on, you{BR}crazy diamond!	继续闪耀吧，疯狂的钻石！	Pink Floyd 歌名
+maps/Route11.asm:GenericTrainerGuitaristfRitsuko#1	0e5db2879a	♪ Rock'n, rock'n'{BR}roll radio… ♪	♪摇滚，摇滚电台……♪	
+maps/Route11.asm:GenericTrainerGuitaristfRitsuko.SeenText#1	9cd7f58cd1	Hey ho, let's go!	嘿嗬，走起来！	
+maps/Route11.asm:GenericTrainerGuitaristfRitsuko.BeatenText#1	91d86c7b0d	There's no success{BR}for me…	成功跟我无缘……	
+maps/Route11.asm:Route11SignText#1	d91bc73218	Route 11	11号道路	

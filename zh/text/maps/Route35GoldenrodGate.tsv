@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+maps/Route35GoldenrodGate.asm:RandyScript.alreadyhavekenya#1	062582eb09	You can read it,{BR}but don't lose it!{CONT}Route 31!{PARA}Oh, yeah. There{BR}was a weird tree{CONT}blocking the road.{PARA}I wonder if it's{BR}been cleared?	看看倒没关系，可别弄丢了！是31号道路哦！{PARA}哦，对了。之前有棵奇怪的树挡住了路。{PARA}不知道清除掉了没有？	
+maps/Route35GoldenrodGate.asm:RandyScript.partyfull#1	ee9e587725	You can't carry{BR}another #mon…	你带不下更多宝可梦了……	
+maps/Route35GoldenrodGate.asm:RandyScript.refused#1	5e7201ec97	Oh… Never mind,{BR}then…	哦……那算了……	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGatePokefanFScript#1	bc3d831420	A strange tree is{BR}blocking the road.{PARA}It wriggles around{BR}if you talk to it.{PARA}I heard it became{BR}wild when someone{PARA}watered it with a{BR}SquirtBottle.	有棵奇怪的树挡住了路。{PARA}跟它说话，它就会扭来扭去。{PARA}听说有人用杰尼龟喷壶给它浇水，它就发起狂来了。	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGatePokefanFScript.aftersudowoodo#1	ad8830b647	I like the #mon{BR}Lullaby they play{CONT}on the radio.	我喜欢收音机里播放的宝可梦摇篮曲。	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText#1	f89192f1f3	Excuse me, kid!{BR}Can you do a guy{CONT}a favor?{PARA}Can you take this{BR}#mon with Mail{CONT}to my friend?{PARA}He's on Route 31.	不好意思，孩子！能帮我一个忙吗？{PARA}能不能把这只带着邮件的宝可梦，送到我朋友那里？{PARA}他在31号道路。	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGateRandyThanksText#1	1f3e9fc04b	You will? Perfect!{BR}Thanks, kid!{PARA}My pal's a chubby{BR}guy who snoozes{CONT}all the time.{PARA}You'll recognize{BR}him right away!	你愿意？太好了！谢谢你，孩子！{PARA}我那朋友胖胖的，整天都在打瞌睡。{PARA}你一眼就能认出他来！	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGatePlayerReceivedAMonWithMailText#1	77b743a6db	{PLAYER} received a{BR}#mon with Mail.	{PLAYER}得到了带着邮件的宝可梦。	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGateRandySomethingForYourTroubleText#1	b0769799e5	Thanks, kid! You{BR}made the delivery{CONT}for me!{PARA}Here's something{BR}for your trouble!	谢谢你，孩子！你帮我送到了！{PARA}辛苦了，这是给你的谢礼！	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGateRandyMyPalWasSnoozingRightText#1	076c2a48a3	My pal was snooz-{BR}ing, right? Heh,{CONT}what'd I say?	我那朋友在打瞌睡，对吧？{PARA}嘿，我说得没错吧？	
+maps/Route35GoldenrodGate.asm:Route35GoldenrodGateFisherText#1	6d0cdab4a1	I wonder how many{BR}kinds of #mon{PARA}there are in the{BR}world.{PARA}Three years ago,{BR}Prof.Oak said that{PARA}there were 150{BR}different kinds.	这个世界上，到底有多少种宝可梦呢？{PARA}三年前，大木博士说有150种。	

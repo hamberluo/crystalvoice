@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+data/phone/text/huey_caller.asm:HueyBattleRematchText#1	71f77cc275	Hey, I challenge{BR}you to a battle!{PARA}It won't be like{BR}last time!{PARA}{RAM:wStringBuffer5}'s{BR}where I'm waiting{PARA}for you. Hustle{BR}over here pronto!	喂，我要跟你对战！{PARA}这次可不会像上次那样了！{PARA}我在{RAM:wStringBuffer5}等你。{PARA}赶紧给我过来！	
+data/phone/text/huey_caller.asm:HueyHangUpText#1	1161f9fb87	See ya!	回头见！	
+data/phone/text/huey_caller.asm:HueyWeHaveToBattleAgainSometimeText#1	01fe2475eb	We have to battle{BR}again sometime.{PARA}You can bet I'm{BR}going to keep{PARA}challenging you{BR}till I win.	改天一定要再对战啊。{PARA}我告诉你，在赢你之前，我会一直向你挑战的。	
+data/phone/text/huey_caller.asm:HueyReminderText#1	1ae41fd60a	Hey, you'd better{BR}not have forgotten{CONT}about our battle!{PARA}{RAM:wStringBuffer5}!{PARA}Hustle over quick!{BR}I'm waiting!	喂，你该不会忘了我们要对战吧！{PARA}{RAM:wStringBuffer5}！{PARA}赶紧过来！我等着呢！	

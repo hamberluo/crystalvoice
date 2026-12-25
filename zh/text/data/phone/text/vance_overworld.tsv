@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/vance_overworld.asm:VanceAskNumber1Text#1	3e2a66f95b	You know, you are{BR}really strong.{PARA}But I don't want{BR}to just slink off…{PARA}I know! Could I{BR}get your number?{PARA}Let's meet up for{BR}more battles!	我说，你真的很强啊。{PARA}可是，我不想就这么灰溜溜地走开……{PARA}对了！可以告诉我你的电话号码吗？{PARA}我们再见面，多多对战吧！	
+data/phone/text/vance_overworld.asm:VanceAskNumber2Text#1	0eccc9757c	I want to battle{BR}tough trainers as{CONT}often as I can!{PARA}Could I get your{BR}number?{PARA}Let's meet up for{BR}more battles!	我想尽量多跟厉害的训练家对战！{PARA}可以告诉我你的电话号码吗？{PARA}我们再见面，多多对战吧！	
+data/phone/text/vance_overworld.asm:VanceNumberAcceptedText#1	a80d6932ab	Don't forget to{BR}come see me when I{CONT}challenge you!	我向你挑战的时候，别忘了来找我！	
+data/phone/text/vance_overworld.asm:VanceNumberDeclinedText#1	d8983e1148	A bird-user friend{BR}isn't a bad thing{CONT}to have, I think…{PARA}Won't you{BR}reconsider?	我觉得，有个用鸟宝可梦的朋友也不坏啊……{PARA}你不再考虑一下吗？	
+data/phone/text/vance_overworld.asm:VancePhoneFullText#1	9b79177a4d	Your phone's out{BR}of memory. Delete{CONT}a number for me!	你的电话簿存满了。为我删掉一个号码吧！	
+data/phone/text/vance_overworld.asm:VanceRematchText#1	5ae373f9e6	Am I happy to see{BR}you! I won't lose!	见到你真高兴！我不会输的！	
+data/phone/text/vance_overworld.asm:VancePackFullText#1	873d7d35bb	Oh, too bad. You{BR}don't have room.{PARA}I'll give it to{BR}you next time!	啊，太可惜了。你没有地方放了。{PARA}下次再给你吧！	
+data/phone/text/vance_overworld.asm:VanceRematchGiftText#1	4f4b9db24c	You are really,{BR}really strong!{PARA}Thanks for taking{BR}me on so often--I{PARA}learned a whole{BR}lot from you.{PARA}I know! This will{BR}do as my thanks!	你真的真的很强！{PARA}谢谢你陪我对战了这么多次，{PARA}我从你身上学到了很多。{PARA}对了！就用这个来谢谢你吧！	

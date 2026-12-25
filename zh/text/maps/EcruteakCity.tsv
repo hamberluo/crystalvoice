@@ -1,0 +1,20 @@
+key	en_hash	en	zh	note
+maps/EcruteakCity.asm:EcruteakCityLass2Script#1	b9d2db2b40	The tower that{BR}used to be here…{PARA}My grandma told me{BR}it used to be much{CONT}taller.	以前立在这里的那座塔……{PARA}奶奶告诉我，它从前要高得多。	
+maps/EcruteakCity.asm:EcruteakCityFisherScript#1	13128b285a	I heard a rumor{BR}about Olivine{CONT}Lighthouse.{PARA}The #mon that{BR}serves as the{PARA}beacon fell ill.{BR}Sounds like they{CONT}are in trouble.	我听到了浅葱市光辉灯塔的传闻。{PARA}听说负责发光的宝可梦病倒了，他们好像很头疼。	
+maps/EcruteakCity.asm:EcruteakCityGramps1Text#1	a2852b72a7	Ecruteak used to{BR}have two towers:{PARA}one each in the{BR}east and west.	缘朱市以前有两座塔，东边一座，西边一座。	
+maps/EcruteakCity.asm:EcruteakCityGramps2Text#1	a335e7b577	Ah, child.{BR}Have you learned{PARA}to dance like the{BR}Kimono Girls?{PARA}If you go to their{BR}Dance Theater, an{PARA}odd old man will{BR}give you something{CONT}nice, I hear.	哦，孩子。你学过和服女孩那样的舞蹈吗？{PARA}听说到她们的歌舞练场去，有个古怪的老头会送你好东西。	
+maps/EcruteakCity.asm:EcruteakCityLass1Text#1	b0f5c20d89	I'm going to get{BR}my #mon blessed{PARA}at the shrine.{BR}Care to join me?	我要去神社给我的宝可梦祈福。要不要一起来？	
+maps/EcruteakCity.asm:EcruteakCityHexManiacText#1	209c5503e6	Spirits of #mon{BR}haunt this place…	这里徘徊着宝可梦的灵魂……	
+maps/EcruteakCity.asm:EcruteakCitySightseerMText#1	796f6a4048	Ecruteak has such{BR}an incredible{CONT}history.{PARA}Smeargle and I{BR}traveled here to{CONT}draw it.	缘朱市的历史真是了不起。{PARA}我和图图犬专程来这里写生。	
+maps/EcruteakCity.asm:EcruteakCitySmeargleText#1	da8d9a6728	Smeargle: Smeer!	图图犬：图图！	
+maps/EcruteakCity.asm:EcruteakCityLass2Text_ReleasedBeasts#1	e2ea27ca71	Three big #mon{BR}ran off in differ-{CONT}ent directions.{CONT}What were they?	三只大大的宝可梦往不同的方向跑掉了。那是什么呀？	
+maps/EcruteakCity.asm:EcruteakCityFisherText_JasmineReturned#1	06677375e7	The #mon at{BR}Olivine Lighthouse{CONT}has been cured.{PARA}Boats can safely{BR}sail out to sea at{CONT}night again.	浅葱市光辉灯塔的宝可梦已经治好了。{PARA}夜里船又能安全出海了。	
+maps/EcruteakCity.asm:EcruteakCityYoungsterText#1	5007a65c81	I hear #mon are{BR}rampaging at the{PARA}Lake of Rage. I'd{BR}like to see that.	听说宝可梦在愤怒之湖大闹，真想去看看。	
+maps/EcruteakCity.asm:EcruteakCityGramps3Text#1	912083abb9	In the distant{BR}past…{PARA}This tower burned{BR}in a fire. Three{PARA}nameless #mon{BR}perished in it.{PARA}A rainbow-colored{BR}#mon descended{PARA}from the sky and{BR}resurrected them…{PARA}It's a legend that{BR}has been passed{PARA}down by Ecruteak{BR}Gym Leaders.{PARA}Me?{PARA}I was a trainer{BR}way back when.{CONT}Hohoho!	很久很久以前……{PARA}这座塔失火烧毁，三只无名的宝可梦死在了火中。{PARA}一只彩虹色的宝可梦从天而降，让它们重获新生……{PARA}这是缘朱道馆的馆主代代相传的传说。{PARA}我？{PARA}我很久以前也是个训练家呢。呵呵呵！	
+maps/EcruteakCity.asm:EcruteakCitySign#1	329ba3b442	Ecruteak City{BR}A Historical City{PARA}Where the Past{BR}Meets the Present	缘朱市{PARA}古今交汇的历史之城	
+maps/EcruteakCity.asm:EcruteakGymSign#1	e4ad97c341	Ecruteak City{BR}#mon Gym{CONT}Leader: Morty{PARA}The Mystic Seer of{BR}the Future	缘朱市宝可梦道馆{PARA}馆主：松叶{PARA}看透未来的灵能修行者	
+maps/EcruteakCity.asm:EcruteakCityAdvancedTips#1	05b3b8abff	Advanced Tips!{PARA}Some #mon you{BR}encounter may{PARA}have a rare{BR}ability, also{PARA}known as a{BR}hidden Ability!{PARA}A hatched #mon{BR}also has a low{PARA}chance to have{BR}a hidden Ability.	进阶小知识！{PARA}遇到的宝可梦当中，{PARA}有的会拥有稀有的特性，也就是隐藏特性！{PARA}从蛋里孵出来的宝可梦，也有很小的机会拥有隐藏特性。	
+maps/EcruteakCity.asm:EcruteakDanceTheaterSign#1	df043de317	Ecruteak Dance{BR}Theater	缘朱歌舞练场	
+maps/EcruteakCity.asm:BurnedTowerSign#1	803141a6f2	Burned Tower{PARA}It was destroyed{BR}by a mysterious{CONT}fire.{PARA}Please stay away,{BR}as it is unsafe.	烧焦塔{PARA}因神秘的火灾而烧毁。{PARA}内有危险，请勿靠近。	
+maps/EcruteakCity.asm:EcruteakShrineSign#1	5b1290ba0c	Ecruteak Shrine{PARA}“Life is a lamp-{BR}flame before a{CONT}wind.”	缘朱神社{PARA}“人生如风中之灯。”	
+maps/EcruteakCity.asm:EcruteakBarrierStationSign#1	16729dfd1b	Barrier Station{BR}to Bell Tower{PARA}No Trespassing by{BR}the Unworthy	通往铃铛塔的关卡{PARA}未得认可者禁止入内	

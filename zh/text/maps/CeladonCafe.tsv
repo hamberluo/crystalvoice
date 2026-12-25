@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/CeladonCafe.asm:ChefText_Eatathon#1	4b718f2a57	Hi!{PARA}We're holding an{BR}eatathon contest.{PARA}We can't serve you{BR}right now. Sorry.	你好！{PARA}我们正在举办大胃王比赛。{PARA}现在没办法给你上菜，抱歉。	
+maps/CeladonCafe.asm:Fisher1Text_Snarfle#1	829291250b	…Snarfle, chew…	……呼噜，嚼嚼……	
+maps/CeladonCafe.asm:Fisher1Text_Concentration#1	f5cc4678b7	Don't talk to me!{PARA}You'll break my{BR}concentration!	别跟我说话！{PARA}会害我分心的！	
+maps/CeladonCafe.asm:Fisher2Text_GulpChew#1	69cc32bfa8	…Gulp… Chew…	……咕嘟……嚼嚼……	
+maps/CeladonCafe.asm:Fisher2Text_Quantity#1	7c1c37774e	I take quantity{BR}over quality!{PARA}I'm happy when I'm{BR}full!	比起质量，我更看重分量！{PARA}只要吃饱，我就开心！	
+maps/CeladonCafe.asm:Fisher3Text_MunchMunch#1	116f146b38	Munch, munch…	吧唧，吧唧……	
+maps/CeladonCafe.asm:Fisher3Text_GoldenrodIsBest#1	7592de7ebf	The food is good{BR}here, but Golden-{CONT}rod has the best{CONT}food anywhere.	这里的东西很好吃，不过天下最好吃的还是满金市。	
+maps/CeladonCafe.asm:TeacherText_CrunchCrunch#1	cba87f5b31	Crunch… Crunch…	咔嚓……咔嚓……	
+maps/CeladonCafe.asm:TeacherText_NoCoinCase#1	8168c0e4a7	Nobody here will{BR}give you a Coin{PARA}Case. You should{BR}look in Johto.	这里没有人会给你代币盒。去城都找找看吧。	
+maps/CeladonCafe.asm:TeacherText_KeepEating#1	8fbbfaf9c1	Crunch… Crunch…{PARA}I can keep eating!	咔嚓……咔嚓……{PARA}我还能接着吃！	
+maps/CeladonCafe.asm:TeacherText_MoreChef#1	f20ee54757	More, Chef!	厨师，再来一份！	
+maps/CeladonCafe.asm:MayleneText1#1	bca7a597af	Maylene: Munch{BR}munch munch…	阿李：吧唧吧唧吧唧……	
+maps/CeladonCafe.asm:MayleneText2#1	81e0a1b521	The eatathon{BR}contest!{PARA}I never dreamed of{BR}such a wonderful{CONT}thing.{PARA}After a strict{BR}diet during train-{CONT}ing, I can eat{CONT}like a Snorlax.{PARA}The winner eats{BR}for free, too.{PARA}That's just a{BR}dream come true!	大胃王比赛！{PARA}我做梦也没想到有这么棒的事。{PARA}修行时一直严格控制饮食，{PARA}结果现在我能像卡比兽一样吃个不停。{PARA}而且，赢了的人不用付钱。{PARA}简直就像做梦一样！	
+maps/CeladonCafe.asm:MayleneText3#1	c7d82f44b1	I'm starting to{BR}feel full…{PARA}Um, as a break,{BR}do you want to{CONT}battle with me?	我有点吃饱了……{PARA}那个，就当是休息一下，要不要跟我对战？	
+maps/CeladonCafe.asm:MayleneRefusedText#1	b0c3eba3f6	Sigh… OK.	唉……好吧。	
+maps/CeladonCafe.asm:MayleneSeenText#1	61ff80922e	OK! Rei!{PARA}Oh, that's my bow{BR}before a match.{PARA}I'm throwing every-{BR}thing I have at{CONT}you!	好！敬礼！{PARA}啊，这是我对战前的行礼。{PARA}我要用尽全力上了！	
+maps/CeladonCafe.asm:MayleneBeatenText#1	c378829a0b	I'm forced to admit{BR}defeat…{PARA}You are much too{BR}strong.	我不得不认输……{PARA}你实在太强了。	
+maps/CeladonCafe.asm:MayleneAfterText#1	c298df9383	Thank you,{BR}{PLAYER}!{PARA}I'm ready to keep{BR}on eating!	谢谢你，{PLAYER}！{PARA}我又能接着吃了！	
+maps/CeladonCafe.asm:CeladonCafeBakerText#1	c5c4f4e1cc	I'm working here{BR}'cause I get to{PARA}eat any time I{BR}want. Simple.	我在这里打工，是因为什么时候想吃都行。{PARA}就这么简单。	
+maps/CeladonCafe.asm:EatathonContestPosterText#1	120674a814	Eatathon Contest!{BR}No time limit!{PARA}A battle without{BR}end! The biggest{PARA}muncher gets it{BR}all for free!	大胃王比赛！没有时间限制！{PARA}没有尽头的战斗！吃得最多的人，全部免费！	
+maps/CeladonCafe.asm:EatathonContestTrashCanText#1	0d251bf21f	The trash is full{BR}of eatathon left-{CONT}overs…	垃圾桶里塞满了大胃王比赛的剩菜……	

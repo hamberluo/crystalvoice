@@ -1,0 +1,33 @@
+key	en_hash	en	zh	note
+maps/Route44.asm:Route44VeteranmScript.AfterText2#1	a265193447	You're a very{BR}quiet person.{PARA}Has anybody told{BR}you that before?	你话真少啊。有没有人这样说过你？	
+maps/Route44.asm:Route44VeteranmScript.IntroText#1	8052e3e7c0	My #mon are{BR}wearing Rocky{CONT}Helmets.{PARA}Want to challenge{BR}them?{PARA}OK, then you've{BR}got to beat every{PARA}trainer on this{BR}route first.	我的宝可梦都戴着凸凸头盔。{PARA}想挑战它们吗？{PARA}好啊，那你得先打败这条路上所有的训练家。	
+maps/Route44.asm:Route44VeteranmScript.QuestionText#1	7dabca1f54	I saw your{BR}battles.{PARA}Your #mon are{BR}really tough.{PARA}Are you ready?	你的对战我都看到了。你的宝可梦真的很强。{PARA}准备好了吗？	
+maps/Route44.asm:Route44VeteranmScript.RefusedText#1	f306200a8f	You beat Team{BR}Rocket and you're{CONT}scared of me?{PARA}Do I look that{BR}scary?	连火箭队都打败了，你还会怕我？{PARA}我看起来有那么可怕吗？	
+maps/Route44.asm:Route44VeteranmScript.SeenText#1	cb143b2927	I'll show you the{BR}power of my Rocky{CONT}Helmets!	让你见识一下，我这些凸凸头盔的威力！	
+maps/Route44.asm:Route44VeteranmScript.BeatenText#1	3180ca510f	Bah. These Helmets{BR}weren't enough.	唉。光靠这些头盔还不够啊。	
+maps/Route44.asm:Route44VeteranmScript.AfterText1#1	e23ec78e0c	You're really{BR}strong for someone{CONT}so young.{CONT}Keep it up!{PARA}Take one of these{BR}Rocky Helmets.{PARA}You can use it as{BR}well as me.	你年纪这么小，却真的很强。继续加油！{PARA}这个凸凸头盔送你一个。{PARA}你一定能用得跟我一样好。	
+maps/Route44.asm:GenericTrainerPsychicPhil#1	91ad7d7c62	It's important to{BR}have conviction{CONT}on your side.	心里有坚定的信念，这很重要。	
+maps/Route44.asm:GenericTrainerFisherEdgar#1	a730243f6e	That's 100 wins{BR}to 101 losses.{PARA}I won't battle{BR}again for a while.	这下是100胜101败了。{PARA}我暂时不想再对战了。	
+maps/Route44.asm:GenericTrainerCooltrainerfCybil#1	efbc267811	We all get better{BR}by experiencing{CONT}many battles.{PARA}I battled a lot to{BR}become what I am{CONT}today--an elite.	大家都是在一次次对战中变强的。{PARA}我也是对战了很多次，才有了今天的精英身手。	
+maps/Route44.asm:GenericTrainerPokemaniacZach#1	88e1cb8b86	If a #mon has{BR}different colors{PARA}from usual, it's{BR}more valuable.{PARA}What? You mean{BR}that's not true?	颜色跟平常不一样的宝可梦，更有价值。{PARA}什么？你说没这回事？	
+maps/Route44.asm:GenericTrainerCooltrainermAllen#1	05823b9c10	Wow. You have a{BR}lot of Badges.{PARA}No wonder you're{BR}so tough.{PARA}I wonder if{BR}Ecruteak Gym's{PARA}Morty is still in{BR}training?{PARA}He really hammered{BR}me.	哇，你有好多徽章。{PARA}怪不得这么强。{PARA}不知道缘朱道馆的松叶是不是还在修行？{PARA}我被他打得可惨了。	
+maps/Route44.asm:FisherWilton1SeenText#1	d136ffb0a3	Aack! You made me{BR}lose a Poliwag!{PARA}What are you going{BR}to do about it?	哎呀！都怪你，蚊香蝌蚪跑掉了！{PARA}你要怎么赔我？	
+maps/Route44.asm:FisherWilton1BeatenText#1	d0631936d1	Just forget about{BR}it.	算了算了。	
+maps/Route44.asm:FisherWiltonHugePoliwagText_Imperial#1	62f4a4a619	That Poliwag that{BR}got away…{CONT}It was huge.{PARA}I swear it must've{BR}been 16 feet long!	跑掉的那只蚊香蝌蚪……可大了。{PARA}我敢发誓，它足足有16英尺长！	
+maps/Route44.asm:FisherWiltonHugePoliwagText_Metric#1	23fb6a4c21	That Poliwag that{BR}got away…{CONT}It was huge.{PARA}I swear it must've{BR}been five meters{CONT}long!	跑掉的那只蚊香蝌蚪……可大了。{PARA}我敢发誓，它足足有五米长！	
+maps/Route44.asm:FisherEdgarSeenText#1	4a09affbfe	I fish until I{BR}can't anymore.{PARA}I also battle{BR}until I drop.{PARA}That's my{BR}relationship{CONT}with my #mon.	我钓鱼要钓到钓不动，对战也要战到倒下为止。{PARA}我和我的宝可梦，就是这样的关系。	
+maps/Route44.asm:FisherEdgarBeatenText#1	5fbd830a74	Hmmmm…{BR}This isn't right.	嗯……不对劲啊。	
+maps/Route44.asm:Bird_keeperVance1SeenText#1	61d860444e	Do you know about{BR}the legendary bird{CONT}#mon?	你听说过传说的鸟宝可梦吗？	
+maps/Route44.asm:Bird_keeperVance1BeatenText#1	7796da8c3a	Whew! You're hot{BR}stuff.	呼！你真有两下子。	
+maps/Route44.asm:BirdKeeperVanceLegendaryBirdsText#1	2e4c0a7646	Articuno, Zapdos{BR}and Moltres are{PARA}the three legend-{BR}ary bird #mon.{PARA}I heard there are{BR}other legendary{CONT}birds, though.	急冻鸟、闪电鸟和火焰鸟，是传说的三只鸟宝可梦。{PARA}不过听说，还有别的传说的鸟宝可梦。	
+maps/Route44.asm:BirdKeeperVance2BeatenText#1	48b010276a	Why can't I ever{BR}beat you?{PARA}Oh yeah, here you{BR}go. It's that gift{PARA}I couldn't give{BR}you last time.	我怎么就是赢不了你？{PARA}哦对了，这个给你。就是上次没能给你的礼物。	
+maps/Route44.asm:PsychicPhilSeenText#1	3f3576849f	I'm gonna win,{BR}for sure!	我一定会赢！	
+maps/Route44.asm:PsychicPhilBeatenText#1	3a30f7d692	Arrgh… That's a{BR}shocking loss…	啊……居然输了，太受打击了……	
+maps/Route44.asm:PokemaniacZachSeenText#1	603e75e888	I'll do anything{BR}to get my hands on{CONT}rare #mon!	为了得到稀有的宝可梦，我什么都愿意做！	
+maps/Route44.asm:PokemaniacZachBeatenText#1	61741fef73	Oooh, your #mon{BR}are so appealing.	哦哦，你的宝可梦真迷人。	
+maps/Route44.asm:CooltrainermAllenSeenText#1	d152bbebe9	I can tell you're{BR}a good trainer by{CONT}looking at you.{PARA}I'm good at #-{BR}mon, and I can see{CONT}that you are too.	一看就知道，你是个优秀的训练家。{PARA}我很会养宝可梦，看得出来你也是。	
+maps/Route44.asm:CooltrainermAllenBeatenText#1	f12410af2d	Tch! It's a total{BR}loss on my part.	啧！输得一败涂地。	
+maps/Route44.asm:CooltrainerfCybilSeenText#1	6ea02e511d	You look strong.{PARA}Good trainers seek{BR}tough opponents{CONT}instinctively.	你看起来很强。{PARA}优秀的训练家，天生就会寻找强大的对手。	
+maps/Route44.asm:CooltrainerfCybilBeatenText#1	498f74b840	Nope! This won't{BR}do at all.	不行！这样可不行。	
+maps/Route44.asm:Route44Sign1Text#1	b2e07912a9	Route 44{BR}Ice Path Ahead	44号道路{PARA}前方是冰雪小径	
+maps/Route44.asm:Route44Sign2Text#1	e06c68d0e3	Route 44{PARA}Mahogany Town -{BR}Blackthorn City	44号道路{PARA}卡吉镇～烟墨市	

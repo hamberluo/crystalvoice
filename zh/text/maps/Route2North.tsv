@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/Route2North.asm:GenericTrainerBug_maniacEd#1	27828883d9	They'll really{BR}sting when you{CONT}take a bath.	泡澡的时候，那些伤口可疼了。	
+maps/Route2North.asm:Bug_maniacEdSeenText#1	309ca07d58	If you walk in{BR}tall grass wearing{PARA}shorts, do you get{BR}nicks and cuts?	穿着短裤走进高高的草丛，腿会不会被划伤？	
+maps/Route2North.asm:Bug_maniacEdBeatenText#1	04ddf85b79	Ouch, ouch, ouch!	好疼、好疼、好疼！	
+maps/Route2North.asm:Route2NorthCooltrainermText#1	23d41b28c1	Diglett's Cave is{BR}just a dead end.{PARA}The Vermilion City{BR}exit is blocked{PARA}by a sleeping{BR}Snorlax.	地鼠洞穴现在是条死路。{PARA}枯叶市那边的出口，被一只睡着的卡比兽堵住了。	
+maps/Route2North.asm:Route2DiglettsCaveSignText#1	14e3054b1b	Diglett's Cave	地鼠洞穴	

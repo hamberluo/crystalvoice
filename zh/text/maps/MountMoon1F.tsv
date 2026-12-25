@@ -1,0 +1,23 @@
+key	en_hash	en	zh	note
+maps/MountMoon1F.asm:GenericTrainerBugManiacKenta#1	cba2bf99f4	Team Rocket used{BR}to lurk around{CONT}here.{PARA}I wonder if the{BR}red-haired boy has{CONT}any connection to{CONT}them?	以前火箭队常在这一带出没。{PARA}不知道那个红头发的少年，跟他们有没有关系？	
+maps/MountMoon1F.asm:GenericTrainerLassMiriam#1	b41881fd5f	Mt.Moon is big,{BR}but you'll get{CONT}used to it soon.	月见山很大，不过你很快就会习惯的。	
+maps/MountMoon1F.asm:GenericTrainerSuperNerdJovan#1	a2831302b6	I have yet to find{BR}stronger #mon.{PARA}Where might they{BR}be?	我还没有找到更强的宝可梦。{PARA}到底会在哪里呢？	
+maps/MountMoon1F.asm:GenericTrainerBugManiacRobby#1	db03646d2e	I used to only{BR}catch bug #mon{CONT}as a hobby,{PARA}but now it's my{BR}pride and joy.	我以前捉虫宝可梦只是出于爱好，{PARA}现在它们是我的骄傲和快乐。	
+maps/MountMoon1F.asm:GenericTrainerLassIris#1	c4aba66629	I come here every{BR}day just to catch{CONT}a Clefairy, but{PARA}I haven't seen a{BR}single one…	我每天都来这里，就是为了捉一只皮皮，{PARA}可是一只都没看到过……	
+maps/MountMoon1F.asm:GenericTrainerHikerMarcos#1	b2ffd05f59	A long time ago,{BR}I was beaten by a{CONT}kid just like you.	很久以前，我也被一个像你这样的小孩打败过。	
+maps/MountMoon1F.asm:MountMoonRivalTextBefore#1	dd008150e1	…… …… ……{PARA}It's been a while,{BR}{PLAYER}.{PARA}…Since I lost to{BR}you, I thought{PARA}about what I was{BR}lacking with my{CONT}#mon…{PARA}And we came up{BR}with an answer.{PARA}{PLAYER}, now we'll{BR}show you!	…… …… ……{PARA}好久不见，{PLAYER}。{PARA}……输给你之后，我一直在想，{PARA}我和宝可梦之间缺了什么……{PARA}然后，我们找到了答案。{PARA}{PLAYER}，现在就让你看看！	
+maps/MountMoon1F.asm:MountMoonRivalTextWin#1	8adadd1e7d	…… …… ……{PARA}I thought I raised{BR}my #mon to be{PARA}the best they{BR}could be…{PARA}…But it still{BR}wasn't enough…	…… …… ……{PARA}我以为，我已经把宝可梦培育到最好了……{PARA}……可是还不够……	
+maps/MountMoon1F.asm:MountMoonRivalTextAfter#1	1326fa5c95	…… …… ……{PARA}…You won, fair{BR}and square.{PARA}I admit it. But{BR}this isn't the{CONT}end.{PARA}After some more{BR}training in{CONT}Dragon's Den…{PARA}I'm going to be{BR}the greatest #-{CONT}mon trainer ever.{PARA}Because these guys{BR}are behind me.{PARA}…Listen, {PLAYER}.{PARA}One of these days{BR}I'm going to prove{PARA}how good I am by{BR}beating you.	…… …… ……{PARA}……你赢得光明正大。{PARA}我承认。不过，这还没完。{PARA}再去龙穴修行一段时间……{PARA}我要成为最强的宝可梦训练家。{PARA}因为有这些家伙在背后支持我。{PARA}……听好了，{PLAYER}。{PARA}总有一天，我会打败你，证明我有多强。	
+maps/MountMoon1F.asm:MountMoonRivalTextLoss#1	39645a6799	…… …… ……{PARA}I've repaid my{BR}debt to you.{PARA}With my #mon,{BR}I'm going to beat{PARA}the Champion and{BR}become the world's{CONT}greatest trainer.	…… …… ……{PARA}欠你的，我已经还清了。{PARA}我会和我的宝可梦一起，打败冠军，{PARA}成为世界上最强的训练家。	
+maps/MountMoon1F.asm:BugManiacKentaSeenText#1	f5d2b83535	I saw a red-haired{BR}boy training here.{PARA}Have you battled{BR}him?	我看到一个红头发的少年在这里训练。{PARA}你跟他对战过吗？	
+maps/MountMoon1F.asm:BugManiacKentaBeatenText#1	21f0102b4d	You got me!	你赢了！	
+maps/MountMoon1F.asm:LassMiriamSeenText#1	e06825eab0	When I was young-{BR}er, I always used{PARA}to get lost in{BR}this place.	我小时候，老是在这里迷路。	
+maps/MountMoon1F.asm:LassMiriamBeatenText#1	f321be35c0	Oh! I lost it!	哦！我输了！	
+maps/MountMoon1F.asm:SuperNerdJovanSeenText#1	14858cc530	What! Don't sneak{BR}up on me!	哇！别悄悄跑到人家背后！	
+maps/MountMoon1F.asm:SuperNerdJovanBeatenText#1	9f5c62a9d4	My #mon{BR}won't do!	我的宝可梦不行啊！	
+maps/MountMoon1F.asm:BugManiacRobbySeenText#1	ea0c0c607b	You need to go{BR}through this cave{PARA}to get to Cerulean{BR}City.	要去华蓝市，就得穿过这个洞窟。	
+maps/MountMoon1F.asm:BugManiacRobbyBeatenText#1	08bc235bbb	I lost…	我输了……	
+maps/MountMoon1F.asm:LassIrisSeenText#1	8ce982da1a	Have you seen a{BR}Clefairy?{PARA}They're so cute!	你看到皮皮了吗？{PARA}它们好可爱！	
+maps/MountMoon1F.asm:LassIrisBeatenText#1	82a80d101d	That was so fast…	这么快就输了……	
+maps/MountMoon1F.asm:HikerMarcosSeenText#1	1b0d5884ee	Kids like you{BR}shouldn't be{PARA}wandering around{BR}here in the dark.	像你这样的小孩，不该在这么黑的地方乱逛。	
+maps/MountMoon1F.asm:HikerMarcosBeatenText#1	176ccae9db	Woah!{BR}You're strong!	哇！你好强！	

@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/ViridianForest.asm:GenericTrainerBug_maniacDane#1	fe4798f060	Pretty impressive!{PARA}I'm sure you can{BR}go anywhere with{CONT}that skill!	真了不起！{PARA}有这样的本事，你去哪儿都没问题！	
+maps/ViridianForest.asm:GenericTrainerBug_maniacDion#1	571bdd417d	Bug-type #mon{BR}make all kinds of{CONT}sounds.{PARA}For bug #mon{BR}fans, knowing how{CONT}to distinguish{CONT}them is key!	虫属性宝可梦会发出各种各样的声音。{PARA}对虫宝可梦迷来说，听得出区别才是关键！	
+maps/ViridianForest.asm:GenericTrainerBug_maniacStacey#1	72ea10faa2	Has anyone ever{BR}told you that from{CONT}behind you look{CONT}like a Venonat?	有没有人说过，你的背影很像毛球？	
+maps/ViridianForest.asm:GenericTrainerBug_maniacEllis#1	858007cb27	If this is it,{BR}then I don't mind{CONT}losing!	能打成这样，输了我也心甘情愿！	
+maps/ViridianForest.asm:GenericTrainerBug_maniacAbner#1	69b7654edd	Doesn't matter what{BR}kind of #mon--{PARA}as long as you{BR}like them, they{CONT}all look cute.	不管是什么样的宝可梦，{PARA}只要喜欢上了，看着就都很可爱。	
+maps/ViridianForest.asm:BugManiacDaneSeenText#1	463f4bcf19	Welcome to{BR}Viridian Forest.{CONT}Enjoy my Bug-type{CONT}#mon.	欢迎来到常青森林。{PARA}好好欣赏我的虫属性宝可梦吧。	
+maps/ViridianForest.asm:BugManiacDaneBeatenText#1	2884819b32	That's wonderful…	太精彩了……	
+maps/ViridianForest.asm:BugManiacDionSeenText#1	5eb5715c7d	Shh! Be quiet! The{BR}bug #mon will{CONT}run away!	嘘！安静！虫宝可梦会跑掉的！	
+maps/ViridianForest.asm:BugManiacDionBeatenText#1	a9e2273ab1	Phew…	呼……	
+maps/ViridianForest.asm:BugManiacStaceySeenText#1	60a234d82f	Wow, that's a HUGE{BR}#mon!{PARA}…{BR}…What kind of{CONT}trainer?!	哇，好大的宝可梦！{PARA}……咦，原来是训练家？！	
+maps/ViridianForest.asm:BugManiacStaceyBeatenText#1	32f4dd8a3c	I couldn't catch{BR}it!	没能捉到！	
+maps/ViridianForest.asm:BugManiacEllisSeenText#1	6ca03657e5	There's nothing{BR}more efficient and{CONT}beautiful than a{CONT}Bug-type #mon.	没有什么比虫属性宝可梦更高效、更美丽的了。	
+maps/ViridianForest.asm:BugManiacEllisBeatenText#1	00b3d82f56	I lost{BR}beautifully!	我输得很美丽！	
+maps/ViridianForest.asm:BugManiacAbnerSeenText#1	b426836b85	Many people prefer{BR}solid bug #mon{CONT}over squishy bug{CONT}#mon.	比起软乎乎的虫宝可梦，很多人更喜欢硬邦邦的。	
+maps/ViridianForest.asm:BugManiacAbnerBeatenText#1	006de0d94c	Thanks for your{BR}hard work, my{CONT}lovely #mon…	辛苦了，我可爱的宝可梦……	
+maps/ViridianForest.asm:ViridianForestSignText1#1	c168f3a0c2	Leaving{BR}Viridian Forest{CONT}Pewter City Ahead	常青森林出口 前方深灰市	
+maps/ViridianForest.asm:ViridianForestSignText2#1	d6410bb33e	Trainer Tips{PARA}Hold on to that{BR}Big Mushroom!{PARA}Some maniacs will{BR}pay lots of money{CONT}for useless items!	训练家小知识{PARA}大蘑菇要好好留着！{PARA}有些狂热爱好者，会花大价钱买没用的道具！	
+maps/ViridianForest.asm:ViridianForestSignText3#1	7023401c9a	Trainer Tips{PARA}Grass-type #mon{BR}are unaffected by{PARA}powder and spore{BR}moves!	训练家小知识{PARA}粉末类和孢子类招式，对草属性宝可梦没有效果！	
+maps/ViridianForest.asm:ViridianForestSignText4#1	4b65cdb4da	For poison, use{BR}Antidote! Get it{CONT}at #mon Marts!	中毒就用解毒药！友好商店有售！	ok 友好商店
+maps/ViridianForest.asm:ViridianForestSignText5#1	7bbfca146d	Trainer Tips{PARA}Poison-type #-{BR}mon can't be poi-{CONT}soned themselves!	训练家小知识{PARA}毒属性宝可梦自己不会中毒！	
+maps/ViridianForest.asm:ViridianForestSignText6#1	1d551a5516	Trainer Tips{PARA}Weaken #mon{BR}before attempting{CONT}capture!{PARA}When healthy,{BR}they may escape!	训练家小知识{PARA}先削弱宝可梦，再尝试捕捉！{PARA}它还有精神的时候，可能会逃脱！	

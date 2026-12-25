@@ -1,0 +1,37 @@
+key	en_hash	en	zh	note
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.CandelaIntro1Text#1	ace3aa43d7	Candela: I'm tell-{BR}ing you, raw power{CONT}wins every time!{PARA}Training should be{BR}tough, like a{CONT}battle!	坎迪拉：我跟你们说，力量够强就能赢！{PARA}训练就该像对战一样严酷！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.BlancheIntro1Text#1	ee5fdae5fe	Blanche: Strength{BR}is pointless with-{CONT}out strategy.{PARA}Smart planning{BR}wins, every time.	布兰雪：没有谋略，空有力量也没用。{PARA}能赢的永远是周密的计划。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.SparkIntro1Text#1	a4db6d4109	Spark: Both of you{BR}are missing the{CONT}point!{PARA}Instinct is key--{BR}trust your gut!	史帕克：你们俩都没说到点子上！{PARA}直觉才是关键，跟着感觉走！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.CandelaIntro2Text#1	dbb3af9132	Candela: Instinct?{BR}That's just guess-{CONT}work!{PARA}Real trainers rely{BR}on strength!	坎迪拉：直觉？那不就是瞎猜嘛！{PARA}真正的训练家靠的是力量！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.BlancheIntro2Text#1	8c3a776950	Blanche: Candela,{BR}Spark, this isn't{CONT}the time!{PARA}What about the{BR}the Great Tree{CONT}project?	布兰雪：坎迪拉，史帕克，现在不是吵架的时候！{PARA}大树计划怎么样了？	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.SparkIntro2Text#1	aa9313e868	Spark: Right! The{BR}big cherry tree--	史帕克：对哦！那棵大樱花树……	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.SparkIntro3Text#1	2289890d8b	Wait, who's that?	等等，那是谁？	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FMeetLeadersScript.CandelaIntro3Text#1	88af4b6d4e	Candela: Looks{BR}like this one has{CONT}power!{PARA}Since you made it{BR}this far, let's{CONT}battle!{PARA}If you win, we'll{BR}let you in on our{CONT}big project!	坎迪拉：看来这位很有实力！{PARA}既然都走到这里了，就来对战吧！{PARA}你赢了，我们就让你参与我们的大计划！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSparkScript.GreetingText#1	334ee90bbf	Spark: Hey! Ready{BR}to trust your gut?{CONT}In a battle?	史帕克：嘿！准备好相信直觉，来对战一场了吗？	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSparkScript.SeenText#1	ff43a3eed1	Sweet! Let's see{BR}how far your inst-{CONT}inct takes you!	太棒了！看看你的直觉能带你走多远！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSparkScript.BeatenText#1	9e49df7a74	Whoa, you totally{BR}nailed it!{PARA}Guess your gut{BR}was right!	哇，你真是太厉害了！{PARA}看来你的直觉没错！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSparkScript.AfterText1#1	9194815ace	Spark: Here's the{BR}Malign Lure.	史帕克：这个恶意诱饵给你。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSparkScript.AfterText2#1	fb81163424	The Malign Lure{BR}draws on bold{CONT}energy.{PARA}It's my way of{BR}sparking some{CONT}creativity!{PARA}Use it boldly!	恶意诱饵会引来大胆的能量。{PARA}我就是想用它激发一点创意！{PARA}大胆地用吧！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSparkScript.RefusedText#1	3f36be365e	Aw, bummer!{BR}Don't let fear{CONT}hold you back!{PARA}Come back when{BR}you're feeling it.	唉，真扫兴！别因为害怕就退缩啊！{PARA}等你有感觉了再来吧。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FCandelaScript.GreetingText#1	30b9719bf0	Candela: Ready to{BR}test out your{CONT}strength?	坎迪拉：准备好测试你的力量了吗？	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FCandelaScript.SeenText#1	b587fd2ba1	That's the spirit!{BR}Show me your{CONT}power!	这就对了！让我看看你的力量！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FCandelaScript.BeatenText#1	94517d0ba0	Alright, you've{BR}proven your{CONT}strength today.{PARA}I'll admit defeat.	好吧，你今天证明了自己的力量。{PARA}我认输。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FCandelaScript.AfterText1#1	7dc8716d18	Candela: Here's the{BR}Harsh Lure.	坎迪拉：这个苦味诱饵给你。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FCandelaScript.AfterText2#1	7f1e3cf117	Candela: The Harsh{BR}Lure draws fierce{CONT}power.{PARA}This is my contri-{BR}bution to our{CONT}project.{PARA}Use it wisely.	坎迪拉：苦味诱饵会引来狂暴的力量。{PARA}这是我为我们的计划出的一份力。{PARA}要用在该用的地方。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FCandelaScript.RefusedText#1	4dcbb8efe2	No? Guess your{BR}not ready yet.{PARA}Come back when you{BR}have more fire!	不来吗？看来你还没准备好。{PARA}等你心里的火烧得更旺了再来吧！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FBlancheScript.GreetingText#1	b57bbfb606	Blanche: Do you{BR}value strategy?{PARA}Shall we test{BR}your tactics?	布兰雪：你重视谋略吗？{PARA}要不要来检验一下你的战术？	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FBlancheScript.SeenText#1	2ca466b1f0	Very well, let's{BR}see your{CONT}technique!	很好，让我看看你的技巧！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FBlancheScript.BeatenText#1	eb93aac0ba	A well-executed{BR}plan, indeed.{PARA}You've bested me.	确实是一次漂亮的布局。{PARA}是你赢了。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FBlancheScript.AfterText1#1	66a03ef490	Blanche: This is{BR}the Potent Lure.	布兰雪：这是强力诱饵。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FBlancheScript.AfterText2#1	a73e5f5538	The Potent Lure{BR}amplifies its{CONT}precision.{PARA}It's my contri-{BR}bution to ensuring{CONT}our success.{PARA}Use it carefully.	强力诱饵能让效果更加精准。{PARA}这是我为计划的成功做的一点贡献。{PARA}请谨慎使用。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FBlancheScript.RefusedText#1	93c1d06c38	Hmm, not{BR}feeling confident?{PARA}Return when you're{BR}ready to think{CONT}ahead.	嗯，没有信心吗？{PARA}等你准备好多想几步的时候，再来吧。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FYoungsterArdenScript.GreetingText#1	f71e246695	Team Valor is…{PARA}Wait--no!{PARA}I mean, I think{BR}I'm lost!	武勇队就是……{PARA}等等，不是！{PARA}我是说，我好像迷路了！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FYoungsterArdenScript.BeatenText#1	3c8338c4a0	Which way was{BR}the elevator?	电梯在哪边来着？	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FYoungsterArdenScript.AfterText#1	8e5bb30c0f	Aww, I dropped{BR}the lift key!{PARA}Candela is going{BR}to be so mad!	哎呀，我把电梯钥匙弄掉了！{PARA}坎迪拉肯定会气炸的！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FTeacherSerena.AfterText#1	0e12636ba6	The leaders are{BR}only here at{CONT}night.{PARA}They work at{BR}the university{CONT}during the day.	队长们只有晚上才在这里。{PARA}白天他们在大学工作。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FTeacherSerena.SeenText#1	3a15966b19	Let me see if you{BR}are smart enough{PARA}to take on the{BR}leaders!	让我看看，你有没有聪明到能挑战队长们！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FTeacherSerena.BeatenText#1	5419db5674	Class dismissed!	下课！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.AfterText#1	d1d53d72f9	The leaders argue{BR}a lot, but they{CONT}are good friends.	队长们老是吵架，不过他们是很好的朋友。	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.SeenText#1	04a37c8997	You here to chal-{BR}lenge the leaders?{PARA}You need to beat{BR}me first!	你是来挑战队长们的吗？{PARA}那就得先赢过我！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.BeatenText#1	a0c4176aee	I choked!	关键时刻掉链子了！	
+maps/RocketHideoutB4F.asm:RocketHideoutB4FDefeatedAllLeadersScript.FinalText#1	b76e7dab70	Candela: You're{BR}stronger than I{CONT}expected.{PARA}The sprays we've{BR}given you are more{CONT}than they seem.{PARA}Blanche: Each{BR}lure contains the{PARA}essence of a{BR}legendary bird{CONT}#mon.{PARA}They were created{BR}to call out to{PARA}others of their{BR}kind.{PARA}Spark: But they're{BR}only useful in the{CONT}right place.{PARA}That's why the{BR}Great Tree is{CONT}important.{PARA}Candela: The tree{BR}is ancient,{PARA}a sacred site for{BR}roosting.{PARA}It's connected to{BR}the energy of the{CONT}region.{PARA}Blanche: Birds of{BR}great power have{PARA}gathered there for{BR}generations.{PARA}The tree amplifies{BR}the call of the{CONT}lures.{PARA}Spark: So if you{BR}use them there,{PARA}who knows what{BR}might appear!	坎迪拉：你比我想的还要强。{PARA}我们给你的喷雾可没那么简单。{PARA}布兰雪：每个诱饵里，{PARA}都含有一种传说的鸟宝可梦的精华。{PARA}它们是为了呼唤同类而制作的。{PARA}史帕克：不过，只有用对了地方才有效果。{PARA}所以那棵大树才这么重要。{PARA}坎迪拉：那棵树非常古老，是鸟宝可梦栖息的圣地。{PARA}它和这个地区的能量相连。{PARA}布兰雪：自古以来，{PARA}拥有强大力量的鸟宝可梦都会聚集在那里。{PARA}大树能让诱饵的呼唤传得更远。{PARA}史帕克：所以，要是在那里使用诱饵，{PARA}谁知道会出现什么呢！	

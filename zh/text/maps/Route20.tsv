@@ -1,0 +1,39 @@
+key	en_hash	en	zh	note
+maps/Route20.asm:GenericTrainerSwimmerfNicole#1	8a1583c572	Swimming exercises{BR}your full body.{PARA}It's really good{BR}for you.	游泳能锻炼全身。{PARA}对身体特别好。	
+maps/Route20.asm:SwimmerfNicoleSeenText#1	44bebd3acb	I feel so much{BR}lighter in water.	在水里，感觉身体轻了好多。	
+maps/Route20.asm:SwimmerfNicoleBeatenText#1	f21b76dc60	Oh, no!	哎呀，不会吧！	
+maps/Route20.asm:GenericTrainerSwimmerfLori#1	71b5bc5ee8	Surf is no longer{BR}the only HM move{CONT}you use in water.	在水里要用的秘传招式，已经不只有冲浪了。	ok 秘传招式
+maps/Route20.asm:SwimmerfLoriSeenText#1	b2e553b67f	What an impressive{BR}collection of Gym{PARA}Badges. We should{BR}battle!	你收集了好多道馆徽章，真了不起。{PARA}我们来对战吧！	
+maps/Route20.asm:SwimmerfLoriBeatenText#1	53ec33d70d	No!	不要！	
+maps/Route20.asm:GenericTrainerSwimmerfMayu#1	74b16358f7	I was trying to{BR}see how long I{PARA}could hold my{BR}breath!	我本来想试试自己能憋气多久！	
+maps/Route20.asm:GenericTrainerSwimmerfMayu.SeenText#1	4816c08734	Mmph? Mmmph{BR}mmmmphh?{PARA}Mmmmph{BR}mmmmmppphh!	嗯咕？嗯咕咕、嗯咕？{PARA}咕咕咕、嗯咕咕咕——！	
+maps/Route20.asm:GenericTrainerSwimmerfMayu.BeatenText#1	f7b1cca42f	Pwah!	噗哈！	
+maps/Route20.asm:GenericTrainerSwimmerfLeona#1	8086259c63	Your #mon--are{BR}you following the{PARA}latest trend in{BR}teams?	你的宝可梦……是照着最近流行的队伍来组的吗？	
+maps/Route20.asm:GenericTrainerSwimmerfLeona.SeenText#1	36b60e6cd4	Look! It's my very{BR}best swimsuit and{PARA}my very best{BR}#mon!	看！这是我最好的泳装和最好的宝可梦！	
+maps/Route20.asm:GenericTrainerSwimmerfLeona.BeatenText#1	8904cb5afb	Ohhh!	哦——！	
+maps/Route20.asm:GenericTrainerSwimmermCameron#1	fa60049092	Besides the sea, I{BR}can also swim in{CONT}ponds and rivers.	除了大海，池塘和河里我也能游。	
+maps/Route20.asm:SwimmermCameronSeenText#1	c4ee9586fb	I guess it's im-{BR}possible to swim{PARA}all the way to{BR}Johto.	看来要一路游到城都是不可能的了。	
+maps/Route20.asm:SwimmermCameronBeatenText#1	10ea2f95f8	Aiyah!	哎呀！	
+maps/Route20.asm:GenericTrainerSwimmermLuis#1	90b2ed1288	All right! Next{BR}time I'll wear{CONT}party swim trunks!	好！下次我就穿派对用的泳裤来！	
+maps/Route20.asm:GenericTrainerSwimmermLuis.SeenText#1	2ea045c39a	I've worn my best{BR}swim trunks today!	我今天穿的可是最好的泳裤！	
+maps/Route20.asm:GenericTrainerSwimmermLuis.BeatenText#1	fc6152e7d3	Even with my best{BR}pants, I just{CONT}didn't win.	都穿上最好的裤子了，还是赢不了啊。	
+maps/Route20.asm:GenericTrainerSwimmermElmo#1	93edfb5f60	Maybe I should go{BR}back to fishing…	也许我该回去钓鱼……	
+maps/Route20.asm:GenericTrainerSwimmermElmo.SeenText#1	076d867667	I used to be a{BR}Fisherman.{PARA}I've grown to love{BR}swimming so much,{PARA}I'm always in my{BR}swim trunks!	我以前是个垂钓者。{PARA}后来越来越喜欢游泳，现在每天都穿着泳裤！	
+maps/Route20.asm:GenericTrainerSwimmermElmo.BeatenText#1	9acee1512d	Ulp…	呜噗……	
+maps/Route20.asm:GenericTrainerPicnickerCheyenne#1	33c0a63f8a	If I'm with #-{BR}mon, I don't mind{CONT}losing so much!	只要跟宝可梦在一起，输了也没什么大不了的！	
+maps/Route20.asm:GenericTrainerPicnickerCheyenne.SeenText#1	7f3c0c8c90	When I was a kid,{BR}I only played in-{CONT}side the house.{PARA}Now I love playing{BR}outside with #-{CONT}mon!	小时候，我只会在家里玩。{PARA}现在我最喜欢跟宝可梦在外面玩了！	
+maps/Route20.asm:GenericTrainerPicnickerCheyenne.BeatenText#1	ea1b845a95	Argh!	啊啊！	
+maps/Route20.asm:GenericTrainerPicnickerAdrian#1	2089a0722f	Even though I{BR}lost, I had fun!	虽然输了，但是很开心！	
+maps/Route20.asm:GenericTrainerPicnickerAdrian.SeenText#1	fc4e36ad50	Are you in a{BR}hurry?{PARA}How about a quick{BR}battle break?	你在赶路吗？{PARA}要不要歇一歇，来场对战？	
+maps/Route20.asm:GenericTrainerPicnickerAdrian.BeatenText#1	53c44482ee	Aaahh… that's it.	啊……到此为止了。	
+maps/Route20.asm:GenericTrainerCamperPedro#1	b1c92520fe	If you forget your{BR}blanket, you can{PARA}snuggle up to a{BR}warm #mon!	要是忘了带毯子，就靠在暖乎乎的宝可梦身上睡吧！	
+maps/Route20.asm:GenericTrainerCamperPedro.SeenText#1	fe2bede08d	Have you ever gone{BR}camping with #-{CONT}mon?	你跟宝可梦一起露营过吗？	
+maps/Route20.asm:GenericTrainerCamperPedro.BeatenText#1	7d81c57d73	You're strong!	你好强！	
+maps/Route20.asm:GenericTrainerBird_keeperBert#1	adfc08e23e	That was an in-{BR}credible battle!{PARA}I've got goose{BR}bumps!	真是一场了不起的对战！{PARA}我都起鸡皮疙瘩了！	
+maps/Route20.asm:GenericTrainerBird_keeperBert.SeenText#1	192d72d09e	Found it! A{BR}trainer that I can{CONT}enjoy fighting!	找到了！能让我打个痛快的训练家！	
+maps/Route20.asm:GenericTrainerBird_keeperBert.BeatenText#1	beaea2054d	I lost with all my{BR}strength!	我用尽全力地输了！	
+maps/Route20.asm:GenericTrainerBird_keeperErnie#1	13ed82ad8e	You're something{BR}special!	你真不一般！	
+maps/Route20.asm:GenericTrainerBird_keeperErnie.SeenText#1	6f78966895	Hey, hey. Will you{BR}battle me?	嘿，嘿。跟我对战好吗？	
+maps/Route20.asm:GenericTrainerBird_keeperErnie.BeatenText#1	fdf31d80d7	That was pretty{BR}incredible.	刚才真是太厉害了。	
+maps/Route20.asm:CinnabarGymSignText#1	9757c4c137	Seafoam Islands{PARA}…What does this{BR}notice say?{PARA}Cinnabar Gym{BR}Leader: Blaine	双子岛{PARA}……这张告示写的是什么？{PARA}红莲道馆 馆主：夏伯	
+maps/Route20.asm:SeafoamIslandsSignText#1	f6b9107ea4	Seafoam Islands	双子岛	

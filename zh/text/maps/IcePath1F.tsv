@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/IcePath1F.asm:GenericTrainerSkierMaria#1	2658d8a521	It took me a while{BR}to get comfortable{CONT}on skis.	我花了好些时间，才习惯踩着滑雪板。	
+maps/IcePath1F.asm:GenericTrainerBoarderStefan#1	135c079c43	I'll keep warm by{BR}snowboarding!	我就靠滑雪来暖和身子！	
+maps/IcePath1F.asm:SkierMariaSeenText#1	228e99e7f8	Were you admiring{BR}my ski technique?	你在欣赏我的滑雪技术吗？	
+maps/IcePath1F.asm:SkierMariaBeatenText#1	960bb46861	Your battling{BR}technique is{CONT}admirable!	你的对战技术才值得欣赏！	
+maps/IcePath1F.asm:BoarderStefanSeenText#1	207909000a	Brrr… It's so{BR}cold!{PARA}Let's warm up with{BR}a #mon battle!	呼，好冷啊！{PARA}来一场宝可梦对战，暖暖身子吧！	
+maps/IcePath1F.asm:BoarderStefanBeatenText#1	c938e2f9c3	This cold is the{BR}shame of defeat…	这股寒意，就是失败的耻辱啊……	

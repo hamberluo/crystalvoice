@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/OlivinePort.asm:OlivinePortAlreadyRodeScript#1	c081febd50	Sorry. You can't{BR}board now.	抱歉，现在不能上船。	
+maps/OlivinePort.asm:OlivinePortSailorGetOnBoardText#1	964242b7b3	We're departing{BR}soon. Please get{CONT}on board.	马上就要开船了，请上船吧。	
+maps/OlivinePort.asm:OlivinePortAskBoardText#1	c665178533	Welcome to Fast{BR}Ship S.S.Aqua.{PARA}Will you be board-{BR}ing today?	欢迎乘坐高速船水流号。{PARA}今天要上船吗？	
+maps/OlivinePort.asm:OlivinePortAskTicketText#1	d0a8d3fde6	May I see your{BR}S.S.Ticket?	请出示船票。	
+maps/OlivinePort.asm:OlivinePortComeAgainText#1	e569e27e7e	We hope to see you{BR}again!	欢迎再次乘坐！	
+maps/OlivinePort.asm:OlivinePortFlashTicketText#1	b67dc9ae03	{PLAYER} flashed{BR}the S.S.Ticket.{PARA}That's it.{BR}Thank you!	{PLAYER}出示了船票。{PARA}没问题，谢谢！	
+maps/OlivinePort.asm:OlivinePortNoTicketText#1	e8f6164d5e	{PLAYER} tried to{BR}show the S.S.{CONT}Ticket…{PARA}…But no Ticket!{PARA}Sorry!{BR}You may board only{PARA}if you have an{BR}S.S.Ticket.	{PLAYER}想要出示船票……{PARA}……但是没有船票！{PARA}抱歉！没有船票的话，不能上船。	
+maps/OlivinePort.asm:OlivinePortMondayShipText#1	85abc0007b	The Fast Ship will{BR}sail next Monday.	高速船下次开船是下周一。	
+maps/OlivinePort.asm:OlivinePortFridayShipText#1	02a9dfc627	The Fast Ship will{BR}sail next Friday.	高速船下次开船是下周五。	
+maps/OlivinePort.asm:OlivinePortFishingGuru1Text#1	35047e05ea	Shellder are easy{BR}to catch here.{PARA}They're kind of{BR}rare elsewhere.	这里很容易钓到大舌贝。{PARA}在别的地方，它们还挺少见的。	
+maps/OlivinePort.asm:OlivinePortFishingGuru2Text#1	48ddd3992d	How many Rods do{BR}you have?{PARA}Different Rods{BR}catch different{CONT}#mon.	你有几根钓竿？{PARA}用不同的钓竿，能钓到不同的宝可梦。	
+maps/OlivinePort.asm:OlivinePortYoungsterText#1	bd83b4757c	S.S.Aqua uses jets{BR}to skim over the{CONT}waves!	水流号靠喷射推进，贴着海浪飞驰！	
+maps/OlivinePort.asm:OlivinePortCooltrainerFText#1	33e134466f	There are lots of{BR}#mon in Kanto.{PARA}I wish I could go…	关都有好多宝可梦。{PARA}真想去看看啊……	
+maps/OlivinePort.asm:OlivinePortSailorBeforeHOFText#1	3cbe270c16	We don't want you{BR}to fall into the{PARA}sea, so you're not{BR}allowed in.	万一你掉进海里就糟了，所以不能让你进去。	

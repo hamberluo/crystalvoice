@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseTeacherText#1	b99f20bd49	I know this is a{BR}lot of material,{PARA}but please pay{BR}attention!	我知道内容很多，不过请认真听讲！	
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseNotesText#1	b5b0c46f31	The page is cover-{BR}ed in doodles.{PARA}A maze, flowers,{BR}the letter S…	这一页画满了涂鸦。{PARA}迷宫、花朵、字母S……	
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseLass1Text#1	4e32af0e04	Wait! I thought{BR}that, like, all{PARA}Fire-type moves{BR}were special?	等等！火属性招式，不全都是特殊招式吗？	
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseYoungsterScript.Text2#1	756467be97	“What doesn't KO{BR}a #mon makes{CONT}it stronger.”{PARA}That's the effect{BR}of a Weak Policy.	“杀不死宝可梦的，会让它更强大。”{PARA}这就是弱点保险的效果。	
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseYoungsterScript.Text1#1	a0306ac789	The teacher gave{BR}me extra copies of{PARA}these. Here,{BR}take one.	老师多给了我几份这个。{PARA}来，给你一份。	
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseGameBoyKidText#1	d82095373e	I'm taking notes{BR}on my phone!{PARA}I'm not goofing{BR}off! Really!	我在用手机记笔记！{PARA}才没有偷懒！真的！	
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseLass2Text#1	540d012c29	I'm in the pro-{BR}tagonist's seat!{PARA}So why is my life{BR}so boring?	我坐的可是主角的位子！{PARA}那我的人生怎么会这么无聊？	动画主角常坐的靠窗座位
+maps/ViridianSchoolHouse.asm:ViridianSchoolHouseBlackboardText#1	e4f3e0fbf5	Physical moves use{BR}the Attack and{CONT}Defense stats.{PARA}Special moves use{BR}the Sp.Atk and{CONT}Sp.Def stats.{PARA}Status moves do{BR}not cause damage{CONT}directly.	物理招式看攻击和防御。{PARA}特殊招式看特攻和特防。{PARA}变化招式不会直接造成伤害。	
+maps/ViridianSchoolHouse.asm:PokemonJournalKiyoScript#1	40be1dbe05	#mon Journal{PARA}Special Feature:{BR}Karate King Kiyo!{PARA}Kiyo is said to{BR}have studied under{PARA}Chuck of Cianwood{BR}City. He is{PARA}rumored to still{BR}be training some-{CONT}where in Johto.	宝可梦日志{PARA}本期专题：空手道大王信彦！{PARA}据说信彦曾在湛蓝市的阿四门下学习。{PARA}有传闻说，他现在还在城都的某处修行。	

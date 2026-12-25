@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/RockTunnelB1F.asm:GenericTrainerFirebreatherCyd#1	0a1c69246f	A #mon that{BR}knows Flash is{PARA}helpful in dark{BR}caves like this.	在这种黑漆漆的洞窟里，有会闪光的宝可梦就方便了。	
+maps/RockTunnelB1F.asm:GenericTrainerHexManiacVivian#1	f71077df58	This spooky hex{BR}maniac persona{PARA}actually takes{BR}effort.	要扮成阴森森的灵异迷，其实也挺费劲的。	
+maps/RockTunnelB1F.asm:FirebreatherCydSeenText#1	4f86ca5913	I'm using fire to{BR}to see my way out!	我正用火照着找出口呢！	
+maps/RockTunnelB1F.asm:FirebreatherCydBeatenText#1	6f70ed70b8	Help! The fire{BR}went out!	救命！火灭了！	
+maps/RockTunnelB1F.asm:HexManiacVivianSeenText#1	72d62b6a48	Do you hear the{BR}voices calling?	你听见呼唤的声音了吗？	
+maps/RockTunnelB1F.asm:HexManiacVivianBeatenText#1	30b68dd9a8	It was only an{BR}echo?!	原来只是回声？	

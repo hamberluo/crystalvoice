@@ -1,0 +1,33 @@
+key	en_hash	en	zh	note
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FTutorCounterScript.TutorRefused#1	5a5033be9e	Never mind.	算了。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FTutorCounterScript.NoSilverLeaf#1	13eb5505d0	You don't have a{BR}Silver Leaf…	你没有银色叶子……	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FTutorCounterScript.TeachMove#1	c2dafcc471	Now your #mon{BR}knows Counter.	你的宝可梦学会双倍奉还了。	
+maps/CeladonDeptStore3F.asm:VideoGameClerkNoMoneyScript#1	05b7b15103	Clerk: You can't{BR}afford it!	店员：你的钱不够！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FSnesScript#1	654649a000	Super NES{BR}was sent home.	Super NES送到家里了。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FN64Script#1	18a7d29882	Nintendo 64{BR}was sent home.	Nintendo 64送到家里了。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FGameCubeScript#1	6857fbbb59	GameCube{BR}was sent home.	GameCube送到家里了。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FWiiScript#1	dafbc3645f	Wii{BR}was sent home.	Wii送到家里了。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FClerk2Text#1	a10afbe37a	There's a neat move{BR}called Counter.{PARA}Not the kind of{BR}counter I'm leaning{CONT}on, mind you!	有个很酷的招式，叫双倍奉还。{PARA}先说好，我可不是要把货款双倍奉还给你哦！	
+maps/CeladonDeptStore3F.asm:Text_CeladonDeptStore3FTutorCounter#1	0e7620fa06	I'll teach your{BR}#mon how to use{PARA}Counter if you pay{BR}me a Silver Leaf.	付我一片银色叶子，我就教你的宝可梦学会双倍奉还。	
+maps/CeladonDeptStore3F.asm:Text_CeladonDeptStore3FTutorQuestion#1	205f7613b8	Should I teach{BR}your #mon{CONT}Counter?	要让我教你的宝可梦双倍奉还吗？	
+maps/CeladonDeptStore3F.asm:VideoGameClerkText#1	7c8e3bfee6	We sell brand-new{BR}and vintage game{CONT}systems!{PARA}Try them out for{BR}yourself!	我们出售全新和复古的游戏机！{PARA}请亲自试玩一下吧！	
+maps/CeladonDeptStore3F.asm:VideoGameClerkNoSaleText#1	29980b716e	Clerk: Well, if{BR}you say so.	店员：好吧，你说了算。	
+maps/CeladonDeptStore3F.asm:VideoGameClerkSellSnesText#1	775df9dca5	Clerk: That SNES{BR}can be yours for{PARA}just ¥20,000!{BR}Want one?	店员：那台SNES，只要¥20,000就是你的了！要买吗？	
+maps/CeladonDeptStore3F.asm:VideoGameClerkSellN64Text#1	b2411fe68f	Clerk: That N64{BR}can be yours for{PARA}just ¥25,000!{BR}Want one?	店员：那台N64，只要¥25,000就是你的了！要买吗？	
+maps/CeladonDeptStore3F.asm:VideoGameClerkSellGameCubeText#1	2f043ba30a	Clerk: That Game-{BR}Cube can be yours{PARA}for just ¥30,000!{BR}Want one?	店员：那台GameCube，只要¥30,000就是你的了！{PARA}要买吗？	
+maps/CeladonDeptStore3F.asm:VideoGameClerkSellWiiText#1	5db73ac6c7	Clerk: That Wii{BR}can be yours for{PARA}just ¥40,000!{BR}Want one?	店员：那台Wii，只要¥40,000就是你的了！要买吗？	
+maps/CeladonDeptStore3F.asm:BoughtSnesText#1	bafcb56e9f	{PLAYER} bought{BR}Super NES.	{PLAYER}买了Super NES。	
+maps/CeladonDeptStore3F.asm:BoughtN64Text#1	b86edc35d8	{PLAYER} bought{BR}Nintendo 64.	{PLAYER}买了Nintendo 64。	
+maps/CeladonDeptStore3F.asm:BoughtGameCubeText#1	afc7f58565	{PLAYER} bought{BR}GameCube.	{PLAYER}买了GameCube。	
+maps/CeladonDeptStore3F.asm:BoughtWiiText#1	5a939f0407	{PLAYER} bought{BR}Wii.	{PLAYER}买了Wii。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FYoungsterText#1	9b85115fcb	I can't decide{BR}which #mon I{PARA}should use this{BR}TM on…{PARA}Good thing it{BR}doesn't run out.	我决定不了，该对哪只宝可梦用这个招式学习器……{PARA}幸好它用不完。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FSuperNerdText#1	296d0afd23	The Tech Shop{BR}sells some cool{CONT}game systems.	科技商店里有卖很酷的游戏机。	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FDirectoryText#1	002988b079	Make Your #mon{BR}Stronger!{PARA}3F: Tech Shop	让你的宝可梦更强！{PARA}3F：科技商店	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FSnesText#1	90e841e512	It's a Super NES!{PARA}I have one of{BR}those at home!	是Super NES！{PARA}我家里也有一台！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FN64Text#1	83676e66b8	It's an N64!{PARA}I have one of{BR}those at home!	是N64！{PARA}我家里也有一台！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FGameCubeText#1	c2937f2a9c	It's a GameCube!{PARA}I have one of{BR}those at home!	是GameCube！{PARA}我家里也有一台！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FWiiText#1	e647311e25	It's a Wii!{PARA}I have one of{BR}those at home!	是Wii！{PARA}我家里也有一台！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FRPGText#1	c98bba6d8c	An RPG! There's{BR}no time for that!	是RPG！没有时间玩这个！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FSportsGameText#1	254adbbe31	A sports game!{BR}Dad'll like that!	是体育游戏！爸爸会喜欢的！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FPuzzleGameText#1	7a6a992494	A puzzle game!{BR}Looks addictive!	是益智游戏！看起来会玩上瘾！	
+maps/CeladonDeptStore3F.asm:CeladonDeptStore3FFightingGameText#1	132668bfe0	A fighting game!{BR}Looks tough!	是格斗游戏！看起来很难！	

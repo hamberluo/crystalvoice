@@ -1,0 +1,19 @@
+# Every text of the game...
+maps/*.asm
+data/**/*.asm
+engine/**/*.asm
+# ...but the Pokédex, which has a table of its own (tools/zh/dex.py)
+data/pokemon/dex_entries.asm:!*
+# ...the credits, which stay English
+data/credits_strings.asm:!*
+# ...and what PlaceString draws into the cells of a screen (zh/text/ui.tsv, `if DEF(ZH)`)
+data/phone/non_trainer_names.asm:!*
+engine/battle/core.asm:!ReadAndPrintLinkBattleRecord*
+engine/events/diploma.asm:!*
+engine/link/link.asm:!*
+engine/menus/save.asm:!VerifyGameVersion.SaveUpgradeScreen
+engine/menus/trainer_card.asm:!*
+engine/movie/bsod.asm:!*
+engine/pokegear/phone.asm:!PokegearPhoneContactSubmenu*
+engine/pokemon/summary/egg_page.asm:!*
+engine/pokemon/summary/pink_page.asm:!*

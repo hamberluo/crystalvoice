@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/PowerPlant.asm:PowerPlantOfficerScript#1	ae71c5794c	A thief broke into{BR}the Power Plant…{PARA}What is the world{BR}coming to?	有小偷闯进了无人发电厂……{PARA}这世道到底怎么了？	
+maps/PowerPlant.asm:PowerPlantGymGuide1Script#1	b939b1caa8	Someone made off{BR}with a part that's{PARA}essential for the{BR}generator.{PARA}Without it, the{BR}new generator's{CONT}useless!	发电机必不可少的零件被人偷走了。{PARA}没有那个零件，新的发电机就没有用！	
+maps/PowerPlant.asm:PowerPlantGymGuide2Script#1	c7f46a4ae6	This Power Plant{BR}had been abandoned{CONT}in the past.{PARA}We got it back up{BR}and running to{PARA}provide power to{BR}the Magnet Train.	这座无人发电厂，以前曾经荒废过。{PARA}我们让它重新运转起来，给磁浮列车供电。	
+maps/PowerPlant.asm:PowerPlantOfficer2Script#1	13484da776	The Power Plant's{BR}Manager is up{CONT}ahead.{PARA}But since someone{BR}wrecked the gener-{CONT}ator, he's been{CONT}both sad and{CONT}furious…	前面就是无人发电厂的厂长。{PARA}不过自从发电机被人弄坏，他就又伤心又生气……	
+maps/PowerPlant.asm:PowerPlantGymGuide4Script#1	467f9c1225	The Magnet Train{BR}consumes a lot of{CONT}electricity.{PARA}It can't move if{BR}the new generator{CONT}isn't operating.	磁浮列车非常耗电。{PARA}新的发电机不运转，它就开不动。	
+maps/PowerPlant.asm:PowerPlantTutorZapCannonScript.TutorRefused#1	81b699a024	Have it your way.	那就随你便吧。	
+maps/PowerPlant.asm:PowerPlantTutorZapCannonScript.TeachMove#1	4b19857d40	Now your #mon{BR}knows Zap Cannon!{PARA}Wahahah!	你的宝可梦学会电磁炮了！{PARA}哇哈哈！	
+maps/PowerPlant.asm:PowerPlantOfficer1CeruleanShadyCharacterText#1	43e6f556d2	I just got word{BR}from Cerulean.{PARA}It appears that a{BR}shady character{PARA}has been loitering{BR}around.	我刚接到华蓝市的消息。{PARA}好像有个可疑的人物在那里转悠。	
+maps/PowerPlant.asm:PowerPlantOfficer1CouldIAskForYourCooperationText#1	1a4f2833cf	Could I ask for{BR}your cooperation?	能请你协助我们吗？	
+maps/PowerPlant.asm:PowerPlantOfficer1HaveToBeefUpSecurityText#1	08b633b750	We'll have to beef{BR}up our security{CONT}presence.	看来得加强警备了。	
+maps/PowerPlant.asm:PowerPlantGymGuide1GeneratorUpAndRunningText#1	e16e33a404	The generator's up{BR}and running. It's{PARA}making electricity{BR}to spare.	发电机已经运转起来了，发的电多得用不完。	
+maps/PowerPlant.asm:PowerPlantGymGuide2GeneratorIsRunningAgainText#1	784255775f	The generator's{BR}running again!	发电机又运转起来了！	
+maps/PowerPlant.asm:PowerPlantOfficer2ManagerHasBeenCheerfulText#1	5cedfcf890	Since the gener-{BR}ator's been fixed,{PARA}the Manager has{BR}been cheerful.	发电机修好以后，厂长一直心情很好。	
+maps/PowerPlant.asm:PowerPlantGymGuide4WeCanGetMagnetTrainRunningText#1	98ba64fa71	All right! We can{BR}finally get the{PARA}Magnet Train{BR}running again.	太好了！终于能让磁浮列车重新开动了。	
+maps/PowerPlant.asm:PowerPlantManagerWhoWouldRuinMyGeneratorText#1	f3c328943b	Manager: I, I, I'm{BR}ready to blast{CONT}someone!{PARA}Who would dare{BR}ruin my generator?{PARA}I spent so much{BR}time on it!{PARA}If I catch him,{BR}he's going to get{PARA}a taste of my Zap{BR}Cannon!	厂长：我、我、我真想轰飞那个家伙！{PARA}到底是谁，敢弄坏我的发电机？{PARA}我可是花了好多心血的！{PARA}要是抓到他，就让他尝尝我的电磁炮！	
+maps/PowerPlant.asm:PowerPlantManagerIWontForgiveCulpritText#1	c31580fffb	Manager: I won't{BR}forgive him!{PARA}The culprit can{BR}cry and apologize,{PARA}but I'll still{BR}hammer him!{PARA}Gahahahah!	厂长：我绝不原谅他！{PARA}就算犯人哭着道歉，我也要狠狠教训他！{PARA}嘎哈哈哈！	
+maps/PowerPlant.asm:PowerPlantManagerThatsThePartText#1	00c8667fed	Manager: Ah! Yeah!{PARA}That's the missing{BR}part from my be-{CONT}loved generator!{PARA}You found it?{BR}Wahah! Thanks!{PARA}Let's get my{BR}generator up and{CONT}running!	厂长：啊！对！{PARA}这就是我心爱的发电机上不见了的零件！{PARA}是你找到的？哇哈！谢谢！{PARA}快让我的发电机转起来吧！	
+maps/PowerPlant.asm:PowerPlantManagerYouDeserveARewardText#1	b09dc5a36d	You deserve a{BR}reward!	应该好好奖励你！	
+maps/PowerPlant.asm:Text_PowerPlantTutorZapCannon#1	ec1978c187	Manager: I can{BR}teach your{PARA}#mon to use{BR}my Zap Cannon!{PARA}It's not what any-{BR}one would consider{PARA}accurate, but it{BR}packs a wallop!{PARA}Should I teach{BR}your #mon{CONT}Zap Cannon?	厂长：我可以教你的宝可梦学会我的电磁炮！{PARA}说不上命中率高，可是威力惊人！{PARA}要让我教你的宝可梦电磁炮吗？	
+maps/PowerPlant.asm:PowerPlantForestText#1	aa53e1025f	Magneton behaves{BR}strangely in Rock{CONT}Tunnel.{PARA}Could the Power{BR}Plant's turbines{PARA}have something to{BR}do with it?	岩山隧道里的三合一磁怪，举动很奇怪。{PARA}会不会跟无人发电厂的涡轮机有关系？	

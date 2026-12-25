@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/Route12SuperRodHouse.asm:Route12SuperRodHouseFishingGuruScript.GaveSuperRodText#1	b2fcee2ea7	Try your hand at{BR}fishing wherever{CONT}there is water.{PARA}Remember--you can{BR}catch different{PARA}#mon using{BR}different Rods.	只要有水的地方，就去钓钓看吧。{PARA}记住，用不同的钓竿，能钓到不同的宝可梦。	
+maps/Route12SuperRodHouse.asm:OfferSuperRodText#1	39d29f5d60	I'm the Fishing{BR}Guru's younger{CONT}brother.{PARA}I can see that you{BR}like fishing.{PARA}There's no doubt{BR}in my mind at all!{PARA}So? I know I'm{BR}right.	我是钓鱼大叔的弟弟。{PARA}我看得出来，你喜欢钓鱼。{PARA}绝对错不了！{PARA}怎么样？我说对了吧。	
+maps/Route12SuperRodHouse.asm:GiveSuperRodText#1	a90c88726b	Yes, yes. Just as{BR}I thought!{PARA}Here, fishing fan!{BR}Take this--it's a{CONT}Super Rod.	嗯，嗯，果然没错！{PARA}来，钓鱼迷！这个厉害钓竿拿去吧。	
+maps/Route12SuperRodHouse.asm:DontWantSuperRodText#1	247c472592	Huh? My own eyes{BR}deceived me?	咦？难道是我看走眼了？	

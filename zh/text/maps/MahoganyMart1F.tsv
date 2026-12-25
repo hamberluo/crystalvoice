@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/MahoganyMart1F.asm:MahoganyMart1FBlackBeltScript#1	fcbc9741ea	Heheh! The experi-{BR}ment worked like a{CONT}charm.{PARA}Magikarp are just{BR}worthless, but{PARA}Gyarados are big{BR}moneymakers.	嘿嘿！实验大获成功。{PARA}鲤鱼王一文不值，暴鲤龙可是能赚大钱的。	
+maps/MahoganyMart1F.asm:MahoganyMart1FTutorAgilityScript.TutorRefused#1	6b89af0b61	So be it. Come{BR}back if you change{CONT}your mind.	那就算了。改变主意了，就再来吧。	
+maps/MahoganyMart1F.asm:MahoganyMart1FTutorAgilityScript.NoSilverLeaf#1	bce6604373	Get me a Silver{BR}Leaf if you want{CONT}me to teach it.	想让我教的话，就给我拿一片银色叶子来。	
+maps/MahoganyMart1F.asm:MahoganyMart1FTutorAgilityScript.TeachMove#1	1c1a644e20	Your foes will{BR}never know what{CONT}hit them.	这下你的对手会被打得措手不及。	
+maps/MahoganyMart1F.asm:MahoganyMart1FPharmacistText_LanceEntered#1	d3d938bbbf	Arrgh… You found{BR}the secret stair-{CONT}way…	啊……秘密楼梯被你们发现了……	
+maps/MahoganyMart1F.asm:MahoganyMart1FBlackBeltText_LanceEntered#1	d1e61219ca	Urrgh…{PARA}That guy's dragon{BR}#mon are tough…	呃……{PARA}那家伙的龙宝可梦好强……	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceDragoniteHyperBeamText#1	cfec41e504	Lance: Dragonite,{BR}Hyper Beam.	阿渡：快龙，破坏光线。	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceRadioText#1	993fb19869	What took you,{BR}{PLAYER}?{PARA}Just as I thought,{BR}that strange radio{PARA}signal is coming{BR}from here.	怎么来得这么晚，{PLAYER}？{PARA}果然不出我所料，那奇怪的电波，就是从这里发出来的。	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceStairsText#1	4281fd6be3	The stairs are{BR}right here.	楼梯就在这里。	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceSplitUpText#1	25ab5cfdae	Lance: {PLAYER}, we{BR}should split up to{PARA}check this place.{BR}I'll go first.	阿渡：{PLAYER}，我们分头调查这里吧。我先走一步。	
+maps/MahoganyMart1F.asm:MahoganyMart1FVeteranFText#1	9edf90835a	Our basement used{BR}to be a ninja{CONT}hideout.{PARA}Some of their arts{BR}have survived to{CONT}this very day.{PARA}One such art would{BR}greatly increase{CONT}their footspeed.	我们家的地下室，以前是忍者的藏身处。{PARA}有些忍术，一直流传到了今天。{PARA}其中有一种，能让脚程变得飞快。	
+maps/MahoganyMart1F.asm:Text_MahoganyMart1FTutorAgility#1	acebfec76f	If you'd like, I{BR}can teach your{PARA}#mon the move{BR}Agility.	你愿意的话，我可以教你的宝可梦高速移动这个招式。	
+maps/MahoganyMart1F.asm:Text_MahoganyMart1FTutorQuestion#1	2cc178cce5	I just need a{BR}Silver Leaf first.	只要先给我一片银色叶子就行。	
+maps/MahoganyMart1F.asm:PokemonJournalWillScript#1	a544fdfab3	#mon Journal{PARA}Special Feature:{BR}Elite Four Will!{PARA}Will does not talk{BR}about his past{PARA}before joining the{BR}Elite Four.{PARA}Some say he worked{BR}for Team Rocket.{PARA}#mon Journal{BR}refuses to specu-{CONT}late.	宝可梦日志{PARA}本期专题：四天王一树！{PARA}一树从不谈论自己加入四天王之前的过去。{PARA}有人说，他曾经为火箭队效力。{PARA}对此，宝可梦日志不作任何猜测。	

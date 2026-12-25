@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/Route17North.asm:OfficerfJamieSeenText#1	097b5184ce	Hey you! Are you{BR}causing trouble?	喂，你！是不是在闹事？	
+maps/Route17North.asm:OfficerfJamieBeatenText#1	73018841f2	Hmph!	哼！	
+maps/Route17North.asm:OfficerfJamieAfterText#1	53f23df9fa	Riding around late{BR}at night just{CONT}looks suspicious.	大半夜的骑着车到处跑，怎么看都很可疑。	
+maps/Route17North.asm:OfficerfJamieDaytimeText#1	c3d9b3725e	Bikers and{BR}Roughnecks like{PARA}to make trouble{BR}on this road.{PARA}Don't you get{BR}involved, got it?	暴走族和光头男老是在这条路上闹事。{PARA}你可别掺和进去，知道了吗？	
+maps/Route17North.asm:CyclingRoadSignText#1	05264ae90e	Cycling Road{PARA}Downhill coasting{BR}all the way!	自行车道{PARA}一路滑下坡！	

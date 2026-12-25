@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.WonBattle#1	cb1fec6b60	{PLAYER} earned{BR}{RAM:wStringBuffer1} BP!	{PLAYER}获得了{RAM:wStringBuffer1}BP！	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.AskNextBattle#1	266ae1c347	Next up, opponent{BR}No. {NUM:wStringBuffer3,2,5}. Ready?	接下来是第{NUM:wStringBuffer3,2,5}位对手。准备好了吗？	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.WarnAboutHead#1	7f1b6bc8d4	Congratulations{BR}on your winning{CONT}streak, trainer!{PARA}The Factory Head{BR}has sent word that{PARA}he is demanding{BR}a match with you.{PARA}Are you ready to{BR}battle the{CONT}Factory Head?	恭喜你取得连胜，训练家！{PARA}工厂厂长传话来说，他要求跟你比试一场。{PARA}准备好跟工厂厂长对战了吗？	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.DontBattleNextOpponent#1	6e45b0dcf4	Save and end the{BR}session?	要记录并结束这次挑战吗？	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.DontSaveAndEndTheSession#1	f10576e705	Cancel your Battle{BR}Floor challenge?{PARA}Beware, it counts{BR}as a loss.	要取消这次对战楼层的挑战吗？{PARA}请注意，这会算作一败。	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.NextRentalBattle_AfterOpenText#1	053ce708dd	I've researched the{BR}next opponent.	我调查了下一位对手。	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.NextRentalBattle_AfterOpenText#2	a72acb59b1	Cancel your run?{BR}This counts as a{CONT}streak loss.	要取消这次挑战吗？这会算作连胜中断。	
+maps/BattleFactoryHallway.asm:BattleFactoryHallwayEnterScene.PleaseStepThisWayText#1	55d3f70c99	Please step this{BR}way.	请往这边走。	

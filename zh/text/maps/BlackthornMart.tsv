@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+maps/BlackthornMart.asm:BlackthornMartCooltrainermText#1	5c9072c898	You can't buy Max{BR}Revive, but it{PARA}fully restores a{BR}fainted #mon.{PARA}Beware--it won't{BR}restore PP, the{PARA}Power Points{BR}needed for moves.	活力块买不到，不过它能让倒下的宝可梦完全恢复。{PARA}但是要注意，使用招式所需要的点数，{PARA}也就是PP，它是无法恢复的。	
+maps/BlackthornMart.asm:BlackthornMartBlackbeltText#1	44b382380c	Max Repel keeps{BR}weak #mon away{CONT}from you.{PARA}It's the longest{BR}lasting of the{CONT}Repel sprays.	黄金喷雾能让弱小的宝可梦不敢靠近。{PARA}在各种除虫喷雾里，它的效果是最持久的。	
+maps/BlackthornMart.asm:BlackthornMartSuperNerdText#1	b706b65d47	The towns in Johto{BR}are all named{CONT}after plants.{PARA}Did you ever{BR}notice?	城都的城镇，全都是用植物来命名的。{PARA}你注意到了吗？	

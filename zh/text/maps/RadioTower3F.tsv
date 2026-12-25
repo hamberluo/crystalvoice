@@ -1,0 +1,25 @@
+key	en_hash	en	zh	note
+maps/RadioTower3F.asm:RadioTower3FGymGuideScript#1	ee705afeb4	To trainers, #-{BR}mon are their{CONT}beloved partners.{PARA}It's terrible how{BR}Team Rocket is{PARA}trying to control{BR}#mon.	对训练家来说，宝可梦是最心爱的伙伴。{PARA}火箭队居然想控制宝可梦，太可恶了。	
+maps/RadioTower3F.asm:RadioTower3FCooltrainerFScript#1	79c153c37e	The Team Rocket{BR}boss has locked{CONT}himself in.{PARA}But the Director{BR}can open it.{PARA}He's up on the{BR}fifth floor.{PARA}Please save him!	火箭队的头目，把自己锁在里面了。{PARA}不过，台长能打开那扇门。{PARA}他在五楼。请救救他！	
+maps/RadioTower3F.asm:GenericTrainerGruntM7#1	b1775cf00e	I failed in my{BR}duties…{PARA}I'll be docked pay{BR}for this…	我没能完成任务……{PARA}这下要扣工资了……	
+maps/RadioTower3F.asm:GenericTrainerGruntM8#1	d668c54c9c	I feel lousy over{BR}losing!{PARA}Darn it! I hate{BR}useless #mon!	输了真不爽！{PARA}可恶！我讨厌没用的宝可梦！	
+maps/RadioTower3F.asm:GenericTrainerGruntM9#1	0f3356af9d	What?! You made it{BR}past our men in{CONT}the Underground?{PARA}How could you?	什么？！地下通道里有我们的人，{PARA}你居然闯过来了？{PARA}你是怎么做到的？	
+maps/RadioTower3F.asm:GenericTrainerRocketScientistMarc#1	a60c2663b5	Bwahahaha…{PARA}I can transmit as{BR}strong a signal as{CONT}I need from here.	哇哈哈哈……{PARA}在这里，不管多强的信号我都能发射出去。	
+maps/RadioTower3F.asm:RadioTower3FSuperNerdText#1	88a2b4df08	We have recordings{BR}of the cries of{PARA}all #mon that{BR}have been found.{PARA}We must have about{BR}200 kinds.	我们录下了已发现的所有宝可梦的叫声。{PARA}应该有200种左右吧。	
+maps/RadioTower3F.asm:RadioTower3FGymGuideText#1	eda335b725	We run 24 hours a{BR}day to broadcast{PARA}entertaining pro-{BR}grams.{PARA}I'll do my best to{BR}run around the{CONT}clock too!	我们一天24小时，都在播放有趣的节目。{PARA}我也要努力，争取不分昼夜地工作！	
+maps/RadioTower3F.asm:RadioTower3FCooltrainerFIsDirectorSafeText#1	7b528c0899	Is the Director{BR}safe?	台长没事吧？	
+maps/RadioTower3F.asm:RadioTower3FCooltrainerFYoureMyHeroText#1	fa40067ee5	Thank you!{BR}You're my hero!{PARA}This is a token of{BR}my appreciation.	谢谢你！你是我的英雄！{PARA}这是我的一点心意。	
+maps/RadioTower3F.asm:RadioTower3FCooltrainerFItsAGBCSoundsText#1	adae0486a1	That's GBC Sounds.{PARA}It's chock full of{BR}songs you can{PARA}listen to any-{BR}where, even{CONT}during battles.{PARA}It has special{BR}features to adjust{CONT}pitch or tempo,{PARA}but the controls{BR}are a bit fiddly.{PARA}Just play around{BR}with it!	那是GBC播放器。{PARA}里面装满了歌曲，{PARA}在哪里都能听，连对战的时候也可以。{PARA}还有调整音高和速度的特别功能，{PARA}就是操作起来有点麻烦。{PARA}随便玩玩看吧！	
+maps/RadioTower3F.asm:RadioTower3FCooltrainerFYouWereMarvelousText#1	7fe1df0ef6	You were simply{BR}marvelous!	你刚才的表现，真是太精彩了！	
+maps/RadioTower3F.asm:GruntM7SeenText#1	a8948acefd	I've been given{BR}strict orders.{PARA}I'm to crush any-{BR}one who challenges{CONT}Team Rocket!	我接到了严格的命令。{PARA}敢挑战火箭队的人，全都要打垮！	
+maps/RadioTower3F.asm:GruntM7BeatenText#1	cefa5fa7c7	What?!	什么？！	
+maps/RadioTower3F.asm:GruntM8SeenText#1	601951d06f	It feels great{BR}ordering #mon{CONT}to commit crimes.	命令宝可梦去犯罪，感觉真爽。	
+maps/RadioTower3F.asm:GruntM8BeatenText#1	31ad4fb558	You're kidding!	你在开玩笑吧！	
+maps/RadioTower3F.asm:GruntM9SeenText#1	fc2cbea422	Why did the shut-{BR}ter open? Did you{PARA}have something to{BR}do with this?	闸门怎么打开了？{PARA}是不是你搞的鬼？	
+maps/RadioTower3F.asm:GruntM9BeatenText#1	8d9d204044	I'm done for!	我完了！	
+maps/RadioTower3F.asm:RocketScientistMarcSeenText#1	111fe415ac	An unknown child{BR}wandering here?{PARA}Who are you?	有个陌生的小孩在这里乱逛？{PARA}你是谁？	
+maps/RadioTower3F.asm:RocketScientistMarcBeatenText#1	f68cb3f761	Tch! I took you{BR}too lightly!	啧！我太小看你了！	
+maps/RadioTower3F.asm:RadioTower3FCardKeySlotText#1	45211f5ad5	It's the Card Key{BR}slot.	这是插钥匙卡的地方。	
+maps/RadioTower3F.asm:InsertedTheCardKeyText#1	824de74809	{PLAYER} inserted{BR}the Card Key.	{PLAYER}插入了钥匙卡。	
+maps/RadioTower3F.asm:RadioTower3FPersonnelSignText#1	f2820a13f8	3F Personnel	3F 人事部	
+maps/RadioTower3F.asm:RadioTower3FPokemonMusicSignText#1	b5b00bc5bb	#mon Music with{BR}Host DJ Ben	宝可梦音乐{PARA}主持人：DJ阿本	

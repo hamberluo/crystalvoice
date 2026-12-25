@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+data/phone/text/bill.asm:BillPhoneMornGreetingText#1	e5bcc1c2cc	Good morning!{PARA}This is the #-{BR}mon Storage System{PARA}Administration{BR}Service.	早上好！{PARA}这里是宝可梦寄放系统管理服务处。	
+data/phone/text/bill.asm:BillPhoneDayGreetingText#1	a36b62e4aa	Good day!{PARA}This is the #-{BR}mon Storage System{PARA}Administration{BR}Service.	你好！{PARA}这里是宝可梦寄放系统管理服务处。	
+data/phone/text/bill.asm:BillPhoneNiteGreetingText#1	0b6ec6ae82	Good evening!{PARA}This is the #-{BR}mon Storage System{PARA}Administration{BR}Service.	晚上好！{PARA}这里是宝可梦寄放系统管理服务处。	
+data/phone/text/bill.asm:BillPhoneGenericText#1	79d425cfbf	Who's calling?{PARA}{PLAYER}, is it?{BR}Hang on a sec…{PARA}……{BR}……	请问是哪位？{PARA}是{PLAYER}吧？稍等一下……{PARA}…… ……	
+data/phone/text/bill.asm:BillPhoneNotFullText#1	c06d381b30	Thanks for{BR}waiting!{PARA}{PLAYER}, your{BR}database has a lot{CONT}of space left.{PARA}Get out there and{BR}fill it up!	让你久等了！{PARA}{PLAYER}，你的数据库还有很多空位。{PARA}快出去把它填满吧！	
+data/phone/text/bill.asm:BillPhoneNearlyFullText#1	f53b4a0c18	Thanks for{BR}waiting!{PARA}{PLAYER}, your{BR}database is almost{CONT}overtaxed!{PARA}Maybe you should{BR}save your game?	让你久等了！{PARA}{PLAYER}，你的数据库快要装不下了！{PARA}要不要先记录一下游戏？	
+data/phone/text/bill.asm:BillPhoneFullText#1	1d5ae8ce73	Thanks for{BR}waiting!{PARA}{PLAYER}, your{BR}database is{CONT}overtaxed.	让你久等了！{PARA}{PLAYER}，你的数据库已经装不下了。	
+data/phone/text/bill.asm:BillPhoneNewlyFullText#1	93f13f72b6	Hi, {PLAYER}?{BR}It's me, Bill!{PARA}Thanks for using{BR}my Storage System.{PARA}That last #mon{BR}overtaxed my{CONT}systems!	喂，{PLAYER}吗？是我，正辉！{PARA}谢谢你使用我的寄放系统。{PARA}刚才那只宝可梦，把我的系统塞满了！	
+data/phone/text/bill.asm:BillWholePCFullText#1	b2b1909ee8	Wow, you filled{BR}a whole server.{PARA}You'll have to{BR}release #mon{CONT}to make space.	哇，你把整个服务器都装满了。{PARA}得放生一些宝可梦，才能腾出空间。	
+data/phone/text/bill.asm:BillFlushBySaving#1	5165fd8ac6	It needs to run{BR}garbage collection{CONT}before more use.{PARA}Save the game to{BR}continue using the{CONT}PC.{PARA}Do you want to{BR}save now?	要先清理一下系统垃圾，才能继续使用。{PARA}记录游戏之后，就可以接着用电脑了。{PARA}要现在记录吗？	
+data/phone/text/bill.asm:BillThankYouText#1	cbbea6b822	Thank you for{BR}using the PC{CONT}Storage System!	感谢使用电脑寄放系统！	
+data/phone/text/bill.asm:BillCallMeToSwitch#1	16f87c6b14	OK, I'll leave it{BR}alone.{PARA}Save the game if{BR}you change your{CONT}mind.	好，那我先不动它。{PARA}改变主意的话，就记录一下游戏。	
+data/phone/text/bill.asm:BillPhoneSecondBadgeText#1	08b6f98764	Hey there,{BR}trainers!{CONT}It's me, Bill!{PARA}I'm just calling to{BR}warn y'all about{CONT}Wonder Trading.{PARA}The machine has{BR}been unstable{CONT}recently, and my{PARA}repairs aren't{BR}quite complete.{PARA}So if you're in{BR}Goldenrod City,{PARA}be careful with{BR}Wonder Trading.{PARA}You might get a{BR}weird #mon{CONT}in exchange.{PARA}That's all.{BR}Buh-bye!	各位训练家，你们好啊！是我，正辉！{PARA}我打电话来，是要提醒大家注意奇迹交换。{PARA}机器最近不太稳定，{PARA}我还没有完全修好。{PARA}所以，要是到了满金市，{PARA}用奇迹交换的时候可要小心。{PARA}说不定会换来一只奇怪的宝可梦。{PARA}就是这样。拜拜啦！	

@@ -1,0 +1,28 @@
+key	en_hash	en	zh	note
+maps/DragonsDenB1F.asm:DragonsDenB1FClairTrigger.WaitText#1	618b81f089	Wait!	等一下！	
+maps/DragonsDenB1F.asm:DragonsDenB1FClairTrigger.GiveTMText#1	215e2f5b95	Clair: I'm sorry{BR}about this.{PARA}Here, take this as{BR}my apology.	小椿：这次的事，对不起。{PARA}拿去，算是我的赔礼。	
+maps/DragonsDenB1F.asm:DragonsDenB1FClairTrigger.DescribeDragonPulseText#1	692c59144e	That contains{BR}Dragon Pulse.{PARA}If you don't want{BR}it, you don't have{CONT}to take it.	里面是龙之波动。{PARA}你不想要的话，不拿也行。	
+maps/DragonsDenB1F.asm:DragonsDenShrineSignText#1	6938ebc92a	Dragon Shrine{PARA}A shrine honoring{BR}the dragon #mon{PARA}said to have lived{BR}in Dragon's Den.	龙之祠堂{PARA}祭祀相传曾栖息于龙穴的龙宝可梦	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.GiveEggText#1	e78f376870	…{BR}Listen.{PARA}The #mon I…{BR}took from the Lab…{PARA}It had an Egg.{BR}I don't need it.{CONT}Here. Take it.	……听着。{PARA}我从研究所……抢走的那只宝可梦……{PARA}带着一颗蛋。我用不着。给你，拿走。	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.DescribeEggText#1	7f73fbae7e	Humph. Are you{BR}through here?{PARA}Then stay out of{BR}my way.	哼。你没别的事了吧？{PARA}那就别挡我的路。	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.PartyAndBoxFullText#1	fd96aa5cba	Humph. You don't{BR}have any room…{CONT}Even in your Box…	哼。你没地方放了……连盒子里也没有……	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training1Text#1	22f2d046d0	…{BR}What? {PLAYER}?{PARA}…No, I won't{BR}battle you now…{PARA}My #mon aren't{BR}ready to beat you.{PARA}I can't push them{BR}too hard now.{PARA}I have to be dis-{BR}ciplined to become{PARA}the greatest #-{BR}mon trainer…	……什么？是{PLAYER}？{PARA}……不，现在我不跟你打……{PARA}我的宝可梦，还没强到能打败你。{PARA}现在不能太勉强它们。{PARA}想成为最强的宝可梦训练家，就必须沉得住气……	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training2Text#1	0389674b68	…{PARA}Whew…{PARA}Learn to stay out{BR}of my way…	……{PARA}呼……{PARA}学着点，别来挡我的路……	
+maps/DragonsDenB1F.asm:GenericTrainerDragonTamerDarin#1	8ee1ba6a1f	The Shrine ahead{BR}is home to the{PARA}Master of our{BR}dragon-user clan.{PARA}You're not allowed{BR}to just go in!	前面的祠堂，是我们龙之一族师父的住处。{PARA}不是随随便便就能进去的！	
+maps/DragonsDenB1F.asm:GenericTrainerDragonTamerDarin.SeenText#1	76e3389ae3	You! How dare you{BR}enter uninvited!	你！居然敢擅自闯进来！	
+maps/DragonsDenB1F.asm:GenericTrainerDragonTamerDarin.BeatenText#1	5b3734753d	S-strong!	好、好强！	
+maps/DragonsDenB1F.asm:GenericTrainerDragonTamerAdam#1	ccbf2affba	Not even the power{BR}of dragons could{CONT}stop you.{PARA}You may be the{BR}kind of trainer{PARA}our Master is{BR}looking for.	连龙的力量都挡不住你。{PARA}说不定，你就是我们师父在寻找的那种训练家。	
+maps/DragonsDenB1F.asm:GenericTrainerDragonTamerAdam.SeenText#1	aa3bdcf00f	You shouldn't be{BR}in here!	你不该到这里来！	
+maps/DragonsDenB1F.asm:GenericTrainerDragonTamerAdam.BeatenText#1	301fa57895	No! I was{BR}defeated!	不！我被打败了！	
+maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara1#1	e32fc1090d	Dan: Soon I'll{BR}get permission{PARA}from our Master to{BR}use dragons.{PARA}When I do, I'm{BR}going to become an{PARA}admirable dragon{BR}trainer and gain{PARA}our Master's{BR}approval.	阿丹：再过不久，师父就会允许我用龙了。{PARA}到那时候，我要成为出色的驯龙训练家，赢得师父的认可。	
+maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara1.SeenText#1	c95bfd73b4	Dan: I may not{BR}use dragons, but{CONT}I'm still strong!	阿丹：我虽然不用龙，但还是很强！	
+maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara1.BeatenText#1	dfbf27768e	Dan: You were{BR}even stronger!	阿丹：你比我更强！	
+maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara2#1	4bc794c80a	Cara: Dragons are{BR}difficult to{PARA}raise, and very{BR}powerful.{PARA}They're not for{BR}everyone.	卡拉：龙很难培育，力量又非常强大。{PARA}不是人人都能驾驭的。	
+maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara2.SeenText#1	84d11d9e51	Cara: Do you want{BR}to train dragons{CONT}too?	卡拉：你也想培育龙吗？	
+maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara2.BeatenText#1	4edbbb1cbc	Cara: Oh yikes,{BR}I lost!	卡拉：哎呀，我输了！	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1#1	d7a5f9e447	It was like having{BR}to battle Lance.	就像跟阿渡对战一样。	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1.SeenText#1	ebe14c3aee	It's a stranger we{BR}don't know.	来了个不认识的陌生人。	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1.BeatenText#1	4ff55cb92c	Ouchies.	好痛。	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	1b356a2e23	We'll tell on you.{PARA}Master will be{BR}angry with you.	我们要去告状。{PARA}师父会生你的气的。	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.SeenText#1	e8c765cb93	Who are you?	你是谁？	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.BeatenText#1	2301a05295	Meanie.	讨厌鬼。	

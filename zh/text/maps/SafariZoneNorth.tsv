@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/SafariZoneNorth.asm:GenericTrainerBattleGirlPadma#1	c58a8ca22f	If you throw your{BR}emotions into{PARA}training, you'll{BR}become strong!	把感情投入到训练里，就会变强！	
+maps/SafariZoneNorth.asm:GenericTrainerYoungsterTyler#1	936d644df9	#mon leap out{BR}when you least{CONT}expect it.	宝可梦会在你最想不到的时候跳出来。	
+maps/SafariZoneNorth.asm:GenericTrainerBeautyRachael#1	7a66712533	I was a Black Belt{BR}just one year ago.{PARA}The power of med-{BR}ical science is{PARA}amazing, wouldn't{BR}you say?	就在一年前，我还是个空手道王。{PARA}你不觉得，医学的力量真伟大吗？	ok 空手道王是训练家类别
+maps/SafariZoneNorth.asm:SafariZoneNorthTutorDoubleEdgeScript.TutorRefused#1	a2843afb84	Oh well.	好吧。	
+maps/SafariZoneNorth.asm:SafariZoneNorthTutorDoubleEdgeScript.NoSilverLeaf#1	d3920ea796	You don't have any{BR}Silver Leaves…	你没有银色叶子啊……	
+maps/SafariZoneNorth.asm:SafariZoneNorthTutorDoubleEdgeScript.TeachMove#1	a693ae37a4	There!{BR}Now your #mon{PARA}knows how to use{CONT}Double-Edge!	好了！你的宝可梦学会舍身冲撞了！	
+maps/SafariZoneNorth.asm:BattleGirlPadmaSeenText#1	689f6e6e8e	I spar with my{BR}#mon to improve{CONT}as a team!	我和宝可梦对练，让我们的团队变得更强！	
+maps/SafariZoneNorth.asm:BattleGirlPadmaBeatenText#1	83037273d6	We'll have to{BR}train harder!	我们得更加努力地训练！	
+maps/SafariZoneNorth.asm:YoungsterTylerSeenText#1	ff549afed1	You can find #-{BR}mon anywhere!{PARA}In grass, in{BR}water, in caves,{CONT}or up a tree!	到处都能找到宝可梦！{PARA}草丛里、水里、洞窟里，还有树上！	
+maps/SafariZoneNorth.asm:YoungsterTylerBeatenText#1	77f12a3061	I need to keep{BR}looking!	我得继续找！	
+maps/SafariZoneNorth.asm:BeautyRachaelSeenText#1	dfbf5f7211	My sundress is{BR}perfect for a day{CONT}in the Safari{CONT}Zone!	我的太阳裙，最适合来狩猎地带玩一天了！	
+maps/SafariZoneNorth.asm:BeautyRachaelBeatenText#1	1822781f77	It's not great{BR}for battling…	不过不太适合对战……	
+maps/SafariZoneNorth.asm:SafariZoneNorthCooltrainerFText#1	caa5201826	I caught a{BR}Chansey!{PARA}I'm so lucky!{BR}I'm going to teach{PARA}it to do a really{BR}powerful tackle.{PARA}Let me share my{BR}luck with you!	我捉到了一只吉利蛋！{PARA}我真幸运！我要教它使出超级厉害的撞击。{PARA}让你也沾沾我的好运！	
+maps/SafariZoneNorth.asm:Text_SafariZoneNorthTutorDoubleEdge#1	3dd348ee79	I'll teach your{BR}#mon how to{PARA}use Double-Edge{BR}for a Silver Leaf.	给我一片银色叶子，我就教你的宝可梦舍身冲撞。	
+maps/SafariZoneNorth.asm:Text_SafariZoneNorthTutorQuestion#1	6a77916dfa	Should I teach{BR}your #mon{CONT}Double-Edge?	要教你的宝可梦舍身冲撞吗？	
+maps/SafariZoneNorth.asm:SafariZoneNorthAreaSignText#1	e84df7604e	Safari Zone{BR}North Area	狩猎地带 北区	
+maps/SafariZoneNorth.asm:SafariZoneNorthRestHouseSignText#1	33f4aa3f8f	Rest House	休息小屋	
+maps/SafariZoneNorth.asm:SafariZoneNorthTrainerTips1SignText#1	0efc0d8cd9	Trainer Tips{PARA}Moves of the same{BR}type can be{CONT}physical, special,{CONT}or status-based.	训练家小知识{PARA}同一属性的招式，也分物理、特殊和变化三种。	
+maps/SafariZoneNorth.asm:SafariZoneNorthTrainerTips2SignText#1	ae8fc3cb33	Trainer Tips{PARA}#mon hide in{BR}tall grass!{PARA}Zigzag through{BR}grassy areas to{CONT}flush them out.	训练家小知识{PARA}宝可梦藏在高高的草丛里！{PARA}在草丛里左右来回走，把它们引出来吧。	
+maps/SafariZoneNorth.asm:SafariZoneNorthTrainerTips3SignText#1	53203e63b3	Trainer Tips{PARA}The rest of the{BR}sign has been{CONT}torn away…	训练家小知识{PARA}告示牌剩下的部分被撕掉了……	

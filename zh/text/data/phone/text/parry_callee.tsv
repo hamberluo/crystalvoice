@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/parry_callee.asm:ParryAnswerPhoneText#1	247a691309	Yup, yup!{BR}It's {RAM:wStringBuffer3}!{PARA}Hah, and here's{BR}{PLAYER}!	对对！我是{RAM:wStringBuffer3}！{PARA}哈，是{PLAYER}啊！	
+data/phone/text/parry_callee.asm:ParryAnswerPhoneDayText#1	247a691309	Yup, yup!{BR}It's {RAM:wStringBuffer3}!{PARA}Hah, and here's{BR}{PLAYER}!	对对！我是{RAM:wStringBuffer3}！{PARA}哈，是{PLAYER}啊！	
+data/phone/text/parry_callee.asm:ParryAnswerPhoneNiteText#1	247a691309	Yup, yup!{BR}It's {RAM:wStringBuffer3}!{PARA}Hah, and here's{BR}{PLAYER}!	对对！我是{RAM:wStringBuffer3}！{PARA}哈，是{PLAYER}啊！	
+data/phone/text/parry_callee.asm:ParryGreetText#1	1f1b1db056	{PLAYER}, it's{BR}{RAM:wStringBuffer3}!{PARA}Have you had a{BR}proper breakfast?	{PLAYER}，我是{RAM:wStringBuffer3}！{PARA}早饭有没有好好吃？	
+data/phone/text/parry_callee.asm:ParryGreetDayText#1	0719dcda2f	{PLAYER}, it's{BR}{RAM:wStringBuffer3}!{PARA}Have you had a{BR}proper lunch?	{PLAYER}，我是{RAM:wStringBuffer3}！{PARA}午饭有没有好好吃？	
+data/phone/text/parry_callee.asm:ParryGreetNiteText#1	e5a975fdcf	{PLAYER}, it's{BR}{RAM:wStringBuffer3}!{PARA}Have you had a{BR}proper dinner?	{PLAYER}，我是{RAM:wStringBuffer3}！{PARA}晚饭有没有好好吃？	
+data/phone/text/parry_callee.asm:ParryGenericText#1	80d8022952	Are your #mon{BR}looking good?{PARA}My {RAM:wStringBuffer4} and{BR}me--we're looking{PARA}mighty dandy!{BR}Hahahah!	你的宝可梦还好吧？{PARA}我跟{RAM:wStringBuffer4}啊，好得不能再好了！{PARA}哈哈哈哈！	

@@ -1,0 +1,40 @@
+key	en_hash	en	zh	note
+maps/Route43.asm:Route43SightseerfScript.AfterText2#1	640fc9d2a8	I love visiting{BR}new places and{PARA}challenging every{BR}trainer there.{PARA}I'll keep looking{BR}for strong train-{CONT}ers like you.	我最喜欢去没去过的地方，挑战那里所有的训练家。{PARA}我会继续寻找像你这样厉害的训练家。	
+maps/Route43.asm:Route43SightseerfScript.IntroText#1	b77f389730	I'm seeking out{BR}strong trainers{PARA}in Johto, but I{BR}haven't found any.{PARA}Hmmm… You seem{BR}promising.{PARA}I can see it in{BR}your eyes.{PARA}Let's battle--but{BR}first, I want to{PARA}see you conquer{BR}this route by{PARA}beating everyone{BR}else.	我在城都寻找厉害的训练家，可是一个也没找到。{PARA}嗯……你看起来很有希望。从你的眼神就看得出来。{PARA}我们来对战吧！不过在那之前，{PARA}我想看你打败其他所有人，征服这条道路。	
+maps/Route43.asm:Route43SightseerfScript.QuestionText#1	e12e92f04b	Excellent! Time to{BR}test my new stra-{CONT}tegy…{PARA}Ready for a{BR}battle?	太棒了！终于可以试试我的新战术了……{PARA}准备好对战了吗？	
+maps/Route43.asm:Route43SightseerfScript.RefusedText#1	f75ddece28	Aw… I was so{BR}anxious!{PARA}Don't make me{BR}wait!	啊……人家都等不及了！{PARA}别让我等太久哦！	
+maps/Route43.asm:Route43SightseerfScript.SeenText#1	77fb3ff4ea	Let's see how{BR}strong Johto's{CONT}trainers can be.{PARA}Face my Flame Orb{BR}strategy!	让我看看，城都的训练家能有多强。{PARA}接招吧，我的火焰宝珠战术！	
+maps/Route43.asm:Route43SightseerfScript.BeatenText#1	dc8640532f	Awesome! ♥	太厉害了！♥	
+maps/Route43.asm:Route43SightseerfScript.AfterText1#1	01699a9d05	Wow! I've finally{BR}found what I was{CONT}looking for!{PARA}I'll give you a{BR}Flame Orb, but{PARA}please be careful{BR}if you give it to{CONT}a #mon.	哇！我终于找到我要找的人了！{PARA}送你一个火焰宝珠。{PARA}不过，让宝可梦携带的时候要小心哦。	
+maps/Route43.asm:GenericTrainerBreederJody#1	86233baf5c	A baby #mon{BR}can sometimes{PARA}inherit a move{BR}from its father,{PARA}even one that it{BR}wouldn't normally{CONT}learn.	宝可梦宝宝有时会继承爸爸的招式，{PARA}就连平常学不会的招式也可以。	
+maps/Route43.asm:GenericTrainerSrandjrIvyandamy1#1	616abf6e80	Ivy: I don't want{BR}my junior to think{CONT}I can't help her.	艾薇：我可不想让学妹觉得，我帮不了她。	
+maps/Route43.asm:GenericTrainerSrandjrIvyandamy2#1	9d00e61a14	Amy: I hope my{BR}senior noticed{CONT}how hard I tried.	艾米：希望学姐看到了我有多努力。	
+maps/Route43.asm:GenericTrainerCamperSpencer#1	2b061817de	What is going on{BR}at Lake of Rage?{PARA}We were planning{BR}to camp there.	愤怒之湖到底出了什么事？{PARA}我们本来打算去那里露营的。	
+maps/Route43.asm:GenericTrainerPokemaniacBen#1	a382e22781	What else do I{BR}like besides{CONT}#mon?{PARA}Mary on the radio.{BR}I bet she's cute!	除了宝可梦，我还喜欢什么？{PARA}电台的胡桃。她一定很可爱！	ok DJ Mary
+maps/Route43.asm:GenericTrainerPokemaniacRon#1	7f76fa8235	It's OK for people{BR}to like different{CONT}types of #mon.{PARA}#mon isn't just{BR}about having the{CONT}most powerful one.	每个人喜欢的宝可梦不一样，这没什么不好。{PARA}玩宝可梦，又不是只看谁的最强。	
+maps/Route43.asm:GenericTrainerFisherMarvin#1	9c74a14002	Kurt's Lure Ball{BR}is the best for{PARA}catching hooked{BR}#mon.{PARA}It's much more{BR}effective than a{CONT}Ultra Ball.	要捉钓上来的宝可梦，钢铁师傅做的诱饵球是最好的。{PARA}比高级球管用多了。	
+maps/Route43.asm:PicnickerTiffany1Script.NoClefairy#1	7d8f61ad34	Isn't my Clefairy{BR}just the most{CONT}adorable thing?	我的皮皮是不是可爱得不得了？	
+maps/Route43.asm:PokemaniacBenSeenText#1	439b217dc7	I love #mon!{PARA}That's why I{BR}started--and why{PARA}I'll keep on col-{BR}lecting #mon!	我最爱宝可梦了！{PARA}所以我才开始收集，以后也会一直收集下去！	
+maps/Route43.asm:PokemaniacBenBeatenText#1	0954075144	How could you do{BR}this to me?	你怎么可以这样对我？	
+maps/Route43.asm:PokemaniacBrent1SeenText#1	ba435e2a9f	Hey! Do you have{BR}any rare #mon?	喂！你有没有稀有的宝可梦？	
+maps/Route43.asm:PokemaniacBrent1BeatenText#1	d50de0da6c	Oh, my poor #-{BR}mon! Darlings!	哦，我可怜的宝可梦！我的宝贝们！	
+maps/Route43.asm:PokemaniacBrentAfterBattleText#1	ee55c3776c	I'd be happy just{BR}to own a single{CONT}rare #mon.	哪怕只有一只稀有的宝可梦，我也心满意足了。	
+maps/Route43.asm:PokemaniacRonSeenText#1	9a853f73c4	Would you get{BR}this?{PARA}Some {RIVAL} guy{BR}made fun of my{CONT}#mon!{PARA}Darn it! My #-{BR}mon's great!	你说气不气人？{PARA}有个叫{RIVAL}的家伙，笑话我的宝可梦！{PARA}可恶！我的宝可梦明明很棒！	
+maps/Route43.asm:PokemaniacRonBeatenText#1	d9f9984e9b	My Nidoking did{BR}pretty right on!	我的尼多王表现得很不错嘛！	
+maps/Route43.asm:FisherMarvinSeenText#1	54112d4d79	I'm in a slump.{PARA}Maybe it's the{BR}gear I'm using.{PARA}Let's battle for a{BR}change of pace!	我最近状态很差。{PARA}可能是钓具的问题。{PARA}来对战，换换心情吧！	
+maps/Route43.asm:FisherMarvinBeatenText#1	f47ea7ff28	I lost, but I feel{BR}better anyway.	虽然输了，不过心情好多了。	
+maps/Route43.asm:CamperSpencerSeenText#1	59f9620b25	I can do so much{BR}with my #mon--{CONT}it's super fun!	有了宝可梦，什么都能做，开心极了！	
+maps/Route43.asm:CamperSpencerBeatenText#1	d5e820e6e5	Losing isn't fun{BR}at all…	输了可一点都不开心……	
+maps/Route43.asm:PicnickerTiffany1SeenText#1	5dff0db817	Are you going to{BR}Lake of Rage too?{PARA}Let's play for a{BR}little while!	你也要去愤怒之湖吗？{PARA}陪我玩一会儿吧！	
+maps/Route43.asm:PicnickerTiffany1BeatenText#1	662c49d7ad	I played too much!	玩过头了！	
+maps/Route43.asm:PicnickerTiffanyWantsPicnicText#1	e101b342cc	I'm having a pic-{BR}nic with #mon.{PARA}Won't you join us?	我在跟宝可梦一起野餐。{PARA}你要不要也来？	
+maps/Route43.asm:BreederJodySeenText#1	4667f278f2	I bred my #mon{BR}so they know{CONT}special moves!	我的宝可梦是我培育出来的，所以会特别的招式！	
+maps/Route43.asm:BreederJodyBeatenText#1	32e8d8c5a6	I lost anyway!	结果还是输了！	
+maps/Route43.asm:SrandjrIvyandamy1SeenText#1	94b1c3c4a5	Ivy: I'll show my{BR}junior how it's{CONT}done!	艾薇：让我给学妹示范一下！	
+maps/Route43.asm:SrandjrIvyandamy1BeatenText#1	50b9383a16	Ivy: You embarass-{BR}ed me in front of{CONT}my junior…	艾薇：你害我在学妹面前丢脸了……	
+maps/Route43.asm:SrandjrIvyandamy2SeenText#1	a0175e5107	Amy: A trainer!{BR}Senior, please{CONT}help me win!	艾米：是训练家！学姐，帮我赢下来吧！	
+maps/Route43.asm:SrandjrIvyandamy2BeatenText#1	daffde5f7e	Amy: We couldn't{BR}do it…	艾米：我们没能做到……	
+maps/Route43.asm:Route43Sign1Text#1	cf033bc389	Route 43{PARA}Lake of Rage -{BR}Mahogany Town	43号道路{PARA}愤怒之湖～卡吉镇	
+maps/Route43.asm:Route43Sign2Text#1	cf033bc389	Route 43{PARA}Lake of Rage -{BR}Mahogany Town	43号道路{PARA}愤怒之湖～卡吉镇	
+maps/Route43.asm:Route43TrainerTipsText#1	122b385e57	Trainer Tips{PARA}All #mon have{BR}pros and cons{PARA}depending on their{BR}types.{PARA}If their types{BR}differ, a higher-{PARA}level #mon may{BR}lose in battle.{PARA}Learn which types{BR}are strong and{PARA}weak against your{BR}#mon's type.	训练家小知识{PARA}宝可梦因属性不同，各有长处和短处。{PARA}属性不利的时候，等级更高的宝可梦也可能会输。{PARA}记住哪些属性克制自己的宝可梦，哪些又被它克制吧。	
+maps/Route43.asm:Route43AdvancedTipsText#1	9d6a0bb5ee	Advanced Tips!{PARA}A #mon can pass{BR}down its nature{CONT}via inheritance{PARA}if it is holding{BR}an Everstone!{PARA}A Destiny Knot can{BR}pass down all of{CONT}its potential!{PARA}The six Power{BR}items can pass{PARA}down potential in{BR}their one stat!{PARA}And an Ability{BR}Cap can increase{PARA}the chances of{BR}offspring with a{CONT}hidden Ability!	进阶小知识！{PARA}携带不变之石的宝可梦，能把性格遗传给孩子！{PARA}红线能把所有的个体值都遗传下去！{PARA}六种力量系列道具，能遗传各自对应的那项个体值！{PARA}而特性胶囊能让孩子更容易拥有隐藏特性！	ok potential=个体值

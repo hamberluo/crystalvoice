@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/beth_callee.asm:BethAnswerPhoneText#1	21c35c2523	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}Oh, {PLAYER}.{BR}Good morning.{PARA}	喂，我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}，早上好。	
+data/phone/text/beth_callee.asm:BethAnswerPhoneDayText#1	7a8b137a0e	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}Oh. Hi, {PLAYER}.	喂，我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}，你好。	
+data/phone/text/beth_callee.asm:BethAnswerPhoneNiteText#1	28f1fa6114	Hello, this is{BR}{RAM:wStringBuffer3}.{PARA}Oh, {PLAYER}.{BR}Good evening.	喂，我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}，晚上好。	
+data/phone/text/beth_callee.asm:BethGreetText#1	bbce49d9da	Good morning,{BR}{PLAYER}!{PARA}This is {RAM:wStringBuffer3}.{BR}Were you sleeping?	早上好，{PLAYER}！{PARA}我是{RAM:wStringBuffer3}。你刚才在睡觉吗？	
+data/phone/text/beth_callee.asm:BethGreetDayText#1	bf51a733d4	{PLAYER}, hi!{BR}This is {RAM:wStringBuffer3}.{PARA}Do you have some{BR}time?	{PLAYER}，你好！我是{RAM:wStringBuffer3}。{PARA}你现在有空吗？	
+data/phone/text/beth_callee.asm:BethGreetNiteText#1	be1c930f36	Hi, {PLAYER}.{BR}Good evening.{PARA}This is {RAM:wStringBuffer3}.{PARA}I hope you were{BR}awake.	{PLAYER}，晚上好。{PARA}我是{RAM:wStringBuffer3}。{PARA}希望没有吵醒你。	
+data/phone/text/beth_callee.asm:BethGenericText#1	39ae09835c	Are you the kind{BR}of person who goes{PARA}to #mon Centers{BR}often?{PARA}I go every day.{BR}Watching out for{PARA}the health of your{BR}#mon is a basic{PARA}part of being a{BR}#mon trainer.	你经常去宝可梦中心吗？{PARA}我每天都去。{PARA}照顾好宝可梦的健康，{PARA}是宝可梦训练家的基本功。	

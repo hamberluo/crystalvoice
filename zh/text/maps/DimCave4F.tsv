@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/DimCave4F.asm:DimCave4FSetUpStoneTable.Boulder#1	33f16ee1d0	The boulder fell{BR}through.	大石头掉下去了。	
+maps/DimCave4F.asm:GenericTrainerScientistJoseph#1	f02d4c0e7b	Water underground{BR}leaves behind{CONT}mineral deposits.{PARA}Humans mine for{BR}them, and microbes{CONT}feed on them.	地下水会留下矿物沉积。{PARA}人类来开采矿物，微生物拿它当养分。	
+maps/DimCave4F.asm:GenericTrainerScientistJoseph.SeenText#1	8ca1b91115	I'm studying the{BR}ancient microbes{PARA}preserved in these{BR}rocks.	我在研究保存在这些岩石里的古代微生物。	
+maps/DimCave4F.asm:GenericTrainerScientistJoseph.BeatenText#1	6a82a48eed	It feels good to{BR}get out of the lab{CONT}and do some field{CONT}work.	走出研究室，到野外做做考察，感觉真好。	
+maps/DimCave4F.asm:GenericTrainerScientistNigel#1	ed1da79162	The flowing water{BR}pushes through a{CONT}water wheel to{PARA}energize a series{BR}of generators,{PARA}turning kinetic{BR}energy into elec-{CONT}trical energy.{PARA}Fascinating,{BR}right?	流水推动水车，给一连串的发电机提供动力，{PARA}把动能转换成电能。{PARA}很神奇，对吧？	
+maps/DimCave4F.asm:GenericTrainerScientistNigel.SeenText#1	2c9611c914	How do we get pow-{BR}er out of water?{PARA}I'll tell you if{BR}you can beat me.	怎样用水来发电呢？{PARA}你能打败我，我就告诉你。	
+maps/DimCave4F.asm:GenericTrainerScientistNigel.BeatenText#1	50c92ab0b8	Yikes! OK, I'll{BR}tell you.	哎呀！好吧，我告诉你。	
+maps/DimCave4F.asm:DimCave4FSuper_nerdText#1	b238d22a03	I'm walking along{BR}the tracks, just{PARA}like in that{BR}movie!{PARA}…Except I'm in a{BR}cave… all alone…{PARA}…This isn't fun{BR}anymore.	我正沿着铁轨走，就像那部电影一样！{PARA}……只不过是在洞窟里……孤零零的一个人……{PARA}……这下不好玩了。	

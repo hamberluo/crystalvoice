@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/MoveManiacsHouse.asm:MoveReminderIntroText#1	8fb5bc470e	Me? I'm the{BR}Move Maniac.{PARA}I'll make your{BR}#mon remember{PARA}a move if you'll{BR}trade me a{CONT}Gold Leaf!	我吗？我是招式狂。{PARA}只要你拿一片金色叶子来换，我就让你的宝可梦想起招式！	
+maps/MoveManiacsHouse.asm:MoveReminderPromptText#1	162c0d80b6	Do you want me to{BR}teach one of your{CONT}#mon a move?	要让我教你的一只宝可梦招式吗？	
+maps/MoveManiacsHouse.asm:MoveReminderWhichMonText#1	664a122ecd	Yay! Which #mon{BR}needs tutoring?	太好了！要教哪只宝可梦？	
+maps/MoveManiacsHouse.asm:MoveReminderNoGoldLeafText#1	bc4aab6e75	Huh? You don't{BR}have any Gold{CONT}Leaves.{PARA}Sometimes you can{BR}find them on wild{CONT}Bellsprout.	咦？你没有金色叶子啊。{PARA}野生的喇叭芽身上，有时候会带着哦。	
+maps/MoveManiacsHouse.asm:MoveReminderNoMovesText#1	aa22c6ed8a	Sorry… There isn't{BR}any move I can{PARA}make that #mon{BR}remember.	抱歉……没有什么招式，能让那只宝可梦想起来。	
+maps/MoveManiacsHouse.asm:MoveReminderCancelText#1	16b2b1efa1	If your #mon{BR}needs to learn a{PARA}move, come back{BR}with a Gold Leaf!	要是你的宝可梦需要学招式，就带着金色叶子再来吧！	

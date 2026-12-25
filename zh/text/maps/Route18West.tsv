@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/Route18West.asm:GenericTrainerBikerCharles#1	b98e4d8344	Reckless driving{BR}causes accidents!{CONT}Take it easy!	横冲直撞会出事故的！慢慢骑！	
+maps/Route18West.asm:BikerCharlesSeenText#1	703907b456	We're fearless{BR}highway stars!	我们是无所畏惧的公路之星！	Highway Star，Deep Purple 的歌
+maps/Route18West.asm:BikerCharlesBeatenText#1	d498491858	Arrrgh! Crash and{BR}burn!	啊啊啊！翻车了！	
+maps/Route18West.asm:Route18WestBikeWarningText#1	c031fe95b1	You have to be on{BR}a Bicycle to go{CONT}on Cycling Road!	必须骑自行车才能进入自行车道！	

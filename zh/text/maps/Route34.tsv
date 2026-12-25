@@ -1,0 +1,49 @@
+key	en_hash	en	zh	note
+maps/Route34.asm:GenericTrainerBreederJulie#1	7f8b517277	One of my #mon{BR}has an Adamant{PARA}nature. Another{BR}has a Lax nature.{PARA}It seems to make{BR}a difference in{CONT}battle.	我的宝可梦里，有一只性格固执，另一只性格乐天。{PARA}对战的时候，好像会有不同呢。	
+maps/Route34.asm:Route34RichBoyIrvingScript.AfterText2#1	8cb5456445	There are some{BR}things that money{CONT}can't buy.	有些东西，是用钱买不到的。	
+maps/Route34.asm:Route34RichBoyIrvingScript.IntroText#1	4e4d6a3019	I don't need to{BR}gamble for Coins.{PARA}I'm rich, so I{BR}bought my #-{CONT}mon with cash!{PARA}They're strong{BR}enough that we{CONT}beat Azalea's Gym!{PARA}You want to battle{BR}them? Fine--just{PARA}beat everyone else{BR}here first!{PARA}Even the Officer,{BR}although she may{PARA}not battle you{BR}until night.	我用不着靠赌博赚代币。{PARA}我有钱，所以宝可梦都是用现金买来的！{PARA}它们强得很，我们连桧皮道馆都赢了！{PARA}想跟它们对战？行啊，先把这里的其他人全打败！{PARA}那位警察也算在内，{PARA}不过她可能要到晚上才肯跟你对战。	
+maps/Route34.asm:Route34RichBoyIrvingScript.QuestionText#1	16e6da15c9	You really did it!{BR}Well then,{CONT}noblesse oblige.{PARA}Are you ready to{BR}fight my top-shelf{CONT}team?	你还真做到了！那好，贵人自当言而有信。{PARA}准备好跟我的顶级队伍对战了吗？	
+maps/Route34.asm:Route34RichBoyIrvingScript.RefusedText#1	26fcd37bff	Not so desperate{BR}for prize money{CONT}after all?	原来你也没那么想要奖金啊？	
+maps/Route34.asm:Route34RichBoyIrvingScript.SeenText#1	a45ce23210	I'm a cut above{BR}the commoners{CONT}you beat here!	我跟你在这里打败的那些平民，可不是一个档次！	
+maps/Route34.asm:Route34RichBoyIrvingScript.BeatenText#1	34dcdfef3f	No! My money{BR}wasn't enough…	不！我的钱还不够多……	
+maps/Route34.asm:Route34RichBoyIrvingScript.AfterText1#1	48a99e98ca	You've clearly{BR}earned this item.{PARA}Sell it and go on{BR}a shopping spree,{PARA}or keep it as a{BR}memento of our{CONT}battle.	这个道具，是你凭实力赢来的。{PARA}卖了它去痛快购物也好，{PARA}留着当对战的纪念也好，随你。	
+maps/Route34.asm:GenericTrainerPokefanmBrandon#1	fd7e7d1ae2	My #mon knew{BR}moves I didn't{CONT}know it had.{PARA}That confounded me{BR}to no end!	我的宝可梦，用出了我都不知道它会的招式。{PARA}把我彻底弄糊涂了！	
+maps/Route34.asm:TrainerCooltrainerfIrene.Script#1	50a5c12342	Irene: My sister{BR}Kate will get you{CONT}for this!	艾琳：我姐姐凯特会替我报仇的！	
+maps/Route34.asm:TrainerCooltrainerfJenn.Script#1	027133c07b	Jenn: Don't get{BR}cocky! My sister{CONT}Kate is tough!	小珍：别得意！我姐姐凯特可厉害了！	
+maps/Route34.asm:CooltrainerfKateAfterText#1	8af6a4e4c0	Kate: I'm sorry we{BR}jumped you.{PARA}We never expected{BR}anyone to find us{PARA}here. You sure{BR}startled us.	凯特：对不起，突然找你麻烦。{PARA}我们没想到会有人发现这里，真是吓了一跳。	
+maps/Route34.asm:Route34LyraText_Grandpa#1	8e719914a5	Lyra: Grandpa!	琴音：爷爷！	
+maps/Route34.asm:Route34LyraGoodWorkText#1	d02a0fda99	Lyra: Good work,{BR}Grandpa!{PARA}The #mon you{BR}raised for me is{CONT}healthy as can be!{PARA}You look fit,{BR}too!	琴音：爷爷，辛苦啦！{PARA}你帮我培育的宝可梦，健康得不得了！{PARA}你看起来也很硬朗！	
+maps/Route34.asm:Route34LyraGreetingText#1	51f9f40e1b	Lyra: Hi, {PLAYER}!	琴音：嗨，{PLAYER}！	
+maps/Route34.asm:Route34LyraIntroductionText#1	7e73336206	Grandpa, this is{BR}my friend!{PARA}{PLAYER} is quite{BR}good at raising{CONT}#mon.{PARA}Well, not as good{BR}as you, of course!	爷爷，这是我的朋友！{PARA}{PLAYER}很会培育宝可梦哦。{PARA}当然啦，还比不上爷爷你！	
+maps/Route34.asm:Route34LyraChallengeText#1	8804605e80	{PLAYER}, why don't{BR}we show Grandpa{CONT}how good you are?	{PLAYER}，让爷爷看看你有多厉害吧，怎么样？	
+maps/Route34.asm:Route34LyraWinText#1	33a5809807	You're even better{BR}than I thought!	你比我想的还要厉害！	
+maps/Route34.asm:Route34LyraLossText#1	8400135b35	Well, you're still{BR}getting better…	嗯，你还在进步呢……	
+maps/Route34.asm:Route34LyraFollowMeText#1	7d67de2cc5	Lyra: Let me{BR}introduce you to{CONT}Grandma, too!	琴音：我也带你去见见我奶奶！	
+maps/Route34.asm:BreederJulieSeenText#1	188c2c1549	This is where I{BR}train my baby{CONT}#mon!	我在这里训练我年幼的宝可梦！	
+maps/Route34.asm:BreederJulieBeatenText#1	1e77b958fe	Beaten by a{BR}passing stranger!	居然输给了一个过路人！	
+maps/Route34.asm:CamperTodd1SeenText#1	b07bec3b96	I'm confident in{BR}my ability to{CONT}raise #mon.{PARA}Want to see?	说到培育宝可梦，我很有自信。{PARA}想见识一下吗？	
+maps/Route34.asm:CamperTodd1BeatenText#1	2d893f87bc	Did I screw up my{BR}training?	难道是我培育的方法不对？	
+maps/Route34.asm:CamperTodd1AfterText#1	05f8faa4e6	Maybe I should{BR}take one to a Day-{PARA}Care. Or maybe use{BR}some items…	也许该送一只去培育屋。或者，用些道具……	
+maps/Route34.asm:CamperToddSaleText#1	1bac703d60	Shopping under the{BR}sky!{PARA}It feels so nice{BR}up on a rooftop.	在天空下购物！{PARA}在顶楼感觉真舒服。	
+maps/Route34.asm:PicnickerGina1SeenText#1	e24faab88b	Are you a trainer?{PARA}Let's have a{BR}practice battle.	你是训练家吗？{PARA}我们来场练习对战吧。	
+maps/Route34.asm:PicnickerGina1BeatenText#1	370b65d2ed	Oh, no! I just{BR}can't win…	啊，不！怎么都赢不了……	
+maps/Route34.asm:PicnickerGina1AfterText#1	76fa3b390c	You're too strong{BR}to be a practice{CONT}partner.	你太强了，没办法当练习的对手。	
+maps/Route34.asm:OfficerfMaraSeenText#1	eb42b197b0	Who goes there?{BR}What are you up{CONT}to?	是谁？你在干什么？	
+maps/Route34.asm:OfficerfMaraWinText#1	1c4b57f103	You're a tough{BR}little kid.	你这孩子真厉害。	
+maps/Route34.asm:OfficerfMaraAfterText#1	e0a31afac7	Yes, I see nothing{BR}wrong today. You{PARA}be good and stay{BR}out of trouble.	嗯，看来今天一切正常。{PARA}你要乖乖的，别惹麻烦哦。	
+maps/Route34.asm:OfficerfMaraDaytimeText#1	dac5da4461	I'm on patrol for{BR}suspicious indi-{CONT}viduals.	我正在巡逻，看看有没有可疑的人。	
+maps/Route34.asm:PokefanmBrandonSeenText#1	68f8b1c266	I just got my{BR}#mon back from{CONT}Day-Care.{PARA}Let's see how much{BR}stronger it got!	我刚把宝可梦从培育屋接回来。{PARA}来看看它变强了多少！	
+maps/Route34.asm:PokefanmBrandonBeatenText#1	2970e9252f	Why does it end{BR}this way?	为什么会是这种结局？	
+maps/Route34.asm:CooltrainerfIreneSeenText#1	aa57464d58	Irene: Kyaaah!{BR}Someone found us!	艾琳：呀啊！有人发现我们了！	
+maps/Route34.asm:CooltrainerfIreneBeatenText#1	078bb13e31	Irene: Ohhh!{BR}Too strong!	艾琳：哦哦！太强了！	
+maps/Route34.asm:CooltrainerfIreneAfterText2#1	eb13187fb3	Irene: Isn't this{BR}beach great?{PARA}It's our secret{BR}little getaway!	艾琳：这片海滩很棒吧？{PARA}是我们的秘密度假地哦！	
+maps/Route34.asm:CooltrainerfJennSeenText#1	54745c1172	Jenn: You can't{BR}beat Irene and go{CONT}unpunished!	小珍：打败了艾琳，别想就这么算了！	
+maps/Route34.asm:CooltrainerfJennBeatenText#1	2d06092cf2	Jenn: So sorry,{BR}Irene! Sis!	小珍：对不起，艾琳！姐姐！	
+maps/Route34.asm:CooltrainerfJennAfterText2#1	6ea6530778	Jenn: Sunlight{BR}makes your body{CONT}stronger.	小珍：晒太阳会让身体更强壮哦。	
+maps/Route34.asm:CooltrainerfKateSeenText#1	854f1c5727	Kate: You sure{BR}were mean to my{CONT}little sisters!	凯特：你欺负了我的两个妹妹，真过分！	
+maps/Route34.asm:CooltrainerfKateBeatenText#1	f619344eba	Kate: No! I can't{BR}believe I lost.	凯特：不！真不敢相信，我居然输了。	
+maps/Route34.asm:CooltrainerfKateOfferPowerHerbText#1	78ea75b2a0	Kate: You're too{BR}strong. I didn't{CONT}stand a chance.{PARA}Here. You deserve{BR}this.	凯特：你太强了，我根本不是对手。{PARA}来，这是你应得的。	
+maps/Route34.asm:Route34SignText#1	816fb3d217	Route 34{PARA}Goldenrod City -{BR}Azalea Town{PARA}Ilex Forest{BR}Somewhere Between	34号道路{PARA}满金市～桧皮镇{PARA}途中经过栎树林	
+maps/Route34.asm:Route34TrainerTipsText#1	04a53c3387	Trainer Tips{PARA}Berry trees grow{BR}new Berries{CONT}every day.{PARA}Make a note of{BR}which trees bear{CONT}which Berries.	训练家小知识{PARA}树果树每天都会结出新的树果。{PARA}记下哪棵树会结哪种树果吧。	
+maps/Route34.asm:Route34AdvancedTipsSignText#1	f3b5b0fc4c	Advanced Tips!{PARA}Some #mon have{BR}inherent potential{PARA}to be stronger{BR}than others!{PARA}But all #mon{BR}can put in effort{CONT}during battle, or{PARA}take vitamins,{BR}to gain strength!	进阶小知识！{PARA}有些宝可梦的潜力，天生就比别的高！{PARA}不过，不管哪只宝可梦，都可以在对战中努力，{PARA}或者服用增强剂，让自己变强！	
+maps/Route34.asm:DayCareSignText#1	18738a852f	Day-Care{PARA}Let Us Raise Your{BR}#mon For You!	培育屋{PARA}宝可梦就交给我们来培育吧！	

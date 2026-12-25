@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.CheckHiddenPower#1	db6e591da2	I can sense it…{PARA}Your {RAM:wStringBuffer3}{BR}has a Hidden Power{CONT}of {RAM:wStringBuffer1}!	我感觉到了……{PARA}你的{RAM:wStringBuffer3}，觉醒力量是{RAM:wStringBuffer1}属性！	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Egg#1	3d8a470bda	An Egg has not yet{BR}developed a Hidden{CONT}Power…	蛋还没有发展出觉醒力量……	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Text1#1	8a4e98249e	…You have strayed{BR}far…{PARA}Here I have medi-{BR}tated. Inside me,{PARA}a new power has{BR}been awakened.{PARA}Let me share my{BR}power with your{CONT}#mon.{PARA}Take this, child.	……你已走到了很远的地方……{PARA}我在此冥想。在我体内，一股新的力量觉醒了。{PARA}让我把这力量，分享给你的宝可梦。{PARA}收下吧，孩子。	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Text2#1	69571d3786	Do you see it? It{BR}is Hidden Power!{PARA}It draws out the{BR}power of #mon{CONT}for attacking.{PARA}Remember this: its{BR}type depends on{CONT}the #mon{CONT}using it.	看见了吗？这就是觉醒力量！{PARA}它能引出宝可梦的力量，用来攻击。{PARA}记住，它的属性，会随着使用它的宝可梦而不同。	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Text3#1	f34961c627	Shall I divine{BR}the Hidden Power{CONT}of your #mon?	要我占一占你宝可梦的觉醒力量吗？	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Text4#1	ef51768060	I am meditating…	我正在冥想……	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Text5#1	1b91eabb82	Which #mon's{BR}Hidden Power{CONT}should I find?	要占哪只宝可梦的觉醒力量？	
+maps/LakeOfRageHiddenPowerHouse.asm:HiddenPowerGuy.Text7#1	11b088c94d	…Very well…	……好吧……	

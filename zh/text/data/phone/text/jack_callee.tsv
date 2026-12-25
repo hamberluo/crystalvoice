@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/jack_callee.asm:JackAnswerPhoneText#1	b737aff6a9	Hello. This is{BR}{RAM:wStringBuffer3}…{PARA}Good morning,{BR}{PLAYER}!	你好。我是{RAM:wStringBuffer3}……{PARA}早上好，{PLAYER}！	
+data/phone/text/jack_callee.asm:JackAnswerPhoneDayText#1	ebb3bc6d03	Hello. This is{BR}{RAM:wStringBuffer3}…{PARA}How's it going,{BR}{PLAYER}?	你好。我是{RAM:wStringBuffer3}……{PARA}最近怎么样，{PLAYER}？	
+data/phone/text/jack_callee.asm:JackAnswerPhoneNiteText#1	b1993e9e4f	Hello. This is{BR}{RAM:wStringBuffer3}…{PARA}Good evening,{BR}{PLAYER}!	你好。我是{RAM:wStringBuffer3}……{PARA}晚上好，{PLAYER}！	
+data/phone/text/jack_callee.asm:JackGreetText#1	18800a685d	{PLAYER}, good{BR}morning!{PARA}It's me, {RAM:wStringBuffer3}.{BR}How are you doing?	{PLAYER}，早上好！{PARA}是我，{RAM:wStringBuffer3}。你还好吗？	
+data/phone/text/jack_callee.asm:JackGreetDayText#1	3f02ff6782	{PLAYER}, howdy!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Isn't it nice out?	{PLAYER}，你好！{PARA}是我，{RAM:wStringBuffer3}。今天天气真好，对吧？	
+data/phone/text/jack_callee.asm:JackGreetNiteText#1	16278ea749	{PLAYER}, good{BR}evening!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Got a minute?	{PLAYER}，晚上好！{PARA}是我，{RAM:wStringBuffer3}。有空吗？	
+data/phone/text/jack_callee.asm:JackGenericText#1	0e7de16d1a	How are your{BR}#mon doing?{PARA}My {RAM:wStringBuffer4} is{BR}so curious, it's a{PARA}problem. Maybe{BR}it's like me…	你的宝可梦怎么样？{PARA}我的{RAM:wStringBuffer4}好奇心太强了，真伤脑筋。{PARA}说不定是像我……	

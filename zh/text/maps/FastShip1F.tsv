@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/FastShip1F.asm:FastShip1FSailor1Script#1	7a90e66b21	Fast Ship S.S.Aqua{BR}is en route to{CONT}Vermilion City.{PARA}We will make an{BR}announcement when{CONT}we arrive.	高速船水流号，正开往枯叶市。{PARA}抵达时会有广播通知。	
+maps/FastShip1F.asm:FastShip1FSailor2Script#1	32b5f4a09e	Here's your cabin.{PARA}If your #mon{BR}are hurt, take a{CONT}nap in the bed.{PARA}That will heal{BR}them.	这里是你的客舱。{PARA}宝可梦受伤的话，就在床上睡一觉吧。{PARA}这样就能治好它们。	
+maps/FastShip1F.asm:FastShip1FSailor1Text_ToOlivine#1	9a815b4074	Fast Ship S.S.Aqua{BR}is en route to{CONT}Olivine City.{PARA}We will make an{BR}announcement when{CONT}we arrive.	高速船水流号，正开往浅葱市。{PARA}抵达时会有广播通知。	
+maps/FastShip1F.asm:FastShip1FSailor2Text#1	0b008972dc	Here's your cabin.{PARA}You can heal your{BR}#mon by taking{CONT}a nap in the bed.{PARA}The ship will{BR}arrive while{CONT}you're sleeping.	这里是你的客舱。{PARA}在床上睡一觉，就能治好你的宝可梦。{PARA}睡着的时候，船就到了。	
+maps/FastShip1F.asm:FastShip1FSailor3Text#1	f8f8283ae7	The passengers are{BR}all trainers.{PARA}They're all itch-{BR}ing to battle in{CONT}their cabins.	乘客全都是训练家。{PARA}他们都在客舱里，手痒痒地等着对战呢。	
+maps/FastShip1F.asm:FastShip1FGrandpaText#1	b710c3be09	Whoa! Excuse me.{BR}I was in a hurry!{PARA}My granddaughter{BR}is missing!{PARA}She's just a wee{BR}girl. If you see{PARA}her, please let me{BR}know!	哇！不好意思，我正着急呢。{PARA}我的孙女不见了！{PARA}她还是个小不点。要是看到她，请告诉我一声！	
+maps/FastShip1F.asm:FastShip1FSailor1Text_InOlivine#1	d5e3749c12	Fast Ship S.S.Aqua{BR}has arrived in{CONT}Olivine City.	高速船水流号，已抵达浅葱市。	
+maps/FastShip1F.asm:FastShip1FSailor1Text_InVermilion#1	8d3351938d	Fast Ship S.S.Aqua{BR}has arrived in{CONT}Vermilion City.	高速船水流号，已抵达枯叶市。	

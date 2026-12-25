@@ -1,0 +1,40 @@
+key	en_hash	en	zh	note
+maps/Route13.asm:Route13GrampsScript#1	37843671e6	I can't see Lucky{BR}Island today…{PARA}But I know it's{BR}appeared before!	今天看不见幸运岛……{PARA}不过我知道，它以前出现过！	
+maps/Route13.asm:Route13GrampsScript.lucky#1	d9036db4a3	I can see Lucky{BR}Island today!{CONT}What a spectacle!	今天能看见幸运岛！真是壮观！	
+maps/Route13.asm:GenericTrainerCamperClark#1	c465836dcf	It doesn't matter{BR}what kind of prep{CONT}work you've done.{PARA}If you lose, you{BR}lose.	准备工作做得再充分也没用。{PARA}输了就是输了。	
+maps/Route13.asm:GenericTrainerCamperClark.SeenText#1	af3d551894	Collect water!{BR}Don't let the fire{CONT}go out!{PARA}Look out for wild{BR}#mon!{PARA}Let's go,{BR}Campfire!	去打水！别让火灭了！{PARA}小心野生宝可梦！{PARA}上吧，营火！	
+maps/Route13.asm:GenericTrainerCamperClark.BeatenText#1	ba8e1fd8e9	Pfuuuuhh…	噗咻……	
+maps/Route13.asm:GenericTrainerPicnickerGinger#1	f377c9fcaa	You can communi-{BR}cate with #mon{PARA}through whistling{BR}instead of words!	不说话，吹口哨也能跟宝可梦交流哦！	
+maps/Route13.asm:GenericTrainerPicnickerGinger.SeenText#1	8c12e318e6	Why do I always{BR}get the urge to{CONT}whistle outdoors?	为什么一到户外，就老想吹口哨呢？	
+maps/Route13.asm:GenericTrainerPicnickerGinger.BeatenText#1	f62a94c2f7	Tweeee!	嘘咿——！	
+maps/Route13.asm:GenericTrainerBird_keeperPerry#1	406aa3e385	Your #mon are{BR}remarkably well-{CONT}trained.	你的宝可梦训练得真好。	
+maps/Route13.asm:Bird_keeperPerrySeenText#1	3895b05952	Agility is the key{BR}attribute of bird{CONT}#mon.	对鸟宝可梦来说，最重要的就是敏捷。	
+maps/Route13.asm:Bird_keeperPerryBeatenText#1	8535e5d95b	You beat me with{BR}your speed…	你靠速度赢了我……	
+maps/Route13.asm:GenericTrainerBird_keeperBret#1	0aef0c0404	If you groom them,{BR}#mon get happy.	给宝可梦梳理羽毛，它们会很高兴的。	
+maps/Route13.asm:Bird_keeperBretSeenText#1	3d49ed66bf	Check out my #-{BR}mon. Just look at{PARA}their coloring and{BR}their plumage.	看看我的宝可梦。{PARA}看看这颜色，这羽毛。	
+maps/Route13.asm:Bird_keeperBretBeatenText#1	e669867e9f	Shoot!{BR}Not good enough!	可恶！还是不够好！	
+maps/Route13.asm:GenericTrainerCamperTanner#1	b5b3ac643e	I figured it would{BR}be easy to knock{CONT}you out…	我还以为打倒你轻而易举呢……	
+maps/Route13.asm:GenericTrainerCamperTanner.SeenText#1	83177f875f	I can fit in a{BR}quick battle while{CONT}preparing a meal!	做饭的工夫，刚好能来一场对战！	
+maps/Route13.asm:GenericTrainerCamperTanner.BeatenText#1	c3be7dc43f	Oh, I'm hungry…	啊，我饿了……	
+maps/Route13.asm:GenericTrainerPicnickerPiper#1	dff22c0c96	The way you were{BR}walking made me{CONT}think I could win.	看你走路的样子，我还以为我能赢呢。	
+maps/Route13.asm:GenericTrainerPicnickerPiper.SeenText#1	da81acb0a1	How about we bring{BR}out your #mon{PARA}and mine for a{BR}battle?	把我们的宝可梦都放出来，{PARA}对战一场怎么样？	
+maps/Route13.asm:GenericTrainerPicnickerPiper.BeatenText#1	97f848cd5c	Oh, that's too{BR}bad…	唉，太可惜了……	
+maps/Route13.asm:GenericTrainerCoupleTimandsue1#1	b6296ea10d	Tim: If you've{BR}beaten her, you{CONT}must be strong!	蒂姆：连她都输给了你，你一定很强！	
+maps/Route13.asm:GenericTrainerCoupleTimandsue1.SeenText#1	08f427a43d	Tim: I'll give you{BR}a little hint.{PARA}My girlfriend's{BR}stronger than me!	蒂姆：给你一个小提示。{PARA}我女朋友比我还强！	
+maps/Route13.asm:GenericTrainerCoupleTimandsue1.BeatenText#1	e9eec15bd9	Tim: You're the{BR}strongest!	蒂姆：你才是最强的！	
+maps/Route13.asm:GenericTrainerCoupleTimandsue2#1	44bd0b1074	Sue: That strength{BR}of yours…{CONT}I've got it!{PARA}Are you in love?	小苏：你这么强的原因……我知道了！{PARA}你恋爱了吧？	
+maps/Route13.asm:GenericTrainerCoupleTimandsue2.SeenText#1	89a7bdd18a	Sue: Women who{BR}don't take love{PARA}seriously might{BR}get hurt.	小苏：不把恋爱当回事的女人，可是会受伤的哦。	
+maps/Route13.asm:GenericTrainerCoupleTimandsue2.BeatenText#1	0b87f48e1f	Sue: Wa ha…	小苏：哇哈……	
+maps/Route13.asm:GenericTrainerPokefanmAlex#1	674d980be8	Doesn't everyone{BR}wish to someday be{CONT}a king?	谁不想有朝一日当上国王呢？	
+maps/Route13.asm:PokefanmAlexSeenText#1	104a92165a	Bow down before my{BR}regal #mon!	在我高贵的宝可梦面前跪下吧！	
+maps/Route13.asm:PokefanmAlexBeatenText#1	6700949c5d	How… How dare you{BR}mock royalty!	你……你竟敢嘲弄王室！	
+maps/Route13.asm:GenericTrainerPokefanmJoshua#1	e733e826f4	You look like you{BR}have many #mon,{PARA}but Pikachu is{BR}still the best.	你好像有很多宝可梦，不过还是皮卡丘最棒。	
+maps/Route13.asm:PokefanmJoshuaSeenText#1	30dc69f579	Nihihi! Would you{BR}like to battle my{CONT}Pikachu gang?	嘻嘻嘻！要不要跟我的皮卡丘军团对战？	
+maps/Route13.asm:PokefanmJoshuaBeatenText#1	75e2b97fe1	Pi-Pikachu!	皮、皮卡丘！	
+maps/Route13.asm:GenericTrainerHikerKenny#1	df35250a16	Geological fea-{BR}tures don't appear{CONT}to change.{PARA}But they actually{BR}change, little by{CONT}little.	地形看起来好像不会变。{PARA}其实它一直在一点一点地变化。	
+maps/Route13.asm:HikerKennySeenText#1	e79fd1bc7a	I should go to{BR}Rock Tunnel to get{CONT}myself an Onix.	我该去岩山隧道，给自己抓一只大岩蛇。	
+maps/Route13.asm:HikerKennyBeatenText#1	08bc235bbb	I lost…	我输了……	
+maps/Route13.asm:Route13TrainerTips1Text#1	02e3c63e86	Trainer Tips{PARA}Look! Right there,{BR}at the left side{CONT}of the post.	训练家小知识{PARA}快看！就在那里，柱子的左边。	
+maps/Route13.asm:Route13TrainerTips2Text#1	c7b4aa1bd4	Trainer Tips{PARA}Some #mon need{BR}items to evolve.{PARA}If you're lucky,{BR}a wild #mon can{PARA}be found holding{BR}its own evolution{CONT}item!	训练家小知识{PARA}有些宝可梦需要道具才能进化。{PARA}运气好的话，{PARA}野生宝可梦身上就带着自己进化用的道具！	
+maps/Route13.asm:Route13SignText#1	328add00b5	Route 13{PARA}North to Silence{BR}Bridge	13号道路{PARA}北：寂静桥	
+maps/Route13.asm:Route13DirectionsSignText#1	04090af83c	North to Lavender{BR}Town{PARA}West to Fuchsia{BR}City	北：紫苑镇{PARA}西：浅红市	

@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/CianwoodCityPhotoStudio.asm:CianwoodPhotoStudioFishingGuruScript#1	64c4d3ff89	Come again, OK?	欢迎再来哦。	
+maps/CianwoodCityPhotoStudio.asm:CianwoodPhotoStudioFishingGuruScript.NoPicture#1	90db8191d3	Oh, no picture?{BR}Come again, OK?	哎呀，不拍了吗？欢迎再来哦。	
+maps/CianwoodCityPhotoStudio.asm:CianwoodPhotoStudioFishingGuruScript.EggPicture#1	35c9951e3a	An Egg? My talent{BR}is worth more…	拍蛋？那可埋没了我的才华……	
+maps/CianwoodCityPhotoStudio.asm:PhotoStudioGreetingText#1	91be8af2b2	I am Cameron{BR}the Photographer.{PARA}You have magnifi-{BR}cent #mon with{CONT}you.{PARA}How about a photo{BR}for a souvenir?	我是摄影师卡梅隆。{PARA}你身边的宝可梦真是出色。{PARA}要不要拍张照片留念？	
+maps/CianwoodCityPhotoStudio.asm:PhotoStudioWhichMonText#1	49eeec9ba6	OK! Big smile now!{PARA}Which #mon{BR}should I photo-{CONT}graph?	好！笑一个！{PARA}要给哪只宝可梦拍照呢？	
+maps/CianwoodCityPhotoStudio.asm:PhotoStudioHoldStillText#1	0660943893	All righty. Hold{BR}still for a bit.	好的好的。别动哦。	
+maps/CianwoodCityPhotoStudio.asm:PhotoStudioPrestoText#1	0788f163f0	Presto! All done.{PARA}Your {RAM:wStringBuffer3}{BR}looks happier!	咔嚓！拍好了。{PARA}你的{RAM:wStringBuffer3}好像更开心了！	
+maps/CianwoodCityPhotoStudio.asm:PhotoStudioAlreadyDoneText#1	d4a87d7626	I've already taken{BR}a photo for you{CONT}today.{PARA}Come back again{BR}tomorrow.	今天已经给你拍过了。{PARA}明天再来吧。	
+maps/CianwoodCityPhotoStudio.asm:PhotoStudioRefusedText#1	7c8fbe00ee	Oh, that's too{BR}bad. I thought it{PARA}would be a great{BR}memento…	啊，太可惜了。我还觉得会是很棒的纪念呢……	

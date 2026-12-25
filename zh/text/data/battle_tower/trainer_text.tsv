@@ -1,0 +1,127 @@
+key	en_hash	en	zh	note
+data/battle_tower/trainer_text.asm:_BTGreetingM1Text#1	48018f1077	Hello, glad to{BR}meet you!{PARA}I do hope we have{BR}a good battle.	你好，很高兴见到你！{PARA}希望我们能有一场精彩的对战。	
+data/battle_tower/trainer_text.asm:_BTLossM1Text#1	712ae76e89	Thank you! A most{BR}enjoyable battle!	谢谢你！真是一场愉快的对战！	
+data/battle_tower/trainer_text.asm:_BTWinM1Text#1	d41a213da0	Thank you. You are{BR}formidable.	谢谢你。你真是个强敌。	
+data/battle_tower/trainer_text.asm:_BTGreetingM2Text#1	e6dace7b1d	Work, work, work…{BR}I'm always busy!	工作，工作，工作……我总是这么忙！	
+data/battle_tower/trainer_text.asm:_BTLossM2Text#1	337602baf2	But, I work hard{BR}in battle too!	不过，我对战也很卖力哦！	
+data/battle_tower/trainer_text.asm:_BTWinM2Text#1	52bf15b280	I'm too busy to be{BR}battling!	我太忙了，没空对战啊！	
+data/battle_tower/trainer_text.asm:_BTGreetingM3Text#1	bea1910b03	Brace yourself for{BR}my all-out attack!	准备好，接受我的全力攻击吧！	
+data/battle_tower/trainer_text.asm:_BTLossM3Text#1	6cf3af7bf6	What a cakewalk!{BR}You're too easy!	真是小菜一碟！你太好对付了！	
+data/battle_tower/trainer_text.asm:_BTWinM3Text#1	240db53d51	I won't lose next{BR}time, all right?	下次我可不会输，知道了吗？	
+data/battle_tower/trainer_text.asm:_BTGreetingM4Text#1	eac47ac074	Heh, your #mon{BR}look pretty cool.	嘿，你的宝可梦看起来很帅嘛。	
+data/battle_tower/trainer_text.asm:_BTLossM4Text#1	95f1325bc2	Hey, hey, no way!{BR}You won't win!	喂喂，不可能！你赢不了的！	
+data/battle_tower/trainer_text.asm:_BTWinM4Text#1	f3f0f23c6a	You serious?{BR}This is brutal!	不是吧？这也太惨了！	
+data/battle_tower/trainer_text.asm:_BTGreetingM5Text#1	4434e9e9ba	#mon every day!{BR}I love battling!	每天都是宝可梦！我最爱对战了！	
+data/battle_tower/trainer_text.asm:_BTLossM5Text#1	f3e00c8b99	I'm on top of my{BR}game, but not you!	我状态正佳，你就不行喽！	
+data/battle_tower/trainer_text.asm:_BTWinM5Text#1	c255d5529e	I don't care that{BR}I lost, really!	输了我也不在乎，真的！	
+data/battle_tower/trainer_text.asm:_BTGreetingM6Text#1	c6ed6cf7bd	Hi, there! Let's{BR}keep this clean!	嗨，你好！我们来场公平的对战吧！	
+data/battle_tower/trainer_text.asm:_BTLossM6Text#1	584aa25587	Whoops, sorry for{BR}that wipeout!	哎呀，把你打得落花流水，抱歉啦！	
+data/battle_tower/trainer_text.asm:_BTWinM6Text#1	31869483c7	Whoops! Come on,{BR}let me win one!	哎呀！拜托，让我赢一次嘛！	
+data/battle_tower/trainer_text.asm:_BTGreetingM7Text#1	ffcdd794e6	Do you want to see{BR}my battle level?	想见识一下我的对战水平吗？	
+data/battle_tower/trainer_text.asm:_BTLossM7Text#1	79d3b6b2e9	Hehehe, I know{BR}your level now!	嘿嘿嘿，这下我知道你的水平了！	
+data/battle_tower/trainer_text.asm:_BTWinM7Text#1	8700619c7f	Ouch… I'm just too{BR}weak…	好痛……我实在太弱了……	
+data/battle_tower/trainer_text.asm:_BTGreetingM8Text#1	806538eda3	Hey, let's battle.{BR}I'm your opponent.	喂，来对战吧。我是你的对手。	
+data/battle_tower/trainer_text.asm:_BTLossM8Text#1	d15b81a770	Wow, you're not{BR}serious about it!	哇，你根本没认真嘛！	
+data/battle_tower/trainer_text.asm:_BTWinM8Text#1	ddbb17cbab	…Urgh… Nothing{BR}positive here…	……唔唔……一点好事都没有……	
+data/battle_tower/trainer_text.asm:_BTGreetingM9Text#1	c1a73140d5	I'm your{BR}opponent.{PARA}Get ready to be{BR}hammered.	我就是你的对手。{PARA}准备好挨揍吧。	
+data/battle_tower/trainer_text.asm:_BTLossM9Text#1	486f900869	Hahah! That was a{BR}pushover!	哈哈！真是不堪一击！	
+data/battle_tower/trainer_text.asm:_BTWinM9Text#1	7e4d629eda	No way! There has{BR}to be a mistake!	不可能！一定是哪里搞错了！	
+data/battle_tower/trainer_text.asm:_BTGreetingM10Text#1	e509fdf307	Hah!{BR}Let's get rolling!	哈！我们开始吧！	
+data/battle_tower/trainer_text.asm:_BTLossM10Text#1	9a8e9c1600	Wahahaha! Didn't{BR}break a sweat!	哇哈哈哈！一滴汗都没流！	
+data/battle_tower/trainer_text.asm:_BTWinM10Text#1	875c522094	Tough! I'm no{BR}match for you!	真强！我不是你的对手！	
+data/battle_tower/trainer_text.asm:_BTGreetingM11Text#1	6ca1798db8	………………{BR}…………Battle?	…… ……对战？	
+data/battle_tower/trainer_text.asm:_BTLossM11Text#1	6f58690028	………………{BR}…………I won?	…… ……赢了？	
+data/battle_tower/trainer_text.asm:_BTWinM11Text#1	6341b8b98d	………………{BR}…………I lost?	…… ……输了？	
+data/battle_tower/trainer_text.asm:_BTGreetingM12Text#1	0accba2db3	You want to be a{BR}leader?{PARA}Let me battle you,{BR}then!	你想当馆主吗？{PARA}那就跟我对战吧！	
+data/battle_tower/trainer_text.asm:_BTLossM12Text#1	0ff9ab4b67	You need another{BR}ten years of{PARA}training to get{BR}better, I'd say.	依我看，你还得再修炼10年，才会变强。	
+data/battle_tower/trainer_text.asm:_BTWinM12Text#1	cefefa7a1c	You're incredibly{BR}talented.{PARA}No one can touch{BR}you now!	你的天赋太惊人了。{PARA}现在，已经没有人是你的对手了！	
+data/battle_tower/trainer_text.asm:_BTGreetingM13Text#1	5447bce00b	Today, I'm going{BR}to whomp you.	今天，我要把你打得落花流水。	
+data/battle_tower/trainer_text.asm:_BTLossM13Text#1	49ecb04cd8	I knew I'd win.{BR}I'm so great!	我就知道会赢！我真了不起！	
+data/battle_tower/trainer_text.asm:_BTWinM13Text#1	62930993a0	Uh? My plans are{BR}out of whack…	咦？我的计划全乱套了……	
+data/battle_tower/trainer_text.asm:_BTGreetingM14Text#1	1fd010b702	I bet you can't{BR}beat me!	我敢说，你赢不了我！	
+data/battle_tower/trainer_text.asm:_BTLossM14Text#1	747dea3c23	Those #mon{BR}aren't enough!	就凭那些宝可梦，还不够！	
+data/battle_tower/trainer_text.asm:_BTWinM14Text#1	f5b647d0ce	I want your{BR}#mon. Please?	我想要你的宝可梦。可以吗？	
+data/battle_tower/trainer_text.asm:_BTGreetingM15Text#1	f781e01e3b	I'll show you a{BR}real battle!	让你见识一下，什么才是真正的对战！	
+data/battle_tower/trainer_text.asm:_BTLossM15Text#1	552fac4b79	This battle…{BR}I'm bored!	这场对战……好无聊啊！	
+data/battle_tower/trainer_text.asm:_BTWinM15Text#1	2219d93edc	…I won't turn tail{BR}in battle!	……对战的时候，我绝不会逃跑！	
+data/battle_tower/trainer_text.asm:_BTGreetingM16Text#1	2b44b94976	Let's go!{BR}No holds barred!	上吧！什么招都可以用！	
+data/battle_tower/trainer_text.asm:_BTLossM16Text#1	b8a0b21b43	Sorry! I wanted{BR}the win more!	对不起！还是我更想赢！	
+data/battle_tower/trainer_text.asm:_BTWinM16Text#1	b41435453e	Wahah! Congrats!{BR}I can't do better!	哇哈！恭喜你！我已经尽全力了！	
+data/battle_tower/trainer_text.asm:_BTGreetingM17Text#1	4830beebd3	My #mon skills{BR}are phenomenal!	我用宝可梦的本领，可是超凡的！	
+data/battle_tower/trainer_text.asm:_BTLossM17Text#1	5050bdcece	You've got a long{BR}way to go.{PARA}Well, keep trying!{BR}Best of luck!	你的路还长着呢。{PARA}总之，继续加油！祝你好运！	
+data/battle_tower/trainer_text.asm:_BTWinM17Text#1	a44534abfa	Aww… Don't lose{BR}after beating me.	唉……赢了我，就别再输给别人哦。	
+data/battle_tower/trainer_text.asm:_BTGreetingM18Text#1	868c43e27f	Who are you?{BR}I don't know you…	你是谁？我不认识你……	
+data/battle_tower/trainer_text.asm:_BTLossM18Text#1	4e3041a516	I must've imagined{BR}that.{PARA}There seems to be{BR}no one here…	一定是我的错觉。{PARA}这里好像没有人……	
+data/battle_tower/trainer_text.asm:_BTWinM18Text#1	7ff5f0ab09	Who am I?{BR}I don't know…	我是谁？我也不知道……	
+data/battle_tower/trainer_text.asm:_BTGreetingM19Text#1	a9475d07fc	Um… Are you that…{BR}um…person?	那个……你就是那位……呃……那个人吗？	
+data/battle_tower/trainer_text.asm:_BTLossM19Text#1	983d0bed12	It doesn't appear{BR}to be you…	看来不是你啊……	
+data/battle_tower/trainer_text.asm:_BTWinM19Text#1	55b1e0ed4b	Then you really{BR}are the legendary…	这么说，你真的就是传说中的……	
+data/battle_tower/trainer_text.asm:_BTGreetingM20Text#1	917282a44e	I heard that{BR}you're hot!	我听说你很厉害哦！	
+data/battle_tower/trainer_text.asm:_BTLossM20Text#1	c7a778ddcf	Not bad. I was{BR}just a bit better.	不错嘛。只是我更强一点。	
+data/battle_tower/trainer_text.asm:_BTWinM20Text#1	3b75f64184	Eh, you're not{BR}that special.	嗯，你也没什么特别的。	
+data/battle_tower/trainer_text.asm:_BTGreetingM21Text#1	fb7325cf66	I'm scared about{BR}what might happen.{PARA}My #mon are way{BR}too strong.	我好怕，不知道会出什么事。{PARA}我的宝可梦实在太强了。	
+data/battle_tower/trainer_text.asm:_BTLossM21Text#1	60036de14b	See? My #mon{BR}were too strong.	你看，我的宝可梦太强了吧。	
+data/battle_tower/trainer_text.asm:_BTWinM21Text#1	24c10c1f9e	Graa! My #mon{BR}were total wimps!	哇啊！我的宝可梦真是没用！	
+data/battle_tower/trainer_text.asm:_BTGreetingM22Text#1	5f05482480	Hey, there!{BR}I'll take you on!	嘿，你好！我来当你的对手！	
+data/battle_tower/trainer_text.asm:_BTLossM22Text#1	91e74cc3a3	Don't you have a{BR}better strategy?	你就没有更好的战术了吗？	
+data/battle_tower/trainer_text.asm:_BTWinM22Text#1	492eba2c24	You've got decent{BR}style!	你的作风还挺像样的！	
+data/battle_tower/trainer_text.asm:_BTGreetingM23Text#1	ae5aa1ef22	I wonder if I can{BR}battle properly…	不知道我能不能好好对战……	
+data/battle_tower/trainer_text.asm:_BTLossM23Text#1	741ee1d215	Um… Sorry…{BR}I think I won.	那个……对不起……好像是我赢了。	
+data/battle_tower/trainer_text.asm:_BTWinM23Text#1	91e1f032bd	I guess I'm not{BR}good enough yet…	看来我还不够好……	
+data/battle_tower/trainer_text.asm:_BTGreetingM24Text#1	205b09bd53	Wrrooar!{BR}I won't lose!	嗷呜！我不会输的！	
+data/battle_tower/trainer_text.asm:_BTLossM24Text#1	2cac2a0c6f	Wrrooar! I knew{BR}I was a genius!	嗷呜！我就知道，我是个天才！	
+data/battle_tower/trainer_text.asm:_BTWinM24Text#1	07b19c47cb	Arrooh! I hate it{BR}when I lose!	嗷呜！我最讨厌输了！	
+data/battle_tower/trainer_text.asm:_BTGreetingM25Text#1	415add6b46	Sorry, but I'm{BR}going to win.	对不起，赢的会是我。	
+data/battle_tower/trainer_text.asm:_BTLossM25Text#1	c6f003f6c3	Yeah! My #mon{BR}rule!	好耶！我的宝可梦最棒！	
+data/battle_tower/trainer_text.asm:_BTWinM25Text#1	e8d0a1d37b	Oh, close! I lost{BR}by just a bit!	啊，好可惜！就差一点点！	
+data/battle_tower/trainer_text.asm:_BTGreetingF1Text#1	3d437b2f78	OK, I'm not{BR}fooling around!	好了，我可不是闹着玩的！	
+data/battle_tower/trainer_text.asm:_BTLossF1Text#1	407a6e205f	Yay! Too easy!{BR}Like, no way!	好耶！太简单了！真不敢相信！	
+data/battle_tower/trainer_text.asm:_BTWinF1Text#1	c2ba821972	No!{BR}Like, no way!	不要！怎么会这样！	
+data/battle_tower/trainer_text.asm:_BTGreetingF2Text#1	58160db668	Look! My #mon{BR}are really cute!	你看！我的宝可梦真的好可爱！	
+data/battle_tower/trainer_text.asm:_BTLossF2Text#1	9bcd1443b7	Aren't they really{BR}adorable?	它们是不是特别可爱？	
+data/battle_tower/trainer_text.asm:_BTWinF2Text#1	a92fa5a4df	I'm sorry, it's{BR}all my fault!	对不起，全都是我的错！	
+data/battle_tower/trainer_text.asm:_BTGreetingF3Text#1	ce2b5e69eb	Let's get our{BR}battle started!	我们开始对战吧！	
+data/battle_tower/trainer_text.asm:_BTLossF3Text#1	fad17e6356	Was I too strong{BR}for you?	对你来说，我是不是太强了？	
+data/battle_tower/trainer_text.asm:_BTWinF3Text#1	c994305a4b	Ooh, you're in a{BR}different class.	哇，你的水平完全不一样呢。	
+data/battle_tower/trainer_text.asm:_BTGreetingF4Text#1	6ac6751035	Are we going to{BR}battle? Let's!	我们要对战吗？来吧！	
+data/battle_tower/trainer_text.asm:_BTLossF4Text#1	3b6f8a19fc	Oh, you're too{BR}weak. Shame.	哎呀，你太弱了。真可惜。	
+data/battle_tower/trainer_text.asm:_BTWinF4Text#1	3b4dcbfc0d	Wow! Are you quite{BR}satisfied?	哇！这下你满意了吧？	
+data/battle_tower/trainer_text.asm:_BTGreetingF5Text#1	e2fc2eb08b	Oh, you have some{BR}rare #mon.	哦，你有稀有的宝可梦呢。	
+data/battle_tower/trainer_text.asm:_BTLossF5Text#1	4b3ba034e8	May I have one of{BR}your #mon?	可以给我一只你的宝可梦吗？	
+data/battle_tower/trainer_text.asm:_BTWinF5Text#1	fe1dc0ae4d	…I want one of{BR}your #mon.	……我想要一只你的宝可梦。	
+data/battle_tower/trainer_text.asm:_BTGreetingF6Text#1	7c8bdb4c4f	Want to hear about{BR}my cute #mon?	想听听我可爱的宝可梦的事吗？	
+data/battle_tower/trainer_text.asm:_BTLossF6Text#1	7e64ae15ec	What do you think{BR}about my cuties?	你觉得我的小可爱们怎么样？	
+data/battle_tower/trainer_text.asm:_BTWinF6Text#1	32837c909b	Oh! My! You're a{BR}dreadful trainer!	哎呀！天哪！你这个训练家真可怕！	
+data/battle_tower/trainer_text.asm:_BTGreetingF7Text#1	5240cd3acf	Battle? Sure!{BR}Right now!	对战？好啊！现在就来！	
+data/battle_tower/trainer_text.asm:_BTLossF7Text#1	ca8526e899	Oh, I love it!{BR}Battling is wild!	啊，我太喜欢了！对战真刺激！	
+data/battle_tower/trainer_text.asm:_BTWinF7Text#1	1d3a5380fd	Oh, how rude! Wait{BR}till next time!	哎呀，真没礼貌！下次走着瞧！	
+data/battle_tower/trainer_text.asm:_BTGreetingF8Text#1	b382b979f2	Please let me win!{BR}Please?	请让我赢吧！求求你了！	
+data/battle_tower/trainer_text.asm:_BTLossF8Text#1	46c279eb68	Wow, thank you!{BR}You're so nice!	哇，谢谢你！你人真好！	
+data/battle_tower/trainer_text.asm:_BTWinF8Text#1	0eee7207f8	You're mean!{BR}I hate meanies!	你好坏！我最讨厌坏心眼的人了！	
+data/battle_tower/trainer_text.asm:_BTGreetingF9Text#1	019d99d2c9	Well, can we{BR}begin?	那么，可以开始了吗？	
+data/battle_tower/trainer_text.asm:_BTLossF9Text#1	b2f28a7e93	Well, I beg your{BR}pardon…	哎呀，真是对不起……	
+data/battle_tower/trainer_text.asm:_BTWinF9Text#1	0b685fd0e1	Sob… That's not{BR}fair!	呜……太不公平了！	
+data/battle_tower/trainer_text.asm:_BTGreetingF10Text#1	39ca163ca2	I'm good!{BR}You can't win.	我很厉害的！你赢不了。	
+data/battle_tower/trainer_text.asm:_BTLossF10Text#1	fd39e0e9d7	Giving up? You're{BR}pretty weak!	认输了吗？你还真弱啊！	
+data/battle_tower/trainer_text.asm:_BTWinF10Text#1	1d1f7291b5	I won't accept{BR}this… No way!	我不接受……这不可能！	
+data/battle_tower/trainer_text.asm:_BTGreetingF11Text#1	2a07243384	Are you treating{BR}this seriously?	你有在认真对待吗？	
+data/battle_tower/trainer_text.asm:_BTLossF11Text#1	4102fbecbd	Oh, sorry! Looks{BR}like I won!	啊，对不起！好像是我赢了！	
+data/battle_tower/trainer_text.asm:_BTWinF11Text#1	cc0ed79c35	Oh, how nasty!{BR}You were serious!	啊，好过分！原来你是认真的！	
+data/battle_tower/trainer_text.asm:_BTGreetingF12Text#1	748db2ca53	Ahahah! I'll take{BR}it easy on you!	啊哈哈！我会对你手下留情的！	
+data/battle_tower/trainer_text.asm:_BTLossF12Text#1	4abe2cdd57	Oops, sorry! But{BR}I'm happy too!	哎呀，对不起！不过我也很高兴！	
+data/battle_tower/trainer_text.asm:_BTWinF12Text#1	192689bd5a	Oh, oh, I lost!{BR}Thanks. Bye!	哎呀呀，我输了！谢谢。拜拜！	
+data/battle_tower/trainer_text.asm:_BTGreetingF13Text#1	4a885ecfce	Battle Tower is a{BR}tough place!	对战塔可是个很严酷的地方哦！	
+data/battle_tower/trainer_text.asm:_BTLossF13Text#1	b0149d6da8	You might have a{BR}hard time.	你可能会很辛苦哦。	
+data/battle_tower/trainer_text.asm:_BTWinF13Text#1	3a1eddea37	Ooh, you might{BR}make a run here!	哇，说不定你能在这里连胜哦！	
+data/battle_tower/trainer_text.asm:_BTGreetingF14Text#1	21ed346607	I want to see your{BR}style in action!	我想看看你的战斗风格！	
+data/battle_tower/trainer_text.asm:_BTLossF14Text#1	51b4a08c8b	Every battle is a{BR}drama!	每一场对战，都是一出戏！	
+data/battle_tower/trainer_text.asm:_BTWinF14Text#1	becedc9594	Oh… Want to trade{BR}something?	啊……要不要跟我交换点什么？	
+data/battle_tower/trainer_text.asm:_BTGreetingF15Text#1	875cf73903	OK, here goes!{BR}I have momentum!	好，我要上了！我现在势头正好！	
+data/battle_tower/trainer_text.asm:_BTLossF15Text#1	70e48d6cff	See, I rolled{BR}right over you!	你看，我轻轻松松就把你打倒了！	
+data/battle_tower/trainer_text.asm:_BTWinF15Text#1	1ea2d08e54	No! This did not{BR}happen!	不！这一定不是真的！	
+data/battle_tower/trainer_text.asm:BattleTowerText_GreetingTycoon#1	4027024395	Hi! My name's{BR}Palmer.{PARA}You're {PLAYER}{BR}from New Bark{CONT}Town, right?{PARA}I've heard a lot{BR}about you.{PARA}Show me the bond{BR}you've built with{CONT}your #mon.{PARA}Show me what you've{BR}learned through{PARA}battles with{BR}trainers!	嗨！我叫桄榔。{PARA}你就是若叶镇的{PLAYER}吧？{PARA}我经常听说你的事。{PARA}让我看看，你跟宝可梦之间建立的羁绊。{PARA}也让我看看，跟训练家们对战，你学到了什么！	
+data/battle_tower/trainer_text.asm:BattleTowerText_LossTycoon#1	b5ec0f7e11	Ah, wonderful!{BR}Do come again!	啊，太精彩了！欢迎再来！	
+data/battle_tower/trainer_text.asm:BattleTowerText_WinTycoon#1	e0faebe88b	I have no problem{BR}losing to a spec-{PARA}tacular trainer{BR}like you!	能输给你这样出色的训练家，我心服口服！	
+data/battle_tower/trainer_text.asm:BattleFactoryText_GreetingHead.Text#1	a532114fc1	Bzweeeeep!{PARA}Sorry, don't mind{BR}me. I'm Thorton.{PARA}I'm using my data-{BR}analyzing machine{CONT}for this match.{PARA}I see! It's reading{BR}{NUM:wRandomValue,1,2} percent.{PARA}Oh, don't let that{BR}concern you!{PARA}All righty, let's{BR}get going!	哔哔哔哔！{PARA}抱歉，别在意。我是捩木。{PARA}这场对战，我要用我的数据分析机。{PARA}原来如此！上面显示的是{NUM:wRandomValue,1,2}%。{PARA}哦，你不用担心这个！{PARA}好嘞，我们开始吧！	
+data/battle_tower/trainer_text.asm:BattleFactoryText_LossHead#1	c9bf95e0b7	See? Just as{BR}analyzed.	看吧？跟分析的一样。	
+data/battle_tower/trainer_text.asm:BattleFactoryText_WinHead#1	d358c00111	Whoa! You sure{BR}showed me!	哇！真是被你打败了！	

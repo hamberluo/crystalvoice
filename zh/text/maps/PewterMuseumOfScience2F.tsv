@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/PewterMuseumOfScience2F.asm:Museum2FTutorSeismicTossScript.TutorRefused#1	cbff334f25	If you say so.	那就算了吧。	
+maps/PewterMuseumOfScience2F.asm:Museum2FTutorSeismicTossScript.NoSilverLeaf#1	848aa15d85	You don't have a{BR}Silver Leaf!	你没有银色叶子啊！	
+maps/PewterMuseumOfScience2F.asm:Museum2FTutorSeismicTossScript.TeachMove#1	8356ee9540	Now your #mon{BR}knows how to use{CONT}Seismic Toss!	你的宝可梦学会地球上投了！	
+maps/PewterMuseumOfScience2F.asm:Museum2FMoonStoneSignpostScript#1	a9bdb6c925	Meteorite that{BR}fell on Mt.Moon.{CONT}(Moon Stone)	坠落在月见山的陨石。（月之石）	
+maps/PewterMuseumOfScience2F.asm:Museum2FScientistText#1	9b4cc8f2cf	Meteorites struck{BR}Mt.Moon near{CONT}Pewter City.{PARA}We have one{BR}on display.{PARA}It seems to emit{BR}strange energy…	陨石坠落在深灰市附近的月见山。{PARA}我们展出了其中一块。{PARA}它好像散发着奇怪的能量……	
+maps/PewterMuseumOfScience2F.asm:Museum2FLassText#1	f07abd2c53	#mon revived{BR}from fossils are{PARA}all part Rock-{BR}type.{PARA}Were they always{BR}that way, or is it{PARA}a result of the{BR}fossilization{CONT}process?	从化石复活的宝可梦，全都带有岩石属性。{PARA}它们本来就是这样，还是变成化石以后才这样的呢？	
+maps/PewterMuseumOfScience2F.asm:Museum2FPokefanMImperialText#1	0bebaa9155	This space shuttle{BR}used to fly 160{PARA}miles above the{BR}earth, defying{CONT}gravity!{PARA}You know what else{BR}can defy gravity?{PARA}Seismic Toss,{BR}of course!	这架航天飞机，曾经飞到离地面160英里的高空，{PARA}摆脱了重力！{PARA}你知道还有什么能摆脱重力吗？{PARA}当然是地球上投了！	
+maps/PewterMuseumOfScience2F.asm:Museum2FChildText#1	8c7e645b54	Stuff and rocks{BR}and rocks and{PARA}stuff. Can we go{BR}already?	东西和石头，石头和东西。{PARA}可以走了没有啊？	
+maps/PewterMuseumOfScience2F.asm:Museum2FTeacherText#1	0bcf347809	Sigh… My son isn't{BR}enjoying the mu-{PARA}seum as much as I{BR}hoped he would.{PARA}Kids, huh?	唉……我儿子好像没有我想的那么喜欢博物馆。{PARA}小孩子嘛，真是的。	
+maps/PewterMuseumOfScience2F.asm:Museum2FPokefanMMetricText#1	e89fbc1b70	This space shuttle{BR}used to fly 250{PARA}kilometers above{BR}the earth, defy-{CONT}ing gravity!{PARA}You know what else{BR}can defy gravity?{PARA}Seismic Toss,{BR}of course!	这架航天飞机，曾经飞到离地面250公里的高空，{PARA}摆脱了重力！{PARA}你知道还有什么能摆脱重力吗？{PARA}当然是地球上投了！	
+maps/PewterMuseumOfScience2F.asm:Text_Museum2FTutorSeismicToss#1	258542da08	I can teach your{BR}#mon to use{PARA}Seismic Toss for{BR}one Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学会地球上投。	
+maps/PewterMuseumOfScience2F.asm:Text_Museum2FTutorQuestion#1	f591dc8e42	Should I teach{BR}your #mon{CONT}Seismic Toss?	要让我教你的宝可梦地球上投吗？	
+maps/PewterMuseumOfScience2F.asm:Museum2FSpaceShuttleSignpostText#1	4b366200ed	Space Shuttle	航天飞机	
+maps/PewterMuseumOfScience2F.asm:PokemonJournalStevenScript#1	9a2a34a3c2	#mon Journal{PARA}Special Feature:{BR}Rock Hound Steven!{PARA}Steven Stone is{BR}said to assist{CONT}Devon Corp, which{PARA}is run by his fa-{BR}ther Joseph Stone,{PARA}by hunting down{BR}rare minerals and{CONT}even fossils.	宝可梦日志{PARA}本期专题：石头迷大吾！{PARA}得文公司由大吾的父亲兹伏奇社长经营。{PARA}据说大吾为了协助公司，{PARA}常常四处寻找稀有的矿石，甚至化石。	ok Joseph Stone is 兹伏奇

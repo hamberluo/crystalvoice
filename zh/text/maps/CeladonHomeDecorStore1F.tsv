@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FBulbasaurDollScript#1	7a03fdfff7	It's a cute{BR}Bulbasaur doll!	是可爱的妙蛙种子玩偶！	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FCharmanderDollScript#1	7e747af18a	It's a tough{BR}Charmander doll!	是威风的小火龙玩偶！	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FSquirtleDollScript#1	55c6c7a502	It's a cool{BR}Squirtle doll!	是帅气的杰尼龟玩偶！	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FReceptionistText#1	2eb35e4963	Hello! Welcome to{BR}Celadon Dept.{CONT}Store Home Decor!{PARA}The directory is{BR}on the wall.	你好！欢迎光临玉虹百货公司家居装饰馆！{PARA}楼层介绍在墙上。	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FClerkText#1	7559d4429d	Welcome! Would you{BR}like a doll as a{CONT}Celadon souvenir?	欢迎光临！要不要买个玩偶，当作玉虹市的纪念品？	
+maps/CeladonHomeDecorStore1F.asm:BoughtBulbasaurDollText#1	e37c16e7a8	{PLAYER} bought{BR}Bulbasaur Doll.	{PLAYER}买了妙蛙种子玩偶。	
+maps/CeladonHomeDecorStore1F.asm:BulbasaurDollSentText#1	bbe29e10a5	Bulbasaur Doll{BR}was sent home.	妙蛙种子玩偶送到家里了。	
+maps/CeladonHomeDecorStore1F.asm:BoughtCharmanderDollText#1	e11fad2b4d	{PLAYER} bought{BR}Charmander Doll.	{PLAYER}买了小火龙玩偶。	
+maps/CeladonHomeDecorStore1F.asm:CharmanderDollSentText#1	4dc62ade0f	Charmander Doll{BR}was sent home.	小火龙玩偶送到家里了。	
+maps/CeladonHomeDecorStore1F.asm:BoughtSquirtleDollText#1	27e4bdbc11	{PLAYER} bought{BR}Squirtle Doll.	{PLAYER}买了杰尼龟玩偶。	
+maps/CeladonHomeDecorStore1F.asm:SquirtleDollSentText#1	bb6a4eb617	Squirtle Doll{BR}was sent home.	杰尼龟玩偶送到家里了。	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FNoMoneyText#1	d63e899665	You can't afford{BR}that!	你买不起那个！	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FAlreadyBoughtText#1	802509092e	You already have{BR}that!	你已经有那个了！	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FCooltrainerfText#1	4b1de11ee8	This new wing{BR}feels more upscale{PARA}than the main{BR}Dept.Store.	这栋新馆，感觉比百货公司本馆更高档。	
+maps/CeladonHomeDecorStore1F.asm:CeladonHomeDecorStore1FDirectoryText#1	bd6c7ccb2d	1F: Lobby{PARA}2F: Beds{PARA}3F: Carpets{PARA}4F: Jumbo Dolls	1F：大厅{PARA}2F：床{PARA}3F：地毯{PARA}4F：特大玩偶	

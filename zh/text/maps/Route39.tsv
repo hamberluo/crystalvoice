@@ -1,0 +1,34 @@
+key	en_hash	en	zh	note
+maps/Route39.asm:TrainerPokefanmDerek1.WantsPikachu#1	a9cbf9837e	Pikachu is it!{BR}Don't you agree?	皮卡丘才是最棒的！你不觉得吗？	
+maps/Route39.asm:GenericTrainerPokefanfRuth#1	b7bc0e0219	Do you know about{BR}baby #mon?{PARA}I bet they're just{BR}adorable!	你知道宝可梦宝宝吗？{PARA}它们一定可爱极了！	
+maps/Route39.asm:Route39CowgirlAnnieScript.AfterText2#1	2ab7dc4f80	We make cheese{BR}and yogurt out{CONT}of Miltank milk.	我们用大奶罐的奶来做奶酪和酸奶。	
+maps/Route39.asm:Route39CowgirlAnnieScript.IntroText#1	5477f2c92c	Hey! Don't scare{BR}the Miltank!{PARA}…Oh, you want to{BR}battle?{PARA}I'm doing farm{BR}work right now…{PARA}Tell ya what--{BR}beat everyone else{PARA}from Ecruteak to{BR}Olivine and I'll{CONT}fight ya.{PARA}Some o' them{BR}might only want{PARA}to battle ya when{BR}it's dark out.	喂！别吓着大奶罐！{PARA}……哦，你想对战？{PARA}我现在正忙着干农活呢……{PARA}这样吧，你把从缘朱市到浅葱市一路上的人都打败，{PARA}我就跟你打。{PARA}他们当中，有些人可能天黑了才肯跟你对战哦。	
+maps/Route39.asm:Route39CowgirlAnnieScript.QuestionText#1	7c700162b7	I'm done with my{BR}chores, and you're{PARA}done clearing{BR}these routes.{PARA}Now then, my team{BR}beat Morty, and I{PARA}reckon we can beat{BR}you.{PARA}What do you say?	我的活干完了，你也把这几条路上的人都打败了。{PARA}告诉你，我的队伍赢过松叶，我看赢你也没问题。{PARA}怎么样，打不打？	
+maps/Route39.asm:Route39CowgirlAnnieScript.RefusedText#1	b51f378bc2	Shucks. Back to{BR}tending the Mil-{CONT}tank, then.	真没劲。那我接着照顾大奶罐去了。	
+maps/Route39.asm:Route39CowgirlAnnieScript.SeenText#1	a9a85d9752	I'll show ya what{BR}a Cowgirl can do!	让你瞧瞧牛仔女孩的本事！	
+maps/Route39.asm:Route39CowgirlAnnieScript.BeatenText#1	e20cb44494	I spilled some{BR}milk…	牛奶洒了……	
+maps/Route39.asm:Route39CowgirlAnnieScript.AfterText1#1	f410e56625	Whew! That was an{BR}intense break!{PARA}Thanks for the{BR}fun, partner.{PARA}Take this with{BR}ya!	呼！这趟休息可真够刺激的！{PARA}谢啦，伙计，玩得真开心。{PARA}把这个带上吧！	
+maps/Route39.asm:GenericTrainerSailorEugene#1	63e7ba51e0	My #mon were{BR}caught and raised{CONT}overseas.{PARA}They're my compan-{BR}ions on those long{CONT}voyages.	我的宝可梦都是在国外捉到、养大的。{PARA}漫长的航行中，它们就是我的伙伴。	
+maps/Route39.asm:GenericTrainerPsychicNorman#1	4c5f932e7c	You know how #-{BR}mon have different{CONT}abilities?{PARA}People are like{BR}that too. Every-{CONT}one has different{CONT}potential.	你知道宝可梦有不同的特性吧？{PARA}人也是一样。每个人都有不同的潜力。	
+maps/Route39.asm:TrainerPokefanfJaime.Beaten#1	c12f3b42d8	I met my Meowth at{BR}night, right here{CONT}on Route 39.{PARA}I'm not sure why,{BR}but it seems to{PARA}like it when I{BR}train here.{PARA}It seems to become{BR}friendlier by{PARA}training here than{BR}anywhere else.	我就是在这39号道路上，在夜里遇到我的喵喵的。{PARA}不知道为什么，它好像很喜欢我在这里锻炼它。{PARA}在这里锻炼，好像比在别的地方更能让它变得亲近。	
+maps/Route39.asm:TrainerPokefanfJaime.NotNight#1	0a65f924b5	Ufufufu… I hope it{BR}gets dark soon.	呵呵呵……快点天黑吧。	
+maps/Route39.asm:Route39MiltankText#1	d2a54a0aca	Miltank: Mooo!	大奶罐：哞——！	
+maps/Route39.asm:SailorEugeneSeenText#1	b324ca5a0e	I just got back to{BR}Olivine.{PARA}So how about a{BR}#mon battle?	我刚回到浅葱市。{PARA}怎么样，来一场宝可梦对战吧？	
+maps/Route39.asm:SailorEugeneBeatenText#1	387d51bcf4	Awaaargh!	哇啊啊！	
+maps/Route39.asm:PokefanmDerek1SeenText#1	d0afea5dc6	This is a good{BR}time to brag about{CONT}my Pikachu!	现在正是炫耀我家皮卡丘的好时候！	
+maps/Route39.asm:PokefanmDerek1BeatenText#1	68126603f5	I had no time to{BR}show off Pikachu…	都没来得及炫耀我家皮卡丘……	
+maps/Route39.asm:PokefanMDerekText_NotBragging#1	503d5169ea	I'm not listening{BR}to your bragging!{PARA}We # Fans have{BR}a policy of not{PARA}listening to other{BR}people brag!	我才不听你炫耀呢！{PARA}我们宝可梦发烧友有个规矩，就是不听别人炫耀！	
+maps/Route39.asm:PokefanfRuthSeenText#1	5a6dbdc738	Such darling{BR}#mon.{PARA}Let's show our{BR}#mon together{CONT}at the same time.	多可爱的宝可梦啊。{PARA}我们来一起亮出彼此的宝可梦吧。	
+maps/Route39.asm:PokefanfRuthBeatenText#1	924093610c	I don't mind{BR}losing.	输了我也不介意。	
+maps/Route39.asm:PsychicNormanSeenText#1	bad36d259a	Let me see what{BR}your #mon are{CONT}capable of.	让我看看，你的宝可梦有多大的能耐。	
+maps/Route39.asm:PsychicNormanBeatenText#1	286624bedc	Ooh, your #mon{BR}have potential.	哦，你的宝可梦很有潜力。	
+maps/Route39.asm:PokefanfJaimeSeenText#1	f6cf8f007e	You came at just{BR}the right time.{PARA}Let's battle.	你来得正是时候。{PARA}来对战吧。	
+maps/Route39.asm:PokefanfJaimeBeatenText#1	14087c3256	Oh, how disap-{BR}pointing…	哎呀，真可惜……	
+maps/Route39.asm:Route39BeautyText#1	e28d704d48	Which is taller:{BR}the Bell Tower in{CONT}Ecruteak City,{PARA}or the Lighthouse{BR}in Olivine City?{PARA}The Bell Tower,{BR}no doubt!	缘朱市的铃铛塔，和浅葱市的光辉灯塔，哪个更高？{PARA}肯定是铃铛塔吧！	
+maps/Route39.asm:Route39HikerText#1	887470d57d	North of Olivine{BR}is the frontier{CONT}of Johto!{PARA}An intense hike{BR}through rugged{PARA}terrain, then{BR}scaling an icy{CONT}mountain…{PARA}I've heard that{BR}some #mon have{PARA}adapted to sur-{BR}vive the harsh{CONT}climate.{PARA}…But without a{BR}pair of Go-Goggles{CONT}for safety,{PARA}I can't even start{BR}on the hike…	浅葱市的北边，是城都的边境！{PARA}先是在险峻的山路上艰难跋涉，{PARA}然后还要攀登冰雪覆盖的高山……{PARA}听说有些宝可梦已经适应了那里严酷的气候。{PARA}……可是没有GOGO护目镜来保护眼睛，{PARA}我连出发都做不到……	
+maps/Route39.asm:Route39SignText#1	e348abe7a6	Route 39{PARA}Olivine City -{BR}Ecruteak City	39号道路{PARA}浅葱市～缘朱市	
+maps/Route39.asm:Route39AdvancedTips1Text#1	edeb3cbdfd	Advanced Tips!{PARA}Sandstorms boost{BR}Special Defense of{CONT}Rock-type #mon!{PARA}And, Hail boosts{BR}the Defense of{CONT}Ice-type #mon!	进阶小知识！{PARA}沙暴会提高岩石属性宝可梦的特防！{PARA}而冰雹会提高冰属性宝可梦的防御！	
+maps/Route39.asm:Route39AdvancedTips2Text#1	629a50f407	Advanced Tips!{PARA}A #mon with{BR}the Compound Eyes{CONT}ability, or one{PARA}holding an Amulet{BR}Coin, is more li-{CONT}kely to encounter{PARA}a wild #mon{BR}holding an item!	进阶小知识！{PARA}特性是复眼的宝可梦，或者带着护符金币的宝可梦，{PARA}更容易遇到带着道具的野生宝可梦！	
+maps/Route39.asm:RuggedRoadAheadSignText#1	c58d526bc6	Rugged Road{BR}ahead{PARA}North to{BR}Snowtop Mountain	前方是崎岖小道{PARA}往北通往雪顶山	
+maps/Route39.asm:MoomooFarmSignText#1	84668941ad	Moomoo Farm{PARA}Enjoy Our Fresh{BR}and Tasty Milk	哞哞牧场{PARA}请品尝新鲜美味的牛奶	
+maps/Route39.asm:Route39TrainerTipsText#1	2a395676fa	Trainer Tips{PARA}Use Headbutt on{BR}trees to shake{CONT}#mon out.{PARA}Different kinds of{BR}#mon drop out{CONT}of trees.{PARA}Use Headbutt on{BR}any tree you see!	训练家小知识{PARA}对着树使用头锤，可以把宝可梦摇下来。{PARA}从树上掉下来的宝可梦有很多种。{PARA}看到树，就用头锤试试吧！	

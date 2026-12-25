@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/StormyBeach.asm:GenericTrainerSwimmerfBarbara#1	0325f4b3d1	I'm being dragged{BR}by the tides…	我要被潮水冲走了……	
+maps/StormyBeach.asm:GenericTrainerSwimmerfBarbara.SeenText#1	514f6da967	I was resting for{BR}a while, but I am{PARA}always ready to{BR}fight!	我刚才在休息，不过随时都能开战！	
+maps/StormyBeach.asm:GenericTrainerSwimmerfBarbara.BeatenText#1	1a35f50109	It was a good{BR}battle, even if{CONT}I lost.	虽然输了，但打得很痛快。	
+maps/StormyBeach.asm:GenericTrainerBird_keeperJulian#1	9f26b4d5b1	It's harder to fly{BR}in stormy places{CONT}like this.	在这种狂风暴雨的地方，飞起来更吃力。	
+maps/StormyBeach.asm:GenericTrainerBird_keeperJulian.SeenText#1	50b03a53e5	I'm training my{BR}Flying-type #-{CONT}mon here.{PARA}Want to help me?	我在这里训练飞行属性的宝可梦。{PARA}你要来帮忙吗？	
+maps/StormyBeach.asm:GenericTrainerBird_keeperJulian.BeatenText#1	a172c183e4	I lost…{BR}What a pity!	我输了……真可惜！	
+maps/StormyBeach.asm:GenericTrainerCamperFelix#1	908adf0657	We're having a{BR}barbecue later!{PARA}All I need is some{BR}firewood for my{CONT}#mon to light.	我们等一下要烤肉！{PARA}只要找些柴火，让宝可梦点着就行了。	
+maps/StormyBeach.asm:GenericTrainerCamperFelix.SeenText#1	da1a17b5ef	I'm searching for{BR}firewood.{CONT}Wanna help?	我在找柴火。你要帮忙吗？	
+maps/StormyBeach.asm:GenericTrainerCamperFelix.BeatenText#1	7737df7f09	I'll take that as{BR}a no…	看来你是不想帮忙了……	
+maps/StormyBeach.asm:GenericTrainerPicnickerLily#1	5c047031c5	I came here for a{BR}picnic, but forgot{CONT}the food!{CONT}How embarrassing!	我来这里野餐，却忘了带吃的！好丢脸啊！	
+maps/StormyBeach.asm:GenericTrainerPicnickerLily.SeenText#1	d1218c86b0	I'm hungry!	我肚子好饿！	
+maps/StormyBeach.asm:GenericTrainerPicnickerLily.BeatenText#1	638361f4b7	I was battling on{BR}an empty stomach!	我是饿着肚子对战的！	
+maps/StormyBeach.asm:StormyBeachSwimmermText#1	44d31a631d	We're here on a{BR}camping trip,{PARA}but the weather{BR}doesn't look great…	我们是来这里露营的，不过天气好像不太妙……	
+maps/StormyBeach.asm:StormyBeachGrampsText#1	112cb30e3a	Can you feel it in{BR}the air? A storm{CONT}is brewing.{PARA}A befitting omen{BR}for those looking{CONT}to explore the{CONT}swamp.	你感觉到空气里的变化了吗？暴风雨要来了。{PARA}对想去沼泽探险的人来说，这兆头倒是很应景。	

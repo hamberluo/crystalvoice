@@ -1,0 +1,30 @@
+key	en_hash	en	zh	note
+maps/Route40.asm:GenericTrainerSwimmerfElaine#1	7b2868dc06	I'd say I'm a bet-{BR}ter swimmer than{CONT}you. Yeah!	看来还是我更会游泳。耶！	
+maps/Route40.asm:GenericTrainerSwimmerfPaula#1	3064117fb5	While I float like{BR}this, the waves{CONT}carry me along.	就这样漂着，海浪会带着我走。	
+maps/Route40.asm:GenericTrainerSwimmermSimon#1	97b551cdfc	Cianwood City is{BR}a good distance{CONT}away from here.	这里离湛蓝市还远着呢。	
+maps/Route40.asm:GenericTrainerSwimmermRandall#1	dbf0eeb005	Swimming exercises{BR}your entire body.{CONT}It's healthy.	游泳能锻炼全身，对健康有好处。	
+maps/Route40.asm:Route40PokefanMScript#1	4ceafec4ce	Hm! There's a big{BR}building up ahead!{PARA}What is it?	嗯！前面有一座好大的建筑！{PARA}那是什么？	
+maps/Route40.asm:Route40BeachGuyScript#1	1584cb95cb	The Battle Tower{BR}is almost ready!{PARA}Trainers are head-{BR}ing to Olivine{PARA}from all over the{BR}world to test{CONT}their strength.	对战塔就快建好了！{PARA}为了试试自己的实力，{PARA}全世界的训练家都在往浅葱市赶呢。	
+maps/Route40.asm:Route40FisherScript.TutorRefused#1	9209edf3d2	I'll find something{BR}else to do…	那我去找点别的事做吧……	
+maps/Route40.asm:Route40FisherScript.IntroText#1	b90b2e7e7a	I was fishing when{BR}some #mon leap-{CONT}ed up and knocked{PARA}my Rod into the{BR}water!{PARA}How will I catch{BR}anything now?{PARA}…Well then, if I{BR}can't fish, I'll{CONT}just teach.	我正钓着鱼，几只宝可梦突然跳起来，{PARA}把我的钓竿撞进了水里！{PARA}这下我还怎么钓啊？{PARA}……好吧，既然钓不成鱼，那我就教教招式好了。	
+maps/Route40.asm:Route40FisherScript.QuestionText#1	395f5a0e30	You give me a{BR}Silver Leaf and{PARA}I'll teach your{BR}#mon Knock Off.{PARA}How about that?	你给我一片银色叶子，我就教你的宝可梦拍落。{PARA}怎么样？	
+maps/Route40.asm:Route40FisherScript.NoSilverLeaf#1	b756ee53e7	No Leaf, no move.{BR}My time isn't free.	没有叶子，就没有招式。我的时间可不是白给的。	
+maps/Route40.asm:Route40FisherScript.TeachMove#1	fa4a27dfd1	Knock Off knocks{BR}a held item away{PARA}so it can't be used{BR}in battle.{PARA}It's so frustra-{BR}ting!	拍落能把对手携带的道具打落，{PARA}让它在这场对战中没法使用。{PARA}真是让人火大的一招！	
+maps/Route40.asm:MonicaScript.MetMonica#1	3a15af506c	Monica: It's an{BR}item that raises{PARA}the power of Fly-{BR}ing-type moves.{PARA}You should equip a{BR}bird #mon with{CONT}that item.	星琪怡：那个道具能提高飞行属性招式的威力。{PARA}你应该给鸟宝可梦带上它。	
+maps/Route40.asm:MonicaNotMondayScript#1	5a71ed0303	Monica: I don't{BR}think today is{CONT}Monday. How sad…	星琪怡：今天好像不是星期一呢。真难过……	
+maps/Route40.asm:SwimmermSimonSeenText#1	54afa749d0	You have to warm{BR}up before going{CONT}into the water.{PARA}That's basic.	下水之前，一定要先热身。{PARA}这可是常识。	
+maps/Route40.asm:SwimmermSimonBeatenText#1	d9545bc114	OK! Uncle! I give!	好了好了！我投降！我认输！	
+maps/Route40.asm:SwimmermRandallSeenText#1	c65dc9dd25	Hey, you're young{BR}and fit!{PARA}Don't ride your{BR}#mon! Swim!	喂，你又年轻又结实！{PARA}别骑着宝可梦！自己游！	
+maps/Route40.asm:SwimmermRandallBeatenText#1	f26231291d	Uh-oh. I lost…	哎呀，我输了……	
+maps/Route40.asm:SwimmerfElaineSeenText#1	c36598e845	Are you going to{BR}Cianwood?{PARA}How about a quick{BR}battle first?	你要去湛蓝市吗？{PARA}走之前，先来一场速战速决怎么样？	
+maps/Route40.asm:SwimmerfElaineBeatenText#1	d55c271ac8	I lost that one!	这场我输了！	
+maps/Route40.asm:SwimmerfPaulaSeenText#1	80cd09410c	No inner tube for{BR}me.{PARA}I'm hanging on to{BR}a sea #mon!	我才不用游泳圈呢。{PARA}我抓着海里的宝可梦就行！	
+maps/Route40.asm:SwimmerfPaulaBeatenText#1	3364dc20f0	Ooh, I'm feeling{BR}dizzy!	哎哟，头好晕！	
+maps/Route40.asm:Route40BeachGirlText#1	edf4f5eccd	I just ate at the{BR}Olivine Café, so{PARA}I'm taking a break{BR}before swimming.	我刚在浅葱餐馆吃过东西，所以先歇一会儿再去游泳。	
+maps/Route40.asm:Route40PokefanMText2#1	96677c512b	Hm! Look at all{BR}those serious-{CONT}looking trainers{CONT}streaming in.{PARA}What? What?	嗯！你看，那么多一脸认真的训练家都涌进去了。{PARA}怎么了？怎么了？	
+maps/Route40.asm:Route40PicnickerText#1	af48d35caa	I came to Olivine{BR}by ship to see the{PARA}sights and soak up{BR}the atmosphere.{PARA}Being a port, it{BR}feels so different{CONT}from a big city.	我坐船来到浅葱市，想看看风景，感受一下这里的气氛。{PARA}到底是港口，和大城市的感觉完全不一样。	
+maps/Route40.asm:Route40BeachGuyText2#1	10b74c5dcf	Have you gone to{BR}the Battle Tower?{PARA}I think a lot of{BR}tough trainers{PARA}have gathered{BR}there already.{PARA}But since you have{BR}so many Badges,{PARA}you shouldn't do{BR}badly at all.	你去过对战塔了吗？{PARA}我想，那里已经聚集了很多厉害的训练家。{PARA}不过你有这么多徽章，成绩应该不会差的。	
+maps/Route40.asm:MeetMonicaText#1	8602f5cdab	Monica: Glad to{BR}meet you. I'm{PARA}Monica of Monday.	星琪怡：很高兴认识你。我是星期一的星琪怡。	
+maps/Route40.asm:MonicaGivesGiftText#1	735e5dd6c2	As a token of our{BR}friendship, I have{CONT}a gift for you!	为了纪念我们成为朋友，我有一份礼物要送给你！	
+maps/Route40.asm:MonicaMondayText#1	b1fa1c231e	Monica: My broth-{BR}ers and sisters{PARA}are all over the{BR}place.{PARA}See if you could{BR}find them all!	星琪怡：我的兄弟姐妹分散在各个地方。{PARA}看看你能不能把他们都找到吧！	
+maps/Route40.asm:Route40SignText#1	67ff6b12be	Route 40{PARA}Cianwood City -{BR}Olivine City	40号水路{PARA}湛蓝市～浅葱市	

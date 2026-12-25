@@ -1,0 +1,52 @@
+key	en_hash	en	zh	note
+maps/GoldenrodUnderground.asm:GenericTrainerSupernerdEric#1	c57caa3441	I guess I have to{BR}do things fair and{CONT}square…	看来我还是得堂堂正正地来……	
+maps/GoldenrodUnderground.asm:GenericTrainerSupernerdTeru#1	21427a4afa	I know my #mon{BR}type alignments.{PARA}But I only use one{BR}type of #mon.	宝可梦的属性相克，我一清二楚。{PARA}可是我只用一种属性的宝可梦。	
+maps/GoldenrodUnderground.asm:GenericTrainerPokemaniacIssac#1	64b05e29fa	Your #mon will{BR}like you more if{PARA}you give them{BR}haircuts.	给宝可梦理理发，它们会更喜欢你哦。	
+maps/GoldenrodUnderground.asm:GenericTrainerPokemaniacDonald#1	c98baa8d35	Are you making a{BR}#dex? Here's a{CONT}hot tip.{PARA}The Hiker on Route{BR}33, Anthony, is a{CONT}good guy.{PARA}He'll phone you if{BR}he sees any rare{CONT}#mon.	你在填图鉴吗？给你个独家消息。{PARA}33号道路有个叫阿勤的登山男，人很好。{PARA}看到稀有的宝可梦，他会打电话告诉你。	
+maps/GoldenrodUnderground.asm:GenericTrainerCosplayerClara#1	d9cb78b993	I made this cos-{BR}tume myself!	这身装扮是我自己做的！	
+maps/GoldenrodUnderground.asm:OlderHaircutBrotherScript.Refused#1	6d293f332b	Is that right?{BR}That's a shame!	是吗？那太可惜了！	
+maps/GoldenrodUnderground.asm:OlderHaircutBrotherScript.NotEnoughMoney#1	86dd001230	You'll need more{BR}money than that.	你的钱不够哦。	
+maps/GoldenrodUnderground.asm:OlderHaircutBrotherScript.AlreadyGotHaircut#1	037f227dc4	I do only one{BR}haircut a day. I'm{CONT}done for today.	我一天只理一次。今天已经收工了。	
+maps/GoldenrodUnderground.asm:YoungerHaircutBrotherScript.Refused#1	6ca0fb2f86	No?{BR}How disappointing!	不要吗？真失望！	
+maps/GoldenrodUnderground.asm:YoungerHaircutBrotherScript.NotEnoughMoney#1	ff3ac1a8c7	You're a little{BR}short on funds.	你的钱还差一点哦。	
+maps/GoldenrodUnderground.asm:YoungerHaircutBrotherScript.AlreadyGotHaircut#1	4e62f25db7	I can do only one{BR}haircut a day.{PARA}Sorry, but I'm all{BR}done for today.	我一天只能理一次。{PARA}抱歉，今天已经收工了。	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundCandyManScript.GiveCandyJarText1#1	1bc8fcf17d	Psst! Over here…{BR}You look like you{CONT}could use a boost.{PARA}Don't ask too many{BR}questions.{PARA}Here, take this.	喂！这边……看来你需要来点提神的。{PARA}别问那么多。来，拿着。	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundCandyManScript.GiveCandyJarText2#1	5b69f404dd	It's a Candy Jar.{PARA}You'll need it to{BR}store my, uh,{CONT}special candy.{PARA}First one's on me!{BR}Try it out.{PARA}…For your{BR}#mon,{CONT}of course.	那是糖果罐。{PARA}用来装我的，呃，特别的糖果。{PARA}头一颗算我请客！试试看吧。{PARA}……当然，是给你的宝可梦吃。	
+maps/GoldenrodUnderground.asm:PiersAfterText#1	0daa10e715	If you want to be-{BR}come the Champion,{PARA}you better get{BR}goin'!{PARA}I'll send some sup-{BR}port your way with{CONT}a yell!	想当冠军的话，就赶紧上路吧！{PARA}我会放声大喊，为你加油的！	
+maps/GoldenrodUnderground.asm:PiersRematchAfterText#1	c0cb01ded0	I have a little{BR}sister.{CONT}Her name's Marnie.{PARA}She's about as{BR}cute as they come.{PARA}When she's older,{BR}I don't know if{PARA}she'll want to{BR}sing, play music,{PARA}battle with #-{BR}mon, or something{CONT}totally new.{PARA}But whatever she{BR}chooses, I hope{PARA}she has as much{BR}passion as you{CONT}do, {PLAYER}!	我有个妹妹，叫玛俐。{PARA}她可爱得没话说。{PARA}等她长大，是想唱歌、玩音乐，{PARA}还是带着宝可梦对战，或者做些全新的事情，{PARA}我也不知道。{PARA}不过{PLAYER}，不管她选什么，{PARA}我都希望她能像你一样充满热情！	
+maps/GoldenrodUnderground.asm:PiersIntroText#1	5fb68460c8	Piers: The only{BR}thing a humble{CONT}singer can do{CONT}is sing a humble{CONT}song… ♪{PARA}My name's Piers.{BR}I'm not from Johto,{PARA}but I came here{BR}to sing on the{PARA}radio and make{BR}everyone smile{CONT}in my hometown.	聂梓：我这个无名歌手能做的，{PARA}就只有唱一首无名的歌……♪{PARA}我叫聂梓。我不是城都人，{PARA}来这里是想在电台唱歌，让老家的大家都能露出笑容。	
+maps/GoldenrodUnderground.asm:PiersAfterIntroText#1	57b737f125	Some of my best{BR}riffs have come{PARA}from winning a{BR}good battle.{PARA}How 'bout we have{BR}one here and now?	我有些最棒的乐句，{PARA}就是打赢了精彩的对战以后想出来的。{PARA}怎么样，现在就在这里来一场吧？	
+maps/GoldenrodUnderground.asm:PiersNoBattleText#1	91a56ba6a6	Sigh… I feel like{BR}my soul's weeping.	唉……感觉我的灵魂在哭泣。	
+maps/GoldenrodUnderground.asm:PiersSeenText#1	82343badb1	I make dark music{BR}and use Dark-type{CONT}#mon!{PARA}It's time to rock!	我写黑暗的音乐，用恶属性的宝可梦！{PARA}摇滚时间到！	
+maps/GoldenrodUnderground.asm:PiersBeatenText#1	ee05d53bd7	Me an' my team{BR}gave it our best.	我和我的队伍，已经拼尽全力了。	
+maps/GoldenrodUnderground.asm:PiersRewardText#1	65cfd17a5b	I'm glad we were{BR}able to battle.{PARA}Seems like my{BR}#mon feel the{CONT}same way.{PARA}Here's something{BR}to help rock out{PARA}even harder next{BR}time!	能跟你对战，真好。{PARA}我的宝可梦好像也这么想。{PARA}这个给你，下次来得更摇滚一点吧！	
+maps/GoldenrodUnderground.asm:PiersRematchIntroAgainText#1	5121a63447	Piers: Hey there,{BR}{PLAYER}.	聂梓：嘿，{PLAYER}。	
+maps/GoldenrodUnderground.asm:PiersRematchSeenText#1	3749ccfd4d	Hah! So you're the{BR}new Champion.{PARA}You're a big deal{BR}now!{PARA}And I'm still just{BR}singing my humble{CONT}songs…{PARA}So you want an{BR}encore?{PARA}I'll make an ex-{BR}ception for you,{CONT}just this once!	哈！原来你就是新的冠军。{PARA}现在是大人物了啊！{PARA}而我还是唱着那些无名的歌……{PARA}你想听安可？{PARA}就这一次，我为你破个例！	
+maps/GoldenrodUnderground.asm:PiersRematchBeatenText#1	811331769a	That's it?!{BR}No way!	这就结束了？！不会吧！	
+maps/GoldenrodUnderground.asm:SupernerdEricSeenText#1	174cf5241b	I got booted out{BR}of the Game Cor-{CONT}ner.{PARA}I was trying to{BR}cheat using my{CONT}#mon…	我被游戏城赶出来了。{PARA}因为我想用宝可梦作弊……	
+maps/GoldenrodUnderground.asm:SupernerdEricBeatenText#1	7afd603ced	…Grumble…	……嘀嘀咕咕……	
+maps/GoldenrodUnderground.asm:SupernerdTeruSeenText#1	69d86642a6	Do you consider{BR}type alignments in{CONT}battle?{PARA}If you know your{BR}type advantages,{PARA}you'll do better{BR}in battle.	对战的时候，你会考虑属性相克吗？{PARA}只要知道什么属性有利，对战就会更顺手。	
+maps/GoldenrodUnderground.asm:SupernerdTeruBeatenText#1	9c0889af03	Ow, ow, ow!	哎哟，哎哟，哎哟！	
+maps/GoldenrodUnderground.asm:PokemaniacIssacSeenText#1	39dadc8bc6	My #mon just{BR}got a haircut!{PARA}I'll show you how{BR}strong it is!	我的宝可梦刚理了发！{PARA}让你看看它有多强！	
+maps/GoldenrodUnderground.asm:PokemaniacIssacBeatenText#1	a295579aa0	Aiyeeee!	哎呀呀呀！	
+maps/GoldenrodUnderground.asm:PokemaniacDonaldSeenText#1	a5ff65f039	I think you have{BR}some rare #mon{CONT}with you.{PARA}Let me see them!	我看你身上带着稀有的宝可梦吧。让我看看！	
+maps/GoldenrodUnderground.asm:PokemaniacDonaldBeatenText#1	3c0aabd3e0	Gaah! I lost!{BR}That makes me mad!	嘎啊！输了！真让人火大！	
+maps/GoldenrodUnderground.asm:CosplayerClaraSeenText#1	0b57e55c8d	Pix! Vul, pix! ♥	尾尾！六、尾！♥	
+maps/GoldenrodUnderground.asm:CosplayerClaraBeatenText#1	5b00c0fe78	You thought I was{BR}a #mon?{PARA}Nope! It's just{BR}quality cosplay.	你以为我是宝可梦吗？{PARA}错！只是高水平的角色扮演而已。	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundTheDoorsLockedText#1	9ecee6c02c	The door's locked…	门锁着……	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundTheDoorIsOpenText#1	8a59f361e9	The door is open.	门开着。	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundBasementKeyOpenedDoorText#1	ca91db7b49	The Basement Key{BR}opened the door.	用地下钥匙打开了门。	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText#1	65eb20d23e	Welcome!{PARA}I run the #mon{BR}Salon!{PARA}I'm the older and{BR}better of the two{CONT}Haircut Brothers.{PARA}I can make your{BR}#mon beautiful{CONT}for just ¥500.{PARA}Would you like me{BR}to do that?	欢迎光临！{PARA}我经营着这家宝可梦美容院！{PARA}我是理发兄弟中年纪更大、手艺更好的哥哥。{PARA}只要¥500，就能让你的宝可梦变得漂漂亮亮。{PARA}要试试吗？	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundOlderHaircutBrotherAskWhichMonText#1	28bf8fb732	Which #mon{BR}should I work on?	要给哪只宝可梦打理呢？	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundOlderHaircutBrotherWatchItBecomeBeautifulText#1	db66862a62	OK! Watch it{BR}become beautiful!	好！看它变漂亮吧！	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundOlderHaircutBrotherAllDoneText#1	5218e483ef	There! All done!	好了！大功告成！	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText#1	d69d1f7734	Welcome to the{BR}#mon Salon!{PARA}I'm the younger{BR}and less expen-{CONT}sive of the two{CONT}Haircut Brothers.{PARA}I'll spiff up your{BR}#mon for just{CONT}¥300.{PARA}So? How about it?	欢迎来到宝可梦美容院！{PARA}我是理发兄弟中年纪更小、收费更便宜的弟弟。{PARA}只要¥300，就能让你的宝可梦焕然一新。{PARA}怎么样，来一次吧？	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText#1	a38a030a1b	OK, which #mon{BR}should I do?	好，要给哪只宝可梦理发？	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText#1	0920afa0f9	OK! I'll make it{BR}look cool!	好！我会让它变得帅气十足！	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundYoungerHaircutBrotherAllDoneText#1	c93cef5183	There we go!{BR}All done!	来啦！大功告成！	
+maps/GoldenrodUnderground.asm:HaircutBrosText_SlightlyHappier#1	ad19d6a1f2	{RAM:wStringBuffer3} looks a{BR}little happier.	{RAM:wStringBuffer3}好像比刚才开心了一点。	
+maps/GoldenrodUnderground.asm:HaircutBrosText_Happier#1	c3d77f1bcb	{RAM:wStringBuffer3} looks{BR}happy.	{RAM:wStringBuffer3}看起来很开心。	
+maps/GoldenrodUnderground.asm:HaircutBrosText_MuchHappier#1	e39b49b876	{RAM:wStringBuffer3} looks{BR}delighted!	{RAM:wStringBuffer3}看起来开心极了！	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundWeAreNotOpenTodayText#1	d8ebbefca6	We're not open{BR}today.	今天不营业。	
+maps/GoldenrodUnderground.asm:GoldenrodUndergroundNoEntryText#1	83008d79f5	NO ENTRY BEYOND{BR}THIS POINT	禁止进入	
+maps/GoldenrodUnderground.asm:PiersMicrophoneText#1	fae47cdf77	It's a microphone.	是麦克风。	

@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/SafariZoneHub.asm:GenericTrainerBug_maniacKai#1	93af48946a	Venonat is so{BR}similar to{CONT}Butterfree!{PARA}Their weight,{BR}their eyes,{CONT}their abilities…{PARA}Evolution is{BR}weird sometimes.	毛球和巴大蝶真的好像！{PARA}体重、眼睛、特性，全都……{PARA}进化有时候真奇怪。	
+maps/SafariZoneHub.asm:Bug_maniacKaiSeenText#1	a59ad20172	My Venonat evolved{BR}into a Venomoth?!	我的毛球进化成摩鲁蛾了？！	
+maps/SafariZoneHub.asm:Bug_maniacKaiBeatenText#1	b28a4ab9de	I thought it would{BR}for sure evolve{CONT}into Butterfree!	我还以为它肯定会进化成巴大蝶呢！	
+maps/SafariZoneHub.asm:SafariZoneHubAreaSignText#1	a7a10d0441	Safari Zone{BR}Center Area	狩猎地带 中央区	
+maps/SafariZoneHub.asm:SafariZoneHubRestHouseSignText#1	33f4aa3f8f	Rest House	休息小屋	

@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationOfficerScript#1	bd8f2f9f2f	The train hasn't{BR}come in…{PARA}I know! I'll carry{BR}the passengers on{CONT}my back!{PARA}That won't work.	列车还没有来……{PARA}有了！我来背乘客过去！{PARA}……那怎么行嘛。	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationCooltrainerfScript#1	c6e6dd3a6b	The Magnet Train{BR}is like, zoooom,{CONT}byun! Shuuu!{PARA}At least when{BR}it's running…	磁浮列车就是，咻——！嗖——！唰——！{PARA}前提是它开着……	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationCooltrainerfScript.PowerRestored#1	4a677f190f	The Magnet Train{BR}is like, zoooom,{CONT}byun! Shuuu!{PARA}It's so cool!	磁浮列车就是，咻——！嗖——！唰——！{PARA}太酷了！	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationOfficerAreYouComingAboardText#1	c63aa08e5a	We'll soon depart{BR}for Saffron.{PARA}Are you coming{BR}aboard?	开往金黄市的列车马上就要出发了。{PARA}要上车吗？	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationOfficerRightThisWayText#1	dc0ff50672	May I see your{BR}rail pass, please?{PARA}OK. Right this{BR}way, please.	请出示磁浮列车的定期月票。{PARA}好的。这边请。	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText#1	942188d95f	Sorry. You don't{BR}have a rail pass.	抱歉，你没有磁浮列车的定期月票。	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText#1	e569e27e7e	We hope to see you{BR}again!	欢迎再次乘坐！	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText#1	9b4c099660	We have arrived in{BR}Goldenrod.{PARA}We hope to see you{BR}again.	满金市到了。{PARA}欢迎再次乘坐。	
+maps/GoldenrodMagnetTrainStation.asm:GoldenrodMagnetTrainStationGentlemanText#1	370fa1063d	I'm the President.{PARA}My dream was to{BR}build a train that{PARA}is faster than any{BR}#mon.{PARA}It really brings{BR}Johto much closer{CONT}to Kanto.	我是社长。{PARA}我的梦想，就是造出比任何宝可梦都快的列车。{PARA}有了它，城都和关都一下子近多了。	

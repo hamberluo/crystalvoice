@@ -1,0 +1,30 @@
+key	en_hash	en	zh	note
+maps/CeruleanGym.asm:CeruleanGymMistyScript.FightDone#1	fce42def17	It contains the{BR}move Water Pulse.{PARA}It can sometimes{BR}confuse your foe.	里面是水之波动这个招式。{PARA}有时会让对手混乱。	
+maps/CeruleanGym.asm:GenericTrainerSwimmerfDiana#1	1234ca1980	I'll be swimming{BR}quietly.	我会安安静静地游泳。	
+maps/CeruleanGym.asm:GenericTrainerSwimmerfViola#1	7f7f31baa8	Swimming is good{BR}for both beauty{CONT}and health!{PARA}Just look at{BR}Misty, you'll see.	游泳既能美容，又有益健康！{PARA}看看小霞就知道了。	
+maps/CeruleanGym.asm:GenericTrainerSwimmerfBriana#1	2067efa0d5	Don't be too smug{BR}about beating me.{PARA}Misty will destroy{BR}you if you get{CONT}complacent.	别以为赢了我就能得意。{PARA}要是掉以轻心，小霞会让你输得很惨。	
+maps/CeruleanGym.asm:GenericTrainerSailorParker#1	69ef06e202	Misty has gotten{BR}much better in the{CONT}past few years.{PARA}Don't let your{BR}guard down, or{CONT}you'll be crushed!	这几年，小霞的实力进步了很多。{PARA}别大意，不然会被她打垮的！	
+maps/CeruleanGym.asm:GenericTrainerSailorEddie#1	c2709ae352	Hey, let's go for{BR}a swim!{PARA}Sailors have to{BR}be able to swim!	嘿，一起去游泳吧！{PARA}水手可不能不会游泳！	
+maps/CeruleanGym.asm:CeruleanGymGuyScript#1	1c98e251ca	Yo! Champ in{BR}making!{PARA}Since Misty was{BR}away, I went out{PARA}for some fun too.{BR}He-he-he.	哟！未来的冠军！{PARA}小霞不在，所以我也出去玩了一下。嘿嘿嘿。	
+maps/CeruleanGym.asm:CeruleanGymStatue1#1	de4b3a1ec3	Sorry, I'll be out{BR}for a while.{CONT}Misty, Gym Leader	抱歉，我要出去一阵子。{PARA}馆主 小霞	
+maps/CeruleanGym.asm:CeruleanGymStatue2#1	795b765bcb	Since Misty's out,{BR}we'll be away too.{CONT}Gym Trainers	小霞不在，所以我们也出去了。{PARA}道馆训练家一同	
+maps/CeruleanGym.asm:CeruleanGymGruntIntroText#1	ca5b2cac85	Oops! I so sorry!{BR}You not hurt,{CONT}okay?{PARA}I very busy.{BR}No time for talk-{CONT}ing with you. Not{CONT}good for me if{CONT}seen by somebody.	哎呀！我很对不起！你没有受伤，对吧？{PARA}我很忙的。没有时间跟你说话。{PARA}被人看到，我不好的。	
+maps/CeruleanGym.asm:CeruleanGymGruntBigMistakeText#1	fbd097278f	Oh no! You seen{BR}me already! I make{CONT}big mistake!	哦不！你已经看到我了！我犯了大错误！	
+maps/CeruleanGym.asm:CeruleanGymGruntByeText#1	81a516931e	Hey, you! Forget{BR}you see me, okay?{PARA}You see, hear,{BR}know nothing,{PARA}okay?{BR}Bye, kid! Nothing!{PARA}Bye-bye a go-go!	喂，你！看到我的事，忘掉，好吗？{PARA}你没看见，没听见，什么都不知道，好吗？{PARA}再见，小朋友！什么都不知道！{PARA}拜拜，我走了的！	
+maps/CeruleanGym.asm:MistyIntroText#1	e84a96598e	Misty: I was ex-{BR}pecting you, you{CONT}pest!{PARA}You may have a{BR}lot of Johto Gym{PARA}Badges, but you'd{BR}better not take me{CONT}too lightly.{PARA}My Water-type{BR}#mon are tough!	小霞：我就等着你呢，你这个讨厌鬼！{PARA}你有不少城都的道馆徽章是吧，不过可别太小看我了。{PARA}我的水属性宝可梦很厉害的！	
+maps/CeruleanGym.asm:MistyWinLossText#1	66471878aa	Misty: You really{BR}are good…{PARA}I'll admit that{BR}you are skilled…{PARA}Here you go. It's{BR}the Cascade Badge.	小霞：你真的很强……{PARA}我承认，你是有两下子……{PARA}拿去，这是蓝色徽章。	
+maps/CeruleanGym.asm:MistyGiveTMText#1	36d4052f8d	Misty: Here's{BR}another memento{PARA}from this battle.{BR}Take it!	小霞：这个也给你，算是这场对战的纪念。拿去吧！	
+maps/CeruleanGym.asm:MistyFightDoneText#1	90a55f47b3	Misty: Are there{BR}many strong train-{CONT}ers in Johto? Like{CONT}you, I mean.{PARA}I'm going to{BR}travel one day, so{PARA}I can battle some{BR}skilled trainers.	小霞：城都有很多厉害的训练家吗？就像你这样的。{PARA}总有一天我要去旅行，跟厉害的训练家对战。	
+maps/CeruleanGym.asm:SwimmerfDianaSeenText#1	def113a983	Sorry about being{BR}away. Let's get on{CONT}with it!	抱歉，刚才不在。那就开始吧！	
+maps/CeruleanGym.asm:SwimmerfDianaBeatenText#1	c61f931e90	I give up! You're{BR}the winner!	我认输！是你赢了！	
+maps/CeruleanGym.asm:SwimmerfViolaSeenText#1	4aa33120a8	Swimming isn't{BR}just about speed!{PARA}It's also about{BR}beauty and grace!	游泳可不只是比速度！{PARA}还要比美丽和优雅！	
+maps/CeruleanGym.asm:SwimmerfViolaBeatenText#1	dbb79e6ba8	I lost{BR}beautifully…	我输得很美丽……	
+maps/CeruleanGym.asm:SwimmerfBrianaSeenText#1	02686f6f65	Don't let my ele-{BR}gant swimming un-{CONT}nerve you.	可别被我优雅的泳姿吓慌了神哦。	
+maps/CeruleanGym.asm:SwimmerfBrianaBeatenText#1	b7efa4f789	Ooh, you calmly{BR}disposed of me…	哦，你冷静地把我解决了……	
+maps/CeruleanGym.asm:SailorParkerSeenText#1	5bd7b6de09	Alright! Come{BR}and get me!	好！尽管放马过来吧！	
+maps/CeruleanGym.asm:SailorParkerBeatenText#1	383062b913	This can't be…	怎么会这样……	
+maps/CeruleanGym.asm:SailorEddieSeenText#1	cd092632a0	I've been relaxing{BR}poolside, so{CONT}I've got enough{CONT}strength!	我一直在泳池边休息，浑身都是力气！	
+maps/CeruleanGym.asm:SailorEddieBeatenText#1	c0736737c6	You can't win with{BR}strength alone.	光靠力气是赢不了的。	
+maps/CeruleanGym.asm:CeruleanGymGuyWinText#1	609d7c0607	Hoo, you showed me{BR}how tough you are.{PARA}As always, that{BR}was one heck of a{CONT}great battle!	呼，我看到你有多厉害了。{PARA}还是老样子，真是一场精彩绝伦的对战！	
+maps/CeruleanGym.asm:CeruleanGymFoundMachinePartText#1	9bebcb4085	{PLAYER} found{BR}Machine Part!	{PLAYER}找到了机械零件！	
+maps/CeruleanGym.asm:CeruleanGymSomethingUnderwaterText#1	7fe6c3f248	There's something{BR}under the water…{PARA}Maybe that Rocket{BR}Grunt will talk?{PARA}Where did he run{BR}off to?	水底下好像有什么东西……{PARA}说不定那个火箭队手下会说出来？{PARA}他跑到哪里去了呢？	

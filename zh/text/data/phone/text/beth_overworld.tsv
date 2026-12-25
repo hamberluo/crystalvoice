@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/beth_overworld.asm:BethAskNumber1Text#1	cf6dfd48e7	It's been a while{BR}since I lost…{PARA}You're very good{BR}at battling.{PARA}We should battle{BR}again sometime.{PARA}By challenging a{BR}tough trainer like{PARA}you, I think I can{BR}get better too.{PARA}So how about it?{PARA}Would you give me{BR}your phone number?	我好久没有输过了……{PARA}你真的很会对战。{PARA}改天我们再对战吧。{PARA}向你这样厉害的训练家挑战，我应该也能进步。{PARA}所以，怎么样？{PARA}可以把你的电话号码给我吗？	
+data/phone/text/beth_overworld.asm:BethAskNumber2Text#1	ce1c884796	By challenging a{BR}tough trainer like{PARA}you, I think I can{BR}get better too.{PARA}So how about it?{PARA}Would you give me{BR}your phone number?	向你这样厉害的训练家挑战，我应该也能进步。{PARA}所以，怎么样？{PARA}可以把你的电话号码给我吗？	
+data/phone/text/beth_overworld.asm:BethNumberAcceptedText#1	930d8c740b	Let's battle again{BR}sometime!	改天再对战吧！	
+data/phone/text/beth_overworld.asm:BethNumberDeclinedText#1	6125576634	That's too bad…{PARA}Let me know if you{BR}change your mind.	真可惜……{PARA}要是改变主意了，就告诉我。	
+data/phone/text/beth_overworld.asm:BethPhoneFullText#1	6a41e2af3d	Oh no. Your phone{BR}is out of memory.	哎呀，你的电话簿存满了。	
+data/phone/text/beth_overworld.asm:BethRematchText#1	4053ce72c3	You sure kept me{BR}waiting! Let's go!	让我等了好久哦！开始吧！	

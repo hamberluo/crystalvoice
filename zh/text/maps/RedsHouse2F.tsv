@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+maps/RedsHouse2F.asm:PokemonJournalProfOakScript#1	3ea35fc14b	#mon Journal{PARA}Special Feature:{BR}#mon Prof.Oak!{PARA}Samuel Oak's grand-{BR}children, Blue and{PARA}Daisy, live near{BR}his lab in Pallet{CONT}Town.{PARA}His cousin Samson{BR}is rumored to live{PARA}in the far-off{BR}Alola region.	宝可梦日志{PARA}本期专题：宝可梦博士大木！{PARA}大木博士的孙子青绿和孙女奈奈美，{PARA}就住在真新镇的研究所附近。{PARA}据说他的堂弟成也，住在遥远的阿罗拉地区。	Samson Oak 官方名：成也·大木
+maps/RedsHouse2F.asm:RedsHouse2FPCText#1	49639c1c1d	It looks like it{BR}hasn't been used{CONT}in a long time…	看起来已经很久没有人用过了……	
+maps/RedsHouse2F.asm:RedsHouse2FSNESText#1	8f55839de9	{PLAYER} played the{BR}SNES.{PARA}Better get going--{BR}no time to lose!	{PLAYER}玩了SNES。{PARA}该出发了，没时间磨蹭！	

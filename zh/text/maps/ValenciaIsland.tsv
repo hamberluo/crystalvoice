@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/ValenciaIsland.asm:ValenciaIslandCooltrainermText#1	919ccf1aa1	A couple of strong{BR}trainers live in{CONT}that house.{PARA}They're a mother{BR}and her daughter…{CONT}Or maybe her son?{PARA}Anyway, they're on{BR}vacation now.	那栋房子里住着两位厉害的训练家。{PARA}是一对母女……还是母子来着？{PARA}总之，他们现在度假去了。	
+maps/ValenciaIsland.asm:ValenciaIslandYoungsterScript#1	31dfdda8e6	Prof.Ivy is{BR}smokin' hot,{CONT}don't you think?	内木博士超火辣的，你不觉得吗？	
+maps/ValenciaIsland.asm:ValenciaIslandYoungsterScript.Text2#1	bf59b64cf7	You may be cute,{BR}but Prof.Ivy is{CONT}smokin' hot!	你也挺可爱的，不过内木博士才叫火辣！	
+maps/ValenciaIsland.asm:ValenciaIslandSignText#1	f1a2854e8a	Valencia Island{PARA}Bitter Oranges{BR}and Sweet Breezes	瓦伦西亚岛{PARA}微苦的橙子，甘甜的微风	
+maps/ValenciaIsland.asm:ValenciaIslandGoneFishingSignText#1	723c211605	Gone Fishing{PARA}(On vacation{BR}in Alola!)	钓鱼去了{PARA}（正在阿罗拉度假！）	
+maps/ValenciaIsland.asm:ValenciaIslandLockedDoorText#1	998f77a100	It's locked…	上锁了……	
+maps/ValenciaIsland.asm:IvysLabSignText#1	7ee25ccb67	Ivy Research{BR}№.2 Bayview	内木研究所 海湾景2号	
+maps/ValenciaIsland.asm:IvysHouseSignText#1	01b130f378	Ivy's House	内木的家	

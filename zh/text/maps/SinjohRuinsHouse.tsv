@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseCynthiaAfterText#1	d8ab232b6f	Cynthia: What an{BR}incredible battle!{PARA}You're a great{BR}trainer, and it{PARA}would make me{BR}happy to see you{CONT}again sometime.	竹兰：真是一场精彩的对战！{PARA}你是个很棒的训练家。{PARA}以后还能再见到你的话，我会很高兴的。	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHousePokefanmText#1	56cc46c034	A long time ago,{BR}people used to{PARA}have closer bonds{BR}with #mon.{PARA}Myths and legends{BR}formed about{CONT}powerful #mon,{PARA}and those legends{BR}were carried to{CONT}different regions.{PARA}The ruins here{BR}have been influ-{CONT}enced by the{PARA}ancient peoples of{BR}Alph in Johto and{PARA}Spear Pillar in{BR}Sinnoh.	很久以前，人和宝可梦的羁绊比现在更深。{PARA}关于强大宝可梦的神话和传说就此诞生，{PARA}又传到了各个地方。{PARA}这里的遗迹，既受到城都阿露福古代人的影响，{PARA}也受到神奥枪之柱古代人的影响。	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseGrampsText#1	429559d057	You seem so out{BR}of place, not even{PARA}knowing why you{BR}are here.{PARA}Do you want my{BR}Abra to Teleport{CONT}you back home?	你跟这里格格不入，连自己为什么来到这里都不知道。{PARA}要让我的凯西用瞬间移动送你回家吗？	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseGrampsYesText#1	7bcd7589c6	OK, OK. Picture{BR}your house in your{CONT}mind…	好的，好的。在脑海里想象你家的样子……	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseGrampsNoText#1	4981fed9d2	OK, OK. The best{BR}of luck to you!	好的，好的。祝你好运！	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseAbraText#1	f3ddb0a7fd	Abra: Aabra…	凯西：凯——西……	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseCynthiaChallengeText#1	90a1886eaa	Cynthia: Hello,{BR}{PLAYER}.{PARA}Have you been{BR}keeping well?{PARA}You won a rematch{BR}against the Elite{CONT}Four! Well done!{PARA}I'm curious about{BR}what you learned{CONT}since we last met.{PARA}Shall we battle{BR}again, {PLAYER}?	竹兰：你好，{PLAYER}。最近过得好吗？{PARA}听说你再次战胜了四天王！真了不起！{PARA}上次见面之后，你又学到了什么呢？我很好奇。{PARA}要不要再跟我对战一次，{PLAYER}？	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseCynthiaNoText#1	ed123eee95	Cynthia: Come back{BR}any time if you{CONT}change your mind.	竹兰：改变主意的话，随时来找我。	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseCynthiaYesText#1	c6646a604f	Cynthia: Before{BR}I send out my{CONT}#mon,{PARA}my heart always{BR}begins to race…	竹兰：每次派出宝可梦之前，我的心总会跳得飞快……	
+maps/SinjohRuinsHouse.asm:SinjohRuinsHouseCynthiaWinText#1	1833c9e2c9	I can't remember{BR}the last time I{PARA}was outclassed{BR}like this!	我都想不起来，上一次输得这么彻底是什么时候了！	

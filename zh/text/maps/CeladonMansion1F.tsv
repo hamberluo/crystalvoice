@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/CeladonMansion1F.asm:CeladonMansionManagersSuiteSign#1	867a921604	Celadon Condo{BR}Manager's Suite	玉虹公寓{PARA}管理员室	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.Done#1	e8ab2a6202	There's nothing{BR}like hot mint tea.{PARA}It can change a{BR}#mon's very{CONT}nature!	热薄荷茶最棒了。{PARA}它还能改变宝可梦的性格呢！	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.Egg#1	e2b5173565	Do you expect me{BR}to make that into{CONT}a tea egg?	你想让我拿它做茶叶蛋吗？	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.NoMintLeafText#1	a9a0e8bca5	Oh, hello,{BR}dearie.{PARA}I'm having tea with{BR}my dear #mon.{PARA}If you had a{BR}Mint Leaf,{PARA}I'd invite you{BR}to join me.{PARA}#mon love mint{BR}in their tea.{PARA}It has a lasting{BR}effect on their{CONT}very nature!	哎呀，你好啊，孩子。{PARA}我正在和我亲爱的宝可梦喝茶。{PARA}你要是有薄荷叶，我就请你一起喝。{PARA}宝可梦最喜欢在茶里加薄荷了。{PARA}连它们的性格，都会因此长久地改变呢！	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.QuestionText#1	cd4c5001ac	Oh, hello,{BR}dearie.{PARA}I see you have a{BR}Mint Leaf.{PARA}Would you like{BR}me to steep it{PARA}in some tea for{BR}your #mon?	哎呀，你好啊，孩子。{PARA}看来你有薄荷叶。{PARA}要不要我用它泡壶茶，给你的宝可梦喝？	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.RefusedText#1	d233e7efe5	Don't go filling up{BR}on Lemonade and{CONT}Soda Pop, now!	可别老喝果汁牛奶和劲爽汽水，把肚子灌饱了！	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.AcceptedText#1	db603f735e	Which one of your{BR}#mon wants tea?	你的哪只宝可梦想喝茶呀？	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.LikedFlavorText#1	30ef81c63e	Now, what flavor{BR}does {RAM:wStringBuffer1}{CONT}like?	那么，{RAM:wStringBuffer1}喜欢什么口味？	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.DislikedFlavorText#1	ea0f44933f	And what flavor{BR}does it dislike?	它又讨厌什么口味？	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.NeutralTeaText#1	1145bd0c6a	That's an unusual{BR}preference, but{CONT}I can brew it!{PARA}One cup for you,{BR}and one cup for{CONT}{RAM:wStringBuffer1}!	口味真特别，不过我泡得出来！{PARA}一杯给你，一杯给{RAM:wStringBuffer1}！	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.TeaIsReadyText#1	1310a671da	Okay! Here's{BR}your tea.{PARA}One cup for you,{BR}and one cup for{CONT}{RAM:wStringBuffer1}!	好了！茶泡好啦。{PARA}一杯给你，一杯给{RAM:wStringBuffer1}！	
+maps/CeladonMansion1F.asm:CeladonMansionManagerScript.MonLooksDifferentText#1	fcde53f0c6	{RAM:wStringBuffer1} looks{BR}different somehow!	{RAM:wStringBuffer1}好像有点不一样了！	
+maps/CeladonMansion1F.asm:CeladonMansion1FMeowthText#1	7322ad6598	Meowth: Meow!	喵喵：喵！	
+maps/CeladonMansion1F.asm:CeladonMansion1FClefairyText#1	64aadea0be	Clefairy: Clef{BR}cleff!	皮皮：皮皮！	
+maps/CeladonMansion1F.asm:CeladonMansion1FNidoranFText#1	9a05ad5714	Nidoran: Kya{BR}kyaoo!	尼多兰：叽呀！	

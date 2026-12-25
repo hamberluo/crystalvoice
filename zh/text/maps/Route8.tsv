@@ -1,0 +1,31 @@
+key	en_hash	en	zh	note
+maps/Route8.asm:TrainerBikerDwayne.Script#1	4f4cdbcf99	The Kanto #mon{BR}Federation will{CONT}never fall!	关都宝可梦联合会，永不垮台！	
+maps/Route8.asm:TrainerBikerHarris.Script#1	2d7087e59e	Wiped out by some{BR}punk from Johto…	被从城都来的小混混打得落花流水……	
+maps/Route8.asm:TrainerBikerZeke.Script#1	f14efa8ed6	We'll try not to{BR}disturb anyone{CONT}from now on…	以后我们尽量不打扰别人了……	
+maps/Route8.asm:GenericTrainerSupernerdSam#1	da5b74e8b9	The power of mag-{BR}nets is awesome!	磁铁的力量太了不起了！	
+maps/Route8.asm:GenericTrainerSupernerdTom#1	b4961a81cc	Gym Badges are{BR}proof of your{CONT}skill at battles.	道馆徽章，就是对战本领的证明。	
+maps/Route8.asm:GenericTrainerGentlemanMilton#1	571014cfb4	Stopping in the{BR}road for a battle{CONT}isn't rude.{PARA}No matter what,{BR}I am a gentleman{CONT}first!	在路上停下来对战，并不失礼。{PARA}不管怎样，我首先是一位绅士！	
+maps/Route8.asm:GenericTrainerCoupleMoeandlulu1#1	6f1c0d39e0	Moe: In short,{BR}you're just too{CONT}strong…	小莫：总之，就是你太强了……	
+maps/Route8.asm:GenericTrainerCoupleMoeandlulu2#1	98b9c970ed	Lulu: It's not that{BR}Moe's weak, it's{PARA}that you're too{BR}strong!	露露：不是小莫太弱，是你太强了！	
+maps/Route8.asm:GenericTrainerLassMeadow#1	5f280ae87d	Oh well, I'm more{BR}worried about{PARA}having fun than{BR}being competitive.	算了，比起输赢，我更在意开不开心。	
+maps/Route8.asm:Route8BikerDwayneProtestText#1	376d6e2e92	We're the Kanto{BR}#mon Federation{CONT}trainer group.{PARA}We're holding a{BR}protest!	我们是关都宝可梦联合会的训练家团体。{PARA}我们正在抗议！	
+maps/Route8.asm:Route8BikerZekeProtestText#1	998e6be73f	We're the Kanto{BR}#mon Federa-{CONT}tion!{PARA}The cops can't{BR}stop us from{PARA}using the Under-{BR}ground Path!	我们是关都宝可梦联合会！{PARA}警察也别想拦着我们走地下通道！	
+maps/Route8.asm:BikerDwayneSeenText#1	935189ddff	We're the Kanto{BR}#mon Federation{CONT}trainer group.{PARA}We'll drive you{BR}under our wheels!	我们是关都宝可梦联合会的训练家团体。{PARA}让你尝尝被车轮碾过的滋味！	
+maps/Route8.asm:BikerDwayneBeatenText#1	5fe2b67fd6	S-sorry!	对、对不起！	
+maps/Route8.asm:BikerHarrisSeenText#1	8164997bf0	The cops shut down{BR}our Underground{PARA}Path! That really{BR}fries me!	警察把我们的地下通道封掉了！真是气死人！	
+maps/Route8.asm:BikerHarrisBeatenText#1	76e79b5180	F-forgive me!	饶、饶了我吧！	
+maps/Route8.asm:BikerZekeSeenText#1	802c1deabb	We're the Kanto{BR}#mon Federa-{CONT}tion!{CONT}Right on!	我们是关都宝可梦联合会！好样的！	
+maps/Route8.asm:BikerZekeBeatenText#1	5797306c59	Yikes! Sorry!	哇！对不起！	
+maps/Route8.asm:SupernerdSamSeenText#1	17cea9209b	How does the Mag-{BR}net Train work?	磁浮列车是怎么跑起来的呢？	
+maps/Route8.asm:SupernerdSamBeatenText#1	b49c23f5e4	I just want to see{BR}the Magnet Train…	我只是想看看磁浮列车……	
+maps/Route8.asm:SupernerdTomSeenText#1	72bd393e10	Hm… You've got{BR}many Gym Badges.	嗯……你有好多道馆徽章。	
+maps/Route8.asm:SupernerdTomBeatenText#1	b0043d55b8	Just as I thought…{BR}You're tough!	果然没错……你很强！	
+maps/Route8.asm:GentlemanMiltonSeenText#1	9aecec0bca	Would you care to{BR}join me in a{CONT}quick contest?	愿不愿意跟我小小地较量一场？	
+maps/Route8.asm:GentlemanMiltonBeatenText#1	d210aee9fd	You were very{BR}skillful.	你的本领真是高明。	
+maps/Route8.asm:CoupleMoeandlulu1SeenText#1	f23e9a7b57	Moe: Do I look{BR}weak? Don't make{CONT}me laugh!{PARA}When I'm with Lulu,{BR}I've got a hundred{CONT}times the courage!	小莫：我看起来很弱？别开玩笑了！{PARA}只要跟露露在一起，我的勇气就有一百倍！	
+maps/Route8.asm:CoupleMoeandlulu1BeatenText#1	a016426ab7	Moe: Uwaaaahhh…	小莫：呜哇啊啊……	
+maps/Route8.asm:CoupleMoeandlulu2SeenText#1	677a4b1ee6	Lulu: Moe and I{BR}make a great pair!{PARA}You should prepare{BR}yourself!	露露：我和小莫是最好的一对！{PARA}你做好觉悟吧！	
+maps/Route8.asm:CoupleMoeandlulu2BeatenText#1	afef3f7d21	Lulu: Eeek!	露露：呀！	
+maps/Route8.asm:LassMeadowSeenText#1	c879a7c6cb	I like skirts!{BR}They're cute and{CONT}comfy to wear!	我喜欢裙子！又可爱，穿着又舒服！	
+maps/Route8.asm:LassMeadowBeatenText#1	44df885fc1	Oh my!	哎呀！	
+maps/Route8.asm:Route8UndergroundPathSignText#1	b920a9e965	The flyer's torn.{PARA}It's impossible to{BR}read…	传单被撕破了。{PARA}看不清写着什么……	

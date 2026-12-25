@@ -1,0 +1,32 @@
+key	en_hash	en	zh	note
+maps/Route35.asm:GenericTrainerBreederTheresa#1	effc344b00	I take my #mon{BR}to get haircuts{PARA}in Goldenrod City,{BR}and blessings in{CONT}Ecruteak City.{PARA}They're so happy!	我带着宝可梦去满金市理发，{PARA}再去缘朱市接受祝福。{PARA}它们高兴极了！	
+maps/Route35.asm:GenericTrainerCamperIvan#1	2f0648a8a0	Music on the radio{BR}changes the moods{CONT}of wild #mon.	收音机里的音乐，会改变野生宝可梦的心情。	
+maps/Route35.asm:GenericTrainerCoupleGailandeli1#1	65e616d670	Eli: I was humili-{BR}ated in front of{CONT}my girlfriend…	伊莱：在女朋友面前丢脸了……	
+maps/Route35.asm:GenericTrainerCoupleGailandeli2#1	3abe5113f6	Gail: I can count{BR}on my #mon more{CONT}than my boyfriend.	盖尔：比起男朋友，还是我的宝可梦更可靠。	
+maps/Route35.asm:GenericTrainerPicnickerKim#1	39d3b775c2	The Gym Badges are{BR}pretty. I collect{CONT}them.	道馆徽章好漂亮。我在收集它们。	
+maps/Route35.asm:TrainerBug_catcherArnie1.YanmaSwarming#1	92df148b84	Wow… Look at all{BR}those Yanma!{PARA}I'm so blown away,{BR}I can't move.	哇……看，好多蜻蜻蜓啊！{PARA}我太震撼了，动都动不了。	
+maps/Route35.asm:GenericTrainerFirebreatherWalt#1	e42d982c95	The #mon March{BR}on the radio lures{CONT}wild #mon.	收音机里的宝可梦进行曲，会把野生宝可梦引过来。	
+maps/Route35.asm:TrainerOfficerDirk.AfterBattle#1	0a47ce4e6d	You know, night-{BR}time is fun in its{CONT}own ways.{PARA}But don't overdo{BR}it, OK?	夜晚也有夜晚的乐趣。{PARA}不过别玩得太过头，知道吗？	
+maps/Route35.asm:TrainerOfficerDirk.NotNight#1	4fb85c1437	Your #mon look{BR}pretty tough.{PARA}You could go any-{BR}where safely.	你的宝可梦看起来很强。{PARA}不管去哪里，应该都很安全。	
+maps/Route35.asm:CamperIvanSeenText#1	d3e371e2a7	I've been getting{BR}#mon data off{PARA}my radio. I think{BR}I'm good.	我一直用收音机收听宝可梦的资料。{PARA}我觉得自己很厉害。	
+maps/Route35.asm:CamperIvanBeatenText#1	ab071659df	I give!	我认输！	
+maps/Route35.asm:CoupleGailandeli1SeenText#1	a2ff99997f	Eli: I'm gonna{BR}show my girlfriend{CONT}I'm hot stuff!	伊莱：我要让女朋友看看，我有多厉害！	
+maps/Route35.asm:CoupleGailandeli1BeatenText#1	2671b85524	Eli: I wish you'd{BR}have lost for me…	伊莱：你要是肯为我输一场就好了……	
+maps/Route35.asm:CoupleGailandeli2SeenText#1	32363685b6	Gail: My boy-{BR}friend's weak, so I{CONT}can't rely on him.	盖尔：我男朋友太弱了，靠不住。	
+maps/Route35.asm:CoupleGailandeli2BeatenText#1	5a116900cf	Gail: Oh, my!{BR}You're so strong!	盖尔：哎呀！你好强啊！	
+maps/Route35.asm:PicnickerKimSeenText#1	5e5c4aff00	Are you going to{BR}the Gym? Me too!	你要去道馆吗？我也是！	
+maps/Route35.asm:PicnickerKimBeatenText#1	77eec36732	Oh. I couldn't{BR}win…	哦。没能赢……	
+maps/Route35.asm:BreederTheresaSeenText#1	43e91e087a	How do you care{BR}for your #mon?	你是怎么照顾你的宝可梦的？	
+maps/Route35.asm:BreederTheresaBeatenText#1	0aa747e7c7	Ah! You take good{BR}care of them!	啊！你把它们照顾得真好！	
+maps/Route35.asm:JugglerIrwin1SeenText#1	4dd3d55c28	Behold my graceful{BR}Ball dexterity!	请看我优雅的抛球绝技！	
+maps/Route35.asm:JugglerIrwin1BeatenText#1	a328c5f767	Whew! That was a{BR}jolt!	哇！像触电一样！	
+maps/Route35.asm:JugglerIrwinAfterBattleText#1	de3582ca26	I was going to{BR}dazzle you with my{CONT}prize #mon.{PARA}But your prowess{BR}electrified me!	本来想用我得意的宝可梦，让你大开眼界。{PARA}结果，倒是你的本领把我电到了！	
+maps/Route35.asm:Bug_catcherArnie1SeenText#1	f9eb90649f	I'll go anywhere{BR}if bug #mon{CONT}appear there.	只要有虫宝可梦出没，哪里我都去。	
+maps/Route35.asm:Bug_catcherArnie1BeatenText#1	94c8938236	Huh? I shouldn't{BR}have lost that…	咦？这一场不该输的啊……	
+maps/Route35.asm:BugCatcherArnieAfterBattleText#1	a34600456c	My Venonat won me{BR}the Bug-Catching{PARA}Contest at the{BR}National Park.	靠着我的毛球，{PARA}我在自然公园的捕虫大赛上赢了哦。	
+maps/Route35.asm:FirebreatherWaltSeenText#1	1fc1384589	I'm practicing my{BR}fire breathing.	我在练习喷火。	
+maps/Route35.asm:FirebreatherWaltBeatenText#1	d2a1178946	Ow! I scorched the{BR}tip of my nose!	好烫！我的鼻尖烤焦了！	
+maps/Route35.asm:OfficerDirkSeenText#1	dc249f91e3	Danger lurks in{BR}the night!	夜里可是很危险的！	
+maps/Route35.asm:OfficerDirkBeatenText#1	27c3b47359	Whoops!	哎呀！	
+maps/Route35.asm:Route35SignText#1	7851a279e5	Route 35	35号道路	
+maps/Route35.asm:Route35AdvancedTipsSignText#1	c9ffe4e298	Advanced Tips!{PARA}You can register{BR}up to four Key{PARA}Items for quick{BR}use via the{CONT}Select button!	进阶小知识！{PARA}最多可以登记四件重要道具，{PARA}按Select键就能快速使用！	

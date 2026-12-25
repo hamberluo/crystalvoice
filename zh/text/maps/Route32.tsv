@@ -6,8 +6,52 @@ maps/Route32.asm:Route32CooltrainerMTrigger.RefusedText#1	cdd0f0520f	So you woul
 maps/Route32.asm:Route32CooltrainerMTrigger.SeenText#1	0698fa3faa	My training in{BR}Sprout Tower over-{CONT}came even Falkner.{PARA}Let's see how you{BR}compare!	我在喇叭芽之塔里修炼，连阿速都打败了。{PARA}就让我看看，你又怎么样！	
 maps/Route32.asm:Route32CooltrainerMTrigger.BeatenText#1	967149cb52	My team was up-{BR}rooted!	我的队伍被连根拔起了！	
 maps/Route32.asm:Route32CooltrainerMTrigger.AfterText1#1	68c39ebf8b	Your training was{BR}superior to mine.{PARA}As a souvenir of{BR}our battle, take{CONT}this.{PARA}It increases the{BR}power of Grass-{CONT}type moves.	你的修炼胜过了我。{PARA}这个给你，就当是我们对战的纪念。{PARA}它能提升草属性招式的威力。	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.GreetingText#1	53f8e7242c	{PLAYER}!{BR}Hi there!{PARA}Prof.Elm said his{BR}aide was deliver-{CONT}ing an Egg to you.	{PLAYER}！你好呀！{PARA}空木博士说，他让助手给你送蛋去了。	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.NoEggText#1	1969757720	Be sure to carry{BR}it with you.{PARA}I'm so curious{BR}what #mon it{CONT}could be!	你可一定要把它带在身边哦。{PARA}会是什么宝可梦呢？我好好奇！	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HaveEggText#1	a966e6269d	Oh good! You're{BR}carrying it just{CONT}like he wanted.{PARA}I'm so curious{BR}what #mon it{CONT}could be!	太好了！你有好好带着它呢，{PARA}博士就是这么希望的。{PARA}会是什么宝可梦呢？我好好奇！	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HatchedEggText#1	d0b4d554f1	…What? You already{BR}hatched it?{PARA}Oh my gosh! So it{BR}was a Togepi!{CONT}They're so rare!{PARA}You should show{BR}it to Prof.Elm{PARA}while you're not{BR}too far from home!	……什么？已经孵化了？{PARA}天哪！原来是波克比！它们可稀有了！{PARA}趁离家还不太远，快带去给空木博士看看吧！	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.QuestionText#1	6a2d8b708b	{PLAYER}, did you{BR}hear that?{PARA}It came from some-{BR}where nearby…	{PLAYER}，你听到了吗？{PARA}是从附近传来的……	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesOutroScript.GrottoText#1	c9de0868ad	Here it is!{BR}There's a gap in{CONT}the trees!{PARA}I've heard of these{BR}places before.{PARA}It's a Hidden{BR}Grotto!{PARA}Hidden Grottoes{BR}are found among{CONT}trees and cliff-{CONT}sides.{PARA}Some amazing #-{BR}mon might be{CONT}hiding in there!{PARA}I wish I had time{BR}to look around,{PARA}but I have things{BR}to do.{PARA}{PLAYER}, keep an{BR}eye out for more{CONT}Hidden Grottoes!	找到了！树丛中间有个缺口！{PARA}我听说过这种地方，这是隐藏洞穴！{PARA}树丛和山崖上都有可能找到隐藏洞穴。{PARA}里面说不定躲着很厉害的宝可梦呢！{PARA}真想好好逛逛，可是我还有事要做。{PARA}{PLAYER}，多留意其他的隐藏洞穴哦！	
+maps/Route32.asm:_OfferToSellSlowpokeTail#1	66443b4962	Tch! I thought{BR}kids these days{CONT}were loaded…	啧！还以为现在的小鬼都很有钱呢……	
+maps/Route32.asm:_OfferToSellSlowpokeTail.refused#1	b585b8e3c0	You don't want it?{BR}Then scram. Shoo!	不要？那就滚开。去去！	
+maps/Route32.asm:GenericTrainerCamperRoland#1	1dea2e39e9	If you don't want{BR}to battle, just{CONT}avoid eye contact.	不想对战的话，别跟人对上眼就行了。	
+maps/Route32.asm:GenericTrainerFisherJustin#1	aba4ebe4bf	Calm, collected…{BR}The essence of{PARA}fishing and #-{BR}mon is the same.	平静、沉着……钓鱼和宝可梦的精髓，是一样的。	
+maps/Route32.asm:TrainerFisherRalph1.Swarm#1	7db370e9e0	One, two, three…{BR}Muahahaha, what a{PARA}great haul!{BR}I'm done! Go ahead{PARA}and catch as many{BR}as you can, kid!	一条，两条，三条……哇哈哈哈，大丰收啊！{PARA}我钓够了！孩子，你也尽情去钓吧！	
+maps/Route32.asm:GenericTrainerFisherHenry#1	c7a735ccaf	Freshly caught{BR}#mon are no{PARA}match for properly{BR}raised ones.	刚钓上来的宝可梦，比不过好好培育的宝可梦啊。	
+maps/Route32.asm:GenericTrainerYoungsterAlbert#1	a0072e0a47	I'm going to try{BR}to be the best{CONT}with my favorites.{PARA}I'm not using the{BR}same tough #mon{CONT}as everyone else.	我要靠自己喜欢的宝可梦，成为最厉害的训练家。{PARA}大家都在用的那些强力宝可梦，{PARA}我才不用呢。	
+maps/Route32.asm:GenericTrainerYoungsterGordon#1	653854912d	The grass is full{BR}of clingy things.	草丛里到处是会粘在身上的东西。	
+maps/Route32.asm:GenericTrainerBird_keeperPeter#1	af209985dc	I should train{BR}again at the Gym{CONT}in Violet City.	我该回桔梗市的道馆，重新修炼一番。	
+maps/Route32.asm:FriedaScript.MetFrieda#1	e2e98a75d1	Frieda: Give it to{BR}a #mon that has{CONT}Poison-type moves.{PARA}Oh!{PARA}It's wicked!{PARA}You'll be shocked{BR}how good it makes{CONT}Poison moves!	星琪舞：给会用毒属性招式的宝可梦带上吧。{PARA}哦！{PARA}超厉害的！{PARA}毒属性招式变得那么强，会吓你一跳哦！	
+maps/Route32.asm:FriedaScript.NotFriday#1	640b127101	Frieda: Isn't it{BR}Friday today?{PARA}It's so boring{BR}when it's not!	星琪舞：今天不是星期五吗？{PARA}不是星期五，就好无聊啊！	
 maps/Route32.asm:Route32CooltrainerMText_WhatsTheHurry#1	15a5c326b1	Wait up!{BR}What's the hurry?	等一下！这么急做什么？	
 maps/Route32.asm:Route32CooltrainerMText_AideIsWaiting#1	0e3f9a7788	{PLAYER}, right?{BR}Some guy wearing{PARA}glasses was look-{BR}ing for you.{PARA}See for yourself.{BR}He's waiting for{PARA}you at the #mon{BR}Center.	你是{PLAYER}吧？有个戴眼镜的人在找你。{PARA}你自己去看看吧。他在宝可梦中心等你。	
 maps/Route32.asm:Route32CooltrainerMText_VioletGym#1	22f7f73d8e	Have you gone to{BR}the #mon Gym?{PARA}You can test your{BR}#mon and your-{CONT}self there.{PARA}It's a rite of{BR}passage for all{CONT}trainers!	你去过宝可梦道馆了吗？{PARA}可以在那里考验你的宝可梦，还有你自己。{PARA}那是每个训练家的必经之路！	
+maps/Route32.asm:Text_MillionDollarSlowpokeTail#1	905aa4173c	How would you like{BR}to have this{PARA}tasty, nutritious{BR}SlowpokeTail?{PARA}For you right now,{BR}just ¥10,000,000!{PARA}You'll want this!	美味又营养的呆呆兽尾巴，要不要来一条？{PARA}现在特别优惠你，只要¥10000000！{PARA}包你想要！	
+maps/Route32.asm:FisherJustinSeenText#1	c1ead9396b	Whoa!{PARA}You made me lose{BR}that fish!	哇！都怪你，那条鱼跑掉了！	
+maps/Route32.asm:FisherJustinBeatenText#1	8d2953037c	Sploosh!	扑通！	
+maps/Route32.asm:FisherRalph1SeenText#1	3a67186c97	I'm really good at{BR}both fishing and{CONT}#mon.{PARA}I'm not about to{BR}lose to any kid!	钓鱼和宝可梦，两样我都很在行。{PARA}怎么可能输给一个孩子！	
+maps/Route32.asm:FisherRalph1BeatenText#1	e66be39450	Tch! I tried to{BR}rush things…	啧！我太心急了……	
+maps/Route32.asm:FisherRalphAfterText#1	f5dc179431	Fishing is a life-{BR}long passion.{PARA}#mon are life-{BR}long friends!	钓鱼是一辈子的爱好。宝可梦是一辈子的朋友！	
+maps/Route32.asm:FisherHenrySeenText#1	57bd9e6bd1	My #mon?{BR}Freshly caught!	我的宝可梦？刚钓上来的，新鲜着呢！	
+maps/Route32.asm:FisherHenryBeatenText#1	e568f815b2	Splash?	扑腾？	ok a sound, not the move
+maps/Route32.asm:YoungsterAlbertSeenText#1	0a6a8244bd	I haven't seen you{BR}around before.{PARA}So you think you{BR}are pretty tough?	我没见过你啊。{PARA}你觉得自己很厉害，是吗？	
+maps/Route32.asm:YoungsterAlbertBeatenText#1	7d81c57d73	You're strong!	你好强！	
+maps/Route32.asm:YoungsterGordonSeenText#1	d50a7e86f7	I found some good{BR}#mon in the{CONT}grass!{PARA}I think they'll do{BR}it for me!	我在草丛里找到了不错的宝可梦！{PARA}我看靠它们就能赢！	
+maps/Route32.asm:YoungsterGordonBeatenText#1	35ea48e2c6	Darn. I thought I{BR}could win.	可恶。还以为能赢呢。	
+maps/Route32.asm:CamperRolandSeenText#1	1a0cedef15	That glance…{BR}It's intriguing.	那道目光……让人在意啊。	
+maps/Route32.asm:CamperRolandBeatenText#1	98bf51e476	Hmmm. This is{BR}disappointing.	唔。真让人失望。	
+maps/Route32.asm:PicnickerLiz1SeenText#1	62da4f2524	Uh-huh. Yeah, and{BR}you know…{PARA}Pardon? Battle?{BR}I'm on the phone.{PARA}Oh, all right. But{BR}make it fast.	嗯嗯。对呀，我跟你说……{PARA}什么事？要对战？我在打电话呢。{PARA}哎，好吧好吧。快点结束哦。	
+maps/Route32.asm:PicnickerLiz1BeatenText#1	9df7b0058c	Oh! I've got to{BR}relieve my anger!	啊！气死我了，得想办法消消气！	
+maps/Route32.asm:PicnickerLiz1AfterText#1	c61d5e4dc1	I was having a{BR}nice chat too.	人家刚才聊得正开心呢。	
+maps/Route32.asm:Bird_keeperPeterSeenText#1	15af493c9b	That Badge! It's{BR}from Violet City!{PARA}You beat Falkner?	那枚徽章！是桔梗市的吧！{PARA}你打败阿速了？	
+maps/Route32.asm:Bird_keeperPeterBeatenText#1	4058e02620	I know what my{BR}weaknesses are.	我知道自己的弱点在哪里了。	
+maps/Route32.asm:Text_RoarIntro#1	8502376f8e	WROOOOAR!{BR}PEOPLE RUN WHEN I{PARA}ROAR! BUT YOU{BR}CAME LOOKING!{PARA}THAT PLEASES ME!{BR}NOW TAKE THIS!	吼噢噢噢！我一吼，人人都逃跑！你却主动找来了！{PARA}我喜欢！这个拿去！	
+maps/Route32.asm:Text_RoarOutro#1	da638be870	WROOOAR!{BR}IT'S ROAR!{PARA}EVEN POKéMON RUN{BR}FROM A GOOD ROAR!	吼噢噢！那是吼叫！{PARA}好好吼上一声，连宝可梦都会逃跑！	
+maps/Route32.asm:MeetFriedaText#1	21d92c1fc9	Frieda: Yahoo!{BR}It's Friday!{PARA}I'm Frieda of{BR}Friday!{PARA}Nice to meet you!	星琪舞：呀呼！今天是星期五！{PARA}我是星期五的星琪舞！{PARA}很高兴认识你！	
+maps/Route32.asm:FriedaGivesGiftText#1	60a026761e	Here's a Poison{BR}Barb for you!	这根毒针送给你！	
+maps/Route32.asm:FriedaFridayText#1	d65883f1ab	Frieda: Hiya! What{BR}day do you like?{PARA}I love Friday. No{BR}doubt about it!{PARA}Don't you think{BR}it's great too?	星琪舞：嗨！你喜欢星期几？{PARA}我最喜欢星期五。那还用说！{PARA}你不觉得星期五很棒吗？	
 maps/Route32.asm:Route32SignText#1	470c4aae1e	Route 32{PARA}Violet City -{BR}Azalea Town	32号道路{PARA}桔梗市～桧皮镇	
+maps/Route32.asm:Route32RuinsSignText#1	0536659b50	Ruins of Alph{BR}East Entrance	阿露福遗迹东侧入口	
+maps/Route32.asm:Route32UnionCaveSignText#1	913529d4cf	Union Cave{BR}Ahead	前方是互连洞	
 maps/Route32.asm:Route32AdvancedTips1Text#1	49a682eb6a	Advanced Tips!{PARA}Items may be found{BR}by fishing or by{CONT}smashing rocks!	进阶小知识！{PARA}钓鱼或者打碎岩石，有时能找到道具！	
+maps/Route32.asm:Route32AdvancedTips2Text#1	5283781c9b	Advanced Tips!{PARA}If you lose a bat-{BR}tle with another{CONT}trainer, you pay{PARA}them money based{BR}on how many Badges{CONT}you own!	进阶小知识！{PARA}对战输给别的训练家，要付钱给对方。{PARA}金额由你拥有的徽章数量决定！	

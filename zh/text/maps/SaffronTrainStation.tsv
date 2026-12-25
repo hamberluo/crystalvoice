@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationGymGuideScript#1	b0c110dfa8	The Magnet Train{BR}is a super modern{PARA}rail liner that{BR}uses electricity{PARA}and magnets to{BR}attain incredible{CONT}speed.{PARA}However, if there{BR}isn't any elec-{CONT}tricity…	磁浮列车是最现代化的铁路，{PARA}靠电力和磁铁，跑出惊人的速度。{PARA}不过，要是没有电……	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationOfficerTrainIsntOperatingText#1	0c4866b5ba	I'm sorry, but the{BR}Magnet Train isn't{CONT}operating now.	抱歉，磁浮列车现在停运。	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationOfficerAreYouComingOnBoardText#1	4ceca11827	We'll soon depart{BR}for Goldenrod.{PARA}Are you coming on{BR}board?	列车马上就要开往满金市了。{PARA}要上车吗？	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationOfficerRightThisWayText#1	dc0ff50672	May I see your{BR}rail pass, please?{PARA}OK. Right this{BR}way, please.	请出示磁浮列车的定期月票。{PARA}好的。这边请。	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationOfficerYouDontHaveAPassText#1	b9acd6f634	Sorry, but you{BR}don't have a pass.	抱歉，你没有定期月票。	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText#1	abf2c573cb	We hope to see you{BR}again.	欢迎再次光临。	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationOfficerArrivedInSaffronText#1	93a421313a	We have arrived in{BR}Saffron.{PARA}We hope to see you{BR}again.	已抵达金黄市。{PARA}欢迎下次乘坐。	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart#1	2838121f31	Whew…{PARA}How many times{BR}have I gone back{PARA}and forth between{BR}Kanto and Johto?	呼……{PARA}我在关都和城都之间，来回跑了多少次了？	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationTeacherText#1	b65411a5c2	Before the Magnet{BR}Train Station was{PARA}built, there was a{BR}house there.{PARA}A little girl{BR}named Copycat used{CONT}to live there.	磁浮列车的车站建成以前，这里有一户人家。{PARA}有个叫模仿少女的小女孩住在那里。	
+maps/SaffronTrainStation.asm:SaffronMagnetTrainStationLassText#1	1a7581a303	Hi. Do you have a{BR}rail pass? I have{PARA}one. All the peo-{BR}ple in Saffron who{PARA}ride the Magnet{BR}Train have passes.	嗨。你有定期月票吗？我有。{PARA}金黄市坐磁浮列车的人，都有月票。	

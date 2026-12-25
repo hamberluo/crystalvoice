@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/TrainerHouseB1F.asm:TrainerHouseB1FIntroText#1	45aeee7904	Hi. Welcome to our{BR}Training Hall.{PARA}You may battle a{BR}trainer once per{CONT}day.	你好，欢迎来到训练大厅。{PARA}每天可以跟训练家对战一次。	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FYourOpponentIsText#1	8d040c5877	{RAM:wStringBuffer3} is your{BR}opponent today.	你今天的对手是{RAM:wStringBuffer3}。	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FAskWantToBattleText#1	3afe3dc7f4	Would you like to{BR}battle?	要对战吗？	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FGoRightInText#1	95708c9345	Please go right{BR}through.{PARA}You may begin{BR}right away.	请往里走。{PARA}可以马上开始。	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FPleaseComeAgainText#1	16f2a44032	Sorry. Only those{BR}trainers who will{PARA}be battling are{BR}allowed to go in.	不好意思，只有要参加对战的训练家才能入内。	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FSecondChallengeDeniedText#1	c29ec31ac3	I'm sorry.{BR}This would be your{PARA}second time today.{BR}You're permitted{PARA}to enter just once{BR}a day.	不好意思，你今天已经来过一次了。{PARA}每天只能入场一次。	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FOpponentBeatenText#1	ef134a4e53	I lost…{BR}Darn…	我输了……可恶……	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FOpponentBeforeText#1	9902f1b29f	I traveled out{BR}here just so I{CONT}could battle you.	我大老远来到这里，就是为了跟你对战。	
+maps/TrainerHouseB1F.asm:TrainerHouseB1FEarnedBattlePointText#1	6f54f8cdf3	{PLAYER} earned{BR}1 BP!	{PLAYER}得到了1BP！	

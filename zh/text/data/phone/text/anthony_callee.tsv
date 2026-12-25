@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/anthony_callee.asm:AnthonyAnswerPhoneText#1	fd9fed7e58	Yeah, {RAM:wStringBuffer3} the{BR}Hiker here.{PARA}Ah, {PLAYER}!	喂，我是登山男{RAM:wStringBuffer3}。{PARA}哦，{PLAYER}啊！	
+data/phone/text/anthony_callee.asm:AnthonyAnswerPhoneDayText#1	1f9932d621	Yeah, {RAM:wStringBuffer3} the{BR}Hiker here.{PARA}Ah, {PLAYER},{BR}right?	喂，我是登山男{RAM:wStringBuffer3}。{PARA}哦，是{PLAYER}，对吧？	
+data/phone/text/anthony_callee.asm:AnthonyAnswerPhoneNiteText#1	0a89dfccfa	Yeah, {RAM:wStringBuffer3} the{BR}Hiker here.{PARA}Ah, {PLAYER}, isn't{BR}it?	喂，我是登山男{RAM:wStringBuffer3}。{PARA}哦，这不是{PLAYER}吗？	
+data/phone/text/anthony_callee.asm:AnthonyGreetText#1	ba17b56330	Yo, {PLAYER}?{PARA}This is {RAM:wStringBuffer3}{BR}the Hiker!	哟，是{PLAYER}吗？{PARA}我是登山男{RAM:wStringBuffer3}！	
+data/phone/text/anthony_callee.asm:AnthonyGreetDayText#1	ec1ee7710f	Hey, is this{BR}{PLAYER}?{PARA}This is {RAM:wStringBuffer3}{BR}the Hiker!	嘿，是{PLAYER}吗？{PARA}我是登山男{RAM:wStringBuffer3}！	
+data/phone/text/anthony_callee.asm:AnthonyGreetNiteText#1	49f6899a38	{PLAYER}, you still{BR}awake?{PARA}This is {RAM:wStringBuffer3}{BR}the Hiker!	{PLAYER}，你还没睡吧？{PARA}我是登山男{RAM:wStringBuffer3}！	
+data/phone/text/anthony_callee.asm:AnthonyGenericText#1	184a9067c0	Are your #mon{BR}as feisty as ever?{PARA}My {RAM:wStringBuffer4} and{BR}me--we have energy{PARA}to burn. We hike{BR}up mountains every{PARA}day to work out{BR}all our energy.	你的宝可梦还是那么活蹦乱跳吗？{PARA}我跟{RAM:wStringBuffer4}啊，浑身是劲没处使。{PARA}所以我们每天去爬山，把力气全用掉。	

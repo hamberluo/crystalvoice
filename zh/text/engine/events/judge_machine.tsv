@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+engine/events/judge_machine.asm:NewsMachineOffText#1	8216e5d011	It's the #mon{BR}Judge Machine!{PARA}It's not in{BR}operation yet…	这是宝可梦判定机！{PARA}现在还没有启用……	
+engine/events/judge_machine.asm:NewsMachineIntroText#1	153e398c10	It's the #mon{BR}Judge Machine!{PARA}Would you like to{BR}judge a #mon's{CONT}overall power?	这是宝可梦判定机！{PARA}要判定宝可梦的综合能力吗？	
+engine/events/judge_machine.asm:NewsMachineWhichMonText#1	a38d684290	Please select{BR}a #mon.	请选择一只宝可梦。	
+engine/events/judge_machine.asm:NewsMachinePrepText#1	145395fb47	Visualizing your{BR}#mon's power…	正在显示宝可梦的能力……	
+engine/events/judge_machine.asm:NewsMachineContinueText#1	fe9bf6d275	Would you like{BR}to judge another{CONT}#mon?	要判定别的宝可梦吗？	
+engine/events/judge_machine.asm:NewsMachineCancelText#1	6a10c60453	Goodbye!	再见！	
+engine/events/judge_machine.asm:NewsMachineEggText#1	1fbdfb09f8	An Egg doesn't{BR}have any power{CONT}yet to judge!	蛋还没有能力可以判定！	

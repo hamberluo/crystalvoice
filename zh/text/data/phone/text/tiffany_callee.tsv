@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/tiffany_callee.asm:TiffanyAnswerPhoneText#1	e77727a8ed	Yes? This is{BR}{RAM:wStringBuffer3}.{PARA}Oh, {PLAYER}.{BR}Good morning.	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}。早上好。	
+data/phone/text/tiffany_callee.asm:TiffanyAnswerPhoneDayText#1	44d6939e42	Yes? This is{BR}{RAM:wStringBuffer3}.{PARA}Oh, {PLAYER}.{BR}Hello.	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}。你好。	
+data/phone/text/tiffany_callee.asm:TiffanyAnswerPhoneNiteText#1	4932c8a82e	Yes? This is{BR}{RAM:wStringBuffer3}.{PARA}Oh, {PLAYER}, good{BR}evening.	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}，晚上好。	
+data/phone/text/tiffany_callee.asm:TiffanyGreetText#1	6637d521cd	Is this {PLAYER}?{PARA}Good morning. This{BR}is {RAM:wStringBuffer3}.	是{PLAYER}吗？{PARA}早上好。我是{RAM:wStringBuffer3}。	
+data/phone/text/tiffany_callee.asm:TiffanyGreetDayText#1	a3d76caf20	Is this {PLAYER}?{PARA}Hi, it's {RAM:wStringBuffer3}.	是{PLAYER}吗？{PARA}你好，我是{RAM:wStringBuffer3}。	
+data/phone/text/tiffany_callee.asm:TiffanyGreetNiteText#1	1db349a4e1	Is this {PLAYER}?{PARA}Good evening. This{BR}is {RAM:wStringBuffer3}.	是{PLAYER}吗？{PARA}晚上好。我是{RAM:wStringBuffer3}。	
+data/phone/text/tiffany_callee.asm:TiffanyGenericText#1	82acca0c1d	Are your #mon{BR}doing well?{PARA}I hope you take{BR}them to a #mon{CONT}Center every day.{PARA}Don't push them{BR}too hard.{PARA}My {RAM:wStringBuffer4} is{BR}cute and lively{PARA}precisely because{BR}I take it to a{PARA}#mon Center{BR}every day.	你的宝可梦还好吗？{PARA}希望你每天都带它们去宝可梦中心。{PARA}别让它们太辛苦哦。{PARA}我的{RAM:wStringBuffer4}这么可爱，这么有精神，{PARA}就是因为我每天都带它去宝可梦中心。	

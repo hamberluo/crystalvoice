@@ -1,58 +1,279 @@
 key	en_hash	en	zh	note
 data/items/descriptions.asm:PokeBallDesc#1	7f42c078e6	An item for catch-{NEXT}ing #mon.	用来捕捉宝可梦的球。	
 data/items/descriptions.asm:GreatBallDesc#1	afef9c5a5d	A Ball with a de-{NEXT}cent success rate.	成功率还不错的球。	
+data/items/descriptions.asm:UltraBallDesc#1	1af527dc25	A Ball with a high{NEXT}rate of success.	成功率很高的球。	
 data/items/descriptions.asm:MasterBallDesc#1	58a7f6f05e	The best Ball. It{NEXT}never misses.	性能最好的球，绝不会失手。	
+data/items/descriptions.asm:SafariBallDesc#1	73a4abb9fd	The Safari Game{NEXT}Ball.	狩猎游戏专用的球。	
+data/items/descriptions.asm:LevelBallDesc#1	4f76e9bbd6	A Ball for lower-{NEXT}level #mon.	适合捕捉等级较低的宝可梦的球。	
 data/items/descriptions.asm:LureBallDesc#1	303a32829f	A Ball for #mon{NEXT}hooked by a Rod.	适合捕捉用钓竿钓上来的宝可梦的球。	
+data/items/descriptions.asm:MoonBallDesc#1	364e8a7276	A Ball for Moon{NEXT}Stone evolvers.	适合捕捉用月之石进化的宝可梦的球。	
+data/items/descriptions.asm:FriendBallDesc#1	1914b22f75	A Ball that makes{NEXT}#mon friendly.	能让捉到的宝可梦变得亲密的球。	
+data/items/descriptions.asm:FastBallDesc#1	c26fb84f39	A Ball for catch-{NEXT}ing fast #mon.	适合捕捉速度快的宝可梦的球。	
+data/items/descriptions.asm:HeavyBallDesc#1	6790addb56	A Ball for catch-{NEXT}ing heavy #mon.	适合捕捉沉重的宝可梦的球。	
+data/items/descriptions.asm:LoveBallDesc#1	6d3fc028b2	A Ball for the{NEXT}opposite gender.	适合捕捉异性宝可梦的球。	
+data/items/descriptions.asm:AbilityPatchDesc#1	3fbaafaa6e	Switches to a{NEXT}rare ability.	让宝可梦换成稀有的特性。	
 data/items/descriptions.asm:RepeatBallDesc#1	8b0a1c63e4	A Ball for #mon{NEXT}caught before.	适合捕捉以前捉到过的宝可梦的球。	
+data/items/descriptions.asm:TimerBallDesc#1	b2e82f1c99	A Ball for late{NEXT}in a battle.	对战时间越长，越容易捉到宝可梦的球。	
+data/items/descriptions.asm:NestBallDesc#1	865b5ef1bc	A Ball for weaker{NEXT}#mon.	适合捕捉较弱的宝可梦的球。	
+data/items/descriptions.asm:NetBallDesc#1	32b546bba6	A Ball for Water{NEXT}or Bug #mon.	适合捕捉水属性或虫属性宝可梦的球。	
+data/items/descriptions.asm:DiveBallDesc#1	3f5f908183	A Ball for under-{NEXT}water #mon.	适合捕捉水中宝可梦的球。	
+data/items/descriptions.asm:LuxuryBallDesc#1	882e2aaf71	A cozy Ball to{NEXT}befriend #mon.	住起来很舒服，能让宝可梦更亲密的球。	
 data/items/descriptions.asm:HealBallDesc#1	50f14b80ea	A remedial Ball to{NEXT}heal #mon.	能治疗宝可梦的温和的球。	
+data/items/descriptions.asm:QuickBallDesc#1	0e79b80a7e	A Ball for early{NEXT}in a battle.	适合在对战刚开始时使用的球。	
+data/items/descriptions.asm:DuskBallDesc#1	169a1f320e	A Ball for night-{NEXT}time or caves.	适合在夜里或洞窟里使用的球。	
+data/items/descriptions.asm:DreamBallDesc#1	f4d57a8ba5	A Ball for sleep-{NEXT}ing #mon.	适合捕捉睡着的宝可梦的球。	
 data/items/descriptions.asm:PremierBallDesc#1	71b782b5e1	A rare commemor-{NEXT}ative Ball.	有点稀有的纪念球。	
+data/items/descriptions.asm:CherishBallDesc#1	643ec56b44	A quite rare com-{NEXT}memorative Ball.	相当稀有的纪念球。	
 data/items/descriptions.asm:PotionDesc#1	8e47d787ae	Restores #mon{NEXT}HP by 20.	让宝可梦回复20点HP。	
 data/items/descriptions.asm:SuperPotionDesc#1	567666cca3	Restores #mon{NEXT}HP by 60.	让宝可梦回复60点HP。	
 data/items/descriptions.asm:HyperPotionDesc#1	a1104b99b0	Restores #mon{NEXT}HP by 120.	让宝可梦回复120点HP。	
+data/items/descriptions.asm:MaxPotionDesc#1	5b07d32121	Fully restores{NEXT}#mon HP.	让宝可梦回复所有HP。	
 data/items/descriptions.asm:AntidoteDesc#1	fe4cca011e	Cures poisoned{NEXT}#mon.	治好宝可梦的中毒。	
+data/items/descriptions.asm:BurnHealDesc#1	07ab174b19	Heals burned{NEXT}#mon.	治好宝可梦的灼伤。	
 data/items/descriptions.asm:ParalyzeHealDesc#1	3bb44ab356	Heals paralyzed{NEXT}#mon.	治好宝可梦的麻痹。	
 data/items/descriptions.asm:AwakeningDesc#1	1e89c8710e	Awakens sleeping{NEXT}#mon.	叫醒睡着的宝可梦。	
+data/items/descriptions.asm:IceHealDesc#1	bf5ea965fd	Defrosts frozen{NEXT}#mon.	治好宝可梦的冰冻。	
+data/items/descriptions.asm:PewterCrunchDesc#1	825f4beb55	Eliminates all{NEXT}status problems.	治好宝可梦的所有异常状态。	
+data/items/descriptions.asm:FullRestoreDesc#1	1cf4d598a7	Fully restores HP{NEXT}& status.	回复所有HP，并治好异常状态。	
+data/items/descriptions.asm:ReviveDesc#1	737e1eb3ee	Restores a fainted{NEXT}#mon to 1/2 HP.	让濒死的宝可梦恢复，并回复1/2的HP。	
+data/items/descriptions.asm:MaxReviveDesc#1	d4a9e917ea	Fully restores a{NEXT}fainted #mon.	让濒死的宝可梦恢复，并回复所有HP。	
 data/items/descriptions.asm:EtherDesc#1	868e22f639	Restores PP of one{NEXT}move by 10.	让1个招式回复10点PP。	
+data/items/descriptions.asm:MaxEtherDesc#1	af4de9cee5	Fully restores PP{NEXT}of one move.	让1个招式回复所有PP。	
 data/items/descriptions.asm:ElixirDesc#1	7cae596905	Restores PP of all{NEXT}moves by 10.	让所有招式回复10点PP。	
+data/items/descriptions.asm:MaxElixirDesc#1	6e9bfdf5cf	Fully restores the{NEXT}PP of one #mon.	让1只宝可梦的所有招式回复所有PP。	
 data/items/descriptions.asm:HPUpDesc#1	96d130dfa1	Raises the HP of{NEXT}one #mon.	提高1只宝可梦的HP。	
+data/items/descriptions.asm:ProteinDesc#1	0792fc261f	Raises Attack of{NEXT}one #mon.	提高1只宝可梦的攻击。	
+data/items/descriptions.asm:IronDesc#1	c5b5451fcd	Raises Defense of{NEXT}one #mon.	提高1只宝可梦的防御。	
+data/items/descriptions.asm:CarbosDesc#1	bcf3a61fee	Raises Speed of{NEXT}one #mon.	提高1只宝可梦的速度。	
 data/items/descriptions.asm:CalciumDesc#1	26af4ac314	Raises Sp.Atk of{NEXT}one #mon.	提高1只宝可梦的特攻。	
+data/items/descriptions.asm:ZincDesc#1	c5fc3c11db	Raises Sp.Def of{NEXT}one #mon.	提高1只宝可梦的特防。	
 data/items/descriptions.asm:RareCandyDesc#1	aae9c48304	Raises level of a{NEXT}#mon by one.	让宝可梦升1级。	
 data/items/descriptions.asm:PPUpDesc#1	bd2cc8d23b	Raises max PP of{NEXT}a selected move.	提高1个招式的PP最大值。	
+data/items/descriptions.asm:PPMaxDesc#1	d60cc10627	Maximizes PP of{NEXT}a selected move.	把1个招式的PP提高到最大。	
+data/items/descriptions.asm:FreshWaterDesc#1	13c4bbad66	Restores #mon{NEXT}HP by 30.	让宝可梦回复30点HP。	
+data/items/descriptions.asm:SodaPopDesc#1	c8d2a47ce9	Restores #mon{NEXT}HP by 50.	让宝可梦回复50点HP。	
+data/items/descriptions.asm:LemonadeDesc#1	2cedda7d4b	Restores #mon{NEXT}HP by 70.	让宝可梦回复70点HP。	
+data/items/descriptions.asm:MoomooMilkDesc#1	1751d7c75a	Restores #mon{NEXT}HP by 100.	让宝可梦回复100点HP。	
+data/items/descriptions.asm:SacredAshDesc#1	7dd1712fcb	Fully revives all{NEXT}fainted #mon.	让所有濒死的宝可梦完全恢复。	
+data/items/descriptions.asm:EnergyPowderDesc#1	e0e784ef73	Restores #mon{NEXT}HP by 60. Bitter.	让宝可梦回复60点HP。很苦。	
+data/items/descriptions.asm:EnergyRootDesc#1	8012451f64	Restores #mon{NEXT}HP by 120. Bitter.	让宝可梦回复120点HP。很苦。	
+data/items/descriptions.asm:HealPowderDesc#1	e6f68f4b02	Cures all status{NEXT}problems. Bitter.	治好所有异常状态。很苦。	
+data/items/descriptions.asm:RevivalHerbDesc#1	b78fab066d	Revives fainted{NEXT}#mon. Bitter.	让濒死的宝可梦恢复。很苦。	
 data/items/descriptions.asm:XAttackDesc#1	b161404ac3	Raises Attack.{NEXT}(1 battle)	提高攻击。（限本场对战）	
 data/items/descriptions.asm:XDefendDesc#1	b34fcf5942	Raises Defense.{NEXT}(1 battle)	提高防御。（限本场对战）	
 data/items/descriptions.asm:XSpeedDesc#1	03a2021e72	Raises Speed.{NEXT}(1 battle)	提高速度。（限本场对战）	
+data/items/descriptions.asm:XSpAtkDesc#1	88b123cdb8	Raises Sp.Atk.{NEXT}(1 battle)	提高特攻。（限本场对战）	
+data/items/descriptions.asm:XSpDefDesc#1	b533037163	Raises Sp.Def.{NEXT}(1 battle)	提高特防。（限本场对战）	
 data/items/descriptions.asm:DireHitDesc#1	072211130e	Ups critical hit{NEXT}ratio. (1 battle)	更容易击中要害。（限本场对战）	
+data/items/descriptions.asm:GuardSpecDesc#1	295aa76c84	Prevents stat{NEXT}drops. (1 battle)	防止能力被降低。（限本场对战）	
 data/items/descriptions.asm:XAccuracyDesc#1	8a56d08051	Raises accuracy.{NEXT}(1 battle)	提高命中率。（限本场对战）	
 data/items/descriptions.asm:RepelDesc#1	f0c9f24680	Repels weak #-{NEXT}mon for 100 steps.	走100步之内，弱小的宝可梦不会靠近。	
+data/items/descriptions.asm:SuperRepelDesc#1	62d3e7664d	Repels weak #-{NEXT}mon for 200 steps.	走200步之内，弱小的宝可梦不会靠近。	
+data/items/descriptions.asm:MaxRepelDesc#1	6420249674	Repels weak #-{NEXT}mon for 250 steps.	走250步之内，弱小的宝可梦不会靠近。	
 data/items/descriptions.asm:EscapeRopeDesc#1	1f40f048bc	Use for escaping{NEXT}from caves, etc.	用来从洞窟之类的地方逃出去。	
+data/items/descriptions.asm:PokeDollDesc#1	fafe37304c	Use to escape from{NEXT}a wild #mon.	用来从野生宝可梦那里逃走。	
+data/items/descriptions.asm:AbilityCapDesc#1	9d87e96f2a	Switches a #-{NEXT}mon's ability.	让宝可梦换成另一种特性。	
 data/items/descriptions.asm:LinkingCordDesc#1	3f31e62ebd	Evolves certain{NEXT}kinds of #mon.	让某些宝可梦进化。	
+data/items/descriptions.asm:EverstoneDesc#1	998a727026	Stops evolution.{NEXT}(Hold)	使宝可梦不会进化。（携带）	
+data/items/descriptions.asm:ExpShareDesc#1	4a5af90262	Shares battle Exp.{NEXT}Points. (Hold)	分享对战得到的经验值。（携带）	
 data/items/descriptions.asm:CheriBerryDesc#1	f5f3519721	A self-cure for{NEXT}paralysis. (Hold)	自己治好麻痹。（携带）	
 data/items/descriptions.asm:ChestoBerryDesc#1	ce5aa560ca	A self-awakening{NEXT}for sleep. (Hold)	自己从睡眠中醒来。（携带）	
 data/items/descriptions.asm:PechaBerryDesc#1	540565fa5f	A self-cure for{NEXT}poison. (Hold)	自己治好中毒。（携带）	
 data/items/descriptions.asm:RawstBerryDesc#1	bd15cf8d91	A self-heal for a{NEXT}burn. (Hold)	自己治好灼伤。（携带）	
+data/items/descriptions.asm:AspearBerryDesc#1	ed6005e599	A self-cure for{NEXT}freezing. (Hold)	自己治好冰冻。（携带）	
 data/items/descriptions.asm:LeppaBerryDesc#1	4aa9239bc5	A self-restore{NEXT}item. (10{BOLDP}{BOLDP}, Hold)	自己回复10点PP。（携带）	
 data/items/descriptions.asm:OranBerryDesc#1	c7f5a124d0	A self-restore{NEXT}item. (10HP, Hold)	自己回复10点HP。（携带）	
 data/items/descriptions.asm:PersimBerryDesc#1	0b6e590d78	A self-cure for{NEXT}confusion. (Hold)	自己治好混乱。（携带）	
+data/items/descriptions.asm:LumBerryDesc#1	60b953f9aa	Cures all status{NEXT}problems. (Hold)	治好所有异常状态。（携带）	
 data/items/descriptions.asm:SitrusBerryDesc#1	add9797da1	Self-restore item.{NEXT}(1/4 max HP, Hold)	自己回复最大HP的1/4。（携带）	
+data/items/descriptions.asm:FigyBerryDesc#1	2ac27b4a60	Self-restore item.{NEXT}(1/3 max HP, Hold)	自己回复最大HP的1/3。（携带）	
 data/items/descriptions.asm:PomegBerryDesc#1	89b2c52914	Raises friendship{NEXT}but lowers HP.	变得更亲密，但HP会降低。	
 data/items/descriptions.asm:KelpsyBerryDesc#1	c7e588e6e1	Raises friendship{NEXT}but lowers Attack.	变得更亲密，但攻击会降低。	
 data/items/descriptions.asm:QualotBerryDesc#1	386a8fe6b4	Raises friendship,{NEXT}lowers Defense.	变得更亲密，但防御会降低。	
 data/items/descriptions.asm:HondewBerryDesc#1	2dbc4932cf	Raises friendship{NEXT}but lowers Sp.Atk.	变得更亲密，但特攻会降低。	
 data/items/descriptions.asm:GrepaBerryDesc#1	eb47591416	Raises friendship{NEXT}but lowers Sp.Def.	变得更亲密，但特防会降低。	
 data/items/descriptions.asm:TamatoBerryDesc#1	64e78da372	Raises friendship{NEXT}but lowers Speed.	变得更亲密，但速度会降低。	
+data/items/descriptions.asm:LiechiBerryDesc#1	bd103c151b	Raises Attack in{NEXT}a pinch.	陷入危机时，攻击会提高。	
+data/items/descriptions.asm:GanlonBerryDesc#1	e0f1ab9360	Raises Defense in{NEXT}a pinch.	陷入危机时，防御会提高。	
+data/items/descriptions.asm:SalacBerryDesc#1	26ec773e25	Raises Speed in{NEXT}a pinch.	陷入危机时，速度会提高。	
+data/items/descriptions.asm:PetayaBerryDesc#1	9bcce4fdec	Raises Sp.Atk in{NEXT}a pinch.	陷入危机时，特攻会提高。	
+data/items/descriptions.asm:ApicotBerryDesc#1	fee305cbb6	Raises Sp.Def in{NEXT}a pinch.	陷入危机时，特防会提高。	
+data/items/descriptions.asm:LansatBerryDesc#1	e9cd34c11d	Ups critical hit{NEXT}ratio in a pinch.	陷入危机时，更容易击中要害。	
+data/items/descriptions.asm:StarfBerryDesc#1	4139947e64	Ups a random stat{NEXT}in a pinch.	陷入危机时，随机提高1项能力。	
+data/items/descriptions.asm:EnigmaBerryDesc#1	6949d66b2d	Restores HP on su-{NEXT}per-effective hit.	受到效果绝佳的攻击时，会回复HP。	
+data/items/descriptions.asm:CustapBerryDesc#1	2f5cc0fc26	Moves first in{NEXT}a pinch.	陷入危机时，能够先行动。	
+data/items/descriptions.asm:JabocaBerryDesc#1	96c6aa7a82	Damages foe on{NEXT}a physical hit.	受到物理攻击时，会使对手受伤。	
+data/items/descriptions.asm:RowapBerryDesc#1	3738938229	Damages foe on{NEXT}a special hit.	受到特殊攻击时，会使对手受伤。	
+data/items/descriptions.asm:KeeBerryDesc#1	9e9e0741c3	Raises Defense on{NEXT}a physical hit.	受到物理攻击时，防御会提高。	
+data/items/descriptions.asm:MarangaBerryDesc#1	2848496bf4	Raises Sp.Def on{NEXT}a special hit.	受到特殊攻击时，特防会提高。	
+data/items/descriptions.asm:BerryJuiceDesc#1	91f753f6f3	A self-restore{NEXT}item. (20HP, Hold)	自己回复20点HP。（携带）	
 data/items/descriptions.asm:SilkScarfDesc#1	efc0f7cf02	Powers up Normal-{NEXT}type moves. (Hold)	提高一般属性招式的威力。（携带）	
+data/items/descriptions.asm:BlackBeltDesc#1	68c45a82bf	Boosts Fighting-{NEXT}type moves. (Hold)	提高格斗属性招式的威力。（携带）	
+data/items/descriptions.asm:SharpBeakDesc#1	2a6b67d06f	Powers up Flying-{NEXT}type moves. (Hold)	提高飞行属性招式的威力。（携带）	
 data/items/descriptions.asm:PoisonBarbDesc#1	551feb2097	Powers up Poison-{NEXT}type moves. (Hold)	提高毒属性招式的威力。（携带）	
+data/items/descriptions.asm:SoftSandDesc#1	9befb5d004	Powers up Ground-{NEXT}type moves. (Hold)	提高地面属性招式的威力。（携带）	
 data/items/descriptions.asm:HardStoneDesc#1	6b66d78d3d	Powers up Rock-{NEXT}type moves. (Hold)	提高岩石属性招式的威力。（携带）	
+data/items/descriptions.asm:SilverPowderDesc#1	1c47db9e20	Powers up Bug-type{NEXT}moves. (Hold)	提高虫属性招式的威力。（携带）	
+data/items/descriptions.asm:SpellTagDesc#1	4998149272	Powers up Ghost-{NEXT}type moves. (Hold)	提高幽灵属性招式的威力。（携带）	
+data/items/descriptions.asm:MetalCoatDesc#1	33dc26b91e	Powers up Steel-{NEXT}type moves. (Hold)	提高钢属性招式的威力。（携带）	
+data/items/descriptions.asm:CharcoalDesc#1	675d02841a	Powers up Fire-{NEXT}type moves. (Hold)	提高火属性招式的威力。（携带）	
 data/items/descriptions.asm:MysticWaterDesc#1	f2e77eed4a	Powers up Water-{NEXT}type moves. (Hold)	提高水属性招式的威力。（携带）	
 data/items/descriptions.asm:MiracleSeedDesc#1	12e6d64061	Powers up Grass-{NEXT}type moves. (Hold)	提高草属性招式的威力。（携带）	
+data/items/descriptions.asm:MagnetDesc#1	b6e7013abe	Boosts Electric-{NEXT}type moves. (Hold)	提高电属性招式的威力。（携带）	
+data/items/descriptions.asm:TwistedSpoonDesc#1	84f1c77c39	Powers up Psychic-{NEXT}type moves. (Hold)	提高超能力属性招式的威力。（携带）	
+data/items/descriptions.asm:NeverMeltIceDesc#1	a8fda5f26c	Powers up Ice-type{NEXT}moves. (Hold)	提高冰属性招式的威力。（携带）	
+data/items/descriptions.asm:DragonFangDesc#1	7c0a5f8bc7	Powers up Dragon-{NEXT}type moves. (Hold)	提高龙属性招式的威力。（携带）	
+data/items/descriptions.asm:BlackGlassesDesc#1	005d8eed4f	Powers up Dark-{NEXT}type moves. (Hold)	提高恶属性招式的威力。（携带）	
+data/items/descriptions.asm:FairyFeatherDesc#1	6bae51c5c4	Powers up Fairy-{NEXT}type moves. (Hold)	提高妖精属性招式的威力。（携带）	
+data/items/descriptions.asm:BrightPowderDesc#1	2e5ef87510	Lowers the foe's{NEXT}accuracy. (Hold)	降低对手的命中率。（携带）	
+data/items/descriptions.asm:RazorClawDesc#1	89c76ccdcb	Raises critical{NEXT}hit ratio. (Hold)	更容易击中要害。（携带）	
+data/items/descriptions.asm:QuickClawDesc#1	3e11909ed4	Boosts chances of{NEXT}moving 1st. (Hold)	更有机会先行动。（携带）	
+data/items/descriptions.asm:RazorFangDesc#1	ef2c84fb38	May make the foe{NEXT}flinch. (Hold)	有时会使对手畏缩。（携带）	
+data/items/descriptions.asm:FocusBandDesc#1	18f075478d	May prevent faint-{NEXT}ing. (Hold)	有时能避免陷入濒死。（携带）	
+data/items/descriptions.asm:LeftoversDesc#1	6d0c1de573	Restores HP during{NEXT}battle. (Hold)	在对战中慢慢回复HP。（携带）	
+data/items/descriptions.asm:LuckyEggDesc#1	f414c19327	Earns extra Exp.{NEXT}points. (Hold)	得到更多的经验值。（携带）	
+data/items/descriptions.asm:AmuletCoinDesc#1	7fe1351520	Doubles monetary{NEXT}earnings. (Hold)	得到的钱会变成2倍。（携带）	
+data/items/descriptions.asm:CleanseTagDesc#1	bdaa8164ac	Helps repel wild{NEXT}#mon. (Hold)	使野生宝可梦不易靠近。（携带）	
+data/items/descriptions.asm:SmokeBallDesc#1	0066bfcd94	Escape from wild{NEXT}#mon. (Hold)	能从野生宝可梦那里逃走。（携带）	
+data/items/descriptions.asm:BerserkGeneDesc#1	43cdacde24	Boosts Attack but{NEXT}causes confusion.	攻击会提高，但会陷入混乱。	
+data/items/descriptions.asm:LightBallDesc#1	a06191a196	Boost Pikachu's{NEXT}Attack and Sp.Atk.	提高皮卡丘的攻击和特攻。	
+data/items/descriptions.asm:LeekDesc#1	ebc15c7a62	An ordinary leek.{NEXT}Sell low.	普普通通的大葱，卖不了几个钱。	
+data/items/descriptions.asm:ThickClubDesc#1	f5c008e848	Boost Cubone's and{NEXT}Marowak's Attack.	提高卡拉卡拉和嘎啦嘎啦的攻击。	
+data/items/descriptions.asm:LuckyPunchDesc#1	3a63f35772	Ups critical hit{NEXT}ratio of Chansey.	使吉利蛋更容易击中要害。	
+data/items/descriptions.asm:MetalPowderDesc#1	1c63f711ce	Raises Defense of{NEXT}Ditto. (Hold)	提高百变怪的防御。（携带）	
+data/items/descriptions.asm:QuickPowderDesc#1	7317b2cf0a	Raises Speed of{NEXT}Ditto. (Hold)	提高百变怪的速度。（携带）	
+data/items/descriptions.asm:ArmorSuitDesc#1	a857a2b705	A suit of armor{NEXT}for some #mon.	某些宝可梦会用到的铠甲。	
 data/items/descriptions.asm:AirBalloonDesc#1	9fd6a57b56	Avoids Ground att-{NEXT}acks until popped.	不会受到地面属性的攻击，直到气球破掉。	
+data/items/descriptions.asm:AssaultVestDesc#1	679f1e5beb	Boosts Sp.Def, but{NEXT}bans status moves.	特防会提高，但无法使用变化招式。	
+data/items/descriptions.asm:BigRootDesc#1	6bceb3282a	Powers up draining{NEXT}moves. (Hold)	提高吸取类招式的威力。（携带）	
 data/items/descriptions.asm:BindingBandDesc#1	8a0cc4a935	Powers up trapping{NEXT}moves. (Hold)	提高束缚类招式的威力。（携带）	
+data/items/descriptions.asm:DestinyKnotDesc#1	60678121c9	Infatuates the foe{NEXT}back. (Hold)	自己着迷时，也让对手着迷。（携带）	
+data/items/descriptions.asm:ExpertBeltDesc#1	4975e60bd7	Ups super effect-{NEXT}ive moves. (Hold)	提高效果绝佳的招式威力。（携带）	
+data/items/descriptions.asm:FocusSashDesc#1	511166ec71	Endures one OHKO{NEXT}move at full HP.	HP全满时，能撑过1次一击打倒的攻击。	
+data/items/descriptions.asm:GripClawDesc#1	448df048d8	Extends duration{NEXT}of trapping moves.	延长束缚类招式的持续时间。	
+data/items/descriptions.asm:LifeOrbDesc#1	7c695da26a	Powers up moves{NEXT}with HP. (Hold)	消耗HP，提高招式的威力。（携带）	
+data/items/descriptions.asm:LightClayDesc#1	ecd09a30c4	Extends duration{NEXT}of barrier moves.	延长屏障类招式的持续时间。	
+data/items/descriptions.asm:MetronomeIDesc#1	8d1e96b7ac	Powers up moves{NEXT}used again. (Hold)	连续使用同一招式，威力会提高。（携带）	
+data/items/descriptions.asm:ProtectPadsDesc#1	c763a3e719	Protects from{NEXT}contact effects.	不会受到接触产生的效果影响。	
+data/items/descriptions.asm:RockyHelmetDesc#1	44875c1405	Damages foe on{NEXT}contact. (Hold)	使碰到自己的对手受伤。（携带）	
+data/items/descriptions.asm:SafeGogglesDesc#1	9541ad4b65	Protects from{NEXT}weather damage.	不会受到天气造成的伤害。	
+data/items/descriptions.asm:ShedShellDesc#1	8dc41639f9	Allows switching{NEXT}out. (Hold)	随时都可以替换下场。（携带）	
+data/items/descriptions.asm:ShellBellDesc#1	72a83ea655	Self-restore item.{NEXT}(1/8 damage, Hold)	自己回复所造成伤害的1/8。（携带）	
+data/items/descriptions.asm:SootheBellDesc#1	e0d2f98fda	Calms and fosters{NEXT}friendship. (Hold)	心情会平静，变得更亲密。（携带）	
+data/items/descriptions.asm:WeakPolicyDesc#1	c1b13a6226	Super effective{NEXT}hit ups offenses.	受到效果绝佳的攻击时，攻击和特攻会提高。	
+data/items/descriptions.asm:WideLensDesc#1	3f91789564	Slightly boosts{NEXT}accuracy. (Hold)	稍微提高命中率。（携带）	
+data/items/descriptions.asm:ZoomLensDesc#1	7b71e96e54	Boosts accuracy{NEXT}when moving 2nd.	比对手后出招时，命中率会提高。	
+data/items/descriptions.asm:MentalHerbDesc#1	5baf2b241a	A self-cure for{NEXT}infatuation.	自己治好着迷状态。	
+data/items/descriptions.asm:PowerHerbDesc#1	5b936d9301	Skips charging{NEXT}of moves. (Hold)	招式不用蓄力就能使出。（携带）	
+data/items/descriptions.asm:WhiteHerbDesc#1	cb4e3aef31	A self-cure for{NEXT}lowered stats.	自己恢复被降低的能力。	
+data/items/descriptions.asm:DampRockDesc#1	2be9149f65	Extends duration{NEXT}of rain. (Hold)	延长下雨的持续时间。（携带）	
+data/items/descriptions.asm:HeatRockDesc#1	c34ec981a4	Extends duration{NEXT}of sun. (Hold)	延长大晴天的持续时间。（携带）	
+data/items/descriptions.asm:SmoothRockDesc#1	e4e45b9d31	Extends duration{NEXT}of sandstorms.	延长沙暴的持续时间。	
+data/items/descriptions.asm:IcyRockDesc#1	5dab8726d3	Extends duration{NEXT}of hail. (Hold)	延长冰雹的持续时间。（携带）	
+data/items/descriptions.asm:ChoiceBandDesc#1	4abeac25ad	Boosts Attack, but{NEXT}allows one move.	攻击会提高，但只能使出一种招式。	
+data/items/descriptions.asm:ChoiceScarfDesc#1	b14b25cde3	Boosts Speed, but{NEXT}allows one move.	速度会提高，但只能使出一种招式。	
+data/items/descriptions.asm:ChoiceSpecsDesc#1	6179017f77	Boosts Sp.Atk, but{NEXT}allows one move.	特攻会提高，但只能使出一种招式。	
+data/items/descriptions.asm:FlameOrbDesc#1	885a163523	Causes a burn.{NEXT}(Hold)	使携带者陷入灼伤。（携带）	
+data/items/descriptions.asm:ToxicOrbDesc#1	1eec608cdd	Causes bad poison.{NEXT}(Hold)	使携带者中剧毒。（携带）	
+data/items/descriptions.asm:BlackSludgeDesc#1	795b43e417	Restores HP for{NEXT}Poison #mon.	使毒属性的宝可梦回复HP。	
+data/items/descriptions.asm:MachoBraceDesc#1	89f05a602c	Boosts stat gain,{NEXT}but lowers Speed.	能力更容易成长，但速度会降低。	
+data/items/descriptions.asm:PowerWeightDesc#1	b4d2aec15a	Boosts HP gain,{NEXT}but lowers Speed.	HP更容易成长，但速度会降低。	
+data/items/descriptions.asm:PowerBracerDesc#1	e537df411f	Ups Attack gain,{NEXT}but lowers Speed.	攻击更容易成长，但速度会降低。	
+data/items/descriptions.asm:PowerBeltDesc#1	9e0258cda7	Ups Defense gain,{NEXT}but lowers Speed.	防御更容易成长，但速度会降低。	
+data/items/descriptions.asm:PowerLensDesc#1	371106462a	Ups Sp.Atk gain,{NEXT}but lowers Speed.	特攻更容易成长，但速度会降低。	
+data/items/descriptions.asm:PowerBandDesc#1	b1b62f0117	Ups Sp.Def gain,{NEXT}but lowers Speed.	特防更容易成长，但速度会降低。	
+data/items/descriptions.asm:PowerAnkletDesc#1	3ca25dc0cb	Ups Speed gain,{NEXT}but lowers Speed.	速度更容易成长，但速度会降低。	
 data/items/descriptions.asm:MulchDesc#1	60c6ce9ecb	Plant fertilizer{NEXT}for Berry trees.	给树果树用的肥料。	
+data/items/descriptions.asm:SweetHoneyDesc#1	a7f53fde74	The aroma attracts{NEXT}wild #mon.	香气会引来野生宝可梦。	
+data/items/descriptions.asm:EvioliteDesc#1	4ed204904d	Ups Def and Sp.Def{NEXT}of evolvers.	提高还能进化的宝可梦的防御和特防。	
+data/items/descriptions.asm:MuscleBandDesc#1	75efacfd83	Powers up physical{NEXT}moves. (Hold)	提高物理招式的威力。（携带）	
+data/items/descriptions.asm:WiseGlassesDesc#1	ddf4724f47	Powers up special{NEXT}moves. (Hold)	提高特殊招式的威力。（携带）	
+data/items/descriptions.asm:DragonScaleDesc#1	d75ad8f41f	A rare Dragon-type{NEXT}item.	稀有的龙属性道具。	
+data/items/descriptions.asm:UpgradeDesc#1	b14aeb7cc1	A mysterious box{NEXT}made by Silph Co.	西尔佛公司制造的神秘盒子。	
+data/items/descriptions.asm:DubiousDiscDesc#1	a78eea78b6	A transparent disc{NEXT}of unknown origin.	来历不明的透明光盘。	
+data/items/descriptions.asm:ProtectorDesc#1	57f7efe5e4	A protective item.{NEXT}Stiff and heavy.	用来防护的道具，又硬又重。	
+data/items/descriptions.asm:ElectirizerDesc#1	47e6225dcf	A box packed with{NEXT}electric energy.	充满电能的盒子。	
+data/items/descriptions.asm:MagmarizerDesc#1	71586319a3	A box packed with{NEXT}magma energy.	充满熔岩能量的盒子。	
+data/items/descriptions.asm:OvalStoneDesc#1	9180fc3d25	A stone as round{NEXT}as a #mon Egg.	像宝可梦的蛋一样圆的石头。	
 data/items/descriptions.asm:OddSouvenirDesc#1	c3f7c0bc33	An ornament from{NEXT}a far-away place.	来自远方的装饰品。	
 data/items/descriptions.asm:NuggetDesc#1	35948be24f	Made of pure gold.{NEXT}Sell high.	纯金做的，能卖个好价钱。	
+data/items/descriptions.asm:BigNuggetDesc#1	bec9627e73	Made of pure gold.{NEXT}Sell very high.	纯金做的，能卖个大价钱。	
+data/items/descriptions.asm:TinyMushroomDesc#1	93a1c7b2fc	An ordinary mush-{NEXT}room. Sell low.	普普通通的蘑菇，卖不了几个钱。	
+data/items/descriptions.asm:BigMushroomDesc#1	e1c9ec3d58	A rare mushroom.{NEXT}Sell high.	稀有的蘑菇，能卖个好价钱。	
+data/items/descriptions.asm:BalmMushroomDesc#1	5bb21a061a	A rare mushroom.{NEXT}Sell very high.	稀有的蘑菇，能卖个大价钱。	
+data/items/descriptions.asm:PearlDesc#1	53b50ac23b	A beautiful pearl.{NEXT}Sell low.	美丽的珍珠，卖不了几个钱。	
+data/items/descriptions.asm:BigPearlDesc#1	bf72133b3b	A big, beautiful{NEXT}pearl. Sell high.	又大又美的珍珠，能卖个好价钱。	
+data/items/descriptions.asm:PearlStringDesc#1	473d76b7ef	Big, shiny pearls.{NEXT}Sell very high.	一串闪亮的大珍珠，能卖个大价钱。	
+data/items/descriptions.asm:StardustDesc#1	753d7b1669	Pretty, red sand.{NEXT}Sell high.	漂亮的红色沙子，能卖个好价钱。	
+data/items/descriptions.asm:StarPieceDesc#1	b07c98c672	A hunk of red gem.{NEXT}Sell very high.	红色宝石的碎块，能卖个大价钱。	
+data/items/descriptions.asm:BrickPieceDesc#1	3b1873756f	A chunk of tile.{NEXT}Sell low.	瓦片的碎块，卖不了几个钱。	
+data/items/descriptions.asm:RareBoneDesc#1	735291dc6d	A rare bone.{NEXT}Sell high.	稀有的骨头，能卖个好价钱。	
+data/items/descriptions.asm:SilverLeafDesc#1	1f554e9bbb	A strange, silver-{NEXT}colored leaf.	奇妙的银色叶子。	
 data/items/descriptions.asm:GoldLeafDesc#1	31463dacda	A strange, gold-{NEXT}colored leaf.	奇妙的金色叶子。	
+data/items/descriptions.asm:SlowpokeTailDesc#1	04bd4992c5	Very tasty. Sell{NEXT}high.	非常美味，能卖个好价钱。	
+data/items/descriptions.asm:BottleCapDesc#1	40fde1d61e	A shiny, rare{NEXT}bottle cap.	闪闪发亮的稀有王冠。	
+data/items/descriptions.asm:DomeFossilDesc#1	2a16a2d2d4	A fossilized{NEXT}#mon shell.	宝可梦的甲壳变成的化石。	
+data/items/descriptions.asm:OldAmberDesc#1	2e82da13b3	Fossilized resin{NEXT}containing DNA.	含有基因的树脂化石。	
 data/items/descriptions.asm:FlowerMailDesc#1	e7d238305a	Flower-print Mail.{NEXT}(Hold)	有花朵图案的邮件。（携带）	
+data/items/descriptions.asm:SurfMailDesc#1	e02047ca46	Lapras-print Mail.{NEXT}(Hold)	有拉普拉斯图案的邮件。（携带）	
+data/items/descriptions.asm:LiteBlueMailDesc#1	7f8da29013	Dratini-print{NEXT}Mail. (Hold)	有迷你龙图案的邮件。（携带）	
+data/items/descriptions.asm:PortraitMailDesc#1	3f385c706b	Mail featuring the{NEXT}holder's likeness.	印有携带者样子的邮件。	
+data/items/descriptions.asm:LovelyMailDesc#1	4f933b12ca	Heart-print Mail.{NEXT}(Hold)	有爱心图案的邮件。（携带）	
+data/items/descriptions.asm:EonMailDesc#1	67d2bd2784	Eevee-print Mail.{NEXT}(Hold)	有伊布图案的邮件。（携带）	
+data/items/descriptions.asm:MorphMailDesc#1	b30a973a0f	Ditto-print Mail.{NEXT}(Hold)	有百变怪图案的邮件。（携带）	
+data/items/descriptions.asm:BlueSkyMailDesc#1	be7af7fecc	Sky-print Mail.{NEXT}(Hold)	有天空图案的邮件。（携带）	
+data/items/descriptions.asm:MusicMailDesc#1	d6e9c3a8b9	Natu-print Mail.{NEXT}(Hold)	有天然雀图案的邮件。（携带）	
+data/items/descriptions.asm:MirageMailDesc#1	517ad00732	Mew-print Mail.{NEXT}(Hold)	有梦幻图案的邮件。（携带）	
+data/items/descriptions.asm:EjectButtonDesc#1	f694e8a754	Switches out when{NEXT}hit. (Hold)	受到攻击时会换下场。（携带）	
+data/items/descriptions.asm:LaggingTailDesc#1	fc38004446	Always moves last.{NEXT}(Hold)	总是最后行动。（携带）	
+data/items/descriptions.asm:IronBallDesc#1	b06624a06e	Lowers Speed and{NEXT}grounds. (Hold)	速度会降低，并落到地面。（携带）	
+data/items/descriptions.asm:RedCardDesc#1	b2b6f278eb	Switches out foe{NEXT}when hit. (Hold)	受到攻击时，使对手换下场。（携带）	
+data/items/descriptions.asm:ClearAmuletDesc#1	40d925f1de	Prevents stat-{NEXT}lowering by foes.	能力不会被对手降低。	
+data/items/descriptions.asm:MirrorHerbDesc#1	807e06d2b6	Copies foe's stat-{NEXT}boost once.	复制1次对手提高的能力。	
+data/items/descriptions.asm:PunchinGloveDesc#1	9ad66699a6	Powers punch moves{NEXT}with no contact.	提高拳类招式的威力，且不会接触对手。	
+data/items/descriptions.asm:CovertCloakDesc#1	e62504ed83	Blocks additional{NEXT}attack effects.	不会受到招式追加效果的影响。	
+data/items/descriptions.asm:EjectPackDesc#1	8c5b4e4cdc	Switches out when{NEXT}stats fall. (Hold)	能力被降低时会换下场。（携带）	
+data/items/descriptions.asm:RoomServiceDesc#1	05a0d60585	Lowers Speed in{NEXT}Trick Room. (Hold)	在戏法空间中，速度会降低。（携带）	
+data/items/descriptions.asm:BlundrPolicyDesc#1	c8f6f419ae	Raises Speed when{NEXT}a move misses.	招式没有命中时，速度会提高。	
+data/items/descriptions.asm:ThroatSprayDesc#1	a7d214ec48	Raises Sp.Atk on{NEXT}a sound move.	使用声音类招式时，特攻会提高。	
+data/items/descriptions.asm:HeavyBootsDesc#1	865eec2d01	Protects from{NEXT}traps. (Hold)	不会受到陷阱的影响。（携带）	
+data/items/descriptions.asm:LoadedDiceDesc#1	59666d6921	Multi-hit moves{NEXT}hit more often.	连续攻击的招式会命中更多次。	
+data/items/descriptions.asm:MintLeafDesc#1	38f5cbe13f	A fragrant sprig{NEXT}of mint.	一小枝芳香的薄荷。	
+data/items/descriptions.asm:BicycleDesc#1	518070c6c1	A collapsible bike{NEXT}for fast movement.	可以折叠的自行车，能快速移动。	
+data/items/descriptions.asm:OldRodDesc#1	5fe96e18a6	Use by water to{NEXT}fish for #mon.	在水边使用，可以钓宝可梦。	
+data/items/descriptions.asm:GoodRodDesc#1	bdbe95f82c	A good Rod for{NEXT}catching #mon.	用来钓宝可梦的好钓竿。	
+data/items/descriptions.asm:SuperRodDesc#1	2ffc4b4c45	The best Rod for{NEXT}catching #mon.	用来钓宝可梦的最好的钓竿。	
+data/items/descriptions.asm:CoinCaseDesc#1	30447558c2	Holds up to 50K{NEXT}game coins.	最多能装50000枚代币。	
+data/items/descriptions.asm:ItemfinderDesc#1	297a926a80	Checks for unseen{NEXT}items in the area.	探测附近有没有看不见的道具。	
 data/items/descriptions.asm:MysteryEggDesc#1	1d10d33724	An Egg obtained{NEXT}from Mr.#mon.	从宝可梦爷爷那里拿到的蛋。	
 data/items/descriptions.asm:SquirtBottleDesc#1	b1741c1227	A bottle used for{NEXT}watering plants.	用来给植物浇水的瓶子。	
+data/items/descriptions.asm:GoGogglesDesc#1	8210552e94	Nifty goggles for{NEXT}sand or hail.	在沙暴或冰雹中很好用的护目镜。	
+data/items/descriptions.asm:SecretPotionDesc#1	294b4dbed1	Fully heals any{NEXT}#mon.	能让任何宝可梦完全恢复。	
+data/items/descriptions.asm:RedScaleDesc#1	d023470127	A scale from the{NEXT}red Gyarados.	从红色暴鲤龙身上掉下的鳞片。	
+data/items/descriptions.asm:CardKeyDesc#1	00ccf2ec1b	Opens shutters in{NEXT}the Radio Tower.	用来打开电台卷帘门的卡片。	
+data/items/descriptions.asm:BasementKeyDesc#1	8b7f34dd70	Opens doors.	用来打开门的钥匙。	
 data/items/descriptions.asm:SSTicketDesc#1	c0985a6507	A ticket for the{NEXT}S.S.Aqua.	水流号的船票。	
+data/items/descriptions.asm:PassDesc#1	a8edf4fd4c	A ticket for the{NEXT}Magnet Train.	磁浮列车的车票。	
+data/items/descriptions.asm:MachinePartDesc#1	3377d04cd3	A machine part for{NEXT}the Power Plant.	无人发电厂的机械零件。	
+data/items/descriptions.asm:LostItemDesc#1	d63242b325	The # Doll lost{NEXT}by the Copycat.	模仿少女弄丢的皮皮玩偶。	
+data/items/descriptions.asm:RainbowWingDesc#1	026e044085	A mystical feather{NEXT}of rainbow colors.	七彩的神秘羽毛。	
+data/items/descriptions.asm:SilverWingDesc#1	f78b4ebf03	A strange, silver-{NEXT}colored feather.	奇妙的银色羽毛。	
+data/items/descriptions.asm:ClearBellDesc#1	919d580f7b	Makes a gentle{NEXT}ringing.	会发出轻柔的铃声。	
+data/items/descriptions.asm:GSBallDesc#1	efb3600227	The mysterious{NEXT}Ball.	神秘的球。	
+data/items/descriptions.asm:GBCSoundsDesc#1	d0df292bba	A music player{NEXT}filled with songs.	装满了歌曲的音乐播放器。	
+data/items/descriptions.asm:BlueCardDesc#1	b915d36458	Card to save{NEXT}points.	用来积攒点数的卡片。	
+data/items/descriptions.asm:MysticTicketDesc#1	18383b84c1	A ticket for the{NEXT}Seagallop Ferry.	海鸥号渡轮的船票。	
+data/items/descriptions.asm:OldSeaMapDesc#1	5f2d6c87a9	A faded sea chart{NEXT}of a small island.	褪了色的小岛海图。	
+data/items/descriptions.asm:HarshLureDesc#1	c6dce76532	A bottle with a{NEXT}cruel scent.	装着刺鼻气味的瓶子。	
+data/items/descriptions.asm:PotentLureDesc#1	2c7af6ebcf	A bottle with a{NEXT}strong smell.	装着浓烈气味的瓶子。	
+data/items/descriptions.asm:MalignLureDesc#1	3fbf893767	A bottle with a{NEXT}malevolent odor.	装着邪恶气味的瓶子。	
+data/items/descriptions.asm:LiftKeyDesc#1	74b71ed1af	Operates the lift{NEXT}in a building.	用来开动大楼里的电梯。	
+data/items/descriptions.asm:ShinyCharmDesc#1	2c586d46bf	A charm for find-{NEXT}ing shiny #mon.	能帮助找到异色宝可梦的护符。	
+data/items/descriptions.asm:OvalCharmDesc#1	d1264e712e	A charm for find-{NEXT}ing Eggs.	能帮助找到蛋的护符。	
+data/items/descriptions.asm:CatchCharmDesc#1	8013bff67e	A charm for catch-{NEXT}ing #mon.	能帮助捕捉宝可梦的护符。	
+data/items/descriptions.asm:SilphScope2Desc#1	e245227440	A scope to see in-{NEXT}visible #mon.	能看见隐形宝可梦的检视镜。	
+data/items/descriptions.asm:ApricornBoxDesc#1	e0304d80bf	Holds up to 99 of{NEXT}each Apricorn.	每种球果最多能装99个。	
 data/items/descriptions.asm:TypeChartDesc#1	dd82ba7f78	Summarizes all{NEXT}type advantages.	归纳了所有属性的相克关系。	
+data/items/descriptions.asm:WingCaseDesc#1	e0b7fbbf00	Holds up to 999 of{NEXT}each Wing.	每种羽毛最多能装999根。	
+data/items/descriptions.asm:CandyJarDesc#1	7a2df1e314	Holds up to 99 of{NEXT}each Exp.Candy.	每种经验糖果最多能装99颗。	
+data/items/descriptions.asm:ExpCandyXLDesc#1	f022632241	A candy that{NEXT}gives Exp.Points.	能得到经验值的糖果。	

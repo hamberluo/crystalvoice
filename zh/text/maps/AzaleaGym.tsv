@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/AzaleaGym.asm:AzaleaGymBugsyScript#1	192870975a	Do you know the{BR}benefits of the{CONT}Hive Badge?{PARA}If you have it,{BR}#mon up to {LV}30{PARA}will obey you,{BR}even traded ones.{PARA}#mon that know{BR}Cut will be able{PARA}to use it outside{BR}of battle too.{PARA}Here, I also want{BR}you to have this.	你知道昆虫徽章有什么用吗？{PARA}有了它，{LV}30以下的宝可梦都会听你的话。{PARA}交换来的宝可梦也一样。{PARA}学会居合劈的宝可梦，在对战以外也能使用这个招式。{PARA}来，这个也请你收下。	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript#2	145541d372	TM69 contains{BR}U-turn.{PARA}It lets your #-{BR}mon attack, then{PARA}switch out right{BR}away.{PARA}Isn't that great?{BR}I discovered it!	招式学习器69里是急速折返。{PARA}宝可梦攻击之后，马上就能换下场。{PARA}很棒吧？这可是我发现的！	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript.SeenText#1	8cca667fed	I'm Bugsy!{BR}I never lose when{PARA}it comes to bug{BR}#mon.{PARA}My research is{BR}going to make me{PARA}the authority on{BR}bug #mon!{PARA}Let me demonstrate{BR}what I've learned{CONT}from my studies.	我是阿笔！只要说到虫宝可梦，我绝对不会输。{PARA}我的研究，会让我成为虫宝可梦的权威！{PARA}就让你看看我的研究成果吧！	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript.BeatenText#1	35388c8bdb	Whoa, amazing!{BR}You're an expert{CONT}on #mon!{PARA}My research isn't{BR}complete yet.{PARA}OK, you win. Take{BR}this Badge.	哇，好厉害！你对宝可梦真了解！{PARA}看来我的研究还不够。{PARA}好，是你赢了。这枚徽章请收下。	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript.AfterText#1	dd6284fbb7	Bug #mon are{BR}deep. There are{PARA}many mysteries to{BR}be explored.{PARA}Study your favor-{BR}ites thoroughly.	虫宝可梦的世界很深奥。{PARA}还有好多谜等着我们去探索。{PARA}你也要好好研究自己喜欢的宝可梦哦。	
+maps/AzaleaGym.asm:AzaleaGymGuyScript#1	00723dad75	Yo, challenger!{PARA}Bugsy's young, but{BR}his knowledge of{PARA}bug #mon is for{BR}real.{PARA}It's going to be{BR}tough without my{CONT}advice.{PARA}Let's see… Bug{BR}#mon don't like{CONT}fire.{PARA}Flying-type moves{BR}are super effec-{CONT}tive too.	哟，挑战者！{PARA}别看阿笔年纪小，{PARA}对虫宝可梦的了解可是货真价实。{PARA}没有我的建议，你怕是要吃苦头。{PARA}我想想……虫宝可梦怕火。{PARA}飞行属性的招式也效果绝佳。	
+maps/AzaleaGym.asm:AzaleaGymGuyScript.WinText#1	ddbdbf27e5	Well done! That{BR}was a great clash{PARA}of talented young{BR}trainers.{PARA}With people like{BR}you, the future of{CONT}#mon is bright!	打得漂亮！{PARA}年轻有才的训练家之间，精彩的较量啊。{PARA}有你们这样的人在，宝可梦的未来一片光明！	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherBenny#1	e8580bb2c8	#mon become{BR}stronger if they{CONT}evolve. Really!	宝可梦进化以后会变强的。真的！	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherBenny.SeenText#1	4e92467700	Bug #mon evolve{BR}young. So they get{PARA}stronger that much{BR}faster.	虫宝可梦很早就会进化。{PARA}所以变强也比别的宝可梦快得多！	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherBenny.BeatenText#1	1348b1d7bf	Just evolving{BR}isn't enough!	光是进化还不够啊！	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherAl#1	869037102e	They're so cool,{BR}but most girls{PARA}don't like bug{BR}#mon.{PARA}I don't know why…	虫宝可梦明明这么帅，可是大多数女孩子都不喜欢。{PARA}真搞不懂为什么……	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherAl.SeenText#1	b1111ec8fe	Bug #mon are{BR}cool and tough!{PARA}I'll prove it to{BR}you!	虫宝可梦又帅又强！我这就证明给你看！	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherAl.BeatenText#1	673094ece3	You proved how{BR}tough you are…	结果证明了你有多强……	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh#1	4ab44d1566	I guess I should{BR}teach them better{CONT}moves…	看来我得教它们一些更好的招式……	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.SeenText#1	e6d45c074c	You saved all the{BR}Slowpoke? Whew,{CONT}you're mighty!{PARA}But my grown-up{BR}#mon are pretty{CONT}tough too!	呆呆兽都是你救出来的？哇，你真厉害！{PARA}不过，我那些长大了的宝可梦也很强哦！	
+maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.BeatenText#1	a165651a24	Urrgggh!	呜呃呃！	
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi1#1	edc3f67c61	Amy: You're{BR}really strong!	艾米：你真的好强啊！	
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi1.SeenText#1	e13dc8aec0	Amy: Hi! Are you{BR}challenging the{CONT}Leader? No way!	艾米：嗨！你要挑战馆主？没门！	
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	1546a5425d	Mimi: Our bug{BR}#mon lost!{PARA}Oh, what a{BR}shame.	咪咪：我们的虫宝可梦输了！{PARA}唉，好可惜。	
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2.SeenText#1	7dc0bc1ae6	Mimi: You want to{BR}see the Leader?{CONT}We come first!	咪咪：你想见馆主？先过我们这一关！	
+maps/AzaleaGym.asm:TrainerTwinsAmyandmimiBeatenText#1	066ed928ce	Amy & Mimi: Oh,{BR}double goodness!	艾米和咪咪：啊，两个都输了！	ok name joined with 和

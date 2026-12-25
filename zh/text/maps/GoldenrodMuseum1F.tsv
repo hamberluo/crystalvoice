@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FLodestoneSignpostScript#1	435bf572e5	Lodestone from the{BR}construction of{CONT}Magnet Tunnel.	天然磁石{PARA}开凿磁浮隧道时出土。	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseumReceptionistText#1	c3f0655454	Welcome to the{BR}Goldenrod City{CONT}Museum.{PARA}In celebration of{BR}our grand opening,{PARA}admission is free{BR}of charge.{PARA}Please, feel free{BR}to look around,{PARA}and we hope you{BR}enjoy your visit.	欢迎来到满金市博物馆。{PARA}为了庆祝隆重开幕，现在免费入场。{PARA}请随意参观，祝你玩得愉快。	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseumOfficerText#1	1d5c2dfd89	I'm keeping my eye{BR}on you kid!{PARA}Hahaha! I'm just{BR}messing with ya!{PARA}I'm keeping an eye{BR}on everyone…	我可盯着你呢，孩子！{PARA}哈哈哈！逗你玩的！{PARA}我盯着所有人呢……	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FDrillText#1	eeb74d640a	It's a large drill{BR}used to tunnel{PARA}through super{BR}dense rock.	是一台大型钻机，用来在极硬的岩石中开凿隧道。	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FHikerText#1	767defe720	I heard they had{BR}to use equipment{PARA}like this drill{BR}to excavate the{PARA}tunnel for the{BR}Magnet Train.	听说磁浮列车的隧道，就是用这种钻机挖出来的。	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FRadioDishText#1	2cf089d725	A metallic dish{BR}used for trans-{PARA}mitting radio{BR}waves.	发射电波用的金属碟形天线。	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FHarborText#1	4831ce0547	An aquarium filled{BR}with Magikarp!	养满了鲤鱼王的水族箱！	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FBigPearlText#1	472a01efb4	It's a huge pearl{BR}fished up from{CONT}Goldenrod Harbor.	从满金港打捞上来的巨大珍珠。	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FRocketScoutText1#1	d37ff3bcae	Hmm… This would{BR}fetch quite a{CONT}heavy price.{PARA}Now… how do I get{BR}it out of here{PARA}without getting{BR}caught?	唔……这东西能卖个好价钱。{PARA}问题是……怎样才能把它弄出去，又不被抓住呢？	
+maps/GoldenrodMuseum1F.asm:GoldenrodMuseum1FRocketScoutText2#1	a35b3ddfa7	Don't you know it's{BR}rude to stare?{CONT}Beat it kid!	盯着别人看很没礼貌，不知道吗？小鬼，走开！	

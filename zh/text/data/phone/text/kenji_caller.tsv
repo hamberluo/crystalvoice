@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/kenji_caller.asm:KenjiHangUpText#1	4456c69fb9	Anyway, we'll chat{BR}again!	总之，下次再聊！	
+data/phone/text/kenji_caller.asm:KenjiRemainDedicatedText#1	b3998bda2c	Are you still on{BR}your journey?{PARA}I remain dedicated{BR}to my training.{PARA}Oooooaaarrrgh!	你还在旅行吗？{PARA}我依然在专心修炼。{PARA}喔喔喔喔啊啊！	
+data/phone/text/kenji_caller.asm:KenjiCallMeBackAnotherTimeText#1	9e6c3c83aa	I'm in training{BR}now. I apologize,{PARA}but call me back{BR}another time.{PARA}Oooooaaarrrgh!	我正在修炼。抱歉，{PARA}下次再打来吧。{PARA}喔喔喔啊啊！	
+data/phone/text/kenji_caller.asm:KenjiIllHaveTimeToChatTomorrowText#1	15e251ffdd	I apologize, but I{BR}don't have time to{PARA}chat while I am in{BR}training!{PARA}I'll have time to{BR}chat tomorrow!{PARA}Yiiihah!	抱歉，修炼的时候，我没有时间聊天！{PARA}明天我就有空聊了！{PARA}咿呀哈！	
+data/phone/text/kenji_caller.asm:KenjiHangUpMorningText#1	8cfb56b15d	I plan to take a{BR}lunch break, so{PARA}come see me then!{BR}Ayiiiyah!	我打算中午休息一下，到时候来找我吧！{PARA}啊哒——！	
+data/phone/text/kenji_caller.asm:KenjiTakingABreakText#1	1802591926	I'm taking a break{BR}on Route 45!{PARA}Why not drop by if{BR}you are free?	我正在45号道路休息！{PARA}有空的话，不如过来一趟？	
+data/phone/text/kenji_caller.asm:KenjiHangUpNightText#1	3489162be2	I rested up over{BR}my lunch break.{PARA}Now it's time to{BR}resume training!{PARA}Oooryaah!	中午休息了一下，精力恢复了。{PARA}现在该继续修炼了！{PARA}喔啦啊！	

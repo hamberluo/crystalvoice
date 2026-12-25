@@ -9,7 +9,18 @@ ZhFindName::
 	ld a, [de]
 	sub 'A'
 	cp 'Z' - 'A' + 1
-	ret nc
+	jr c, .capital
+	; the few names without one: "boy", "& James"
+	cp ('b' - 'A') & $ff
+	jr z, .other
+	cp ('&' - 'A') & $ff
+	jr z, .other
+	and a
+	ret
+
+.other
+	ld a, 'Z' - 'A' + 1
+.capital
 	push hl
 	push bc
 	add a
@@ -60,6 +71,20 @@ ZhFindName::
 .done
 	pop bc
 	pop hl
+	ret
+
+ZhPlaceLetters::
+; Place the string de at hl as it is, where one row has to do. A name without its first letter is not looked up.
+	ld a, [de]
+	sub 'A'
+	cp 'Z' - 'A' + 1
+	jr nc, .place
+	add 'A'
+	inc de
+	farcall ZhLetterTile
+	ld [hli], a
+.place
+	rst PlaceString
 	ret
 
 ZhNamePlayer::

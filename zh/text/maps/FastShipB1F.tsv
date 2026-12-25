@@ -1,0 +1,40 @@
+key	en_hash	en	zh	note
+maps/FastShipB1F.asm:FastShipB1FSailorScript#1	68a8d0876e	Hey, kid. Could I{BR}get you to look{CONT}for my buddy?{PARA}He's goofing off{BR}somewhere, that{CONT}lazy bum!{PARA}I want to go find{BR}him, but I'm on{CONT}duty right now.	喂，小朋友。能不能帮我找找我的同事？{PARA}那个懒鬼，不知道躲到哪里偷懒去了！{PARA}我想去找他，可是现在正在值班。	
+maps/FastShipB1F.asm:FastShipB1FSailorScript.NotFoundGirl#1	205228bd4a	A little girl?{PARA}I may have seen{BR}her go by here.	小女孩？{PARA}好像看到她从这里经过。	
+maps/FastShipB1F.asm:GenericTrainerSailorJeff#1	c3d443fd14	I guess I can't{BR}win if I don't get{CONT}serious.	看来不认真起来，是赢不了的。	
+maps/FastShipB1F.asm:GenericTrainerPicnickerDebra#1	e8f5c61cd8	Saffron, Celadon…{BR}I hear there are{PARA}many big cities{BR}in Kanto.	金黄市、玉虹市……听说关都有好多大城市。	
+maps/FastShipB1F.asm:GenericTrainerJugglerFritz#1	ead54e1f81	No more ships for{BR}me. Next time,{PARA}I'm taking the{BR}Magnet Train.	我再也不坐船了。下次我要坐磁浮列车。	
+maps/FastShipB1F.asm:GenericTrainerBakerSharyn#1	f9a787c98d	I may not be the{BR}best at battles,{PARA}but people love{BR}my baking.	我对战也许不拿手，不过大家都爱吃我烤的面包。	
+maps/FastShipB1F.asm:TrainerSailorGarrett.Script#1	8af48635ea	We get different{BR}passengers from{PARA}Vermilion City to{BR}Olivine City.	从枯叶市到浅葱市，我们会遇到各种各样的乘客。	
+maps/FastShipB1F.asm:GenericTrainerFisherJonah#1	07e084d334	I plan to fish off{BR}Vermilion's pier.	我打算在枯叶市的码头钓鱼。	
+maps/FastShipB1F.asm:GenericTrainerBlackbeltWai#1	22181897ab	I couldn't find{BR}the Karate King in{CONT}Johto.{PARA}He's supposed to{BR}be training in a{CONT}cave somewhere.	我在城都没有找到空手道大王。{PARA}听说他在某个洞窟里修行。	
+maps/FastShipB1F.asm:GenericTrainerSailorKenneth#1	5f2d18a164	Eight Badges!{BR}They must prove{PARA}that you've beaten{BR}Gym Leaders.{PARA}No wonder you're{BR}so good!	八枚徽章！这就证明你打败了各位道馆馆主。{PARA}难怪你这么强！	
+maps/FastShipB1F.asm:GenericTrainerTeacherShirley#1	8c8c9b443e	We're on a field{BR}trip to the ruins{CONT}outside Violet.	我们要去桔梗市外的遗迹，做校外教学。	
+maps/FastShipB1F.asm:GenericTrainerSchoolboyNate#1	674ded3c88	Radios pick up{BR}strange signals{CONT}inside the ruins.	在遗迹里面，收音机会收到奇怪的信号。	
+maps/FastShipB1F.asm:GenericTrainerSchoolboyRicky#1	27542dcad9	I read in a #-{BR}mon Journal that{PARA}there are four of{BR}those stone panels{CONT}in the ruins.	我在宝可梦日志上看到，{PARA}遗迹里有四块那样的石板。	
+maps/FastShipB1F.asm:FastShipB1FJugglerFritzSeasickTrashScript#1	7022912853	Yuck! Shouldn't{BR}have looked!	恶！真不该看的！	
+maps/FastShipB1F.asm:FastShipB1FOnDutySailorRefusedText#1	bfc191ecb2	Oh, gee…{PARA}The Captain will{BR}be furious…	哎，怎么办……{PARA}船长会大发雷霆的……	
+maps/FastShipB1F.asm:FastShipB1FOnDutySailorThanksText#1	5d64dd9b91	Thanks, kid!{BR}I chewed him out{PARA}good so he'll quit{BR}slacking off!	谢谢你，小朋友！{PARA}我狠狠骂了他一顿，他不敢再偷懒了！	
+maps/FastShipB1F.asm:FastShipB1FOnDutySailorDirectionsText#1	c65d3f4e71	The dining room is{BR}up ahead.{PARA}The stairs at the{BR}end lead to the{CONT}Captain's cabin.	前面就是餐厅。{PARA}尽头的楼梯通往船长室。	
+maps/FastShipB1F.asm:SailorJeffSeenText#1	969d49801e	Nothing beats a{BR}battle when I'm{CONT}on my break.	休息的时候，最棒的就是来场对战。	
+maps/FastShipB1F.asm:SailorJeffBeatenText#1	072c28b86b	Win or lose, my{BR}break's over!	不管是输是赢，我的休息时间都结束了！	
+maps/FastShipB1F.asm:PicnickerDebraSeenText#1	2ab323da51	I'm so bored.{BR}Want to battle?	好无聊啊。要不要对战？	
+maps/FastShipB1F.asm:PicnickerDebraBeatenText#1	1089986ec6	Yow! You're too{BR}strong!	哎哟！你太强了！	
+maps/FastShipB1F.asm:JugglerFritzSeenText#1	cdca8bd46d	Urrf…{BR}I'm seasick!	呜……我晕船了！	
+maps/FastShipB1F.asm:JugglerFritzBeatenText#1	e1f941d0e0	I can't move any-{BR}more…	我动不了了……	
+maps/FastShipB1F.asm:BakerSharynSeenText#1	2881c08dbf	As I bake bread,{BR}I will bake your{CONT}#mon, too!	就像烤面包一样，把你的宝可梦也烤得焦黄吧！	
+maps/FastShipB1F.asm:BakerSharynBeatenText#1	54db93745d	At least my bread{BR}is a winner.	至少我的面包是赢家。	
+maps/FastShipB1F.asm:SailorGarrettSeenText#1	455b5da4c4	This is where we{BR}sailors work!	这里是我们水手工作的地方！	
+maps/FastShipB1F.asm:SailorGarrettBeatenText#1	94a680622f	I lost on my home{BR}field…	在自己的地盘上输了……	
+maps/FastShipB1F.asm:FisherJonahSeenText#1	a88c63491e	Even though we're{BR}out on the sea, I{CONT}can't fish!{PARA}This is boring!{BR}Let's battle!	明明就在海上，却不能钓鱼！{PARA}无聊死了！来对战吧！	
+maps/FastShipB1F.asm:FisherJonahBeatenText#1	1bf9e937b2	I… I'm not bored{BR}anymore…	我……我不无聊了……	
+maps/FastShipB1F.asm:BlackbeltWaiSeenText#1	1d33194c1a	I'm building up my{BR}legs by bracing{PARA}against the ship's{BR}rocking!	我在摇晃的船上使劲站稳，锻炼腿力！	
+maps/FastShipB1F.asm:BlackbeltWaiBeatenText#1	3cb404b0d2	Rocked and rolled{BR}over!	摇啊摇，摇翻了！	
+maps/FastShipB1F.asm:SailorKennethSeenText#1	a4e833d577	I'm a sailor man!{PARA}But I'm training{BR}#mon, so I can{CONT}become the Champ!	我是个水手！{PARA}不过我也在训练宝可梦，要成为冠军！	
+maps/FastShipB1F.asm:SailorKennethBeatenText#1	7328c04e61	My lack of train-{BR}ing is obvious…	一看就是训练不够啊……	
+maps/FastShipB1F.asm:TeacherShirleySeenText#1	cdefc4c8d3	Don't lay a finger{BR}on my students!	别碰我的学生一根汗毛！	
+maps/FastShipB1F.asm:TeacherShirleyBeatenText#1	dc97ac4b5e	Aaack!	啊啊！	
+maps/FastShipB1F.asm:SchoolboyNateSeenText#1	52cfb07217	Do you know the{BR}Ruins of Alph?	你知道阿露福遗迹吗？	
+maps/FastShipB1F.asm:SchoolboyNateBeatenText#1	2cda1d6713	Yaargh!	呀啊！	
+maps/FastShipB1F.asm:SchoolboyRickySeenText#1	c02b4e3e2f	There are some odd{BR}stone panels in{CONT}the Ruins of Alph.	阿露福遗迹里有一些奇怪的石板。	
+maps/FastShipB1F.asm:SchoolboyRickyBeatenText#1	560710b213	I was done in!	我被打败了！	

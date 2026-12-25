@@ -1,0 +1,35 @@
+key	en_hash	en	zh	note
+maps/CeruleanCape.asm:GenericTrainerSwimmermRomeo#1	48d1119ff0	Being a good{BR}Swimmer doesn't{PARA}make me a good{BR}trainer…	游泳游得好，不等于训练家当得好啊……	
+maps/CeruleanCape.asm:GenericTrainerSwimmermRomeo.SeenText#1	0161f5d774	Admire my fitness!{BR}My victory is{CONT}assured!	看看我健美的身材！胜利已经是我的了！	
+maps/CeruleanCape.asm:GenericTrainerSwimmermRomeo.BeatenText#1	bd5a5f99b6	Oh! That's it?	哦！这就完了？	
+maps/CeruleanCape.asm:TrainerSwimmermMalcolm.Script#1	6bb92cc2b8	Don't tell me,{BR}you visit lots of{PARA}#mon Gyms,{BR}right?	让我猜猜，你去过很多宝可梦道馆，对吧？	
+maps/CeruleanCape.asm:TrainerSwimmermMalcolm.SeenText#1	ccadb1b53d	My #mon and I{BR}swim together,{PARA}but we also{BR}battle!	我和宝可梦一起游泳，也一起对战！	
+maps/CeruleanCape.asm:TrainerSwimmermMalcolm.BeatenText#1	0cdc421e4a	I wish I were as{BR}strong as you.	真希望我也能像你这么强。	
+maps/CeruleanCape.asm:GenericTrainerSwimmermArmand#1	e107c49400	That gal on the{BR}shore… Her music{CONT}is good, but she's{PARA}distracting the{BR}#mon!	岸上那个女孩……音乐是不错，可是会害宝可梦分心！	
+maps/CeruleanCape.asm:GenericTrainerSwimmermArmand.SeenText#1	09bc79d405	Ugh. Would that{BR}Guitarist on the{PARA}shore keep it{BR}down?	唉。岸上那个吉他手能不能小声点？	
+maps/CeruleanCape.asm:GenericTrainerSwimmermArmand.BeatenText#1	6a93c97fca	The guitar put me{BR}off my stride!	吉他声打乱了我的节奏！	
+maps/CeruleanCape.asm:GenericTrainerBeautyBridget#1	69c16f498e	I think the view{BR}here is beautiful.{CONT}Don't you agree?	我觉得这里的风景很美。你不觉得吗？	
+maps/CeruleanCape.asm:GenericTrainerBeautyBridget.SeenText#1	b56f3b4e61	Hey! You're block-{BR}ing my view!	喂！你挡住我看风景了！	
+maps/CeruleanCape.asm:GenericTrainerBeautyBridget.BeatenText#1	308e03f923	I was just trying{BR}to enjoy the view…	我只是想好好看看风景……	
+maps/CeruleanCape.asm:GenericTrainerBeautyVeronica#1	fc6f967ebf	Treat me mean and{BR}I'll tell you where{CONT}to go!{PARA}Must be why I'm{BR}single. …Haha!	谁对我不好，我就叫谁滚蛋！{PARA}大概就是这样才一直单身吧。……哈哈！	
+maps/CeruleanCape.asm:GenericTrainerBeautyVeronica.SeenText#1	a22237fb6a	I don't date much,{BR}but when I do,{PARA}Cerulean Cape is{BR}the perfect spot.	我不常约会，不过要约会的话，华蓝岬是最好的地方。	
+maps/CeruleanCape.asm:GenericTrainerBeautyVeronica.BeatenText#1	5a44bc2cbb	Treat 'em mean,{BR}keep 'em keen,{CONT}right?	越是冷淡，对方就越着迷，对吧？	
+maps/CeruleanCape.asm:GenericTrainerGentlemanCamus#1	2a7fab9497	I was once a ta-{BR}lented trainer,{PARA}but now I'm just an{BR}old has-been.{PARA}Enjoy it while{BR}you're still young.	我曾经是个有才华的训练家，{PARA}现在只是个过气的老头了。{PARA}趁着年轻，好好享受吧。	
+maps/CeruleanCape.asm:GenericTrainerGentlemanCamus.SeenText#1	5629f77504	Seeing you reminds{BR}me of my own wild{CONT}youth.	看到你，我就想起自己狂野的青春。	
+maps/CeruleanCape.asm:GenericTrainerGentlemanCamus.BeatenText#1	694d7f47f0	What a wild{BR}battle!	好狂野的一场对战！	
+maps/CeruleanCape.asm:GenericTrainerGentlemanGeoffrey#1	e27ff9e042	Sometimes a change{BR}is as good as a{CONT}rest.{PARA}I feel so refresh-{BR}ed!	有时候，换换环境就跟休息一样好。{PARA}我现在神清气爽！	
+maps/CeruleanCape.asm:GenericTrainerGentlemanGeoffrey.SeenText#1	f13a2a1244	I wanted a change,{BR}so I got into{CONT}#mon!	我想换换心情，就迷上了宝可梦！	
+maps/CeruleanCape.asm:GenericTrainerGentlemanGeoffrey.BeatenText#1	1f3986fa9a	Despite my age, I'm{BR}still a beginner.	虽然一把年纪了，我还只是个新手。	
+maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan#1	484d94eb07	The echoing cliffs{BR}make the Cape a{CONT}perfect sound-{CONT}board!	悬崖的回声，让海岬成了最棒的音箱！	
+maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan.SeenText#1	638d57c114	Listen to that{BR}reverb!	听听这回响！	
+maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan.BeatenText#1	5cc349bbcc	What a rockin'{BR}battle!	真是一场摇滚味十足的对战！	
+maps/CeruleanCape.asm:TrainerLadyJessica.SeenText#1	af8d27d9d5	Ah! You there!{BR}Care to battle{CONT}with me?	啊！那边的你！要不要跟我对战？	
+maps/CeruleanCape.asm:TrainerLadyJessica.BeatenText#1	ddba069df3	Oh no! I got my{BR}dress all wet!	哎呀！我的裙子全湿了！	
+maps/CeruleanCape.asm:TrainerLadyJessica.AfterText1#1	12e9301fcb	I'll have to buy a{BR}better #mon…{CONT}………………{CONT}And a new dress…	得买一只更好的宝可梦……{PARA}…… ……{PARA}还要买一条新裙子……	
+maps/CeruleanCape.asm:TrainerLadyJessica.AfterText2#1	f41c7d20a6	Why are you still{BR}here?{PARA}Stop staring at{BR}me!{CONT}………………{CONT}Creep!	你怎么还在这里？{PARA}别一直盯着我看！{PARA}…… ……{PARA}变态！	
+maps/CeruleanCape.asm:GenericTrainerFisherLeroy#1	8af6b67ff7	All I ever catch{BR}are Magikarp…{PARA}At least they all{BR}look unique.	我钓上来的全是鲤鱼王……{PARA}不过，至少每只都长得不一样。	
+maps/CeruleanCape.asm:GenericTrainerFisherLeroy.SeenText#1	3e110fec64	I keep catching{BR}the same #mon…{PARA}Maybe a battle{BR}will turn things{CONT}around for me.	怎么钓都是同一种宝可梦……{PARA}也许打一场对战，能让我转转运。	
+maps/CeruleanCape.asm:GenericTrainerFisherLeroy.BeatenText#1	1e6660f7f9	Nothing ever goes{BR}right for me now…	我现在做什么都不顺……	
+maps/CeruleanCape.asm:Route25MistyDateText#1	670cae0606	Misty: Aww! Why{BR}did you have to{PARA}show up and bug us{BR}now?{PARA}Do you know what{BR}they call people{CONT}like you?{PARA}Pests! You heard{BR}me right, pest!{PARA}…{PARA}…Oh? Those Badges{BR}you have… Are they{CONT}Johto Gym Badges?{PARA}If you have eight,{BR}you must be good.{PARA}OK, then. Come to{BR}Cerulean Gym.{PARA}I'll be happy to{BR}take you on.{PARA}I'm Misty, the{BR}Gym Leader in{CONT}Cerulean.	小霞：讨厌！你为什么偏偏这个时候跑来捣乱啊？{PARA}你知道你这种人叫什么吗？{PARA}讨厌鬼！没听错，就是讨厌鬼！{PARA}……{PARA}……哦？你身上的徽章……是城都的道馆徽章？{PARA}有八枚的话，那你应该挺厉害的。{PARA}那好，到华蓝道馆来吧。我很乐意跟你打一场。{PARA}我是小霞，华蓝道馆的馆主。	
+maps/CeruleanCape.asm:BillsHouseSignText#1	cf5b66b5ac	Sea Cottage{BR}Bill's House	海边小屋{PARA}正辉的家	
+maps/CeruleanCape.asm:CeruleanCapeSailboatText#1	d513189aae	It's a sailboat{BR}named FriendShip.	是一艘名叫友谊号的帆船。	

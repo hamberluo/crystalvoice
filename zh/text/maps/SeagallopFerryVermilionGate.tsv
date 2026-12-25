@@ -1,0 +1,10 @@
+key	en_hash	en	zh	note
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryVermilionGateSailorScript.got_orangeticket#1	459dcd7b8f	I'm sorry, you don't{BR}have a ticket.	不好意思，你没有船票。	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryWelcomeText#1	de9f6b785e	Welcome aboard the{BR}Seagallop Ferry!	欢迎乘坐海鸥号渡轮！	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryGiveOrangeTicketText#1	f05ddc255a	The man who just{BR}left said he didn't{PARA}need this ticket.{BR}You can have it.	刚走的那位先生说，他不需要这张船票了。{PARA}就送给你吧。	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryOrangeTicketQuestionText#1	20c597d996	That OrangeTicket{BR}is for a ride to{CONT}Shamouti Island.{PARA}We'll be happy to{BR}take you there{CONT}any time.	这张橘子船票，可以坐船去亚西亚岛。{PARA}我们随时都很乐意送你过去。	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryMysticTicketQuestionText#1	69cc56c51b	Oh! That's a{BR}MysticTicket!{CONT}Now that is rare.{PARA}We'll be happy to{BR}take you to Navel{CONT}Rock any time.	哦！这是神秘船票！真是稀罕啊。{PARA}我们随时都很乐意送你去肚脐岩。	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryOldSeaMapQuestionText#1	5bf57c5691	Oh! That Old Sea{BR}Map you have…{PARA}It looks like a{BR}faraway island.{PARA}We'll be happy to{BR}take you there{CONT}any time.	哦！你那张古航海图……{PARA}上面好像是一座遥远的岛屿。{PARA}我们随时都很乐意送你过去。	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryWhichTicketText#1	429f263f57	Do you have a{BR}ticket?	请问你有船票吗？	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryDepartureText#1	ee19e1ec03	All right!{PARA}All aboard the{BR}Seagallop Ferry!	好嘞！{PARA}海鸥号渡轮，请上船！	
+maps/SeagallopFerryVermilionGate.asm:SeagallopFerryVermilionCityRefusedText#1	f41804d03e	Come again!	欢迎再来！	

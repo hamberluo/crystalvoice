@@ -9,24 +9,29 @@ from oracle import encode, same
 from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WRITETEXT, Talk
 
 CHUNKS = 16
-LETTERS = "ABCDEFGHIJ"  # as long as a name can be
+LETTERS = "ABCDEFGHI"  # as long as fits twice in a line
 DIGITS = "1234567"
-CALC = {"24 / NO_RTC_SPEEDUP": "4", "MODERN_MAX_EV / 4": "63", "MODERN_MAX_EV": "252", "MODERN_EV_LIMIT": "510"}
+CALC = {"24 / NO_RTC_SPEEDUP": "4", "MODERN_MAX_EV / 4": "63", "MODERN_MAX_EV": "252", "MODERN_EV_LIMIT": "510",
+        "BLUE_CARD_POINT_CAP": "30", "BUG_CONTEST_BALLS": "20", "BUG_CONTEST_MINUTES": "20", "NUM_TMS": "75",
+        "NUM_POKEMON_JOURNALS": "40", "ROUTE43GATE_TOLL": "1000"}
 ELSEWHERE = ("USER", "TARGET", "ENEMY", "DAY", "LV")  # need a battle, a clock or a sign: their lines are not compared
 
 
 def translated():
     words = text.glossary_words(ROOT)
     for path, found in text.in_scope(ROOT, ROOT / text.SCOPE):
+        if not found:
+            continue
         rows = {r["key"]: r for r in text.read_table(text.table_path(ROOT, path))}
         for t in found:
-            zh = rows[t.key]["zh"]
-            yield t.key, text.layout(zh, words) if text.in_box(t) else zh
+            if "ApricornBox" in t.key:  # a box of its own, see test_screens
+                continue
+            yield t.key, text.finished(t, rows[t.key], words)
 
 
 def value(name, args):
     """What the test puts into a marker."""
-    if name == "RAM":
+    if name in ("RAM", "TRENDY"):
         return LETTERS
     if name == "NUM":
         return DIGITS[:int(args.split(",")[2])]
@@ -68,7 +73,7 @@ def states(zh):
 def fill(r, zh):
     """Puts the values into the game's variables."""
     for name, args in re.findall(r"\{(RAM|NUM):([^}]*)\}", zh):
-        symbol, *rest = args.split(",")
+        symbol, *rest = args.replace("MON_NAME_LENGTH * 2", "22").replace("MON_NAME_LENGTH", "11").split(",")
         symbol, _, offset = symbol.replace(" ", "").partition("+")
         bank, addr = r.symbols[symbol]
         if name == "RAM":
@@ -120,7 +125,7 @@ def test_every_text(rom_zh, chunk):
         r.write("wOptions1", [r.read("wOptions1")[0] | 3])
         r.write("wPlayerName", encode(LETTERS[:7]) + b"\x53")
         r.write("wRivalName", encode(LETTERS[:7]) + b"\x53")
-        for key, zh in list(translated())[chunk::CHUNKS]:
-            problem = show(talk, text.label(key), zh)
-            assert problem is None, problem
+        r.write("wTrendyPhrase", encode(LETTERS) + b"\x53")
+        found = [show(talk, text.label(key), zh) for key, zh in list(translated())[chunk::CHUNKS]]
+        assert not any(found), "\n".join(filter(None, found))
         assert r.read("wZhPoolFail")[0] == 0

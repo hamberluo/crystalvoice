@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiScript.ReiDone#1	5ccccfb935	Rei: Please come{BR}again tomorrow.	丽：请明天再来吧。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiScript.ReiCancel#1	b88c39593f	Rei: Please come{BR}back if you change{CONT}your mind.	丽：如果改变了主意，请再来吧。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiScript.EggBlessing#1	7a396f49e0	Rei: I can't{BR}bless an Egg.	丽：我没办法为蛋祈福。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiGreetingText#1	51fa42f1dd	Rei: Oh, hello.{BR}Welcome to our{CONT}shrine.{PARA}Did you come to{BR}have me bless one{CONT}of your #mon?{PARA}Or would you like{BR}to battle?	丽：啊，你好。欢迎来到我们神社。{PARA}你是来让我为宝可梦祈福的吗？{PARA}还是说，你想对战呢？	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiBlessText#1	1bd0020968	Rei: OK, which{BR}#mon should I{CONT}bless?	丽：好的，要为哪只宝可梦祈福呢？	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiBlessingText#1	ee6cf14e18	Rei: May you be{BR}at ease, and find{CONT}peace.	丽：愿你安宁，愿你平和。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideHappinessText#1	5f22d5d8fa	{RAM:wStringBuffer3} looks{BR}content.	{RAM:wStringBuffer3}看起来心满意足。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiBattleText#1	477f71fa83	Rei: Very well.{BR}Evil spirits,{CONT}begone!	丽：好吧。恶灵退散！	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideReiBeatenText#1	a138ba5fb7	I admit defeat!	我认输！	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideGrampsText#1	7dc0dee757	The shrine maiden{BR}here is my grand-{CONT}daughter.	这里的巫女是我的孙女。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideGrannyText#1	40c79dc02a	I'm glad they didn't{BR}approve a stop in{CONT}Ecruteak for the{CONT}Magnet Train.{PARA}It would ruin our{BR}traditional land-{CONT}scape.	磁浮列车没有在缘朱市设站，真是太好了。{PARA}不然，我们的传统风貌就全毁了。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideSageText#1	d54c9ff211	Most of us here at{BR}the shrine train{PARA}Hoothoot and{BR}Sentret to battle{CONT}ghosts.{PARA}Rei is unique.{BR}She uses Fire and{CONT}Psychic types.	神社里的人，大多会训练咕咕和尾立来对付幽灵。{PARA}丽却与众不同，她用的是火属性和超能力属性。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideFurretText#1	c7bafff745	Furret: Dook-dook!	大尾立：嘟嘟！	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideAltarText#1	93975b7b64	It's an altar with{BR}a sacred mirror{CONT}and flowers.	是一座祭坛，供着神镜和鲜花。	
+maps/EcruteakShrineInside.asm:EcruteakShrineInsideSignText#1	d682ba47df	Please show honor{BR}and respect while{CONT}visiting.	参拜时请心怀敬意。	

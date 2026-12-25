@@ -1,0 +1,36 @@
+key	en_hash	en	zh	note
+maps/Route3.asm:GenericTrainerYoungsterRegis#1	fbfa9f6c67	Looks like I need{BR}more training!	看来我还得多训练！	
+maps/Route3.asm:GenericTrainerYoungsterRegis.SeenText#1	5b8c2db736	Youngster? Good-{BR}ness, how rude!{PARA}Call me Shorts{BR}Boy!	短裤小子？天哪，真没礼貌！{PARA}叫我短裤少年！	
+maps/Route3.asm:GenericTrainerYoungsterRegis.BeatenText#1	4106160504	That is…{BR}Fail Boy…	不对……应该叫失败少年……	
+maps/Route3.asm:GenericTrainerYoungsterJimmy#1	2aabb5ab4b	I wear shorts the{BR}whole year round.{PARA}That's my fashion{BR}policy.	我一年到头都穿短裤。{PARA}这就是我的时尚原则。	
+maps/Route3.asm:GenericTrainerYoungsterJimmy.SeenText#1	72676e343d	I can run like the{BR}wind!	我能跑得像风一样快！	
+maps/Route3.asm:GenericTrainerYoungsterJimmy.BeatenText#1	0cfb032d87	Blown away!	被吹飞了！	
+maps/Route3.asm:GenericTrainerYoungsterWarren#1	8cb6864ced	You looked strong.{PARA}I was afraid to{BR}take you on…	你看起来很强。{PARA}我本来不敢跟你打的……	
+maps/Route3.asm:GenericTrainerYoungsterWarren.SeenText#1	fd6bc4dbf7	Hmmm… I don't know{BR}what to do…	嗯……该怎么办才好呢……	
+maps/Route3.asm:GenericTrainerYoungsterWarren.BeatenText#1	6a038312ac	I knew I'd lose…	就知道会输……	
+maps/Route3.asm:GenericTrainerFirebreatherOtis#1	2dfc746720	When it rains,{BR}it's hard to get{CONT}ignition…	一下雨，火就很难点着……	
+maps/Route3.asm:GenericTrainerFirebreatherOtis.SeenText#1	6382d8e359	Ah! The weather's{BR}as fine as ever.	啊！今天的天气还是那么好。	
+maps/Route3.asm:GenericTrainerFirebreatherOtis.BeatenText#1	ad35d7fa12	It's sunny, but{BR}I'm all wet…	大晴天的，我却湿透了……	
+maps/Route3.asm:GenericTrainerFirebreatherBurt#1	3a92454057	The greatest fire-{BR}breather in Kanto,{CONT}that's me.{PARA}But not the best{BR}trainer…	关都最厉害的吹火人，就是我。{PARA}不过，训练家嘛，就不算最厉害的了……	
+maps/Route3.asm:GenericTrainerFirebreatherBurt.SeenText#1	8d93f03ee8	Step right up and{BR}take a look!	快来看，快来瞧啊！	
+maps/Route3.asm:GenericTrainerFirebreatherBurt.BeatenText#1	7db7106fce	Yow! That's hot!	哎哟！好烫！	
+maps/Route3.asm:GenericTrainerBlackbeltManford#1	5140fb5491	You must have{BR}trained under a{CONT}well-known master!	你一定是在名师门下修行过吧！	
+maps/Route3.asm:GenericTrainerBlackbeltManford.SeenText#1	d502ead271	Slow down and give{BR}me the chance to{CONT}defeat you!	慢着，给我一个打败你的机会！	
+maps/Route3.asm:GenericTrainerBlackbeltManford.BeatenText#1	67976930b5	I've been beaten{BR}at my own game…	被自己最拿手的打败了……	
+maps/Route3.asm:GenericTrainerBlackbeltAnder#1	22da19cb22	You came all the{BR}way from Johto?{PARA}You must be very{BR}persistent!	你大老远从城都来的？{PARA}你一定很有毅力！	
+maps/Route3.asm:GenericTrainerBlackbeltAnder.SeenText#1	9febfd0063	Wait a moment!{BR}Come fight me!	等等！来跟我打一场！	
+maps/Route3.asm:GenericTrainerBlackbeltAnder.BeatenText#1	38e8ca0774	You did it…	你赢了……	
+maps/Route3.asm:GenericTrainerHikerBruce#1	fba0a41b19	All right, guess I{BR}should carry my{CONT}Bag again!	好了，看来又该背上包包了！	
+maps/Route3.asm:GenericTrainerHikerBruce.SeenText#1	ac5956b2f8	My Bag is digging{BR}into my shoulders!{PARA}I'll take a break{BR}and have a battle!	我的包包勒得肩膀好疼！{PARA}歇一歇，对战一场吧！	
+maps/Route3.asm:GenericTrainerHikerBruce.BeatenText#1	83497e8fc1	Feh.	切。	
+maps/Route3.asm:GenericTrainerHikerDwight#1	b247d324a1	Greeting someone{BR}you don't know…{PARA}That's the best{BR}thing about moun-{CONT}tains!	跟不认识的人打招呼……{PARA}这就是山里最美好的事！	
+maps/Route3.asm:GenericTrainerHikerDwight.SeenText#1	d7916f3569	Peace!{PARA}When you meet the{BR}unknown on a moun-{CONT}tain road, all you{PARA}want is peace,{BR}right?	和平！{PARA}在山路上遇到陌生人，想要的就只有和平，对吧？	
+maps/Route3.asm:GenericTrainerHikerDwight.BeatenText#1	5664db053c	Peace--even though{BR}I lost!	就算输了，也要和平！	
+maps/Route3.asm:GenericTrainerAceDuoZacandjen1#1	a5dde1bec1	Zac: Your future{BR}looks promising.	扎克：你的未来很有希望。	
+maps/Route3.asm:GenericTrainerAceDuoZacandjen1.SeenText#1	27f54f349e	Zac: Really, you{BR}want to battle us?{PARA}You've got a lot{BR}of courage for{CONT}someone so young.	扎克：真的吗，你要跟我们对战？{PARA}小小年纪，胆子倒是不小。	
+maps/Route3.asm:GenericTrainerAceDuoZacandjen1.BeatenText#1	d3e8a385c0	Zac: You weren't{BR}bluffing…	扎克：原来你不是在说大话……	
+maps/Route3.asm:GenericTrainerAceDuoZacandjen2#1	b80841ffe4	Jen: I'm looking{BR}forward to seeing{PARA}what kind of{BR}trainer you'll{CONT}become.	小珍：真想看看，你以后会成为怎样的训练家。	
+maps/Route3.asm:GenericTrainerAceDuoZacandjen2.SeenText#1	cb4fd9723b	Jen: Huh? You'd{BR}like to go up{CONT}against us? Great!	小珍：咦？你要跟我们较量？太棒了！	
+maps/Route3.asm:GenericTrainerAceDuoZacandjen2.BeatenText#1	ed9ba987eb	Jen: You're so{BR}much stronger than{CONT}I thought.	小珍：你比我想的强太多了。	
+maps/Route3.asm:Route3MeteoriteText#1	d86f224ccc	Never seen a stone{BR}like this before!{PARA}Could it be…{BR}a meteorite from{CONT}space?	从来没见过这样的石头！{PARA}难道是……从宇宙来的陨石？	
+maps/Route3.asm:Route3MtMoonSquareSignText#1	4aaae9a1a5	Mt.Moon Tunnel	月见山隧道	

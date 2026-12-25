@@ -1,0 +1,13 @@
+key	en_hash	en	zh	note
+maps/OlivineCafe.asm:BakerChelsieAfterText#1	c50cb3a001	I always add vita-{BR}mins to my bread.{PARA}They make my #-{BR}mon stronger.	我总是在面包里加维生素。{PARA}这能让我的宝可梦变得更强。	
+maps/OlivineCafe.asm:OlivineCafeFishingGuruText#1	86789375f9	Olivine Café's{BR}menu is chock full{PARA}of hearty fare for{BR}beefy sailors!	浅葱餐馆的菜单上，全是给壮实水手准备的大份料理！	
+maps/OlivineCafe.asm:OlivineCafeSailorText#1	0cf0f64d29	Whenever I roll{BR}into this town, I{PARA}always visit the{BR}Olivine Café.{PARA}Everything on the{BR}menu makes me feel{PARA}stronger. I can't{BR}stop eating!	每次来到这座城市，我一定会去浅葱餐馆。{PARA}菜单上的每一样，吃了都觉得力气大增。{PARA}我根本停不下嘴！	
+maps/OlivineCafe.asm:BakerChelsieGreetingText#1	fd2d3ef02c	My #mon are on{BR}the rise!{PARA}I raised them with{BR}my special yeast{CONT}bread!{PARA}Want to battle{BR}them?	我的宝可梦正在节节高升！{PARA}它们可是吃我特制的酵母面包长大的！{PARA}想跟它们对战吗？	
+maps/OlivineCafe.asm:BakerChelsieSeenText#1	a6f3f57887	You'll see what my{BR}bread can do!	让你见识见识我的面包有多厉害！	
+maps/OlivineCafe.asm:BakerChelsieBeatenText#1	6cb93a6afa	You are strong.{BR}Are you eating my{CONT}special bread?	你真强。难道你也在吃我的特制面包？	
+maps/OlivineCafe.asm:BakerChelsieNoBattleText#1	ce4b587255	My bread-raised{BR}#mon are un-{CONT}beatable!	吃我的面包长大的宝可梦，天下无敌！	
+maps/OlivineCafe.asm:OlivineCafeLyraText1#1	e10e9c3930	Lyra: Hi, {PLAYER}!{BR}You should try the{PARA}food here. It's{BR}really good!{PARA}Although I don't{BR}want to eat too{CONT}much…{PARA}Oh, that's right!{BR}I found an item{PARA}that you might{BR}like. Here!	琴音：嗨，{PLAYER}！{PARA}你也尝尝这里的东西吧，真的很好吃哦！{PARA}不过，我可不想吃太多……{PARA}啊，对了！我找到一件你可能会喜欢的道具。给你！	
+maps/OlivineCafe.asm:OlivineCafeLyraText2#1	0519720d58	Isn't it pretty?{BR}And useful, too.{PARA}Well, I should{BR}get going.{PARA}I want to see the{BR}Yellow Forest in{PARA}Cianwood before I{BR}go back home.{PARA}See you,{BR}{PLAYER}!	很漂亮吧？而且也很有用哦。{PARA}那我也该走啦。{PARA}回家之前，我想去看看湛蓝市那边的黄色森林。{PARA}回头见，{PLAYER}！	
+maps/OlivineCafe.asm:OlivineCafeOfficerText#1	5d87681636	I know it's cli-{BR}ché, but I always{PARA}come to this place{BR}for doughnuts.{PARA}I can't get enough!	我知道这很老套，不过我总来这里吃甜甜圈。{PARA}怎么吃都吃不够！	
+maps/OlivineCafe.asm:OlivineCafeYoungsterText#1	8112029baa	These doughnuts{BR}are great.{PARA}Jelly-filled ones{BR}are my favorite!{PARA}Nothing beats a{BR}jelly-filled{CONT}doughnut.	这里的甜甜圈真好吃。{PARA}我最喜欢夹果酱的！{PARA}什么都比不上夹果酱的甜甜圈。	
+maps/OlivineCafe.asm:OlivineCafeFisherText#1	bc4eafeccc	I'd go for a run,{BR}but I wouldn't{PARA}want to ruin my{BR}physique.	我倒是想去跑跑步，可又怕毁了我这身材。	

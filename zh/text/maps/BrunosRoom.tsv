@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/BrunosRoom.asm:BrunoScript.SeenText#1	4838da9148	I am Bruno of the{BR}Elite Four.{PARA}I always train to{BR}the extreme be-{CONT}cause I believe in{CONT}our potential.{PARA}That is how we{BR}became strong.{PARA}Can you withstand{BR}our power?{PARA}Hm? I see no fear{BR}in you. You look{PARA}determined. Per-{BR}fect for battle!{PARA}Ready, {PLAYER}?{BR}You will bow down{PARA}to our overwhelm-{BR}ing power!{PARA}Hoo hah!	我是四天王之一的希巴！{PARA}我相信我们的潜力，所以一直在极限中锤炼自己。{PARA}我们就是这样变强的。{PARA}你承受得住我们的力量吗？{PARA}嗯？你毫无惧色，一脸坚决。这才配与我一战！{PARA}{PLAYER}，准备好了吗？{PARA}在我们压倒性的力量面前屈服吧！{PARA}呜——哈！	
+maps/BrunosRoom.asm:BrunoScript.BeatenText#1	84f20c3931	Why? How could we{BR}lose?	为什么？我们怎么会输？	
+maps/BrunosRoom.asm:BrunoScript.AfterText#1	e657c06e6b	Having lost, I{BR}have no right to{CONT}say anything…{PARA}Go face your next{BR}challenge!	败者没有资格多说什么……{PARA}去迎接下一场挑战吧！	
+maps/BrunosRoom.asm:BrunoScript.SeenRematchText#1	8013c2953d	Hello again.{PARA}As one of the{BR}Elite Four, I will{CONT}stand up to your{CONT}challenge!{PARA}It would disturb{BR}me for you to{CONT}underestimate my{CONT}fighting #mon.{PARA}Get ready!	又见面了。{PARA}作为四天王之一，我接受你的挑战！{PARA}要是你小看我的格斗宝可梦，那可就让我为难了。{PARA}准备好！	
+maps/BrunosRoom.asm:BrunoScript.AfterRematchText#1	80bcdeb657	We tried hard.{PARA}Continue on!	我们已经尽力了。{PARA}继续前进吧！	

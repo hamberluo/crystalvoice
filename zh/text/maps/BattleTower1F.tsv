@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/BattleTower1F.asm:BattleTower1FContinueChallenge.ResumeChallenge#1	1828891d9d	We've been waiting{BR}for you.	我们一直在等你。	
+maps/BattleTower1F.asm:BattleTower1FContinueChallenge.LeftWithoutSaving2#1	899ee6f4f3	Excuse me!{BR}You didn't save{PARA}before exiting{BR}the Battle Room.{PARA}I'm awfully sorry,{BR}but your challenge{PARA}will be declared{BR}invalid.	不好意思！你离开对战房间之前，没有记录。{PARA}实在很抱歉，这次挑战只能算作无效。	
+maps/BattleTower1F.asm:BattleTower1FContinueChallenge.WonChallenge2#1	b3ce07a58c	Congratulations!{PARA}You've beaten all{BR}the trainers!{PARA}For that, you get{BR}this great prize!	恭喜你！{PARA}你打败了所有的训练家！{PARA}为此，送上这份大奖！	
+maps/BattleTower1F.asm:Script_CommitBattleTowerResult.WeHopeToServeYouAgain#1	7747fb6034	We hope to serve{BR}you again.	期待再次为你服务。	
+maps/BattleTower1F.asm:BattleTower1FRulesScript#1	c029c81fcf	Battle Tower rules{BR}are written here.{PARA}Read the rules?	这里写着对战塔的规则。{PARA}要看规则吗？	
+maps/BattleTower1F.asm:BattleTower1FRulesScript#2	4456d748ff	Three #mon may{BR}enter battles.{PARA}All three must be{BR}different.{PARA}The items they{BR}hold must also be{CONT}different.{PARA}Eggs or certain{BR}Legendary #mon{CONT}aren't eligible{CONT}to battle.	可以带三只宝可梦参加对战。{PARA}三只必须是不同的种类。{PARA}携带的道具也不能重复。{PARA}蛋和某些传说的宝可梦，不能参加对战。	
+maps/BattleTower1F.asm:BattleTower1FStreakText#1	105c188734	Streak: {NUM:wBattleTowerCurStreak,2,5} wins{BR}Record: {NUM:wBattleTowerTopStreak,2,5} wins	连胜：{NUM:wBattleTowerCurStreak,2,5}场{BR}纪录：{NUM:wBattleTowerTopStreak,2,5}场	break: a list
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript#1	14b96b647a	Battle Tower{BR}welcomes you!{PARA}I could show you{BR}to a Battle Room.	欢迎来到对战塔！{PARA}由我带你去对战房间。	
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript#2	2833c31c50	Would you like to{BR}hear about the{CONT}Battle Tower?	要听听关于对战塔的介绍吗？	
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript.Explanation#1	8184f39d25	Battle Tower is a{BR}facility made for{CONT}#mon battles.{PARA}Countless #mon{BR}trainers gather{PARA}from all over to{BR}hold battles in{PARA}specially designed{BR}Battle Rooms.{PARA}There are many{BR}Battle Rooms in{CONT}the Battle Tower.{PARA}Each Room holds{BR}seven trainers.{PARA}Beat them all to{BR}get Battle Points.{PARA}To interrupt a{BR}session, you must{PARA}save. If not, you{BR}won't be able to{PARA}resume your Room{BR}challenge.	对战塔，是为宝可梦对战而建的设施。{PARA}无数的宝可梦训练家从各地聚集而来，{PARA}在专门设计的对战房间里对战。{PARA}对战塔里有很多对战房间。{PARA}每个房间有七名训练家。{PARA}把他们全部打败，就能获得对战点数。{PARA}中途要休息的话，必须先记录。{PARA}不记录的话，就不能继续这次房间挑战了。	
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript.BattleTowerMenu#1	16a6b36ab2	Want to go into a{BR}Battle Room?	要进入对战房间吗？	
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript.BattleTowerMenu#2	5de383e12a	We hope to serve{BR}you again.	期待再次为你服务。	
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript.Challenge#1	b71d8cfcf9	Choose #mon{BR}to enter.	请选择要参加的宝可梦。	
+maps/BattleTower1F.asm:BattleTower1FReceptionistScript.Challenge#2	0f2f0536ac	Before entering{BR}the Battle Room,{PARA}your progress will{BR}be saved.	进入对战房间之前，会先记录进度。	
+maps/BattleTower1F.asm:Script_ReturnToBattleTowerChallenge#1	a72012df8c	Right this way to{BR}your Battle Room.	这边请，我带你去对战房间。	
+maps/BattleTower1F.asm:BattleTowerPharmacistScript#1	6b00090831	The trainers here{BR}strategically use{CONT}held items.{PARA}But I've got a{BR}trick up my{CONT}sleeve--I'll swap{PARA}their items for{BR}mine with Trick!	这里的训练家，都会有策略地使用携带道具。{PARA}不过，我也留了一手。{PARA}用戏法，把他们的道具跟我的对调！	
+maps/BattleTower1F.asm:BattleTowerTutorTrickScript#1	d4c0630fe3	I'll teach your{BR}#mon how to{PARA}use Trick…{BR}for a Silver Leaf.	给我一片银色叶子……我就教你的宝可梦学戏法。	
+maps/BattleTower1F.asm:BattleTowerTutorTrickScript#2	5397560ca3	Should I teach{BR}your #mon{CONT}Trick?	要让你的宝可梦学习戏法吗？	
+maps/BattleTower1F.asm:BattleTowerTutorTrickScript.TutorRefused#1	e0a870408a	Talk to me if you{BR}change your mind.	要是改变主意了，再来找我说吧。	
+maps/BattleTower1F.asm:BattleTowerTutorTrickScript.NoSilverLeaf#1	48cf4d1fb3	Tch. You don't have{BR}a Silver Leaf…	啧。你没有银色叶子……	
+maps/BattleTower1F.asm:BattleTowerTutorTrickScript.TeachMove#1	330bfb49e5	Now your #mon{BR}can use Trick too!{CONT}Isn't it devious?	现在你的宝可梦也会用戏法了！够狡猾吧？	
+maps/BattleTower1F.asm:Text_BattleTowerCooltrainerF#1	6840ec276c	There are lots of{BR}Battle Rooms, but{PARA}I'm going to win{BR}them all!	对战房间有很多，我要在每一间都赢下来！	
+maps/BattleTower1F.asm:Text_BattleTowerGranny#1	b91a5066da	It's a grueling{BR}task, not being{PARA}able to use items{BR}in battle.{PARA}Making your{BR}#mon hold items{PARA}is the key to{BR}winning battles.	对战的时候不能使用道具，实在很吃力。{PARA}让宝可梦带着道具，才是赢得对战的关键。	
+maps/BattleTower1F.asm:Text_BattleTowerBugCatcher#1	367e013173	I'm trying to see{BR}how far I can go{PARA}using just bug{BR}#mon.{PARA}Don't let there be{BR}any fire #mon…	我想试试，只用虫宝可梦能走到哪一步。{PARA}千万别遇到火属性的宝可梦啊……	
+maps/BattleTower1F.asm:PokemonJournalPalmerScript#1	977d3d0177	#mon Journal{PARA}Special Feature:{BR}Tower Tycoon{CONT}Palmer!{PARA}Palmer is reported{BR}to have a son in{PARA}the Sinnoh region{BR}who wants to be a{CONT}trainer like him.	宝可梦日志{PARA}本期专题：塔大亨桄榔！{PARA}据说桄榔有个儿子在神奥地区，{PARA}想成为像他那样的训练家。	

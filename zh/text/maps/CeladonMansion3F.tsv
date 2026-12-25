@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/CeladonMansion3F.asm:GameFreakGameDesignerScript.CompletedPokedex#1	da3d161083	The Graphic Artist{BR}will print out a{CONT}Diploma for you.{PARA}You should go show{BR}that off!	美术设计师会帮你打印奖状。{PARA}拿去好好炫耀一下吧！	
+maps/CeladonMansion3F.asm:MapCeladonMansion3FSignpost0Script#1	3624675b2a	Game Freak{BR}Development Room	GAME FREAK{PARA}开发室	
+maps/CeladonMansion3F.asm:MapCeladonMansion3FSignpost1Script#1	c86727ecab	It's a detailed{BR}drawing of a{CONT}pretty girl.	是一张画得很精细的美少女插图。	
+maps/CeladonMansion3F.asm:MapCeladonMansion3FSignpost3Script#1	6a5150aaf7	It's crammed with{BR}reference materi-{CONT}als. There's even{CONT}a # Doll.	塞满了参考资料。里面还有一个宝可梦玩偶。	
+maps/CeladonMansion3F.asm:GameFreakGameDesignerText#1	55412e7995	Is that right?{PARA}I'm the Game{BR}Designer!{PARA}Filling up your{BR}#dex is tough,{CONT}but don't give up!	是吗？{PARA}我是游戏设计师！{PARA}填满图鉴很不容易，不过别放弃！	
+maps/CeladonMansion3F.asm:GameFreakGameDesignerCompletedPokedexText#1	67ec98cce3	Wow! Excellent!{BR}You completed your{CONT}#dex!{PARA}Congratulations!	哇！太棒了！你完成图鉴了！{PARA}恭喜你！	
+maps/CeladonMansion3F.asm:GameFreakGameDesignerPauseForDiplomaText#1	b80fb19e22	To recognize your{BR}achievement…{CONT}here you go!{PARA}A crisp new{BR}Diploma!	为了表彰你的成就……给你！{PARA}一张崭新的奖状！	
+maps/CeladonMansion3F.asm:GameFreakGameDesignerGiveDiplomaText#1	db7075151a	{PLAYER} received{BR}Diploma!	{PLAYER}得到了奖状！	
+maps/CeladonMansion3F.asm:GameFreakGameDesignerDiplomaSentText#1	42c2a4fe0d	Diploma{BR}was sent home.	奖状送到家里了。	
+maps/CeladonMansion3F.asm:GameFreakDesignerGaveDiplomaText#1	0473eab042	Congratulations{BR}for completing{CONT}your #dex!{PARA}You should show{BR}off that Diploma!	恭喜你完成图鉴！{PARA}那张奖状，拿去好好炫耀一下吧！	
+maps/CeladonMansion3F.asm:GameFreakGraphicArtistText#1	e71d1ab3e1	I'm the Graphic{BR}Artist.{PARA}I drew you!	我是美术设计师。{PARA}你就是我画的！	
+maps/CeladonMansion3F.asm:GameFreakGraphicArtistPrintDiplomaText#1	3a2438dae8	I'm the Graphic{BR}Arist.{PARA}Oh, you completed{BR}your #dex?{PARA}Want me to print{BR}out your Diploma?	我是美术设计师。{PARA}哦，你完成图鉴了？{PARA}要我打印你的奖状吗？	
+maps/CeladonMansion3F.asm:GameFreakGraphicArtistRefusedText#1	f3eed10466	Give me a shout if{BR}you want your{CONT}Diploma printed.	想打印奖状的话，就跟我说一声。	
+maps/CeladonMansion3F.asm:GameFreakProgrammerText#1	cf0785bdbf	Who, me? I'm the{BR}Programmer.{PARA}Use the Wonder{BR}Trade Hub!	谁，我吗？我是程序员。{PARA}去用奇迹交换中心吧！	
+maps/CeladonMansion3F.asm:GameFreakCharacterDesignerText#1	93cd9194e1	Isn't Lyra{BR}adorable?{PARA}Jasmine's pretty{BR}too.{PARA}Oh, I love them!	琴音是不是很可爱？{PARA}阿蜜也很漂亮。{PARA}啊，我好喜欢她们！	
+maps/CeladonMansion3F.asm:CeladonMansion3FGameProgramText#1	95d89e1ef8	It's the game{BR}program. Messing{PARA}with it could put{BR}a bug in the game!{PARA}Want to mess with{BR}it anyway?	是游戏程序。乱动的话，说不定会让游戏出BUG！{PARA}还是要动它吗？	
+maps/CeladonMansion3F.asm:CeladonMansion3FAreYouSureText#1	4087e5e170	Are you sure?{BR}It could crash!	你确定吗？可能会死机哦！	

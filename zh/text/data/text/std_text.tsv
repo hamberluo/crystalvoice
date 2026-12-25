@@ -60,7 +60,7 @@ data/text/std_text.asm:RegisteredNumber1Text#1	bd4d93c7a1	{PLAYER} registered{BR
 data/text/std_text.asm:RegisteredNumber2Text#1	bd4d93c7a1	{PLAYER} registered{BR}{RAM:wStringBuffer3}'s number.	{PLAYER}记下了{RAM:wStringBuffer3}的电话号码。	
 data/text/std_text.asm:VendingMachineText#1	a11c950170	A vending machine!{BR}Here's the menu.	是自动售货机！这里有菜单。	
 data/text/std_text.asm:VendingMachineClangText#1	15e87f6b7b	Clang!{PARA}{RAM:wStringBuffer3}{BR}popped out.	哐当！{PARA}{RAM:wStringBuffer3}掉出来了。	
-data/text/std_text.asm:VendingMachineScoreText#1	1d1409b216	Score! An extra{BR}{RAM:wStringBuffer3}{CONT}popped out.	运气真好！多掉出来一份{RAM:wStringBuffer3}。	
+data/text/std_text.asm:VendingMachineScoreText#1	1d1409b216	Score! An extra{BR}{RAM:wStringBuffer3}{CONT}popped out.	运气真好！多掉出来一瓶{RAM:wStringBuffer3}。	
 data/text/std_text.asm:VendingMachineNoMoneyText#1	70be8a797a	Oops, not enough{BR}money…	哎呀，钱不够……	
 data/text/std_text.asm:VendingMachineNoSpaceText#1	467faa945e	There's no more{BR}room for stuff…	没有地方放东西了……	
 data/text/std_text.asm:HiddenGrottoText#1	63959e8bc9	Look! You've found{BR}a narrow path!{PARA}Will you follow{BR}it?	看！这里有一条狭窄的小路！{PARA}要沿着它走吗？	

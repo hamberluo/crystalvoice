@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript#1	9972b7865d	It doesn't seem to{BR}like you at all.{CONT}It looks mean.	它好像一点也不喜欢你。样子凶巴巴的。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.Egg#1	d15257338b	That's an Egg.{BR}It hasn't formed{CONT}any feelings yet.	那是一颗蛋，还没有任何感情呢。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.AdoresYou#1	0a7b6db7d9	It adores you!{BR}It can't possibly{CONT}love you any more.{PARA}I even feel happy{BR}seeing it! ♥	它最喜欢你了！不可能再更喜欢了。{PARA}连我看着都觉得好幸福！♥	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.LovesYouALot#1	6b0370dd41	It looks really{BR}happy! It must{CONT}love you a lot.	它看起来好开心！一定非常喜欢你。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.Affectionate#1	ff61402210	It's quite affect-{BR}ionate with you!{PARA}It seems to want{BR}to be babied a{CONT}little.	它跟你很亲昵呢！{PARA}好像想让你多宠宠它。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.ReallyTrustsYou#1	a1970089a4	I get the feeling{BR}that it really{CONT}trusts you.	我能感觉到，它非常信任你。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.SortOfHappy#1	ba138dbb38	It's friendly to-{BR}ward you. It looks{CONT}sort of happy.	它对你挺友好的。看起来有点开心。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.QuiteCute#1	06b9d772f1	It's warming up{BR}to you.{CONT}It's quite cute.	它开始跟你亲近了。真可爱。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.NotUsedToYou#1	5e7fb1ef0d	You should treat{BR}it better. It's{CONT}not used to you.	你该对它更好一些。它还不习惯你呢。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.RefusedText#1	ec572776fe	Come back if you{BR}change your mind.	要是改变主意了，再来找我吧。	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterAskCheckText#1	58ca042fe5	If you treat your{BR}#mon nicely,{PARA}they will love you{BR}in return.{PARA}Want me to check{BR}your #mon's{CONT}happiness?	只要好好对待宝可梦，它们就会用爱来回报你。{PARA}要我看看你宝可梦的亲密度吗？	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherText#1	3bae147aa6	Oh? Let me see{BR}your {RAM:wStringBuffer3}…	哦？让我看看你的{RAM:wStringBuffer3}……	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterPokefanMText#1	78c6125ca2	I keep losing in{BR}battles, and my{PARA}#mon end up{BR}fainting…{PARA}Maybe that's why{BR}my #mon don't{CONT}like me much…	我老是输，宝可梦也总是倒下……{PARA}说不定就是因为这样，它们才不太喜欢我……	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTwinText#1	049c354434	When I use an item{BR}on my #mon, it{CONT}acts really glad!	我给宝可梦用道具，它就会好高兴哦！	

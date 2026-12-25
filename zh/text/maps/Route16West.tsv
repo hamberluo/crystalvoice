@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/Route16West.asm:GenericTrainerLassGina#1	96c13cc318	My strappy sandals{BR}look sooo cute,{CONT}though! ♥	可是，我的绑带凉鞋超——可爱的嘛！♥	
+maps/Route16West.asm:GenericTrainerLassGina.SeenText#1	4ea9403ab6	Check out my new{BR}outfit!	看看我的新衣服！	
+maps/Route16West.asm:GenericTrainerLassGina.BeatenText#1	3ca14de892	If I'd spent money{BR}on Potions instead{CONT}of clothes…	早知道就不买衣服，把钱拿去买伤药了……	
+maps/Route16West.asm:GenericTrainerLassAlice#1	e9702e8a6e	I'm really a guy…{BR}Don't tell anyone!	其实我是男生……不要告诉别人哦！	
+maps/Route16West.asm:GenericTrainerLassAlice.SeenText#1	aaf2f09226	Our eyes met!{PARA}Now you must date{BR}me! ♥{PARA}No wait, I mean,{BR}we must battle!	我们的目光相遇了！{PARA}你现在必须跟我约会！♥{PARA}不对，我是说，必须跟我对战！	
+maps/Route16West.asm:GenericTrainerLassAlice.BeatenText#1	5115b0c811	How could you be{BR}so cruel?	你怎么能这么狠心？	
+maps/Route16West.asm:GenericTrainerCosplayerKuroko#1	811591ffb7	One time a trainer{BR}threw a # Ball{CONT}at me!	有一次，一个训练家朝我扔了精灵球！	
+maps/Route16West.asm:GenericTrainerCosplayerKuroko.SeenText#1	5467bfaf83	See how lifelike{BR}my cosplay is?	我扮得是不是跟真的一样？	
+maps/Route16West.asm:GenericTrainerCosplayerKuroko.BeatenText#1	73758b3cf5	You just don't{BR}appreciate art!	你根本不懂得欣赏艺术！	
+maps/Route16West.asm:GenericTrainerCooltrainerfSera#1	8e1c05ec14	I've gone out as{BR}a Cosplayer, but{PARA}an Ace Trainer's{BR}outfit is more{CONT}intimidating.	我以前也打扮成角色扮演者出门，{PARA}不过还是精英训练家的衣服更有气势。	
+maps/Route16West.asm:GenericTrainerCooltrainerfSera.SeenText#1	9e2d14c486	Do you think you{BR}can handle me?	你觉得你对付得了我吗？	
+maps/Route16West.asm:GenericTrainerCooltrainerfSera.BeatenText#1	3aab2fcb10	Congrats! ♥	恭喜你！♥	
+maps/Route16West.asm:GenericTrainerBeautyNicole#1	3288fdf0e4	Cute #mon can{BR}be strong too,{CONT}you know!	可爱的宝可梦也可以很强的！	
+maps/Route16West.asm:GenericTrainerBeautyNicole.SeenText#1	9c50ae9c78	Aren't my #mon{BR}the cutest?	我的宝可梦是不是最可爱的？	
+maps/Route16West.asm:GenericTrainerBeautyNicole.BeatenText#1	1a4d9520a8	They're even cute{BR}while fainted…	就连倒下的样子都好可爱……	

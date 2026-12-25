@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/alan_callee.asm:AlanAnswerPhoneText#1	439c0ed41a	Yup, it's {RAM:wStringBuffer3}!{PARA}Is this {PLAYER}?{BR}Good morning!	嗯，我是{RAM:wStringBuffer3}！{PARA}是{PLAYER}吗？早上好！	
+data/phone/text/alan_callee.asm:AlanAnswerPhoneDayText#1	878257124d	Yup, it's {RAM:wStringBuffer3}!{PARA}Is that {PLAYER}?	嗯，我是{RAM:wStringBuffer3}！{PARA}是{PLAYER}吗？	
+data/phone/text/alan_callee.asm:AlanAnswerPhoneNiteText#1	4a0d452e5c	Yup, it's {RAM:wStringBuffer3}!{PARA}Is that {PLAYER}?{BR}Good evening!	嗯，我是{RAM:wStringBuffer3}！{PARA}是{PLAYER}吗？晚上好！	
+data/phone/text/alan_callee.asm:AlanGreetText#1	473b26dda9	Hello! It's me,{BR}{RAM:wStringBuffer3}!	你好！是我，{RAM:wStringBuffer3}！	
+data/phone/text/alan_callee.asm:AlanGreetDayText#1	473b26dda9	Hello! It's me,{BR}{RAM:wStringBuffer3}!	你好！是我，{RAM:wStringBuffer3}！	
+data/phone/text/alan_callee.asm:AlanGreetNiteText#1	473b26dda9	Hello! It's me,{BR}{RAM:wStringBuffer3}!	你好！是我，{RAM:wStringBuffer3}！	
+data/phone/text/alan_callee.asm:AlanGenericText#1	faea8941c5	{PLAYER}, are you{BR}raising your{CONT}#mon properly?{PARA}I read in a book{BR}that you should{PARA}raise any #mon{BR}you catch with{CONT}love and care.	{PLAYER}，你有好好培育宝可梦吗？{PARA}我在书上读到，{PARA}捉到了宝可梦，就要用爱心去培育它。	

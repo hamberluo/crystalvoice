@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/PewterCity.asm:PewterCityYoungsterScript#1	06e84fa264	You beat the Gym?{BR}Then you're tough{CONT}as rock too!	你打败道馆了？那你也像岩石一样坚强！	
+maps/PewterCity.asm:PewterCityPokefanMScript.Text1#1	7140d3c812	The Pewter City{BR}specialty--{CONT}PewterCrunch!{PARA}I'll sell you a{BR}package for ¥300!	深灰市的特产，深灰米果！{PARA}一袋¥300，要来一袋吗？	
+maps/PewterCity.asm:PewterCityPokefanMScript.Text2#1	02f3b59321	Thanks!{BR}They're very hard,{CONT}so be careful!	谢谢！它非常硬，吃的时候小心！	
+maps/PewterCity.asm:PewterCityPokefanMScript.Text3#1	6badc787fe	Are they too{BR}crunchy for you?	你嫌它太硬了吗？	
+maps/PewterCity.asm:PewterCityPokefanMScript.Text4#1	a67e582f24	You don't have{BR}room for them!	你带不下了！	
+maps/PewterCity.asm:PewterCityPokefanMScript.NotEnoughMoney#1	2ffa48aa3f	You don't have{BR}cash for them!	你的钱不够！	
+maps/PewterCity.asm:PewterCitySuperNerdText#1	70e55ad32d	Since Pewter City{BR}is surrounded by{CONT}mountains,{PARA}we plant lots of{BR}flowers to make{PARA}things feel more{BR}lively.	深灰市四面环山，所以我们种了很多花，{PARA}让城市更有生气。	
+maps/PewterCity.asm:PewterCityCooltrainerFText#1	af0b1f5244	#mon can only{BR}be two types at{CONT}once, but if it{CONT}were possible for{PARA}a #mon to be{BR}every type, it{CONT}would only have{CONT}one weakness.{PARA}What weakness,{BR}you ask?{PARA}Rock-type attacks,{BR}of course!	宝可梦最多只能有两种属性。{PARA}不过，要是有一只宝可梦拥有全部的属性，{PARA}它就只有一个弱点。{PARA}你问是什么弱点？{PARA}当然是岩石属性的招式了！	
+maps/PewterCity.asm:PewterCityCooltrainermText#1	ad9553f6b0	This gal thinks{BR}Rock-type #mon{CONT}are all that,{PARA}but it's tied for{BR}the most weakness-{CONT}es of any type.{PARA}I don't have the{BR}heart to tell her,{CONT}though.	这个女孩觉得岩石属性的宝可梦最了不起，{PARA}可是论弱点的数量，岩石属性也是并列最多的。{PARA}不过，我不忍心告诉她。	
+maps/PewterCity.asm:PewterCityBugCatcherText#1	1805826bd8	At night, Clefairy{BR}come out to play{CONT}at Mt.Moon.{PARA}But not every{BR}night.	到了晚上，皮皮会到月见山来玩。{PARA}不过，也不是每晚都来。	
+maps/PewterCity.asm:PewterCityGrampsText#1	9c60aba6fa	Ah, you came all{BR}the way out here{CONT}from Johto?{PARA}That brings back{BR}memories. When I{PARA}was young, I went{BR}to Johto to train.{PARA}You remind me so{BR}much of what I was{PARA}like as a young{BR}man.{PARA}Here. I want you{BR}to have this item{CONT}I found in Johto.	哦，你是大老远从城都来的吗？{PARA}真让人怀念啊。我年轻的时候，也去城都修行过。{PARA}你跟我年轻时真像。{PARA}来，这是我在城都找到的，送给你吧。	
+maps/PewterCity.asm:PewterCityGrampsText_GotSilverWing#1	a923b39dbb	Going to new, un-{BR}known places and{CONT}seeing new people…{PARA}Those are the joys{BR}of travel.	去没去过的地方，认识没见过的人……{PARA}这就是旅行的乐趣啊。	
+maps/PewterCity.asm:PewterCityYoungsterText1#1	d30f1b5635	The Pewter Gym is{BR}as rough and tough{CONT}as rock itself.{PARA}Be careful in{BR}there.	深灰道馆就像岩石本身一样，又粗犷又坚硬。{PARA}进去要小心哦。	
+maps/PewterCity.asm:PewterCityLadyText#1	11ad50eac1	Pewter City stays{BR}cool since it{PARA}lies at the base{BR}of Mt.Moon.	深灰市在月见山脚下，所以一直很凉快。	
+maps/PewterCity.asm:PewterCityMeowthText#1	491e2e18bb	Meowth: Miao!	喵喵：喵！	
+maps/PewterCity.asm:PewterCitySignText#1	ea70ea2dd8	Pewter City{BR}A Stone Gray City	深灰市{PARA}岩石般灰色的城市	
+maps/PewterCity.asm:PewterGymSignText#1	adc9a40947	Pewter City{BR}#mon Gym{CONT}Leader: Brock{PARA}The Rock Solid{BR}#mon Trainer	深灰市宝可梦道馆{BR}馆主：小刚{PARA}坚如磐石的宝可梦训练家	break: sign, two lines
+maps/PewterCity.asm:PewterMuseumOfScienceSignText#1	55c4ab5a38	Pewter Museum of{BR}Science	深灰科学博物馆	
+maps/PewterCity.asm:PewterCityMtMoonGiftShopSignText#1	861f0aabf0	There's a notice{BR}here…{PARA}Mt.Moon Gift Shop{BR}Now open!	这里贴着告示……{PARA}月见山礼品店，正在营业！	
+maps/PewterCity.asm:PewterCityTrainerTipsText#1	52573d97df	Trainer Tips{PARA}A #mon holding{BR}an Ability Cap{CONT}is more likely to{CONT}have a baby with{CONT}a rare ability.	训练家小知识{PARA}携带特性胶囊的宝可梦，{PARA}更容易生下有稀有特性的宝宝。	

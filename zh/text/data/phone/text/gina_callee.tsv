@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/gina_callee.asm:GinaAnswerPhoneText#1	5586b94552	Hello? This is{BR}{RAM:wStringBuffer3}…{PARA}Oh, {PLAYER}!{BR}Good morning!	喂？我是{RAM:wStringBuffer3}……{PARA}啊，{PLAYER}！早上好！	
+data/phone/text/gina_callee.asm:GinaAnswerPhoneDayText#1	718cd1eaf0	Hello? This is{BR}{RAM:wStringBuffer3}…{PARA}Oh, {PLAYER}!{BR}Hi, how are you?	喂？我是{RAM:wStringBuffer3}……{PARA}啊，{PLAYER}！你好，过得怎么样？	
+data/phone/text/gina_callee.asm:GinaAnswerPhoneNiteText#1	2ace2a39cd	Hello? This is{BR}{RAM:wStringBuffer3}…{PARA}Oh, {PLAYER}!{BR}Good evening!	喂？我是{RAM:wStringBuffer3}……{PARA}啊，{PLAYER}！晚上好！	
+data/phone/text/gina_callee.asm:GinaGreetText#1	ffa8186f82	{PLAYER}?{PARA}It's {RAM:wStringBuffer3}.{BR}Good morning!	{PLAYER}吗？{PARA}我是{RAM:wStringBuffer3}。早上好！	
+data/phone/text/gina_callee.asm:GinaGreetDayText#1	00bce9716a	{PLAYER}?{PARA}It's {RAM:wStringBuffer3}. Is{BR}this a bad time?	{PLAYER}吗？{PARA}我是{RAM:wStringBuffer3}。现在方便吗？	
+data/phone/text/gina_callee.asm:GinaGreetNiteText#1	e0aa178161	{PLAYER}?{PARA}It's {RAM:wStringBuffer3}.{BR}Got time to chat?	{PLAYER}吗？{PARA}我是{RAM:wStringBuffer3}。有空聊聊吗？	
+data/phone/text/gina_callee.asm:GinaGenericText#1	f8cf04829f	Are your #mon{BR}still tough?{PARA}I train every day{BR}with {RAM:wStringBuffer4}.	你的宝可梦还是那么厉害吗？{PARA}我每天都跟{RAM:wStringBuffer4}一起训练。	

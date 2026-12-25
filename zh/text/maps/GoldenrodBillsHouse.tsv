@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/GoldenrodBillsHouse.asm:BillsGrandpa.WrongPokemon#1	8af0b74b01	Hm?{PARA}That's not the{BR}#mon that I was{CONT}told about.	嗯？{PARA}这不是我听说的那只宝可梦啊。	
+maps/GoldenrodBillsHouse.asm:BillsMom#1	1d74b156e1	Oh, you collect{BR}#mon? My son{CONT}Bill is an expert.{PARA}He just got called{BR}to the #mon{PARA}Center in Ecruteak{BR}City.{PARA}My husband went{BR}off to the Game{PARA}Corner without{BR}being called…	哦，你在收集宝可梦啊？我儿子正辉可是专家。{PARA}他刚被叫去缘朱市的宝可梦中心了。{PARA}我丈夫呢，没人叫他，自己就跑去游戏城了……	
+maps/GoldenrodBillsHouse.asm:BillsSister.GotBillsNumber#1	89b2db66c4	My big brother{BR}Bill made the PC{PARA}#mon storage{BR}system.	宝可梦的电脑寄放系统，是我哥哥正辉做的。	
+maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	323122c6d8	My brother made{BR}the PC #mon{CONT}storage system.{PARA}I was going to{BR}give you Bill's{CONT}number…	宝可梦的电脑寄放系统，是我哥哥做的。{PARA}本来想把正辉的电话号码给你呢……	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaIntroText#1	59d2b5d5e1	Hm? You know Bill?{BR}He's my grandson.{PARA}He's in Kanto. He{BR}does something{PARA}with PCs, so I'm{BR}house-sitting.	嗯？你认识正辉？他是我孙子。{PARA}他在关都，好像在做跟电脑有关的事情，{PARA}所以我替他看家。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaAskToSeeMonText#1	e30e8d175c	If you have that{BR}#mon, may I see{CONT}it, please?	要是你有那只宝可梦，能给我看看吗？	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaExcitedToSeeText#1	5839dda95f	You will show me?{BR}How good of you!	肯给我看？你真是个好孩子！	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaYouDontHaveItTextText#1	850b673e3c	You don't have it?{BR}That's too bad…	没有啊？真可惜……	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaShownPokemonText#1	0cd886b2ce	Ah, so that is{BR}{RAM:wStringBuffer3}?{PARA}Isn't it cute!{BR}That's so kind of{CONT}you.	哦，这就是{RAM:wStringBuffer3}啊？{PARA}真可爱！谢谢你的好意。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaTokenOfAppreciationText#1	26888c20b6	Thanks!{PARA}This is a token of{BR}my appreciation.	谢谢！{PARA}这是我的一点心意。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaComeAgainText#1	707563b8f9	Come visit again{BR}sometime.	有空再来玩吧。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaShownAllThePokemonText#1	7c026d554c	Thanks for showing{BR}me so many cute{CONT}#mon.{PARA}I really enjoyed{BR}myself. I'm glad{PARA}I've lived such a{BR}long life.	谢谢你给我看了这么多可爱的宝可梦。{PARA}我真的很开心。能活到这把年纪，真好啊。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaSnubbullText#1	7875c44087	My grandson Bill{BR}told me about a{PARA}short, pink canine{BR}#mon with blue{CONT}polka dots.	孙子正辉跟我说过一种宝可梦，{PARA}个子矮矮的，粉红色，像小狗，身上有蓝色圆点。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaTogepiText#1	9fff8856c1	Do you know of a{BR}#mon that has a{PARA}shell covered in{BR}red and blue{CONT}triangles?{PARA}It's supposed to{BR}be a symbol of{CONT}good luck.	你知道有一种宝可梦吗？{PARA}身上的蛋壳布满了红色和蓝色的三角形。{PARA}听说它是好运的象征。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaMurkrowText#1	9346a5738e	Do you know of a{BR}bird #mon that{PARA}has a crooked{BR}yellow beak and{CONT}black feathers?{PARA}I heard that it{BR}appears at night.{PARA}I would quite{BR}like to see it.	你知道有一种鸟宝可梦吗？{PARA}黄色的嘴巴弯弯的，羽毛是黑色的。{PARA}听说它在夜里出现。{PARA}我很想看看它。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaOddishText#1	ceac2d3b1c	Ah, my grandson{BR}mentioned a round,{PARA}blue #mon that{BR}has leaves growing{CONT}on its head.	对了，孙子说过一种圆圆的蓝色宝可梦，{PARA}头上长着叶子。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaJigglypuffText#1	4e7ef8c81d	Bill told me about{BR}a pink #mon{PARA}with a hypnotic{BR}singing voice.	正辉跟我说过一种粉红色的宝可梦，{PARA}它的歌声能把人催眠。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaBellsproutText#1	6ca238fd3e	My grandson Bill{BR}mentioned a green{PARA}#mon that walks{BR}on its roots.	孙子正辉说过一种绿色的宝可梦，它用根来走路。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaStaryuText#1	62049dc057	Do you know of a{BR}sea #mon that{PARA}has a red sphere{BR}in its body?{PARA}You know, the one{BR}that's shaped like{CONT}a star?{PARA}I heard that it{BR}appears at night.{PARA}I would surely{BR}like to see it.	你知道有一种海里的宝可梦吗？{PARA}身体里有一颗红色的球。{PARA}对了，形状像星星的那种。{PARA}听说它在夜里出现。{PARA}我真想看看它啊。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaGrowlitheText#1	e45d288884	Bill told me about{BR}a #mon that is{PARA}very loyal to its{BR}trainer.{PARA}It's supposed to{BR}Roar well.	正辉跟我说过一种宝可梦，对训练家非常忠诚。{PARA}听说它吼叫起来很有气势。	
+maps/GoldenrodBillsHouse.asm:BillsGrandpaPichuText#1	448416dcfc	Do you know that{BR}hugely popular{CONT}#mon?{PARA}The #mon that{BR}has a yellow body{CONT}and red cheeks.{PARA}I would love to{BR}see what it looks{PARA}like before it{BR}evolves.	你知道那种超受欢迎的宝可梦吧？{PARA}就是黄色身体、红色脸颊的那种宝可梦。{PARA}我很想看看它进化之前是什么样子。	
+maps/GoldenrodBillsHouse.asm:BillsMomText_AfterEcruteak#1	7cd290f89f	My husband was{BR}once known as a{PARA}#Maniac.{BR}Bill must have{PARA}taken after his{BR}father.{PARA}But now my husband{BR}won't work. He{PARA}just goofs off{BR}all day long.	我丈夫以前是出了名的怪兽狂。{PARA}正辉一定是像他爸爸。{PARA}可是现在，我丈夫也不工作，一天到晚就知道玩。	
+maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	0c79988727	Are you a trainer?{PARA}I've got a useful{BR}phone number for{CONT}you.	你是训练家吗？{PARA}我告诉你一个很有用的电话号码。	
+maps/GoldenrodBillsHouse.asm:RecordedBillsNumberText#1	c589ffdebc	{PLAYER} recorded{BR}Bill's number.	{PLAYER}记下了正辉的号码。	
+maps/GoldenrodBillsHouse.asm:BillsSisterPhoneFullText#1	0e8e38cfe6	You can't record{BR}any more numbers.	你记不下更多号码了。	

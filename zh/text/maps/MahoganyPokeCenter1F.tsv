@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/MahoganyPokeCenter1F.asm:PokemonJournalPryceScript#1	88ea27f04f	#mon Journal{PARA}Special Feature:{BR}Leader Pryce!{PARA}Pryce's middle name{BR}is Willow.{PARA}His fighting style{BR}is said to be as{PARA}flexible as a{BR}willow tree in{CONT}winter, which has{PARA}earned him the{BR}nickname “the{CONT}winter trainer”.	宝可梦日志{PARA}本期专题：馆主柳伯！{PARA}正如名字里的“柳”字，{PARA}据说柳伯的战斗风格，就像冬天的柳树一样柔韧，{PARA}因此得到了“冬之训练家”的称号。	
+maps/MahoganyPokeCenter1F.asm:MahoganyPokeCenter1FPokefanmText#1	ad1b1bda1a	What's this? Team{BR}Rocket has come{CONT}back?{PARA}I saw some men in{BR}black at Lake of{CONT}Rage…	怎么回事？火箭队卷土重来了？{PARA}我在愤怒之湖看到了几个穿黑衣服的人……	
+maps/MahoganyPokeCenter1F.asm:MahoganyPokeCenter1FYoungsterText#1	b5cfaff44a	I stop my #mon{BR}from evolving too{CONT}early.{PARA}I make them learn{BR}certain moves be-{CONT}fore I let them{CONT}evolve.	我不让我的宝可梦太早进化。{PARA}先让它们学会某些招式，再让它们进化。	
+maps/MahoganyPokeCenter1F.asm:MahoganyPokeCenter1FCooltrainerfText#1	6ddc4f6362	#mon do become{BR}stronger when they{PARA}evolve, but they{BR}also learn moves{CONT}more slowly.	宝可梦进化以后，确实会变强，不过学招式也会变慢。	

@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/derek_overworld.asm:DerekAskNumber1Text#1	60597f771d	Oh, wow! Pikachu!{BR}It's so soft and{CONT}furry! How cute!{PARA}Let's be friends!{BR}Pikachu-lovers are{CONT}never bad people!{PARA}Let's chat about{BR}Pikachu!{PARA}Can I get your{BR}phone number?	哇，好厉害！是皮卡丘！{PARA}软软的，毛茸茸的！太可爱了！{PARA}我们交个朋友吧！{PARA}喜欢皮卡丘的人，没有一个是坏人！{PARA}我们来聊聊皮卡丘吧！{PARA}可以给我你的电话号码吗？	
+data/phone/text/derek_overworld.asm:DerekAskNumber2Text#1	6753506c02	Let's chat about{BR}Pikachu!{PARA}Can I get your{BR}phone number?	我们来聊聊皮卡丘吧！{PARA}可以给我你的电话号码吗？	
+data/phone/text/derek_overworld.asm:DerekNumberAcceptedText#1	89fe71557b	Pikachu is the{BR}one! If anything{PARA}comes up, I'll{BR}give you a jingle.	果然还是皮卡丘最好！{PARA}有什么事的话，我就打给你。	
+data/phone/text/derek_overworld.asm:DerekNumberDeclinedText#1	25d9e3a011	You…{PARA}I bet you don't{BR}even like Pikachu…	你……{PARA}我看，你根本就不喜欢皮卡丘……	
+data/phone/text/derek_overworld.asm:DerekPhoneFullText#1	15f7acfef4	Wait a sec! Your{BR}phone list's full!	等一下！你的电话簿满了！	
+data/phone/text/derek_overworld.asm:DerekGiftText#1	1dbfaa2083	I've been looking{BR}for you! Here, see{CONT}this? This is it!{PARA}I'm certain your{BR}Pikachu will love{CONT}my gift too!	我一直在找你呢！{PARA}来，看到了吗？就是这个！{PARA}你的皮卡丘一定也会喜欢我的礼物！	
+data/phone/text/derek_overworld.asm:DerekPackFullText#1	7a26aaf3cb	Uh-oh, too bad.{BR}You don't have any{PARA}room. Be sure to{BR}get it later.	哎呀，太可惜了。你没有地方放了。{PARA}待会儿一定要来拿哦。	

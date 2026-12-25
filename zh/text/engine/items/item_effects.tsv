@@ -2,6 +2,7 @@ key	en_hash	en	zh	note
 engine/items/item_effects.asm:WingCase_MonSelected.RaisesStat#1	b7b3d59eba	Raises {RAM:wStringBuffer2}.	提高{RAM:wStringBuffer2}。	
 engine/items/item_effects.asm:XWillBeAppliedText#1	ceb8631f6e	{NUM:wItemQuantityChangeBuffer,1,3} will be{BR}applied. Proceed?	会使用{NUM:wItemQuantityChangeBuffer,1,3}个。可以吗？	
 engine/items/item_effects.asm:CandyJar_MonSelected.GivesExp#1	5c131b0957	Gives {NUM:wStringBuffer2,2,5} Exp.	获得{NUM:wStringBuffer2,2,5}点经验值。	
+engine/items/item_effects.asm:ApricornBox.Text#1	81c3f9c214	 Red   Blu{NEXT1}   ×     ×{NEXT1} Ylw   Grn{NEXT1}   ×     ×{NEXT1} Wht   Blk{NEXT1}   ×     ×{NEXT1} Pnk{NEXT1}   ×	 红×   蓝×{NEXT} 黄×   绿×{NEXT} 白×   黑×{NEXT} 粉×	
 engine/items/item_effects.asm:BallReplacedText#1	bf719203f2	Put {RAM:wStringBuffer1} in{BR}the {RAM:wStringBuffer2}.	把{RAM:wStringBuffer1}放进了{RAM:wStringBuffer2}。	
 engine/items/item_effects.asm:ChangeAbilityToText#1	b191e632af	Change ability to{BR}{RAM:wStringBuffer1}?	要把特性换成{RAM:wStringBuffer1}吗？	
 engine/items/item_effects.asm:AbilityChangedText#1	2b79eed699	The ability was{BR}changed!	特性改变了！	

@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/UnionCaveB1FSouth.asm:GenericTrainerPokemaniacAndrew#1	efb7c8a23a	Just me and my{BR}#mon. I'm de-{CONT}lirious with joy.	只有我和我的宝可梦。真是幸福得发昏。	
+maps/UnionCaveB1FSouth.asm:PokemaniacAndrewSeenText#1	c17bf2d29e	Who's there?{PARA}Leave me and my{BR}#mon alone!	是谁？别来打扰我和我的宝可梦！	
+maps/UnionCaveB1FSouth.asm:PokemaniacAndrewBeatenText#1	b9c9d75fa5	Go…{BR}Go away!	走……走开！	
+maps/UnionCaveB1FSouth.asm:GenericTrainerPokemaniacCalvin#1	7dd8d20194	I should compile{BR}and announce my{CONT}study findings.{PARA}I might even be-{BR}come famous like{CONT}Prof.Elm.	我该把研究成果整理好，发表出去。{PARA}说不定能像空木博士那样出名。	
+maps/UnionCaveB1FSouth.asm:PokemaniacCalvinSeenText#1	592c83f1bb	I came all the way{BR}here to conduct my{CONT}#mon research.{PARA}Let me demonstrate{BR}my findings in a{CONT}real battle!	我大老远来到这里，就是为了研究宝可梦。{PARA}让我用实战来展示研究成果吧！	
+maps/UnionCaveB1FSouth.asm:PokemaniacCalvinBeatenText#1	06c9537cfc	You demonstrated{BR}on me!	反倒是你给我展示了一番！	
+maps/UnionCaveB1FSouth.asm:GenericTrainerHikerPhillip#1	f7d5c2df03	I've been lost for{BR}a long time…{PARA}I don't mind it{BR}here, but I am{CONT}soooo hungry!	我迷路好久了……{PARA}待在这里倒也不错，就是肚子好饿好饿啊！	
+maps/UnionCaveB1FSouth.asm:HikerPhillipSeenText#1	5a2859868d	It's been a while{BR}since I last saw{CONT}another person.{PARA}Don't be shy.{BR}Let's battle!	好久没见过别人了。{PARA}别客气，来对战吧！	
+maps/UnionCaveB1FSouth.asm:HikerPhillipBeatenText#1	8c44a42877	Uurggh…	呜呃……	
+maps/UnionCaveB1FSouth.asm:GenericTrainerHikerLeonard#1	8ac0a9b1bc	I live down here.{PARA}You can, too, if{BR}you'd like.{PARA}There's plenty of{BR}room, you see.	我就住在这里。{PARA}你想住也行。{PARA}你看，地方大得很。	
+maps/UnionCaveB1FSouth.asm:HikerLeonardSeenText#1	1db5bd2e7b	What do you know!{BR}A visitor!	真没想到！来客人了！	
+maps/UnionCaveB1FSouth.asm:HikerLeonardBeatenText#1	2287a78909	Wahahah! You're a{BR}feisty one!	哇哈哈！你很有干劲嘛！	
+maps/UnionCaveB1FSouth.asm:GenericTrainerFirebreatherJay#1	1ee4d5f49a	One time my hat{BR}caught on fire.{PARA}It looked kind of{BR}like a Magmar… but{CONT}it hurt!	有一次，我的帽子着火了。{PARA}看起来有点像鸭嘴火兽……可是好疼！	
+maps/UnionCaveB1FSouth.asm:GenericTrainerFirebreatherJay.SeenText#1	1b54f9ea35	I learned how to{BR}breathe fire by{PARA}watching my #-{BR}mon!	我是看着宝可梦，学会喷火的！	
+maps/UnionCaveB1FSouth.asm:GenericTrainerFirebreatherJay.BeatenText#1	ea2792a583	Our fire couldn't{BR}beat you…	我们的火赢不了你……	
+maps/UnionCaveB1FSouth.asm:GenericTrainerSuper_nerdRory#1	da69440b55	A jiffy is the{BR}scientific name{PARA}for 1/100th of a{BR}second.	听说所谓一刹那，就是百分之一秒哦。	
+maps/UnionCaveB1FSouth.asm:GenericTrainerSuper_nerdRory.SeenText#1	cd0d9158d8	This'll be over{BR}in a jiffy.	一刹那就能分出胜负。	
+maps/UnionCaveB1FSouth.asm:GenericTrainerSuper_nerdRory.BeatenText#1	b97f02c6a2	Maybe I was a bit{BR}off…	好像算得有点偏差……	
+maps/UnionCaveB1FSouth.asm:GenericTrainerRuin_maniacGlyn#1	04b13a929d	Rocks hide all{BR}sorts of interest-{CONT}ing items.	岩石里藏着各种有趣的道具。	
+maps/UnionCaveB1FSouth.asm:GenericTrainerRuin_maniacGlyn.SeenText#1	2e30440f42	My #mon were{BR}born from fossils{PARA}I found in this{BR}very cave!	我的宝可梦，是从化石里复活的。{PARA}化石就是在这个洞穴里找到的！	
+maps/UnionCaveB1FSouth.asm:GenericTrainerRuin_maniacGlyn.BeatenText#1	08c5c5617d	And they lost in{BR}this very cave,{CONT}too!	结果也在这个洞穴里输掉了！	

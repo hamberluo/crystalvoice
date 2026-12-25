@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/ViridianGym.asm:ViridianGymBlueScript.FightDone#1	69a133e9f6	It contains Stone{BR}Edge. It's not only{PARA}for Rock-type{BR}#mon, got it?{PARA}…{PARA}All right, I was{BR}wrong. You're the{PARA}real deal. You are{BR}a good trainer.{PARA}With eight Badges{BR}from Kanto, you{PARA}can challenge the{BR}Elite Four again.{PARA}They won't go easy{BR}on a trainer who{CONT}beat two regions.{PARA}You can practice{BR}with me at the{PARA}Fighting Dojo in{BR}Saffron City on{CONT}Mondays.{PARA}All of the Gym{BR}Leaders show up{CONT}there to train.{PARA}I'm going to beat{BR}you someday.{PARA}Don't you forget{BR}it!	里面是尖石攻击。{PARA}不是只有岩石属性宝可梦才能用，明白吧？{PARA}……{PARA}好吧，是我错了。你是真的有本事。{PARA}是个好训练家。{PARA}集齐关都的八枚徽章，就能再次挑战四天王。{PARA}面对打遍两个地区的训练家，他们可不会手下留情。{PARA}每个星期一，{PARA}你可以去金黄市的格斗道场跟我练习。{PARA}道馆馆主们都会去那里训练。{PARA}总有一天我会打败你。{PARA}你可别忘了！	
+maps/ViridianGym.asm:ViridianGymGuyScript#1	c664512d71	Yo, Champ in{BR}making!{PARA}How's it going?{BR}Looks like you're{CONT}on a roll.{PARA}The Gym Leader is{BR}a guy who battled{PARA}the Champion three{BR}years ago.{PARA}He's no pushover.{PARA}Give it everything{BR}you've got!	哟，未来的冠军！{PARA}最近怎么样？看来你势头正猛啊。{PARA}这里的馆主，三年前跟冠军交过手。{PARA}他可不好对付。{PARA}把你的本事全都拿出来吧！	
+maps/ViridianGym.asm:GenericTrainerAceDuoAraandbela1#1	0ee1c7bc9b	Ara: Me, I should{BR}be a pretty good{CONT}practice partner…	阿拉：拿我当练习对手，应该还不错吧……	
+maps/ViridianGym.asm:GenericTrainerAceDuoAraandbela2#1	cf71c36b1d	Bela: Our practice{BR}battles didn't pre-{CONT}pare us for this.	贝拉：平时的练习对战，可没教过我们怎么应付这个。	
+maps/ViridianGym.asm:GenericTrainerCooltrainerfSalma#1	cf4c1bf45b	There are many{BR}Gyms in the world,{PARA}but I really like{BR}this one!	世界上有许多道馆，不过我最喜欢这里！	
+maps/ViridianGym.asm:GenericTrainerCooltrainerfBonita#1	aa18c88c18	Looks like you've{BR}still got some{CONT}energy left.	看来你还有力气呢。	
+maps/ViridianGym.asm:GenericTrainerAceDuoElanandida1#1	aa215b44eb	Elan: You're{BR}stronger than we{CONT}anticipated!	伊兰：你比我们预想的还要强！	
+maps/ViridianGym.asm:GenericTrainerAceDuoElanandida2#1	2be43726f1	Ida: If all you{BR}have is strength,{CONT}you won't do well.{PARA}Strategy is also{BR}important!	艾达：光有力量是赢不了的。{PARA}战术也很重要！	
+maps/ViridianGym.asm:LeaderBlueBeforeText#1	4ee6c6621a	Blue: Yo! Finally{BR}got here, huh?{PARA}I wasn't in the{BR}mood at Cinnabar,{PARA}but now I'm ready{BR}to battle you.{PARA}…{PARA}You're telling me{BR}you conquered all{CONT}the Gyms in Johto?{PARA}Heh! Johto's Gyms{BR}must be pretty{CONT}pathetic then.{PARA}Hey, don't worry{BR}about it.{PARA}I'll know if you{BR}are good or not by{PARA}battling you right{BR}now.{PARA}Ready, Johto{BR}Champ?	青绿：哟！终于来了啊？{PARA}在红莲镇的时候没心情，{PARA}不过现在，我可以跟你对战了。{PARA}……{PARA}你说你把城都的道馆全都征服了？{PARA}嘿！那城都的道馆肯定不怎么样。{PARA}哎，别往心里去。{PARA}你到底行不行，现在打一场就知道了。{PARA}准备好了吗，城都的冠军？	
+maps/ViridianGym.asm:LeaderBlueWinText#1	3bdc3a3b25	Blue: What?{PARA}How the heck did I{BR}lose to you?{PARA}…{PARA}Tch, all right…{BR}Here, take this--{PARA}it's the Earth{BR}Badge.	青绿：什么？{PARA}我怎么会输给你？{PARA}……{PARA}啧，好吧……来，这个拿去。{PARA}是绿色徽章。	
+maps/ViridianGym.asm:LeaderBlueAfterText#1	ea895d8444	Blue: Here! Take{BR}this as well!	青绿：来！这个也拿去！	
+maps/ViridianGym.asm:LeaderBlueEpilogueText#1	6bf4d5143a	Blue: Listen, you.{PARA}You'd better not{BR}lose until I beat{CONT}you. Got it?	青绿：你给我听好了。{PARA}在我打败你之前，你可不许输。明白吗？	
+maps/ViridianGym.asm:ViridianGymGuyWinText#1	9ff4eb8dbf	Man, you are truly{BR}tough…{PARA}That was a heck of{BR}an inspirational{PARA}battle. It brought{BR}tears to my eyes.	哎呀，你真的好强……{PARA}这场对战太激动人心了。{PARA}我眼泪都流出来了。	
+maps/ViridianGym.asm:AceDuoAraandbela1SeenText#1	a04768c95d	Ara: Come on,{BR}fight us and see{CONT}how good we are!	阿拉：来吧，跟我们打一场，看看我们有多厉害！	
+maps/ViridianGym.asm:AceDuoAraandbela1BeatenText#1	ab81db3ca7	Ara: We were{BR}deceived!	阿拉：我们被骗了！	
+maps/ViridianGym.asm:AceDuoAraandbela2SeenText#1	81ac6f018c	Bela: Come on,{BR}fight us and see{CONT}how good we are!	贝拉：来吧，跟我们打一场，看看我们有多厉害！	
+maps/ViridianGym.asm:AceDuoAraandbela2BeatenText#1	e52cdb8a93	Bela: We were{BR}deceived!	贝拉：我们被骗了！	
+maps/ViridianGym.asm:CooltrainerfSalmaSeenText#1	145a8e047b	What do you think?{PARA}You've never seen{BR}such a wonderful{CONT}Gym, have you?	你觉得怎么样？{PARA}这么棒的道馆，你没见过吧？	
+maps/ViridianGym.asm:CooltrainerfSalmaBeatenText#1	d2ddda852d	Whatever!	无所谓啦！	
+maps/ViridianGym.asm:CooltrainerfBonitaSeenText#1	e2b23db8b9	Looking around the{BR}room, doesn't it{CONT}make you dizzy?	看着这个房间，会不会觉得头晕？	
+maps/ViridianGym.asm:CooltrainerfBonitaBeatenText#1	1b5bb8696f	All of my #mon…{PARA}All dizzy and{BR}fainting…	我的宝可梦全都……{PARA}头昏眼花地倒下了……	
+maps/ViridianGym.asm:AceDuoElanandida1SeenText#1	993bc20c84	Elan: All right,{BR}let's get this{CONT}fight started!	伊兰：好，开始对战吧！	
+maps/ViridianGym.asm:AceDuoElanandida1BeatenText#1	ace083ebc1	Elan: Well, this{BR}is surprising.	伊兰：哎呀，真是意外。	
+maps/ViridianGym.asm:AceDuoElanandida2SeenText#1	59d656f652	Ida: I'm Ida! Next{BR}to me is Elan!{PARA}Together, we're an{BR}Ace Duo!	艾达：我叫艾达！旁边这位是伊兰！{PARA}我们俩合起来，就是精英搭档！	
+maps/ViridianGym.asm:AceDuoElanandida2BeatenText#1	1b068cc2a8	Ida: Wow. You're{BR}really something.	艾达：哇，你真有两下子。	

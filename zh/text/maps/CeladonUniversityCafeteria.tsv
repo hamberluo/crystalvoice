@@ -1,0 +1,23 @@
+key	en_hash	en	zh	note
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.FinalText#1	ab50ce75fd	You'd be a star{BR}student if you{CONT}enrolled here.{PARA}But you have other{BR}goals, don't you?	你要是来这里上学，一定是个明星学生。{PARA}不过，你还有别的目标吧？	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.IntroText1#1	d8156a3e26	I'm Corey! I'm one{BR}of top four train-{CONT}ers at Celadon{CONT}University.{PARA}We're known as the{BR}Celadon Four!{PARA}Let me show you{BR}how we earned that{PARA}title with a quick{BR}battle!	我是科里！玉虹大学最强的四名训练家之一。{PARA}大家叫我们“玉虹四人组”！{PARA}这个名号是怎么来的，打一场你就明白了！	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.IntroText2#1	b8fc187250	I'm Corey! I'm one{BR}of the Celadon{CONT}Four!{PARA}You're challenging{BR}all four of us?{PARA}Sure, I'm finished{BR}eating here.{PARA}Are you ready to{BR}battle?	我是科里！玉虹四人组的一员！{PARA}你要挑战我们四个人？{PARA}行啊，我刚好吃完了。{PARA}准备好对战了吗？	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.NoBattleText#1	619b05773d	Yeah, we can be{BR}intimidating.	也是，我们的气势是挺吓人的。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.SeenText#1	b86b02111d	Winning this will{BR}be a breeze!	这场我赢定了！	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.BeatenText#1	2835dd3c76	I underestimated{BR}you…	我小看你了……	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.AfterText1#1	b53f61b736	You're a strong{BR}trainer!{PARA}But I'm just one of{BR}the Celadon Four.{PARA}You should track{BR}down the rest of{PARA}us to really test{BR}your strength!	你这训练家真强！{PARA}不过，我只是玉虹四人组里的一个。{PARA}去把其他几个人也找出来，好好试试自己的实力吧！	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCoreyScript.AfterText2#1	c60a8a3730	You beat all of{BR}the Celadon Four?{PARA}Congratulations!{PARA}Take this as a{BR}memento!	玉虹四人组全都输给你了？{PARA}恭喜你！{PARA}这个拿去做纪念吧！	
+maps/CeladonUniversityCafeteria.asm:CeladonUni_NoRoomText#1	e97d89e46c	You can't carry it.	已经拿不下了。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaCooltrainerfText#1	0096ebd04e	This place makes{BR}the best Cinnabar-{CONT}style hamburger{PARA}steaks this side{BR}of Kanto!{PARA}It's just like{BR}being home.	红莲风味的汉堡肉饼，关都这一带就数这里做得最好！{PARA}吃起来就跟回到家一样。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBeautyText#1	9c2043389a	The cook finally{BR}made another batch{CONT}of Old Gateau!{PARA}I might go back{BR}for seconds.	师傅总算又做了一批森之羊羹！{PARA}我说不定要再来一份。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaYoungster1Text#1	93401da44d	I asked the cafe-{BR}teria to stock{CONT}Casteliacones.{PARA}They remind me of{BR}home, and they're{CONT}yummy too!	我拜托食堂进了飞云冰淇淋。{PARA}吃着就会想起老家，而且特别好吃！	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaLadyText#1	3ef7d8d448	I'm on a diet.{BR}Today it's a{PARA}nutritious Slip{BR}Seed salad for me.	我在减肥。{PARA}今天就吃营养满分的滑滑种子沙拉。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaYoungster2Script.Text1#1	9f087915c8	The vending ma-{BR}chine gave me an{CONT}extra drink!{PARA}Let me share it{BR}with you.	自动售货机多掉了一瓶饮料给我！{PARA}分你一瓶吧。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaYoungster2Script.Text2#1	d7322da3f8	I love a cold{BR}Lemonade after a{CONT}tough battle.	激战过后来一瓶冰凉的果汁牛奶，最棒了。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBakerScript.Text2#1	32375bdd56	Here you go, hon!{BR}Enjoy it!	给，孩子！慢慢吃！	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBakerScript.NotEnoughMoney#1	23d93f8cec	You don't have{BR}enough money…	你的钱不够呢……	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBakerScript.Text1#1	c5d8065504	What's that, hon?{PARA}Sorry, we're done{BR}serving dinner.{PARA}There are some{BR}Leftovers, but{PARA}it'll cost ¥4000.{BR}Want some?	怎么啦，孩子？{PARA}不好意思，晚饭已经卖完了。{PARA}吃剩的东西倒是还有，不过要¥4000。来一份吗？	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBakerScript.Text3#1	cd23250d0e	There aren't any{BR}more Leftovers{CONT}today.	今天已经没有吃剩的东西了。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBakerScript.Text4#1	aa6dce98ea	Have a nice day!	祝你今天愉快！	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaBakerScript.Text6#1	caed4d2de6	You can't carry{BR}it, hon.	你拿不下了哦，孩子。	
+maps/CeladonUniversityCafeteria.asm:CeladonUniversityCafeteriaSignText#1	35f96fa879	Please clean up{BR}when you are{CONT}finished eating.	用餐后请自行收拾干净。	

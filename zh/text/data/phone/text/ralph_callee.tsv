@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/ralph_callee.asm:RalphAnswerPhoneText#1	66cb63a546	Yes? Ah, {PLAYER}.{PARA}You're courteous{BR}enough to state{PARA}your name when you{BR}call on the phone.	喂？啊，是{PLAYER}啊。{PARA}打电话会先报上名字，你真有礼貌。	
+data/phone/text/ralph_callee.asm:RalphAnswerPhoneDayText#1	66cb63a546	Yes? Ah, {PLAYER}.{PARA}You're courteous{BR}enough to state{PARA}your name when you{BR}call on the phone.	喂？啊，是{PLAYER}啊。{PARA}打电话会先报上名字，你真有礼貌。	
+data/phone/text/ralph_callee.asm:RalphAnswerPhoneNiteText#1	66cb63a546	Yes? Ah, {PLAYER}.{PARA}You're courteous{BR}enough to state{PARA}your name when you{BR}call on the phone.	喂？啊，是{PLAYER}啊。{PARA}打电话会先报上名字，你真有礼貌。	
+data/phone/text/ralph_callee.asm:RalphGreetText#1	1bd77a8435	Hiya, it's Uncle{BR}{RAM:wStringBuffer3}.	你好啊，我是{RAM:wStringBuffer3}叔叔。	
+data/phone/text/ralph_callee.asm:RalphGreetDayText#1	1bd77a8435	Hiya, it's Uncle{BR}{RAM:wStringBuffer3}.	你好啊，我是{RAM:wStringBuffer3}叔叔。	
+data/phone/text/ralph_callee.asm:RalphGreetNiteText#1	1bd77a8435	Hiya, it's Uncle{BR}{RAM:wStringBuffer3}.	你好啊，我是{RAM:wStringBuffer3}叔叔。	
+data/phone/text/ralph_callee.asm:RalphGenericText#1	b51b7cdb59	Are you taking{BR}good care of your{PARA}#mon? You have{BR}to be good to your{CONT}partners!	你有好好照顾宝可梦吗？{PARA}要善待自己的伙伴啊！	

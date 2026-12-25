@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/chad_overworld.asm:ChadAskNumber1Text#1	288449e396	Huh? Is that thing{BR}a #dex? Have{CONT}you met Prof.Oak?{PARA}Huh? You have?{BR}That's way cool!{PARA}I have a dream of{BR}becoming a #mon{PARA}researcher like{BR}Prof.Oak.{PARA}May I please have{BR}your phone number?{PARA}We should chat{BR}about Prof.Oak.{PARA}I'm sure it will{BR}be loads of fun!	咦？那是图鉴吗？你见过大木博士？{PARA}咦？真的见过？太厉害了！{PARA}我梦想成为大木博士那样的宝可梦研究者。{PARA}可以把你的电话号码告诉我吗？{PARA}我们来聊聊大木博士吧。{PARA}一定会特别开心的！	
+data/phone/text/chad_overworld.asm:ChadAskNumber2Text#1	f350f083f2	May I please have{BR}your phone number?{PARA}We should chat{BR}about Prof.Oak.{PARA}I'm sure it will{BR}be loads of fun!	可以把你的电话号码告诉我吗？{PARA}我们来聊聊大木博士吧。{PARA}一定会特别开心的！	
+data/phone/text/chad_overworld.asm:ChadNumberAcceptedText#1	cc5a6eda8c	You must listen to{BR}Prof.Oak's #mon{CONT}Talk, right?	你肯定在听“大木博士的宝可梦讲座”，对吧？	
+data/phone/text/chad_overworld.asm:ChadNumberDeclinedText#1	4566be594a	Oh… I wish I had a{BR}chance to meet{CONT}Prof.Oak…	啊……真想有机会见见大木博士……	
+data/phone/text/chad_overworld.asm:ChadPhoneFullText#1	6588dd3872	Your phone list is{BR}completely full!	你的电话簿全满了！	
+data/phone/text/chad_overworld.asm:ChadRematchText#1	6ef40908e8	I've been waiting!{BR}Let's battle now!	我一直在等你呢！现在就来对战吧！	

@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/MrPsychicsHouse.asm:MrPsychicsHouseTutorZenHeadbuttScript.TutorRefused#1	34f5d6f81a	…I was wrong?	……我猜错了？	
+maps/MrPsychicsHouse.asm:MrPsychicsHouseTutorZenHeadbuttScript.NoSilverLeaf#1	13eb5505d0	You don't have a{BR}Silver Leaf…	你没有银色叶子……	
+maps/MrPsychicsHouse.asm:MrPsychicsHouseTutorZenHeadbuttScript.TeachMove#1	f3ba91ad71	Your #mon now{BR}knows how to use{CONT}Zen Headbutt.	你的宝可梦学会意念头锤了。	
+maps/MrPsychicsHouse.asm:MrPsychicText#1	93addb9a23	…{PARA}…{PARA}…{PARA}…I got it!{PARA}You want to learn{BR}Zen Headbutt!	……{PARA}……{PARA}……{PARA}……我知道了！{PARA}你想学意念头锤！	
+maps/MrPsychicsHouse.asm:Text_MrPsychicsHouseTutorZenHeadbutt#1	05ad93341c	I will teach your{BR}#mon to use Zen{PARA}Headbutt for a{BR}Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学会意念头锤。	
+maps/MrPsychicsHouse.asm:Text_MrPsychicsHouseTutorQuestion#1	115b7efe19	Should I teach{BR}your #mon{CONT}Zen Headbutt?	要让我教你的宝可梦意念头锤吗？	

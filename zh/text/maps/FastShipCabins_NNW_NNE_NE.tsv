@@ -1,0 +1,25 @@
+key	en_hash	en	zh	note
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerPILooker#1	55062b602a	My code name,{BR}it is Looker.{PARA}It is what they{BR}all call me.{PARA}I am on the look-{BR}out for members{CONT}of Team Rocket.{PARA}What?! You defeat-{BR}ed them?{PARA}Bravo!	我的代号，乃是帅哥。{PARA}大家都是这样叫我的。{PARA}我正在搜寻火箭队的成员。{PARA}什么？你把他们打败了？{PARA}了不起！	
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerCooltrainermSean#1	efc3830428	Trainers from{BR}Johto can battle{PARA}with Kanto Gym{BR}Leaders.	城都来的训练家，也能跟关都的道馆馆主对战。	
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerCooltrainerfCarol#1	1655f079a9	I'm going to beat{BR}you someday!	总有一天，我会打败你！	
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerPokemaniacEthan#1	78f60b1391	Lily's nice, but{BR}Mary's the best!{PARA}I want to check{BR}out Johto's radio{CONT}programs!	莉莉是不错，可是胡桃最棒！{PARA}我要听听城都的电台节目！	ok DJ Mary
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerHikerNoland#1	4d64040d0c	I wonder if there{BR}are any mountains{PARA}worth climbing in{BR}Kanto?	不知道关都有没有值得一爬的山？	
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerGentlemanEdward#1	4c86205fa5	I give up.{BR}You don't have to{PARA}look. Just forget{BR}about it!	我放弃了。你不用找了。忘掉这件事吧！	
+maps/FastShipCabins_NNW_NNE_NE.asm:GenericTrainerBurglarCorey#1	cc446efa5e	I found a pretty{BR}coin here.{PARA}Someone must have{BR}lost it…	我在这里捡到了一枚漂亮的硬币。{PARA}一定是有人弄丢的……	
+maps/FastShipCabins_NNW_NNE_NE.asm:PILookerSeenText#1	e8926c13a5	WHAAAT?!{PARA}…How did you know?{BR}How did you unmask{PARA}me as a member of{BR}the International{CONT}Police?!	什么？{PARA}……你是怎么知道的？你怎么看穿我是国际警察的？	
+maps/FastShipCabins_NNW_NNE_NE.asm:PILookerBeatenText#1	61cc8dee05	Quite admirable,{BR}you are!	佩服，着实令人佩服！	
+maps/FastShipCabins_NNW_NNE_NE.asm:CooltrainermSeanSeenText#1	6afd867c1b	I'm going to Kanto{BR}to test my skills.	我要去关都试试自己的身手。	
+maps/FastShipCabins_NNW_NNE_NE.asm:CooltrainermSeanBeatenText#1	4f8149c4dd	I wanted to win!	好想赢啊！	
+maps/FastShipCabins_NNW_NNE_NE.asm:CooltrainerfCarolSeenText#1	e007bf29c9	I'm training to{BR}become the Champ!	我正在训练，要成为冠军！	
+maps/FastShipCabins_NNW_NNE_NE.asm:CooltrainerfCarolBeatenText#1	51d40f970c	What's so differ-{BR}ent between us?	我们到底差在哪里？	
+maps/FastShipCabins_NNW_NNE_NE.asm:PokemaniacEthanSeenText#1	ed56670205	Do you know Lily?{BR}She's a hot DJ in{CONT}Kanto.	你知道莉莉吗？她是关都的人气DJ。	
+maps/FastShipCabins_NNW_NNE_NE.asm:PokemaniacEthanBeatenText#1	e63502d223	Gyaaaah!	嘎啊啊！	
+maps/FastShipCabins_NNW_NNE_NE.asm:HikerNolandSeenText#1	75fb8a390a	Are you alone?{BR}Then let's battle!	你一个人吗？那就来对战吧！	
+maps/FastShipCabins_NNW_NNE_NE.asm:HikerNolandBeatenText#1	4b16e979cd	That's too much to{BR}handle!	这我可应付不来！	
+maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlySeenText#1	4e2718a59d	Yeah, I'm a sail-{BR}or, all right.{PARA}I wasn't goofing{BR}off!{PARA}This cabin was{BR}vacant, so I just{CONT}took a quick nap!{PARA}Ah, forget it!{BR}Let's battle!	没错，我就是水手。{PARA}我没有偷懒！{PARA}这间客舱空着，我只是稍微睡了一下！{PARA}啊，算了！来对战吧！	
+maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyBeatenText#1	1998e1a050	Sorry! It's all my{BR}fault!	对不起！都是我不好！	
+maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyAfterBattleText#1	67c702a59d	Being a sailor, I{BR}have to do phys-{CONT}ical labor. It's{CONT}exhausting!	当水手，就得干体力活。累死人了！	
+maps/FastShipCabins_NNW_NNE_NE.asm:GentlemanEdwardSeenText#1	7c2930af32	Oh, no. I've lost{BR}something that's{CONT}very important.	哦，不好。我弄丢了非常重要的东西。	
+maps/FastShipCabins_NNW_NNE_NE.asm:GentlemanEdwardBeatenText#1	de6f96f3aa	I… I can't find{BR}it…	找……找不到……	
+maps/FastShipCabins_NNW_NNE_NE.asm:BurglarCoreySeenText#1	7e688b4b26	Yeehaw!{BR}Lucky!	呀呼！真走运！	
+maps/FastShipCabins_NNW_NNE_NE.asm:BurglarCoreyBeatenText#1	7250cdf902	How unlucky!{BR}I lost!	真倒霉！我输了！	

@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/beverly_caller.asm:BeverlyMadeMonEvenCuterText#1	a99b9afa9d	I fancied up my{BR}{RAM:wStringBuffer4} and{PARA}made it even cuter{BR}than before!	我把我家{RAM:wStringBuffer4}打扮了一下，{PARA}比以前更可爱了！	
+data/phone/text/beverly_caller.asm:BeverlyDefeatedMonText#1	d5bedb7bc2	I happened to come{BR}across a wild{CONT}Snubbull recently.{PARA}My Snubbull, I{BR}assure you, was{PARA}far cuter than the{BR}wild one.	最近，我碰巧遇到了一只野生的布鲁。{PARA}我敢保证，我家布鲁可比那只野生的可爱多了。	
+data/phone/text/beverly_caller.asm:BeverlyLostAMonText#1	14abbd8d4c	I happened to see{BR}a wild Marill the{PARA}other day.{BR}Or so I thought.{PARA}A closer look{BR}showed it was{PARA}{RAM:wStringBuffer4}. I was{BR}quite miffed.	前几天，我还以为碰巧看到了一只野生的玛力露。{PARA}走近一看，原来是{RAM:wStringBuffer4}。{PARA}真叫人生气。	
+data/phone/text/beverly_caller.asm:BeverlyHangUpText#1	78a82d8ddf	You can expect a{BR}call from me.	我还会打给你的。	
+data/phone/text/beverly_caller.asm:BeverlyFoundItemText#1	5465d98655	My husband got{BR}some Nuggets.{PARA}If you'd like, you{BR}could have one as{PARA}thanks for helping{BR}me out.{PARA}I'll be at{BR}{RAM:wStringBuffer5}.{PARA}Please come see me{BR}when you can.	我先生得到了几颗金珠。{PARA}你帮过我的忙，愿意的话，送你一颗当谢礼。{PARA}我会在{RAM:wStringBuffer5}。{PARA}有空的时候，请来找我。	
+data/phone/text/beverly_caller.asm:BeverlyLetsChatAboutMonAgainText#1	5f4bd76424	Are your #mon{BR}in prime form?{PARA}Let's chat about{BR}#mon again.	你的宝可梦状态好吗？{PARA}下次再来聊聊宝可梦吧。	
+data/phone/text/beverly_caller.asm:BeverlyComePickUpText#1	5ac77cbe08	Pardon?{BR}Oh, the Nugget?{PARA}There's no need to{BR}hurry. Come see me{PARA}in {RAM:wStringBuffer5}{BR}when you can.	什么？哦，金珠啊？{PARA}不用着急。有空的时候，来{RAM:wStringBuffer5}找我就行。	

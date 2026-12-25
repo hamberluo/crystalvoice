@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.IntroText1#1	770f665fd5	Hi! I'm Neesha!{BR}I'm one of top four{PARA}trainers in Cela-{BR}don University.{PARA}We're known as the{BR}Celadon Four!{PARA}Want me to show{BR}you why we're so{CONT}famous?{PARA}Then let's battle!	你好！我是妮夏！玉虹大学最强的四名训练家之一。{PARA}大家叫我们“玉虹四人组”！{PARA}想知道我们为什么这么有名吗？{PARA}那就来对战吧！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.IntroText2#1	a85b5e72b9	Hi! I'm Neesha!{BR}I'm one of the{CONT}Celadon Four!{PARA}It looks like{BR}you've heard of us.{PARA}Then let's battle!	你好！我是妮夏！玉虹四人组的一员！{PARA}看来你听说过我们。{PARA}那就来对战吧！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.NoBattleText#1	f9d8294a9a	Not interested in{BR}a challenge?	没兴趣挑战我吗？	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.SeenText#1	42105fbcc1	We'll blow you{BR}away!	我们会让你大吃一惊的！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.BeatenText#1	705586d1cf	A painful loss…	输得好痛……	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.AfterText1#1	1c8a599f4d	You're a worthy{BR}opponent!{PARA}But you haven't{BR}seen everything{PARA}the Celadon Four{BR}can do.{PARA}Why don't you find{BR}the rest of us and{CONT}challenge them?	你是个值得较量的对手！{PARA}不过，玉虹四人组的本事你还没全见识到呢。{PARA}去把其他几个人也找出来，挑战他们吧？	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.AfterText2#1	faaa91f56f	So you beat all of{BR}the Celadon Four…{PARA}That's so cool!{PARA}Take this as a{BR}prize!	你把玉虹四人组全都打败了啊……{PARA}太帅了！{PARA}这是给你的奖品！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeNeeshaScript.FinalText#1	a5cfb934fc	It's not often that{BR}someone gives us{PARA}Celadon Four a{BR}real challenge.{PARA}I won't forget{BR}you, trainer!	能让我们玉虹四人组陷入苦战的人可不多。{PARA}我不会忘记你的，训练家！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeLassText#1	f23ac41073	Next month we're{BR}going on a trip{CONT}to Mt.Moon.{PARA}Maybe I'll see a{BR}Clefairy!	下个月我们要去月见山旅行。{PARA}说不定能看到皮皮！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeRichBoyText#1	3ae588a327	Have you ever{BR}wondered why{PARA}Ultra Balls have{BR}a yellow letter{CONT}H on the top?{PARA}It's because they{BR}were first called{CONT}Hyper Balls!	你有没有想过，高级球上面为什么有个黄色的H？{PARA}因为它最早叫作Hyper Ball！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeCooltrainerfText#1	75ad9972b2	#mon with{BR}reduced physical{PARA}strength instinct-{BR}ively attempt to{CONT}enter a # Ball.	体力下降的宝可梦，会本能地想要钻进精灵球里。	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeSuper_nerd1Text#1	4424e0ab14	What do you get if{BR}you cross a joke{PARA}with a rhetorical{BR}question?{PARA}………………………………	把冷笑话和反问句合在一起，会得到什么？{PARA}…………	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeSuper_nerd2Text#1	f42f167dea	I'm writing scripts{BR}for a game.{PARA}Do not said use{BR}asm!	我在给一个游戏写脚本。{PARA}千万别说了用汇编！	原文故意写得不通
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeBookshelf1Text#1	c9d3414280	It's stuffed full{BR}of copies of{CONT}#mon manga!	这里塞满了宝可梦漫画！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeBookshelf2.Text1#1	d8aa72a68d	This book has a{BR}secret compartment{PARA}where the pages{BR}should be!	这本书没有内页，里面是个暗格！	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeBookshelf2.Text2#1	b7ce663b93	Too bad--it's{BR}empty.	可惜，是空的。	
+maps/CeladonUniversityLounge.asm:CeladonUniversityLoungeComputer#1	51b634c12e	There's a player{BR}character running{PARA}around a 2D{BR}Celadon City.	画面上，主角正在2D的玉虹市里跑来跑去。	

@@ -12,7 +12,8 @@ A text is a run of text macros up to its end or up to something else, such as te
 {BR} next line, {CONT} scroll, {PARA} new page, {NEXT} and {NEXT1} two rows and one row down, {RAM:symbol},
 {NUM:symbol,bytes,digits}, {CALC:a sum for the assembler}, {SOUND:sfx}, {WAIT}, {PAUSE}, {DAY}, {PLURAL}, and {PLAYER} for <PLAYER> and so on.
 A translation only needs {PARA}: lines are filled and broken between words by themselves. A {BR} forces a break;
-where the next word would still have fitted, `check` asks for a note that starts with "break".
+where the next word would still have fitted, `check` asks for a note that starts with "break". A note that starts with
+"ok" says that a person has looked at the terms and the breaks, one with "whole" that the lines fit as they are.
 """
 import argparse
 import csv
@@ -30,7 +31,7 @@ import jieba
 import names as name_tables
 
 ROOT = Path(__file__).resolve().parents[2]
-SCOPE = "zh/text/scope-stage1.txt"
+SCOPE = "zh/text/scope.txt"
 FIELDS = ("key", "en_hash", "en", "zh", "note")
 FIRST_BANK, BANK_SIZE = 0x90, 0x4000
 ROW, PAGE_LINES = 18 * 8, 2
@@ -45,6 +46,12 @@ COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENE
 NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『(¥"
 # one page of two lines
 DESCRIPTIONS = ("data/abilities/descriptions.asm:", "data/items/descriptions.asm:", "data/moves/descriptions.asm:")
+# trainers' names that are also words, which `check` cannot tell apart
+ALSO_WORDS = set("Will Hope Rose April Joy Grace Faith Max French Mark Rob Pat Al Day Red Blue Green Yellow Buck Ray Max Rex "
+                 "Bill Al Day Kay Jay Mei En Li Lance Olive Holly Heather Brooke Victor Grant Dale Hall Miller Smith Boy boy "
+                 "Grunt Luna Dick Dean Sage Ginger Lily Iris Dent Rich Pierce Parker Carter Tucker Leaf Petrel Archer Piers "
+                 "Spin Sue Fox Lung Lang Rod Jack Major Troy Cal Ivy Earl Joe Charles Doug Frank Harry Gail Bridget Misty "
+                 "Chuck Karen Clair Finch Pete Josh Crystal Kim Nick Sid".split())
 PARTICLES = set("的地得了着过们吗呢吧啊呀啦嘛哦")
 LAYOUT = {*BREAK_BYTES, "PLURAL"}
 
@@ -96,11 +103,16 @@ def parse(path, source):
     texts, current, label, local, count = [], None, "", "", Counter()
     fresh = False  # right after a label, where even a `line` starts a text
     branch = None  # inside `if DEF(X)` within a text: whether this part is built
-    for i, line in enumerate(source.split("\n")):
+    opening = None  # the `if` that a text starts with
+    lines = source.split("\n")
+    for i, line in enumerate(lines):
         word, _, condition = split_comment(line).partition(" ")
-        if current and word == "if" and built(condition) is not None:
-            branch = built(condition)
-            continue
+        if (current or fresh) and word == "if" and built(condition) is not None:
+            inside = [split_comment(s).split(" ")[0] for s in lines[i + 1:i + 20]]
+            if current or "endc" in inside and all(w in BREAKS or w in ("text", "else") for w in inside[:inside.index("endc")]):
+                branch = built(condition)
+                opening = None if current else i
+                continue
         if branch is not None and word in ("else", "endc"):
             branch = not branch if word == "else" else None
             continue
@@ -138,7 +150,8 @@ def parse(path, source):
                 if macro in BREAKS and not starts:
                     continue  # the rest of a text that could not be read
                 count[label + local] += 1
-                current = Text(f"{path}:{label}{local}#{count[label + local]}", i)
+                current = Text(f"{path}:{label}{local}#{count[label + local]}", i if opening is None else opening)
+                opening = None
                 texts.append(current)
             current.en += piece
             current.last = i + 1
@@ -176,7 +189,13 @@ def read_scope(root, scope):
         line = line.split("#")[0].strip()
         if line:
             path, _, label = line.partition(":")
-            files.setdefault(path, []).append(label or "*")
+            if "*" in path:
+                for found in sorted(root.glob(path)):
+                    name = str(found.relative_to(root))
+                    if parse(name, found.read_text(encoding="utf-8")):
+                        files.setdefault(name, []).append(label or "*")
+            else:
+                files.setdefault(path, []).append(label or "*")
     return files
 
 
@@ -273,6 +292,11 @@ def layout(zh, words):
     return "{PARA}".join(pages)
 
 
+def finished(text, row, words):
+    """The translation as it is shown. A note that starts with "whole" keeps its lines as they are."""
+    return layout(row["zh"], words) if in_box(text) and not row["note"].startswith("whole") else row["zh"]
+
+
 def in_box(text):
     """Whether a text is for the speech box, not a layout of its own."""
     return text.key.startswith(DESCRIPTIONS) or "{NEXT}" not in text.en and "{NEXT1}" not in text.en
@@ -283,9 +307,9 @@ def glossary(root):
     path = root / "zh/glossary.tsv"
     terms = {r["en"]: r["zh"].split("/") for r in read_table(path)} if path.exists() else {}
     for r in name_tables.read(root):
-        if r["kind"] in ("mon", "item", "place", "person") and r["zh"]:
+        if r["kind"] in ("mon", "item", "place", "person") and r["zh"] and r["en"] not in ALSO_WORDS:
             terms.setdefault(r["en"], [r["zh"]])
-    return list(terms.items())
+    return sorted((t for t in terms.items() if re.search("[A-Za-z]", t[0])), key=lambda t: -len(t[0]))
 
 
 def glossary_words(root):
@@ -323,17 +347,19 @@ def problems(text, row, terms, words, has_glyph):
         forced = re.split(r"\{(?:BR|CONT)\}", page)
         for line, rest in zip(forced, forced[1:]):
             last = re.split(r"\{(?:BR|CONT)\}", layout(line, words))[-1]
-            if box and rest and not row["note"].startswith("break") and width(last + pieces(rest, words)[0]) <= ROW:
+            if box and rest and not row["note"].startswith(("break", "whole", "ok")) and width(last + pieces(rest, words)[0]) <= ROW:
                 yield f"breaks early, there is room after: {last}"
-    for line in re.split(r"\{(?:BR|CONT|PARA|NEXT|NEXT1)\}", layout(zh, words) if box else zh):
-        if width(line) > ROW:
+    for line in re.split(r"\{(?:BR|CONT|PARA|NEXT|NEXT1)\}", finished(text, row, words)):
+        if width(line) > ROW and not row["note"].startswith("whole"):
             yield f"too wide: {width(line)} px of {ROW}: {line}"
     missing = sorted({c for m, c in TOKEN.findall(zh) if c and c not in GAME_CHARS and not has_glyph(c)})
     if missing:
         yield f"the font has no {' '.join(missing)}"
+    if row["note"].startswith("ok"):
+        return
     plain = re.sub(r"\{[^}]*\}", " ", text.en)
-    for en, names in sorted(terms, key=lambda t: -len(t[0])):
-        if not re.search("[A-Za-z]", en):
+    for en, names in terms:
+        if en not in plain:
             continue
         plain, found = re.subn(rf"(?<![A-Za-z]){re.escape(en)}(?![a-z0-9]|'t)", " ", plain)
         if found and not any(n in zh for n in names):
@@ -424,12 +450,15 @@ def inject(root, glyphs):
         rows = {r["key"]: r for r in read_table(file)}
         source = (root / path).read_text(encoding="utf-8")
         lines = source.split("\n")
+        local = dict(re.findall(r"(?m)^DEF (\w+) EQU (.+)$", source))  # the map's own constants
         for t in reversed(parse(path, source)):
             row = rows.get(t.key)
             if not row or not row["zh"] or row["en_hash"] != t.hash:
                 continue
-            zh = layout(row["zh"], words) if in_box(t) else row["zh"]
+            zh = finished(t, row, words)
             body, size = assemble(zh, t.end, glyphs)
+            for name in set(re.findall(r"\w+", " ".join(re.findall(r"\{CALC:([^}]*)\}", zh)))) & local.keys():
+                asm.append(f"DEF {name} EQU {local.pop(name)}\n")
             if size > room:
                 bank, room = bank + 1, BANK_SIZE
                 asm.append(f'\nSECTION "Zh Text {bank:02x}", ROMX[$4000], BANK[${bank:02x}]\n')

@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/huey_callee.asm:HueyAnswerPhoneText#1	3dd009fb32	Yeah, this is{BR}{RAM:wStringBuffer3}.{PARA}Huh? What's up,{BR}{PLAYER}?	喂，我是{RAM:wStringBuffer3}。{PARA}嗯？怎么啦，{PLAYER}？	
+data/phone/text/huey_callee.asm:HueyAnswerPhoneDayText#1	82844302d9	Yeah, this is{BR}{RAM:wStringBuffer3}.{PARA}Huh? What's up{BR}{PLAYER}?	喂，我是{RAM:wStringBuffer3}。{PARA}嗯？{PLAYER}，怎么啦？	
+data/phone/text/huey_callee.asm:HueyAnswerPhoneNiteText#1	82844302d9	Yeah, this is{BR}{RAM:wStringBuffer3}.{PARA}Huh? What's up{BR}{PLAYER}?	喂，我是{RAM:wStringBuffer3}。{PARA}嗯？{PLAYER}，怎么啦？	
+data/phone/text/huey_callee.asm:HueyGreetText#1	ccac58392d	Yo, {PLAYER}!{BR}You awake?{PARA}It's me, {RAM:wStringBuffer3}!{BR}How's it going?	哟，{PLAYER}！醒了吗？{PARA}是我，{RAM:wStringBuffer3}！最近怎么样？	
+data/phone/text/huey_callee.asm:HueyGreetDayText#1	0902e69b71	Yo, {PLAYER}! You{BR}free right now?{PARA}It's me, {RAM:wStringBuffer3}!{BR}How's it going?	哟，{PLAYER}！现在有空吗？{PARA}是我，{RAM:wStringBuffer3}！最近怎么样？	
+data/phone/text/huey_callee.asm:HueyGreetNiteText#1	57cf1f2902	Yo, {PLAYER}!{BR}Were you asleep?{PARA}It's me, {RAM:wStringBuffer3}!{BR}How's it going?	哟，{PLAYER}！你睡了吗？{PARA}是我，{RAM:wStringBuffer3}！最近怎么样？	

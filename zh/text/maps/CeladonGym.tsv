@@ -1,0 +1,24 @@
+key	en_hash	en	zh	note
+maps/CeladonGym.asm:CeladonGymErikaScript.FightDone#1	8cbb759b82	It is Giga Drain.{PARA}It is a wonderful{BR}move that drains{PARA}half the damage it{BR}inflicts to heal{CONT}your #mon.{PARA}Please use it if{BR}it pleases you…	里面是终极吸取。{PARA}这是个很美妙的招式，{PARA}能吸取对手所受伤害的一半，来治疗你的宝可梦。{PARA}如果你喜欢的话，就请用吧……	
+maps/CeladonGym.asm:GenericTrainerLassMichelle#1	f49106a8af	I just got care-{BR}less, that's all!	我只是一时大意而已！	
+maps/CeladonGym.asm:GenericTrainerPicnickerTanya#1	63660649fe	Oh, look at all{BR}your Badges. No{PARA}wonder I couldn't{BR}win!	哦，看看你这么多徽章。难怪我赢不了！	
+maps/CeladonGym.asm:GenericTrainerBeautyJulia#1	647a999ae9	How do I go about{BR}becoming ladylike{CONT}like Erika?	怎样才能像莉佳那样淑女呢？	
+maps/CeladonGym.asm:GenericTrainerAroma_ladyDahlia#1	fe004ad2d1	Gloom releases a{BR}foul fragrance,{PARA}but Erika knows{BR}how to turn it{PARA}into a sweet{BR}perfume.	臭臭花会散发出难闻的味道，{PARA}不过莉佳知道，怎样把它变成香甜的香水。	
+maps/CeladonGym.asm:GenericTrainerTwinsJoandzoe1#1	1778349d85	Erika will get you{BR}back for us!	莉佳会替我们报仇的！	
+maps/CeladonGym.asm:GenericTrainerTwinsJoandzoe2#1	19a7a61887	Erika is much,{BR}much stronger!	莉佳要强得多得多！	
+maps/CeladonGym.asm:ErikaBeforeBattleText#1	0231ef0178	Erika: Hello…{BR}Lovely weather,{PARA}isn't it?{BR}It's so pleasant…{PARA}…I'm afraid I may{BR}doze off…{PARA}My name is Erika.{BR}I am the Leader of{CONT}Celadon Gym.{PARA}…Oh? All the way{BR}from Johto, you{CONT}say? How nice…{PARA}Oh. I'm sorry, I{BR}didn't realize{PARA}that you wished to{BR}challenge me.{PARA}Very well, but I{BR}shall not lose.	莉佳：你好……今天天气真好，对吧？真舒服啊……{PARA}……我怕是快要睡着了……{PARA}我的名字叫莉佳。是玉虹道馆的馆主。{PARA}……哦？你说，你是大老远从城都来的？真好啊……{PARA}哦，抱歉，我没有注意到，你是来挑战我的。{PARA}好的。不过，我可不会输的。	
+maps/CeladonGym.asm:ErikaBeatenText#1	d31b4fde34	Erika: Oh!{BR}I concede defeat…{PARA}You are remarkably{BR}strong…{PARA}I shall give you{BR}the Rainbow Badge…	莉佳：哦！我认输了……{PARA}你真是强得惊人……{PARA}我把彩虹徽章授予你……	
+maps/CeladonGym.asm:ErikaExplainTMText#1	05a13a33ed	Erika: That was a{BR}delightful match.{PARA}I felt inspired.{BR}Please, I wish you{CONT}to have this TM.	莉佳：真是一场愉快的对战。{PARA}我大受启发。请收下这个招式学习器吧。	
+maps/CeladonGym.asm:ErikaAfterBattleText#1	8f59776456	Erika: Losing{BR}leaves a bitter{CONT}aftertaste…{PARA}But knowing that{BR}there are strong{PARA}trainers spurs me{BR}to do better…	莉佳：输了，心里还是有些苦涩……{PARA}但知道世上有这么强的训练家，我就想更加努力……	
+maps/CeladonGym.asm:LassMichelleSeenText#1	d2e728f4e5	Do you think a{BR}girls-only Gym{CONT}is rare?	你觉得只有女孩子的道馆很少见吗？	
+maps/CeladonGym.asm:LassMichelleBeatenText#1	7783be39b8	Oh, bleah!	哦，讨厌！	
+maps/CeladonGym.asm:PicnickerTanyaSeenText#1	b214a3a438	Oh, a battle?{BR}That's kind of{CONT}scary, but OK!	哦，要对战？有点可怕，不过好吧！	
+maps/CeladonGym.asm:PicnickerTanyaBeatenText#1	482825a729	Oh, that's it?	哦，就这样？	
+maps/CeladonGym.asm:BeautyJuliaSeenText#1	6a0e0cdb81	Were you looking{BR}at these flowers{CONT}or at me?	你刚才是在看这些花，还是在看我？	
+maps/CeladonGym.asm:BeautyJuliaBeatenText#1	a6c5fa1506	How annoying!	真气人！	
+maps/CeladonGym.asm:Aroma_ladyDahliaSeenText#1	608194d6dd	There is an in-{BR}triguing scent{CONT}around you…	你身上有种让人好奇的香味……	
+maps/CeladonGym.asm:Aroma_ladyDahliaBeatenText#1	32c1906ced	The foul scent{BR}of defeat…	失败的难闻味道……	
+maps/CeladonGym.asm:TwinsJoandzoe1SeenText#1	306740b0aa	We'll show you{BR}#mon moves that{CONT}Erika taught us!	让你看看莉佳教我们的宝可梦招式！	
+maps/CeladonGym.asm:TwinsJoandzoe1BeatenText#1	92f0d1e77d	Oh… We lost…	哦……我们输了……	
+maps/CeladonGym.asm:TwinsJoandzoe2SeenText#1	a7b64404a4	We're going to{BR}protect Erika!	我们要保护莉佳！	
+maps/CeladonGym.asm:TwinsJoandzoe2BeatenText#1	b5ad61cf46	We couldn't win…	我们没能赢……	

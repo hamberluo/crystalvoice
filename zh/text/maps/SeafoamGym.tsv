@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+maps/SeafoamGym.asm:GenericTrainerScientistLowell#1	90b1456f32	We may be in a{BR}cave, but we{CONT}always do the{CONT}laundry.	我们虽然住在洞窟里，衣服可是天天洗的。	
+maps/SeafoamGym.asm:GenericTrainerScientistDennett#1	5b80b85539	Together with{BR}Blaine, we will{CONT}rebuild our Gym!	我们会和夏伯一起，重建道馆！	
+maps/SeafoamGym.asm:GenericTrainerSupernerdCary#1	fe46e92b41	Bitterness leads{BR}to improvement.	苦涩的滋味能使人进步。	
+maps/SeafoamGym.asm:TrainerScientistLinden.Script#1	38c5d51983	Not all scientists{BR}help the bad guys.	不是所有研究员都在帮坏人做事。	
+maps/SeafoamGym.asm:GenericTrainerSupernerdWaldo#1	5210093e82	Who in the world{BR}are you?	你到底是何方神圣？	
+maps/SeafoamGym.asm:GenericTrainerSupernerdMerle#1	e494d2bb7e	I failed to{BR}sense how strong{CONT}you are.	我没能感觉出你有多强。	
+maps/SeafoamGym.asm:SeafoamGymBlaineScript.FightDone#1	7c10db2e15	It's called Will-{BR}O-Wisp!{PARA}It weakens your{BR}foe by inflicting{CONT}a burn.{PARA}I did lose this{BR}time, but I'm going{CONT}to win next time.{PARA}When I rebuild my{BR}Cinnabar Gym,{PARA}we'll have to have{BR}a rematch.	这一招叫磷火！{PARA}能让对手灼伤，削弱它的力量。{PARA}这次我是输了，不过下次我一定会赢。{PARA}等我重建好红莲道馆，我们一定要再比一场。	
+maps/SeafoamGym.asm:SeafoamGymGuyScript#1	cdad46d8b3	Yo!{PARA}…Huh? It's over{BR}already?{PARA}Sorry, sorry!{PARA}Cinnabar Gym was{BR}gone, so I didn't{PARA}know where to find{BR}you.{PARA}But, hey, you're{BR}plenty strong even{PARA}without my advice.{BR}I knew you'd win!	哟！{PARA}……咦？已经打完了？{PARA}抱歉抱歉！{PARA}红莲道馆没了，我不知道该去哪里找你。{PARA}不过，就算没有我的建议，你也够强的了。{PARA}我就知道你会赢！	
+maps/SeafoamGym.asm:ScientistLowellSeenText#1	a785e1c426	This lab coat{BR}makes me feel{CONT}smarter for some{CONT}reason.	不知道为什么，{PARA}穿上这件白大褂，感觉自己变聪明了。	
+maps/SeafoamGym.asm:ScientistLowellBeatenText#1	6a36f6fb5b	A white lab coat{BR}is a researcher's{CONT}life.	白大褂就是研究者的生命。	
+maps/SeafoamGym.asm:ScientistDennettSeenText#1	012e239288	Blaine may have{BR}lost his Gym, but{CONT}he never gives up!	夏伯虽然失去了道馆，但他从来没有放弃！	
+maps/SeafoamGym.asm:ScientistDennettBeatenText#1	2151add51b	Blaine's persever-{BR}ance motivates me!	夏伯的毅力激励着我！	
+maps/SeafoamGym.asm:SupernerdCarySeenText#1	0eb5de0e67	Wow, a Gym in a{BR}cave like this?{PARA}I'd love to{BR}explore it.	哇，道馆居然在这样的洞窟里？{PARA}真想好好探索一番。	
+maps/SeafoamGym.asm:SupernerdCaryBeatenText#1	dc8d20c7a3	A bitter{BR}defeat…	苦涩的失败……	
+maps/SeafoamGym.asm:ScientistLindenSeenText#1	c74426b653	We lost the Gym on{BR}Cinnabar Island,{CONT}but we came here.	我们失去了红莲镇的道馆，但是我们来到了这里。	
+maps/SeafoamGym.asm:ScientistLindenBeatenText#1	d6c2ec7e12	We accept defeat{BR}gracefully…	我们坦然接受失败……	
+maps/SeafoamGym.asm:SupernerdWaldoSeenText#1	feedf8b4bb	I am collecting{BR}battle records.{PARA}Can you help me?	我正在收集对战记录。{PARA}能帮帮我吗？	
+maps/SeafoamGym.asm:SupernerdWaldoBeatenText#1	4097ccf15c	I didn't expect{BR}you to be so good!	没想到你这么厉害！	
+maps/SeafoamGym.asm:SupernerdMerleSeenText#1	f6566b7ad1	Ooh!{BR}You look easily{CONT}defeated!	哦！你看起来很好打败！	
+maps/SeafoamGym.asm:SupernerdMerleBeatenText#1	78ba5f96e1	Pardon me!	失敬失敬！	
+maps/SeafoamGym.asm:BlaineIntroText#1	eb5fac1696	Blaine: Waaah!{PARA}My Gym in Cinnabar{BR}burned down.{PARA}My fire-breathing{BR}#mon and I are{PARA}homeless because{BR}of the volcano.{PARA}Waaah!{PARA}But I'm back in{BR}business as a Gym{PARA}Leader here in{BR}this cave.{PARA}If you can beat{BR}me, I'll give you{CONT}a Badge.{PARA}Ha! You'd better{BR}have Burn Heal!	夏伯：呜哇啊啊！{PARA}我在红莲镇的道馆烧掉了。{PARA}都怪火山，我和我的喷火宝可梦都无家可归了。{PARA}呜哇啊啊！{PARA}不过，我在这个洞窟里重操旧业，又当上馆主了。{PARA}你要是能赢我，我就给你徽章。{PARA}哈！你最好带了灼伤药！	
+maps/SeafoamGym.asm:BlaineWinLossText#1	24321a25f2	Blaine: Awesome.{BR}I've burned out…{PARA}You've earned the{BR}Volcano Badge!	夏伯：真厉害。我已经燃烧殆尽了……{PARA}你赢得了深红徽章！	
+maps/SeafoamGym.asm:BlaineAfterBattleText#1	1b4ac11954	Here, I'll give you{BR}this, too.	来，这个也给你。	
+maps/SeafoamGym.asm:BlaineFightDoneText#1	df9afdcadf	Blaine: My fire{BR}#mon will be{PARA}even stronger.{BR}Just you watch!	夏伯：我的火宝可梦会变得更强。{PARA}你就等着瞧吧！	
+maps/SeafoamGym.asm:SeafoamGymGuyWinText2#1	258b223673	A #mon Gym can{BR}be anywhere as{PARA}long as the Gym{BR}Leader is there.{PARA}There's no need{BR}for a building.	只要馆主在，不管什么地方都可以是宝可梦道馆。{PARA}根本不需要建筑。	

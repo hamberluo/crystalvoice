@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/PewterPokeCenter1F.asm:PokemonJournalBrockScript#1	e594785c09	#mon Journal{PARA}Special Feature:{BR}Leader Brock!{PARA}Brock rarely{BR}laughs, but is{PARA}said to be unable{BR}to stop if he{CONT}starts.	宝可梦日志{PARA}本期专题：馆主小刚！{PARA}小刚很少笑，但据说一笑起来就停不下来。	
+maps/PewterPokeCenter1F.asm:PewterJigglypuffText#1	cf61d9466b	Jigglypuff:{BR}♪ Puu pupuu. ♪	胖丁：♪噗噗噜噗。♪	
+maps/PewterPokeCenter1F.asm:PewterPokeCenter1FTeacherText#1	2bf424c89f	…Yeah, and the{BR}Gym in Cinnabar's{PARA}gone. I was really{BR}amazed.{PARA}…Yes? I'm on the{BR}phone. Go away!	……对啊，红莲的道馆没了，真把我吓了一跳。{PARA}……嗯？我在打电话呢。走开！	
+maps/PewterPokeCenter1F.asm:PewterPokeCenter1FChildText#1	10d042efc6	Most #mon get{BR}drowsy if they{PARA}hear a Jigglypuff{BR}singing.{PARA}There are several{BR}moves that can be{PARA}used only while a{BR}#mon is asleep.	大部分宝可梦听到胖丁唱歌，都会昏昏欲睡。{PARA}有几种招式，只有在宝可梦睡着的时候才能使用。	

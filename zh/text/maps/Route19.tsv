@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/Route19.asm:GenericTrainerSwimmerfDawn#1	e8dff86fea	It's a quick swim{BR}between Fuchsia{PARA}and Seafoam Is-{BR}lands…{PARA}Sheesh, some big{BR}man my boyfriend{CONT}is! What a wimp!	从浅红市到双子岛，一下子就能游到嘛……{PARA}真是的，我男朋友还说自己多了不起呢！真没用！	
+maps/Route19.asm:GenericTrainerSwimmermTucker#1	7da20ba775	I… asked my girl-{BR}friend to swim to{CONT}Fuchsia… Gasp…	我……让女朋友游到浅红市……{PARA}呼……呼……	
+maps/Route19.asm:GenericTrainerSwimmermJerome#1	3deb80e180	I might be bad at{BR}swimming, but I{CONT}love the sea.	我虽然不太会游泳，但是最喜欢大海了。	
+maps/Route19.asm:GenericTrainerSwimmermHarold#1	de7fb3037f	At night, the sea{BR}turns black. It{PARA}feels like it will{BR}swallow you up.	到了晚上，大海会变得漆黑一片。{PARA}感觉就像要把人吞进去一样。	
+maps/Route19.asm:GenericTrainerCosplayerBrooke#1	1f25b78397	I made this outfit{BR}for a fancy dress{CONT}party, but I love{PARA}it so much that I{BR}wear it elsewhere{CONT}too.	这套衣服本来是为化装舞会做的，{PARA}可我太喜欢了，去别的地方也会穿。	
+maps/Route19.asm:Route19Fisher1Script#1	86440445e2	I'm all sweaty.{BR}Time for a swim!	出了一身汗。去游个泳吧！	
+maps/Route19.asm:Route19Fisher2Script#1	422e3e59a4	The roadwork is{BR}finally finished.{PARA}Now I can go{BR}fishing again.	道路施工终于结束了。{PARA}我又可以钓鱼了。	
+maps/Route19.asm:SwimmerfDawnSeenText#1	1fb959c339	I'm disgusted by{BR}wimpy people!	软弱的人最讨厌了！	
+maps/Route19.asm:SwimmerfDawnBeatenText#1	2ec8e04523	I could beat you{BR}at swimming…	比游泳的话，我能赢你……	
+maps/Route19.asm:SwimmermTuckerSeenText#1	a554177d0c	Pant, pant…{BR}Just… a little…{PARA}farther… to…{BR}Fuchsia…	呼、呼……就差……一点点……{PARA}就到……浅红市了……	
+maps/Route19.asm:SwimmermTuckerBeatenText#1	2db07e7f78	I'm drowning!	我要淹死了！	
+maps/Route19.asm:SwimmermJeromeSeenText#1	7ad9e4ba6f	Swimming?{BR}I'm lousy at it.{PARA}I'm just splashing{BR}around in these{CONT}shallow waters.	游泳？我可不行。{PARA}我只是在浅水里扑腾几下而已。	
+maps/Route19.asm:SwimmermJeromeBeatenText#1	0f96c6c425	I thought I could{BR}win.	我还以为能赢呢。	
+maps/Route19.asm:SwimmermHaroldSeenText#1	5fc56634bc	Have you ever gone{BR}swimming in the{CONT}sea at night?	你在夜晚的大海里游过泳吗？	
+maps/Route19.asm:SwimmermHaroldBeatenText#1	2f6cc5484f	Glub…	咕噜……	
+maps/Route19.asm:CosplayerBrookeSeenText#1	92aab0189b	Dressing up is{BR}such fun!	打扮起来真开心！	
+maps/Route19.asm:CosplayerBrookeBeatenText#1	7686576d81	You'd better not{BR}have damaged my{CONT}costume!	你最好没把我的衣服弄坏！	
+maps/Route19.asm:Route19Fisher1Text#1	a0601e41e2	Sorry. This road{BR}is closed for{CONT}construction.{PARA}If you want to get{BR}to Cinnabar, you'd{PARA}better go south{BR}from Pallet Town.	不好意思，这条路正在施工，禁止通行。{PARA}想去红莲镇的话，最好从真新镇往南走。	
+maps/Route19.asm:Route19EngineerText1#1	99ec9e78ed	Who knows how long{BR}it would take to{CONT}move this boulder…	谁知道搬走这块巨石要花多久啊……	
+maps/Route19.asm:Route19SignText#1	f981363e81	Route 19{PARA}Fuchsia City -{BR}Seafoam Islands	19号水路{PARA}浅红市～双子岛	
+maps/Route19.asm:CarefulSwimmingSignText#1	b4f9c13e39	Please be careful{BR}if you are swim-{CONT}ming to Seafoam{CONT}Islands.{PARA}Fuchsia Police	游往双子岛的人，请务必小心。{PARA}浅红市警察局	

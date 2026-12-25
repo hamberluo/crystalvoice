@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/brent_overworld.asm:BrentAskNumber1Text#1	ea257a38bd	By the way, you're{BR}a #Maniac{PARA}I can tell.{BR}Yes, you are.{PARA}But your knowledge{BR}is shallow still!{PARA}Do you know Bill?{BR}He's an incredible{PARA}#Maniac.{BR}I revere him.{PARA}I'll teach you all{BR}I know about Bill,{PARA}so leave me your{BR}phone number.	话说回来，你也是个怪兽狂。{PARA}我看得出来，没错的。{PARA}不过，你懂得还太少！{PARA}你知道正辉吗？{PARA}他是个了不起的怪兽狂。我很崇拜他。{PARA}我把正辉的事全都告诉你，{PARA}所以，把你的电话号码留给我吧。	
+data/phone/text/brent_overworld.asm:BrentAskNumber2Text#1	2ee0810148	I'll teach you all{BR}I know about Bill,{PARA}so leave me your{BR}phone number.	我把正辉的事全都告诉你，{PARA}所以，把你的电话号码留给我吧。	
+data/phone/text/brent_overworld.asm:BrentNumberAcceptedText#1	31b0364b85	Bill--he's more{BR}than amazing!{PARA}To be a #Maniac{BR}like him someday…{PARA}That's my dream.	正辉啊，他不是一般的了不起！{PARA}总有一天，我也要成为他那样的怪兽狂……{PARA}这就是我的梦想。	
+data/phone/text/brent_overworld.asm:BrentNumberDeclinedText#1	fb6a758d90	You're going to{BR}regret it…{PARA}And I won't care…	你会后悔的……{PARA}到时候我可不管……	
+data/phone/text/brent_overworld.asm:BrentPhoneFullText#1	ddd4ca4507	Huh? Your phone{BR}list's full.{PARA}A #Maniac has{BR}to be more tidy!	嗯？你的电话簿满了。{PARA}当怪兽狂，可得好好整理才行！	
+data/phone/text/brent_overworld.asm:BrentRematchText#1	8da93705f7	I've been waiting.{PARA}Look, check out my{BR}#mon!	我等你很久了。{PARA}你看，这就是我的宝可梦！	

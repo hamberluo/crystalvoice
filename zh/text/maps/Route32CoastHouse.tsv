@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/Route32CoastHouse.asm:GourmetManiacScript#1	9d90a2c0dd	Merci! Thank you!{PARA}With this, I can{BR}create something{CONT}superb.	Merci！谢谢！{PARA}有了这个，我就能做出极品美味。	
+maps/Route32CoastHouse.asm:GourmetManiacScript.GreetingText#1	0d642974e2	Hi there! I am{BR}a gourmet Baker!{PARA}I cook wonderful{BR}dishes with only{CONT}the finest of{CONT}ingredients!{PARA}Do you have any{BR}ingredients to{CONT}sell me?	你好！我是一名美食面包师！{PARA}只用最上等的食材，烹制最美妙的料理！{PARA}你有没有食材可以卖给我？	
+maps/Route32CoastHouse.asm:GourmetManiacScript.OfferText#1	51a1bce0da	Oh, it smells so{BR}good!{PARA}Would you accept{BR}¥{NUM:hMoneyTemp,3,7} for it?	哦，好香啊！{PARA}¥{NUM:hMoneyTemp,3,7}卖给我，可以吗？	
+maps/Route32CoastHouse.asm:GourmetManiacScript.WrongItemText#1	5611e64847	Hmmm… This is not{BR}quite what I'm{CONT}looking for.	唔……这不是我想要的东西。	
+maps/Route32CoastHouse.asm:GourmetManiacScript.NoItemText#1	39dafab73f	Aww… Well,{BR}that's OK.	哎……好吧，没关系。	

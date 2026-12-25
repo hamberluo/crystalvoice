@@ -53,7 +53,8 @@ ZhDex_Exit::
 	xor a
 	ld [wZhSummary], a
 	ld [wZhHighStart], a
-	farjp ZhBringPoolBack
+	farcall ZhBringPoolBack
+	farjp ZhRedrawHudNames
 
 ZhDex_Print:
 ; Place the strings of a list of (coords, string).

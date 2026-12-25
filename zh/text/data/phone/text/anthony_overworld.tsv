@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/anthony_overworld.asm:AnthonyAskNumber1Text#1	0f160484a6	By the way, I'm a{BR}Hiker, so I often{PARA}go to mountains{BR}and caves.{PARA}I occasionally see{BR}rare #mon.{PARA}I could call you{BR}the next time I{CONT}see one.{PARA}Feel like swapping{BR}phone numbers?	对了，我是登山男，经常往山里和洞窟里跑。{PARA}有时候会看到稀有的宝可梦。{PARA}下次看到了，我可以打电话告诉你。{PARA}要不要交换电话号码？	
+data/phone/text/anthony_overworld.asm:AnthonyAskNumber2Text#1	bf91139349	I could call you{BR}when I see some{CONT}rare #mon.{PARA}Feel like swapping{BR}phone numbers?	看到稀有的宝可梦，我可以打电话告诉你。{PARA}要不要交换电话号码？	
+data/phone/text/anthony_overworld.asm:AnthonyNumberAcceptedText#1	1a4d2ef627	Be patient. I'll{BR}find some rare{CONT}#mon for you!	耐心等着吧。我会帮你找到稀有的宝可梦！	
+data/phone/text/anthony_overworld.asm:AnthonyNumberDeclinedText#1	7da6658d86	You're cold. I may{BR}as well head to{CONT}the mountains…	真冷淡啊。我还是回山里去吧……	
+data/phone/text/anthony_overworld.asm:AnthonyPhoneFullText#1	07054adffd	Your phone's full.{PARA}It can't register{BR}my phone number.	你的电话簿满了。{PARA}存不了我的号码。	
+data/phone/text/anthony_overworld.asm:AnthonyRematchText#1	bd8ada7799	All righty, then!{PARA}My #mon and I{BR}are raring to go!	好嘞！{PARA}我跟我的宝可梦都干劲十足！	

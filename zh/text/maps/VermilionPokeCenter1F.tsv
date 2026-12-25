@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/VermilionPokeCenter1F.asm:PokemonJournalLtSurgeScript#1	3edcfd2ae7	#mon Journal{PARA}Special Feature:{BR}Leader Lt.Surge!{PARA}Lt.Surge is rumor-{BR}ed to have been a{PARA}pilot while home{BR}in America.{PARA}He used the elec-{BR}tricity generated{PARA}by #mon to pow-{BR}er his plane.	宝可梦日志{PARA}本期专题：馆主马志士！{PARA}据说马志士在美国老家的时候，是一名飞行员。{PARA}他用宝可梦发的电，来驱动自己的飞机。	
+maps/VermilionPokeCenter1F.asm:VermilionPokeCenter1FSightseerMScript#1	68d9b073b2	A sleeping #mon{BR}is lying in front{CONT}of Diglett's Cave.{PARA}It's a fantastic{BR}opportunity to get{PARA}it, but how do you{BR}wake it up?	有只宝可梦躺在地鼠洞穴前面睡觉。{PARA}这是捉到它的大好机会，可是要怎么叫醒它呢？	
+maps/VermilionPokeCenter1F.asm:VermilionPokeCenter1FSightseerMScript.SnorlaxText#1	ba6d06d529	There used to be a{BR}sleeping #mon{PARA}lying in front of{BR}Diglett's Cave.{PARA}But it seems to{BR}have disappeared.	以前有只宝可梦躺在地鼠洞穴前面睡觉。{PARA}不过，它好像已经不见了。	
+maps/VermilionPokeCenter1F.asm:VermilionPokeCenter1FSailorText#1	3204c50fa6	The Fast Ship is a{BR}great place to{PARA}meet and battle{BR}trainers.	高速船是结识训练家、跟他们对战的好地方。	
+maps/VermilionPokeCenter1F.asm:VermilionPokeCenter1FBugCatcherText#1	2ee485527d	Oh? You have some{BR}Badges I've never{CONT}seen before.{PARA}Oh, I get it. You{BR}got them in Johto.	咦？你有几枚我从没见过的徽章。{PARA}哦，我懂了。是在城都拿到的吧。	

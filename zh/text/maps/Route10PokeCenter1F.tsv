@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/Route10PokeCenter1F.asm:PokemonJournalAgathaScript#1	70e37daa46	#mon Journal{PARA}Special Feature:{BR}Ex-Elite Agatha!{PARA}In their youth,{BR}Agatha and Prof.{CONT}Oak were rivals{PARA}who vied for supr-{BR}emacy as trainers.	宝可梦日志{PARA}本期专题：前四天王菊子！{PARA}菊子和大木博士年轻时是劲敌，{PARA}两人作为训练家，争夺过霸主之位。	
+maps/Route10PokeCenter1F.asm:Route10PokeCenter1FGymGuyScript#1	75ce3bdddc	The Power Plant's{BR}Manager is looking{PARA}for a strong #-{BR}mon trainer.{PARA}He needs help{BR}getting back{PARA}something that{BR}was stolen.	无人发电厂的厂长，在找一位厉害的宝可梦训练家。{PARA}他有样东西被偷了，需要人帮忙找回来。	
+maps/Route10PokeCenter1F.asm:Route10PokeCenter1FGymGuyScript.Text2#1	70288a35cc	I hear Team Rocket{BR}got back together{PARA}in Johto but fell{BR}apart right away.{PARA}I didn't know any-{BR}thing about that.	听说火箭队在城都重新集结，可是很快就散了。{PARA}我一点都不知道有这回事。	
+maps/Route10PokeCenter1F.asm:Route10PokeCenter1FGentlemanText#1	28bf5c040c	A #mon Center{BR}near a cave?{PARA}That's mighty{BR}convenient.	洞窟附近就有宝可梦中心？{PARA}真是太方便了。	
+maps/Route10PokeCenter1F.asm:Route10PokeCenter1FCooltrainerfText#1	3124d5955e	When you go out-{BR}side, you can see{PARA}the roof of a big{BR}building.{PARA}That's the Power{BR}Plant.	到外面去，能看到一座大房子的屋顶。{PARA}那就是无人发电厂。	

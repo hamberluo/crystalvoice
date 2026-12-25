@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/GoldenrodFlowerShop.asm:FlowerShopTeacherScript.SellMulch#1	39816820c7	Please come again!	欢迎下次再来！	
+maps/GoldenrodFlowerShop.asm:FlowerShopTeacherScript.Done#1	0f58a18d21	Thank you!{BR}Please come again!	谢谢惠顾！欢迎下次再来！	
+maps/GoldenrodFlowerShop.asm:FlowerShopTeacherScript.NotEnoughMoney#1	57339c23d9	Well… Excuse me,{BR}but you're short{CONT}of money.	那个……不好意思，你的钱不够哦。	
+maps/GoldenrodFlowerShop.asm:FlowerShopFloriaScript#1	81e50f3b71	So that jiggly{BR}tree really was a{CONT}#mon!	原来那棵扭来扭去的树，真的是宝可梦呀！	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text#1	d55b833ccb	Have you seen that{BR}wiggly tree that's{PARA}growing on Route{BR}36?{PARA}My little sister{BR}got all excited{PARA}and went to see{BR}it…{PARA}I'm worried… Isn't{BR}it dangerous?	36号道路上长着一棵扭来扭去的树，你见过吗？{PARA}我妹妹兴冲冲地跑去看了……{PARA}真担心……会不会有危险啊？	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopTeacherStopMySisterText#1	002a6f33b8	My little sister{BR}got all excited{PARA}and went to see{BR}the wiggly tree…{PARA}I'm worried… Can{BR}you please stop{PARA}her from getting{BR}hurt by it?	我妹妹兴冲冲地跑去看那棵扭来扭去的树了……{PARA}真担心……能不能请你拦住她，别让她受伤？	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText#1	a389c861d7	Do you want to{BR}borrow the water{PARA}bottle too?{BR}I don't want you{PARA}doing anything{BR}dangerous with it.	你也想借洒水壶吗？{PARA}我可不希望你拿它去做危险的事。	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopTeacherBetterThanWhitneyText#1	859ee76e1a	Oh, you're better{BR}than Whitney.{PARA}Do you know about{BR}that wiggly tree?{PARA}If you wet it with{BR}a water bottle, it{CONT}attacks.{PARA}But since you{BR}have some Badges,{CONT}you should be OK.	哦，你比小茜还厉害呀。{PARA}你知道那棵扭来扭去的树吗？{PARA}用洒水壶给它浇水，它就会扑过来。{PARA}不过你有几枚徽章，应该没问题。	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopTeacherHeresTheSquirtbottleText#1	a5c4376d6d	Oh, you're better{BR}than Whitney…{PARA}You'll be OK,{BR}then. Here's my{CONT}water bottle!	哦，你比小茜还厉害呀……{PARA}那就没问题了。来，这是我的洒水壶！	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopTeacherDontDoAnythingDangerousText#1	22e2fdb19a	Don't do anything{BR}too dangerous!	不要做太危险的事哦！	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText#1	ce28ee52cb	When I told my sis{BR}about the jiggly{PARA}tree, she told me{BR}it's dangerous.{PARA}If I beat Whitney,{BR}I wonder if she'll{PARA}lend me her water{BR}bottle…	我跟姐姐说起那棵扭来扭去的树，{PARA}她说很危险。{PARA}要是我打败了小茜，她会不会把洒水壶借给我呢……	
+maps/GoldenrodFlowerShop.asm:GoldenrodFlowerShopFloriaYouBeatWhitneyText#1	6e796a2b6c	Wow, you beat{BR}Whitney? Cool!{PARA}Maybe you can take{BR}care of the jiggly{CONT}tree.{PARA}You'll just need a{BR}water bottle like{CONT}my sis has.	哇，你打败了小茜？好厉害！{PARA}说不定你能解决那棵扭来扭去的树。{PARA}只要有我姐姐那样的洒水壶就行了。	
+maps/GoldenrodFlowerShop.asm:WoukdYouLikeMulchText#1	aea3273b1c	Care to buy some{BR}Mulch?{PARA}It makes Berries{BR}grow faster!	要不要买点肥料？{PARA}用了它，树果会长得更快哦！	
+maps/GoldenrodFlowerShop.asm:NoRoomForMulchText#1	49b2f1cac4	Oh no, your Bag{BR}is full!	哎呀，你的包包满了！	
+maps/GoldenrodFlowerShop.asm:DescribeMulchText#1	ca470f06ff	Our Mulch is a{BR}mix of high-qual-{PARA}ity soil and #-{BR}mon's… er… you{PARA}know. It's full{BR}of nutrients!	我们的肥料，是用优质的泥土，{PARA}加上宝可梦的……呃……那个，你懂的。{PARA}反正养分十足！	
+maps/GoldenrodFlowerShop.asm:FlowerShopGentlemanText#1	da16e7a9bd	I've been working{BR}late a lot recent-{CONT}ly, so I'm buying{PARA}some flowers for{BR}my wife.	最近老是加班，所以我想给太太买些花。	

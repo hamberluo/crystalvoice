@@ -1,0 +1,16 @@
+key	en_hash	en	zh	note
+maps/Route49.asm:Route49LadyText#1	291cada807	Look at the grass{BR}and trees here!{PARA}Valencia is full{BR}of unique flora.	你看这里的花草树木！{PARA}瓦伦西亚岛上，到处都是独特的植物。	
+maps/Route49.asm:Route49YoungsterText#1	d23f097113	This landscape{BR}makes me feel like{PARA}an adventurer in{BR}the middle of the{CONT}jungle!	看着这里的风景，我感觉自己就像丛林深处的探险家！	
+maps/Route49.asm:GenericTrainerSightseermHari#1	5c986ec5a1	I've been traveling{BR}a lot just to meet{PARA}every #mon{BR}Prof.{PARA}Wanna see the pho-{BR}tos I took?	为了拜访每一位宝可梦博士，我一直在到处旅行。{PARA}想看看我拍的照片吗？	
+maps/Route49.asm:GenericTrainerSightseermHari.SeenText#1	e9342587de	Hey! I came here{BR}to meet Prof.Ivy!	嗨！我是来这里见内木博士的！	
+maps/Route49.asm:GenericTrainerSightseermHari.BeatenText#1	f508c2223d	What? You already{BR}know her?	什么？你已经认识她了？	
+maps/Route49.asm:GenericTrainerTamerJordan#1	0cbc217475	How did you tame{BR}your #mon so{CONT}well?{PARA}They're strong,{BR}but calm at the{CONT}same time.	你是怎么把宝可梦驯得这么好的？{PARA}它们既强大，又沉稳。	
+maps/Route49.asm:GenericTrainerTamerJordan.SeenText#1	36a6cd3e3b	Be careful! #-{BR}mon here can be{CONT}really wild!	小心！这里的宝可梦可能会很野哦！	
+maps/Route49.asm:GenericTrainerTamerJordan.BeatenText#1	64dd423762	Whoa! Looks like{BR}yours are wilder.	哇！看来你的宝可梦更野。	
+maps/Route49.asm:GenericTrainerAromaLadyPeony#1	2253c84ca9	My Bellossom loves{BR}living on this{PARA}peaceful little{BR}island.	我的美丽花最喜欢这座宁静的小岛了。	
+maps/Route49.asm:GenericTrainerAromaLadyPeony.SeenText#1	eb1e9356a6	Do you want to see{BR}my Bellossom?	想看看我的美丽花吗？	
+maps/Route49.asm:GenericTrainerAromaLadyPeony.BeatenText#1	f81c71e16a	Aww… Bellossom{BR}didn't want to{CONT}battle…	哎呀……美丽花不想对战呢……	
+maps/Route49.asm:GenericTrainerGuitaristmGeddy#1	e8b7e8e72b	You think that I'm{BR}playing a guitar?{CONT}Wrong!{PARA}It's a 6-string{BR}bass.	你以为我弹的是吉他？错！{PARA}这是六弦贝斯。	
+maps/Route49.asm:GenericTrainerGuitaristmGeddy.SeenText#1	99bf47cdc0	It seems to me I{BR}could live my life{PARA}a lot better than{BR}I think I am…{PARA}I guess that's why{BR}they call me…{PARA}They call me the{BR}working man!	我总觉得，我的日子应该能过得更好些……{PARA}大概就是因为这样，人们才叫我……{PARA}叫我打工人！	
+maps/Route49.asm:GenericTrainerGuitaristmGeddy.BeatenText#1	769ae53863	Good battle!{BR}I may write a{CONT}song about it.	打得不错！说不定我会把它写成一首歌。	
+maps/Route49.asm:Route49SignText#1	402dc37256	Route 49{BR}Valencia Island	49号道路{PARA}瓦伦西亚岛	

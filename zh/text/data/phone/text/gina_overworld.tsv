@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/gina_overworld.asm:GinaAskNumber1Text#1	cb10e3749c	Whenever I see a{BR}strong trainer, I{PARA}want to be their{BR}cheerleader.{PARA}When I'm on my{BR}walk, I sometimes{CONT}pick up items.{PARA}If I get anything,{BR}you can have it!{PARA}Want to give me{BR}your number?{PARA}I'll call as soon{BR}as I get anything.	看到厉害的训练家，我就想给对方加油。{PARA}我散步的时候，有时会捡到道具。{PARA}捡到了什么，就送给你！{PARA}要不要把你的电话号码给我？{PARA}一有东西，我就打给你。	
+data/phone/text/gina_overworld.asm:GinaAskNumber2Text#1	d6a28f80aa	If I find an item,{BR}you can have it!{PARA}Want to give me{BR}your number?	找到了道具，就送给你！{PARA}要不要把你的电话号码给我？	
+data/phone/text/gina_overworld.asm:GinaNumberAcceptedText#1	57db90ed42	I'll call as soon{BR}as I get anything!	一有东西，我就打给你！	
+data/phone/text/gina_overworld.asm:GinaNumberDeclinedText#1	ab1bc099f4	Is that so? Well,{BR}I'll still be{CONT}rooting for you!	这样啊。没关系，我还是会给你加油的！	
+data/phone/text/gina_overworld.asm:GinaPhoneFullText#1	43c5852201	But your phone is{BR}all filled up!	可是，你的电话簿全满了呀！	
+data/phone/text/gina_overworld.asm:GinaRematchText#1	d978123aa6	I've been waiting!{PARA}I've gotten a bit{BR}better at this!	我一直在等你呢！{PARA}我比以前厉害一点了哦！	
+data/phone/text/gina_overworld.asm:GinaGiftText#1	6ff7aa80d3	So you're finally{BR}here!{PARA}I think this will{BR}make you happy.	你终于来了！{PARA}收到这个，你应该会高兴的。	
+data/phone/text/gina_overworld.asm:GinaPackFullText#1	2550831f1d	Your Bag looks{BR}completely full.{PARA}I'll have to hold{BR}on to this.	你的包包好像全塞满了。{PARA}只好先由我保管了。	

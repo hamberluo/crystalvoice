@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/CeladonHomeDecorStore4F.asm:BigDollClerkNoMoneyScript#1	05b7b15103	Clerk: You can't{BR}afford it!	店员：你的钱不够！	
+maps/CeladonHomeDecorStore4F.asm:BigLaprasDollScript#1	97ef5d208d	Big Lapras Doll{BR}was sent home.	大拉普拉斯玩偶送到家里了。	
+maps/CeladonHomeDecorStore4F.asm:BigSnorlaxDollScript#1	40d814258a	Big Snorlax Doll{BR}was sent home.	大卡比兽玩偶送到家里了。	
+maps/CeladonHomeDecorStore4F.asm:BigOnixDollScript#1	3be6d5ca09	Big Onix Doll{BR}was sent home.	特大岩蛇玩偶送到家里了。	
+maps/CeladonHomeDecorStore4F.asm:BigDollClerkText#1	5062a6ea56	Aren't our jumbo{BR}dolls impressive?{PARA}They're so big,{BR}we can barely fit{CONT}them in the room.	我们的特大玩偶很了不起吧？{PARA}太大了，差点就摆不进这个房间。	
+maps/CeladonHomeDecorStore4F.asm:BigDollClerkNoSaleText#1	29980b716e	Clerk: Well, if{BR}you say so.	店员：好吧，你说了算。	
+maps/CeladonHomeDecorStore4F.asm:BigDollClerkSellLaprasText#1	77a9c5cc4a	Clerk: You like{BR}the Lapras doll?{PARA}It'll cost you{BR}¥300,000.	店员：你喜欢拉普拉斯玩偶吗？{PARA}价格是¥300,000。	
+maps/CeladonHomeDecorStore4F.asm:BigDollClerkSellSnorlaxText#1	fbfc06e8f4	Clerk: You like{BR}the Snorlax doll?{PARA}It'll cost you{BR}¥200,000.	店员：你喜欢卡比兽玩偶吗？{PARA}价格是¥200,000。	
+maps/CeladonHomeDecorStore4F.asm:BigDollClerkSellOnixText#1	75d3e8fbbf	Clerk: You like{BR}the Onix doll?{PARA}It'll cost you{BR}¥250,000.	店员：你喜欢大岩蛇玩偶吗？{PARA}价格是¥250,000。	
+maps/CeladonHomeDecorStore4F.asm:BoughtBigLaprasDollText#1	8ee17967fc	{PLAYER} bought{BR}Big Lapras Doll.	{PLAYER}买了大拉普拉斯玩偶。	
+maps/CeladonHomeDecorStore4F.asm:BoughtBigSnorlaxDollText#1	9915b88e84	{PLAYER} bought{BR}Big Snorlax Doll.	{PLAYER}买了大卡比兽玩偶。	
+maps/CeladonHomeDecorStore4F.asm:BoughtBigOnixDollText#1	289ee70a97	{PLAYER} bought{BR}Big Onix Doll.	{PLAYER}买了特大岩蛇玩偶。	
+maps/CeladonHomeDecorStore4F.asm:BigLaprasDollText#1	ce58626977	It's a jumbo-size{BR}Lapras Doll!	是特大的拉普拉斯玩偶！	
+maps/CeladonHomeDecorStore4F.asm:BigSnorlaxDollText#1	6d263a4481	It's a jumbo-size{BR}Snorlax Doll!	是特大的卡比兽玩偶！	
+maps/CeladonHomeDecorStore4F.asm:BigOnixDollText#1	b69f5cc388	It's a jumbo-size{BR}Onix Doll!	是特大的大岩蛇玩偶！	
+maps/CeladonHomeDecorStore4F.asm:CeladonHomeDecorStore4FDirectoryText#1	0c873a6078	A Stuffed{BR}Companion!{PARA}4F: Jumbo Dolls	毛茸茸的好伙伴！{PARA}4F：特大玩偶	ok stuffed

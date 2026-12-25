@@ -1,0 +1,32 @@
+key	en_hash	en	zh	note
+maps/Route15.asm:GenericTrainerTeacherColette#1	449192d59f	Before I became a{BR}teacher, I used to{PARA}forget a lot of{BR}things.	当老师以前，我也老是忘东忘西。	
+maps/Route15.asm:TrainerTeacherHillary.Script#1	38408bd90b	Studying is impor-{BR}tant, but exercise{CONT}is just as vital.	学习固然重要，运动也一样不能少。	
+maps/Route15.asm:GenericTrainerSchoolboyKipp#1	b38cc3c87c	My mom worries so{BR}much about me, I{PARA}have to phone her{BR}all the time.	妈妈总是很担心我，所以我得经常给她打电话。	
+maps/Route15.asm:GenericTrainerSchoolboyTommy#1	5d3158dcbb	Sayonara! I just{BR}learned that in my{CONT}Japanese class.	撒哟娜拉！{PARA}这是我刚在日语课上学到的。	
+maps/Route15.asm:GenericTrainerSchoolboyBilly#1	261d96ce2c	If #mon were a{BR}subject at school,{CONT}I'd be the best!	学校里要是有宝可梦这门课，我肯定拿第一！	
+maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	bfe42962a1	I'm tired of walk-{BR}ing. I need to{CONT}take a break.	走得好累。我得歇一会儿。	
+maps/Route15.asm:GenericTrainerPokefanfBoone#1	11c3be9c3e	When you battle,{BR}you get to see{CONT}#mon you've{CONT}never seen before.{PARA}It's so great!	对战的时候，能看到从来没见过的宝可梦。{PARA}真是太棒了！	
+maps/Route15.asm:GenericTrainerPokefanfEleanor#1	eff5af592e	My #mon aren't{BR}weak! Your #mon{CONT}are too strong!	不是我的宝可梦弱！{PARA}是你的宝可梦太强了！	
+maps/Route15.asm:GenericTrainerTwinsKayandtia1#1	10b71c66a9	Absolute truth--{BR}I'm Kay! Maybe…	绝对是真的，我是小凯！大概吧……	
+maps/Route15.asm:GenericTrainerTwinsKayandtia2#1	b66dda4d8b	Maybe truth--I'm{BR}Tia! Absolutely!	大概是真的，我是蒂娅！绝对没错！	
+maps/Route15.asm:TeacherColetteSeenText#1	038e4b2fa8	Have you forgotten{BR}anything?	你有没有忘记什么东西？	
+maps/Route15.asm:TeacherColetteBeatenText#1	0de32664fd	Kyaaah!	呀啊！	
+maps/Route15.asm:TeacherHillarySeenText#1	85e8950c3d	On sunny days, I{BR}think that the{PARA}kids would rather{BR}be playing in the{PARA}schoolyard than{BR}studying in class.	天气好的时候，我觉得孩子们与其在教室里上课，{PARA}更想去操场上玩吧。	
+maps/Route15.asm:TeacherHillaryBeatenText#1	ecf8045e0a	I didn't want to{BR}lose…	我可不想输啊……	
+maps/Route15.asm:SchoolboyKippSeenText#1	9518c8db19	Hang on. I have to{BR}phone my mom.	等一下，我得给妈妈打个电话。	
+maps/Route15.asm:SchoolboyKippBeatenText#1	180fdbeb6d	Sorry, Mom!{BR}I was beaten!	对不起，妈妈！我输了！	
+maps/Route15.asm:SchoolboyTommySeenText#1	1a8f8413d6	Let's battle.{BR}I won't lose!	来对战吧。我不会输的！	
+maps/Route15.asm:SchoolboyTommyBeatenText#1	375767518f	I forgot to do my{BR}homework!	我忘记写作业了！	
+maps/Route15.asm:SchoolgirlFaithSeenText#1	1168014750	We're on a field{BR}trip to Lavender{PARA}Radio Tower for{BR}social studies.	我们正在校外学习，要去参观紫苑播音塔。	ok 地名紫苑播音塔
+maps/Route15.asm:SchoolgirlFaithBeatenText#1	c27f9dcde2	You're wickedly{BR}tough!	你强得离谱！	
+maps/Route15.asm:SchoolboyBillySeenText#1	55f37b05ed	My favorite class{BR}is gym!	我最喜欢的课是体育！	
+maps/Route15.asm:SchoolboyBillyBeatenText#1	c2e93cce0c	Oh, no!{BR}How could I lose?	哎呀，不会吧！我怎么会输呢？	
+maps/Route15.asm:PokefanfBooneSeenText#1	df16fe2de1	Hey, your{BR}#mon…{PARA}Show me. Show me.{BR}Show me!	嘿，你的宝可梦……{PARA}给我看看。给我看看。给我看看嘛！	
+maps/Route15.asm:PokefanfBooneBeatenText#1	82e355fc78	Yay! That was{BR}great!	好耶！真精彩！	
+maps/Route15.asm:PokefanfEleanorSeenText#1	5f3739286b	All right,{BR}#mon, time for{CONT}a battle!	好了，宝可梦们，该对战啦！	
+maps/Route15.asm:PokefanfEleanorBeatenText#1	25ad088cfc	Oh, well…	唉，好吧……	
+maps/Route15.asm:TwinsKayandtia1SeenText#1	3fb59726a7	We're the twins{BR}Kay and Tia!{PARA}Do you know which{BR}one I am?	我们是双胞胎小凯和蒂娅！{PARA}你知道我是哪一个吗？	
+maps/Route15.asm:TwinsKayandtia1BeatenText#1	a68bfa55aa	Tia and Kay both{BR}lost…	蒂娅和小凯都输了……	
+maps/Route15.asm:TwinsKayandtia2SeenText#1	3fb59726a7	We're the twins{BR}Kay and Tia!{PARA}Do you know which{BR}one I am?	我们是双胞胎小凯和蒂娅！{PARA}你知道我是哪一个吗？	
+maps/Route15.asm:TwinsKayandtia2BeatenText#1	a68bfa55aa	Tia and Kay both{BR}lost…	蒂娅和小凯都输了……	
+maps/Route15.asm:Route15SignText#1	6b18586d1f	Route 15{PARA}Fuchsia City -{BR}Lavender Town	15号道路{PARA}浅红市～紫苑镇	

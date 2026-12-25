@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/Route12North.asm:GenericTrainerFisherKyle#1	5acceb67dd	The tug you feel{BR}on the Rod when{PARA}you hook a #-{BR}mon…	宝可梦上钩的时候，钓竿传来的那股拉力……	
+maps/Route12North.asm:FisherKyleSeenText#1	b90fc86ba9	Do you remember?	你还记得吗？	
+maps/Route12North.asm:FisherKyleBeatenText#1	0332ee6981	You do remember?	你真的记得？	
+maps/Route12North.asm:FishingSpotSignText#1	1eeb728e83	Fishing Spot	钓鱼点	

@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/vance_caller.asm:VanceMonHasBecomeTougherText#1	b5c6e1136d	My {RAM:wStringBuffer4}'s{BR}become tougher.{PARA}We've achieved{BR}liftoff!	我的{RAM:wStringBuffer4}变得更强了。{PARA}我们已经一飞冲天了！	
+data/phone/text/vance_caller.asm:VanceDefeatedMonText#1	5cf4c664f1	We can easily beat{BR}{RAM:wStringBuffer4}!{PARA}…Huh? You too?{BR}Isn't that great?	我们轻轻松松就能打败{RAM:wStringBuffer4}！{PARA}……咦？你也是？太棒了吧？	
+data/phone/text/vance_caller.asm:VanceLostAMonText#1	9cf1fe7143	But get this, a{BR}wild {RAM:wStringBuffer4}{PARA}just barely eluded{BR}us.{PARA}I wanted to Fly{BR}after it…	不过你听我说，就差一点点，{PARA}让野生的{RAM:wStringBuffer4}逃掉了。{PARA}真想用飞翔去追它……	
+data/phone/text/vance_caller.asm:VanceBattleRematchText#1	544f6a683b	Right now, I'm on{BR}{RAM:wStringBuffer5}.{PARA}You know, where I{BR}first met you?{PARA}Want to battle?{BR}I'll wait here.	我现在在{RAM:wStringBuffer5}。{PARA}就是我们第一次见面的地方，记得吗？{PARA}想对战吗？我在这里等你。	
+data/phone/text/vance_caller.asm:VanceHangUpText#1	3b7dee279c	OK, bye for now!	好，先这样，拜拜！	
+data/phone/text/vance_caller.asm:VanceLookingForwardText#1	71c7867a68	I'll be looking{BR}forward to our{CONT}next battle!	我很期待我们的下一场对战！	
+data/phone/text/vance_caller.asm:VanceHurryHurryText#1	26c14f6e5d	Oh, {PLAYER}!{BR}Hurry, hurry!{PARA}{RAM:wStringBuffer5}!{BR}Fly over now!	啊，{PLAYER}！快点快点！{PARA}{RAM:wStringBuffer5}！马上飞过来！	

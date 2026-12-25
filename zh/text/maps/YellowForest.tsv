@@ -1,0 +1,31 @@
+key	en_hash	en	zh	note
+maps/YellowForest.asm:GenericTrainerSchoolgirlSarah#1	b76d571f67	If we were at my{BR}school, I'd have{CONT}beaten you!	要是在我们学校里打，赢的就是我了！	
+maps/YellowForest.asm:GenericTrainerSchoolgirlIsabel#1	a57c80c96b	We're learning{BR}about how #mon{PARA}thrive together{BR}in the wild.	我们正在学习，宝可梦在野外是怎样一起生活的。	
+maps/YellowForest.asm:GenericTrainerTeacherKathryn#1	1d8213d2a2	Keeping an eye on{BR}everyone during a{PARA}field trip is{BR}hard work.	校外教学的时候，要看好每一个学生，真是不容易。	
+maps/YellowForest.asm:GenericTrainerBreederSophie#1	929c300a0e	Sometimes Pikachu{BR}use their electric{PARA}shocks to revive{BR}fainted ones.{PARA}That's just the{BR}cutest!	有时候，皮卡丘会用电击让昏倒的同伴醒过来。{PARA}真是可爱得不得了！	
+maps/YellowForest.asm:YellowForestTutorSeedBombScript.TutorRefused#1	b830a043e4	Talk to me if you{BR}change your mind!	改变主意了，就再来找我吧！	
+maps/YellowForest.asm:YellowForestTutorSeedBombScript.NoSilverLeaf#1	8afafd90db	Aw, you don't have{BR}a Silver Leaf.	哎呀，你没有银色叶子。	
+maps/YellowForest.asm:YellowForestTutorSeedBombScript.TeachMove#1	a1f5e68f72	Now your #mon{BR}knows how to use{CONT}Seed Bomb!	这下你的宝可梦学会种子炸弹了！	
+maps/YellowForest.asm:YellowForestSurfPikachuDoll#1	39c9f9e3ea	Surf Pikachu Doll{BR}was sent home.	冲浪皮卡丘玩偶送到家里了。	
+maps/YellowForest.asm:SchoolgirlSarahSeenText#1	c0e9772c9a	Ooh, a trainer!{BR}I want to battle!	哦，是训练家！我要跟你对战！	
+maps/YellowForest.asm:SchoolgirlSarahBeatenText#1	022cdd0b7c	Sniff…{BR}You made me lose!	呜呜……都是你害我输的！	
+maps/YellowForest.asm:SchoolgirlIsabelSeenText#1	2624820d97	Do you have cute{BR}#mon like the{CONT}ones here?	你也有像这里的宝可梦一样可爱的宝可梦吗？	
+maps/YellowForest.asm:SchoolgirlIsabelBeatenText#1	e7912bb000	You have really{BR}strong #mon!	你的宝可梦真强啊！	
+maps/YellowForest.asm:TeacherKathrynSeenText#1	2d09f2c2fd	You there!{BR}You're a trainer?{PARA}You had better not{BR}make my students{CONT}cry!	那边的！你是训练家吧？{PARA}你可不许把我的学生弄哭！	
+maps/YellowForest.asm:TeacherKathrynBeatenText#1	2baa50be43	I won't let this{BR}make me cry…	这点小事，才不会让我哭呢……	
+maps/YellowForest.asm:BreederSophieSeenText#1	1817de3b87	Did you know that{BR}Pikachu is an{CONT}evolved #mon?	你知道皮卡丘是进化而来的宝可梦吗？	
+maps/YellowForest.asm:BreederSophieBeatenText#1	f46f5acc30	I thought so!	我就说嘛！	
+maps/YellowForest.asm:YellowForestWalkerSeenText#1	ed05e84414	Hello there!{BR}The name's Walker.{PARA}I was once the Gym{BR}Leader of Violet{PARA}City, but I left{BR}that to my son.{PARA}Now I wander{BR}through Johto and{PARA}take in the{BR}sights.{PARA}Walker: You're{BR}collecting Gym{CONT}Badges, huh?{PARA}Then my son lost{BR}to you!{PARA}Now I want to{BR}test your skill{CONT}for myself.{PARA}I don't have a{BR}Badge, but you'll{PARA}get something{BR}nice if you win!	你好啊！我叫阿翔。{PARA}我以前是桔梗市的馆主，现在已经交给儿子了。{PARA}如今我在城都到处流浪，欣赏各地的风景。{PARA}阿翔：你在收集道馆的徽章？{PARA}那就是说，我儿子输给你了！{PARA}我也想亲自见识见识你的本事。{PARA}我没有徽章可给，不过你要是赢了，会有好东西！	
+maps/YellowForest.asm:YellowForestWalkerBeatenText#1	66e334ae8e	My bird #mon…{BR}Taken down!	我的鸟宝可梦……被打下来了！	
+maps/YellowForest.asm:YellowForestWalkerAfterText#1	3af9517df3	Walker: Well, I{BR}can see why you{PARA}won against{BR}Falkner.{PARA}You know your{BR}#mon inside{CONT}and out!{PARA}You've earned{BR}this HM.	阿翔：嗯，难怪你能赢阿速。{PARA}你把自己的宝可梦里里外外都摸透了！{PARA}这个秘传学习器，是你应得的。	
+maps/YellowForest.asm:YellowForestWalkerFinalText#1	70b8b99f61	Walker: Bird{BR}#mon soar{PARA}through the sky{BR}because that's{PARA}what they want to{BR}do with all their{CONT}heart.{PARA}If you want some-{BR}thing that badly,{PARA}I know you can{BR}reach it.{PARA}What I want is{BR}to keep wandering.{PARA}Goodbye!	阿翔：鸟宝可梦之所以能翱翔天空，{PARA}是因为它们打从心底想要飞。{PARA}如果你也这么渴望一样东西，我相信你一定能得到它。{PARA}而我想要的，就是继续流浪下去。{PARA}再见了！	
+maps/YellowForest.asm:YellowForestWalkerFlyText#1	2079ee87c2	Skarmory,{BR}let's Fly!	盔甲鸟，我们飞吧！	ok Fly here is the verb
+maps/YellowForest.asm:YellowForestYellowGreetingText#1	3f7248b937	Yellow: Hi!{BR}I'm Yellow!{PARA}This forest full{BR}of Pikachu…{PARA}It reminds me of{BR}home in Kanto.{PARA}Where I caught my{BR}first #mon.{PARA}The trainer who{BR}helped me catch it{CONT}told me something.{PARA}That if you care{BR}for #mon with{PARA}all your heart,{BR}they'll always be{CONT}your friends!{PARA}I can sense that{BR}you care about{PARA}your #mon.{BR}So let me see{PARA}what your friends{BR}can do!	小黄：嗨！我是小黄！{PARA}这片到处都是皮卡丘的森林……{PARA}让我想起了关都的家乡。{PARA}我就是在那里捉到第一只宝可梦的。{PARA}帮我捉到它的那位训练家，跟我说过一句话。{PARA}只要真心对待宝可梦，它们就永远是你的朋友！{PARA}我能感觉到，你很珍惜自己的宝可梦。{PARA}所以，让我看看你的朋友们有多厉害吧！	
+maps/YellowForest.asm:YellowForestYellowWinLossText#1	2b7312f162	Haha! What a{BR}battle!	哈哈！真是精彩的对战！	
+maps/YellowForest.asm:YellowForestYellowAfterText#1	afeb41524d	Yellow: Wow!{BR}You really are a{PARA}good trainer.{BR}Here's something{PARA}that your friends{BR}will appreciate!	小黄：哇！你真是个好训练家。{PARA}这个给你，你的朋友们一定会喜欢的！	
+maps/YellowForest.asm:YellowForestYellowGoodbyeText#1	8b67be983c	Yellow: Give that{BR}Light Ball to a{PARA}Pikachu to raise{BR}its power.	小黄：让皮卡丘带上那颗电气球，它的力量就会提高哦。	
+maps/YellowForest.asm:YellowForestCooltrainerMText#1	81c79d1cd5	Seeds are surpris-{BR}ingly powerful.{PARA}Over many years,{BR}a small seed can{PARA}grow into a huge{BR}tree.{PARA}And a big seed can{BR}just fall down and{CONT}hit you!	种子的力量，大得让人吃惊。{PARA}一颗小小的种子，经过很多年，就能长成一棵参天大树。{PARA}而一颗大大的种子，掉下来就能砸中你的头！	
+maps/YellowForest.asm:Text_YellowForestTutorSeedBomb#1	c4bcf6ec98	I can teach your{BR}#mon how to{PARA}use Seed Bomb{BR}for a Silver Leaf.	给我一片银色叶子，我就教你的宝可梦种子炸弹。	
+maps/YellowForest.asm:Text_YellowForestTutorQuestion#1	3f29527685	Should I teach{BR}your #mon{CONT}Seed Bomb?	要教你的宝可梦种子炸弹吗？	
+maps/YellowForest.asm:YellowForestSuperNerdText#1	62bab98abe	There's a protein{BR}in your body{CONT}called pikachurin.{PARA}What inspired that{BR}name?{PARA}Pikachu, of{BR}course!	人的身体里，有一种叫皮卡丘蛋白的东西。{PARA}这个名字是怎么来的呢？{PARA}当然是皮卡丘啦！	
+maps/YellowForest.asm:YellowForestSurfPikachuDollText#1	3d8a3ef8ea	{PLAYER} found{BR}Surf Pikachu Doll.	{PLAYER}找到了冲浪皮卡丘玩偶。	

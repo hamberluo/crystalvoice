@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/reena_callee.asm:ReenaAnswerPhoneText#1	83d4e9a1d0	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh. Hi, {PLAYER}.{BR}What's up?	喂，我是{RAM:wStringBuffer3}……{PARA}哦，{PLAYER}啊。有什么事？	
+data/phone/text/reena_callee.asm:ReenaAnswerPhoneDayText#1	369919b1cc	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, hi, {PLAYER},{BR}what's up?	喂，我是{RAM:wStringBuffer3}……{PARA}哦，是{PLAYER}啊，有什么事？	
+data/phone/text/reena_callee.asm:ReenaAnswerPhoneNiteText#1	369919b1cc	Hello, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, hi, {PLAYER},{BR}what's up?	喂，我是{RAM:wStringBuffer3}……{PARA}哦，是{PLAYER}啊，有什么事？	
+data/phone/text/reena_callee.asm:ReenaGreetText#1	87e7d609c1	You're slow! Hurry{BR}up and answer!{PARA}It's me, {RAM:wStringBuffer3}!	太慢了！快点接电话！{PARA}是我，{RAM:wStringBuffer3}！	
+data/phone/text/reena_callee.asm:ReenaGreetDayText#1	87e7d609c1	You're slow! Hurry{BR}up and answer!{PARA}It's me, {RAM:wStringBuffer3}!	太慢了！快点接电话！{PARA}是我，{RAM:wStringBuffer3}！	
+data/phone/text/reena_callee.asm:ReenaGreetNiteText#1	87e7d609c1	You're slow! Hurry{BR}up and answer!{PARA}It's me, {RAM:wStringBuffer3}!	太慢了！快点接电话！{PARA}是我，{RAM:wStringBuffer3}！	
+data/phone/text/reena_callee.asm:ReenaGenericText#1	fdbf9476a7	Hey, how are your{BR}#mon doing?{PARA}What? Great?{BR}I see…{PARA}What? My #mon?{PARA}Of course they're{BR}doing great! What{PARA}kind of a question{BR}is that?	喂，你的宝可梦怎么样？{PARA}什么？很好？是吗……{PARA}什么？我的宝可梦？{PARA}当然很好了！这还用问吗？	

@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/EcruteakGym.asm:EcruteakGymMortyScript.FightDone#1	af8349b5e7	It's Shadow Ball.{BR}It causes damage{PARA}and may reduce{BR}Special Defense.{PARA}Use it if it{BR}appeals to you.	那是暗影球。除了造成伤害，还可能降低对手的特防。{PARA}喜欢的话，就用用看吧。	
+maps/EcruteakGym.asm:GenericTrainerSageJeffrey#1	bb3bc501d1	Where did #mon{BR}come from?	宝可梦究竟是从哪里来的呢？	
+maps/EcruteakGym.asm:GenericTrainerSagePing#1	3405309444	We use only Ghost-{BR}type #mon.{PARA}No Normal-type{BR}attack can harm{CONT}them!	我们只使用幽灵属性的宝可梦。{PARA}一般属性的攻击，伤不了它们分毫！	
+maps/EcruteakGym.asm:GenericTrainerMediumMartha#1	ee286dbcea	The one who wants{BR}to win most--will!	最想赢的人，就会赢！	
+maps/EcruteakGym.asm:GenericTrainerMediumGrace#1	27cc15c5aa	Fine. I shall tell{BR}you the secret of{PARA}the invisible{BR}floor.{PARA}The path is right{BR}before our eyes!	好吧，我就告诉你隐形地板的秘密。{PARA}路就在我们眼前！	
+maps/EcruteakGym.asm:EcruteakGymGuyScript#1	96b7744b29	The trainers here{BR}have secret mo-{CONT}tives.{PARA}If you win, they{BR}may tell you some{PARA}deep secrets about{BR}Ecruteak.	这里的训练家，都有不为人知的目的。{PARA}打赢他们，也许会告诉你缘朱市深藏的秘密。	
+maps/EcruteakGym.asm:MortyIntroText#1	67da2c9c26	Good of you to{BR}have come.{PARA}Here in Ecruteak,{BR}#mon have been{CONT}revered.{PARA}It's said that a{BR}rainbow-colored{PARA}#mon will come{BR}down to appear{PARA}before a truly{BR}powerful trainer.{PARA}I believed that{BR}tale, so I have{PARA}secretly trained{BR}here all my life.{PARA}As a result, I can{BR}now see what{CONT}others cannot.{PARA}Just a bit more…{PARA}With a little{BR}more, I could see{PARA}a future in which{BR}I meet the #mon{CONT}of rainbow colors.{PARA}You're going to{BR}help me reach that{CONT}level!	你来得正好。{PARA}在这缘朱市，宝可梦自古受人崇敬。{PARA}传说彩虹色的宝可梦，会降临在真正强大的训练家面前。{PARA}我相信这个传说，所以一直在这里暗自修行。{PARA}如今，我已经能看见别人看不见的东西。{PARA}只差一点了……{PARA}再进一步，我就能看见自己与彩虹色的宝可梦相遇的未来。{PARA}就请你助我到达那个境界吧！	
+maps/EcruteakGym.asm:MortyWinLossText#1	43a66ea644	I'm not good{BR}enough yet…{PARA}All right. This{BR}Badge is yours.	我还不够格啊……{PARA}好吧，这枚徽章归你了。	
+maps/EcruteakGym.asm:MortyText_FogBadgeSpeech#1	21afa10be6	By having the Fog{BR}Badge, #mon up{PARA}to {LV}50 will obey{BR}you.{PARA}Also, #mon that{BR}know Surf will be{PARA}able to use that{BR}move anytime.{PARA}I want you to have{BR}this too.	有了幻影徽章，{LV}50以下的宝可梦都会听你的话。{PARA}而且，会冲浪的宝可梦，随时都能使用这个招式。{PARA}这个也请你收下。	
+maps/EcruteakGym.asm:MortyFightDoneText#1	d2d1ed1d31	I see…{PARA}Your journey has{BR}taken you to far-{CONT}away places.{PARA}And you have wit-{BR}nessed much more{CONT}than I.{PARA}I envy you for{BR}that…	原来如此……{PARA}你在旅途中去过了那么遥远的地方。{PARA}见过的东西，也比我多得多。{PARA}真让人羡慕啊……	
+maps/EcruteakGym.asm:SageJeffreySeenText#1	4c6bd0c8f5	I spent the spring{BR}with my #mon.{PARA}Then summer, fall{BR}and winter…{PARA}Then spring came{BR}again. We have{PARA}lived together{BR}for a long time.	我和宝可梦共度了春天。{PARA}接着是夏天、秋天、冬天……{PARA}然后，春天又来了。我们已经相伴了很久很久。	
+maps/EcruteakGym.asm:SageJeffreyBeatenText#1	927912c2f5	Wins and losses, I{BR}experienced both.	胜与败，我都一一经历过了。	
+maps/EcruteakGym.asm:SagePingSeenText#1	4452781951	Can you inflict{BR}any damage on our{CONT}#mon?	你伤得了我们的宝可梦吗？	
+maps/EcruteakGym.asm:SagePingBeatenText#1	90b787dac7	Ah! Well done!	啊！精彩！	
+maps/EcruteakGym.asm:MediumMarthaSeenText#1	58cbf9cb60	I shall win!	我一定会赢！	
+maps/EcruteakGym.asm:MediumMarthaBeatenText#1	f79569ab89	I, I, I lost!	我、我、我输了！	
+maps/EcruteakGym.asm:MediumGraceSeenText#1	d217d49958	Stumped by our in-{BR}visible floor?{PARA}Defeat me if you{BR}want a hint!	被我们的隐形地板难住了？{PARA}想要提示，就打败我吧！	
+maps/EcruteakGym.asm:MediumGraceBeatenText#1	17d9c8cbb4	Wha-what?	什、什么？	
+maps/EcruteakGym.asm:EcruteakGymGuyWinText#1	f9167896fc	Whew, {PLAYER}.{BR}You did great!{PARA}I was cowering in{BR}the corner out of{CONT}pure terror!	呼，{PLAYER}，你打得真棒！{PARA}我可是吓得一直缩在角落里发抖呢！	
+maps/EcruteakGym.asm:EcruteakGymClosedText#1	c55cabf420	Morty, the Gym{BR}Leader, is absent.{PARA}Sorry, but you'll{BR}have to leave.{PARA}Hohohoho.	馆主松叶现在不在。{PARA}不好意思，请回吧。{PARA}呵呵呵呵。	

@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+maps/PokemonLeagueGate.asm:VictoryRoadGateOfficerText#1	26392aa55c	Only trainers who{BR}have proven them-{CONT}selves may pass.{PARA}You took the Johto{BR}Gym challenge?{PARA}The guards ahead{BR}will check your{CONT}Badges.{PARA}Go on now.	只有证明了自己实力的训练家，才可以通过。{PARA}你挑战过城都的道馆了吗？{PARA}前面的守卫会检查你的徽章。{PARA}请往前走吧。	
+maps/PokemonLeagueGate.asm:VictoryRoadGateLeftBlackBeltText#1	f70ad45200	This way leads to{BR}Mt.Silver.{PARA}You'll see scary-{BR}strong #mon out{CONT}there.	这边通往白银山。{PARA}那里有强得吓人的宝可梦。	ok Mt.Silver, 白银山
+maps/PokemonLeagueGate.asm:VictoryRoadGateRightBlackBeltText#1	798ea4bac2	Off to the #mon{BR}League, are you?{PARA}The Elite Four are{BR}so strong it's{PARA}scary, and they're{BR}ready for you!	你要去宝可梦联盟吗？{PARA}四天王强得吓人，他们已经在等着你了！	

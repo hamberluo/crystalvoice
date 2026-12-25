@@ -1,0 +1,38 @@
+key	en_hash	en	zh	note
+maps/Route17South.asm:GenericTrainerBikerReilly#1	116096bf85	Don't get cocky,{BR}you Johto punk!	别得意，你这个城都来的小鬼！	
+maps/Route17South.asm:BikerReillySeenText#1	feb18896ac	Hey, you! You're{BR}from Johto, huh?	喂，你！你是从城都来的吧？	
+maps/Route17South.asm:BikerReillyBeatenText#1	d8b9416b73	Whoa, you kick!	哇，你真带劲！	
+maps/Route17South.asm:GenericTrainerBikerJoel#1	e9d16111ce	I look cool, but{BR}I'm weak, so I'm{CONT}not really cool.{PARA}I have to train{BR}harder…	我看起来很酷，可是很弱，{PARA}所以其实一点也不酷。{PARA}我得更努力训练才行……	
+maps/Route17South.asm:BikerJoelSeenText#1	09a6976824	Wow. That's a cool{BR}Bicycle!	哇，你那辆自行车真酷！	
+maps/Route17South.asm:BikerJoelBeatenText#1	32afe53f6a	But you don't just{BR}look cool…	原来你不光是看起来酷……	
+maps/Route17South.asm:GenericTrainerBikerGlenn#1	05b8576758	Hands-free riding{BR}is considered cool{CONT}on Cycling Road.	在自行车道上，松开双手骑车才叫帅。	
+maps/Route17South.asm:BikerGlennSeenText#1	723e881c9a	Hey! Want to have{BR}a speed battle?	嘿！要不要来一场速度对战？	
+maps/Route17South.asm:BikerGlennBeatenText#1	258f5d0d67	Yikes! You've got{BR}awesome torque!	我的天！你的扭力也太猛了！	
+maps/Route17South.asm:GenericTrainerBikerDale#1	d6a6ce704d	You're so cool!{BR}You don't do any-{CONT}thing halfway!	你真酷！做什么都不会半途而废！	
+maps/Route17South.asm:BikerDaleSeenText#1	9bf0cab74e	You're gonna lose!{BR}I've got a hunch!	你会输！我有预感！	
+maps/Route17South.asm:BikerDaleBeatenText#1	a6f2228c1d	Maybe my hunch was{BR}a little off…	看来我的预感有点不准……	
+maps/Route17South.asm:GenericTrainerBikerJacob#1	ae2be91503	Chopper? Oh, I{BR}was talking about{CONT}my Bicycle!	摩托？哦，我说的是我的自行车！	
+maps/Route17South.asm:BikerJacobSeenText#1	c8ead46611	Modding my{BR}chopper costs a{PARA}bunch of money!{BR}I need a job!	改装我的爱车可费钱了！{PARA}我得去找份工作！	
+maps/Route17South.asm:BikerJacobBeatenText#1	2101514e45	Argh. I failed!	啊啊，失败了！	
+maps/Route17South.asm:GenericTrainerBikerAiden#1	88aef25342	Gaon gaooon!{BR}Buwaribaribari…!{PARA}There, my engine{BR}imitation has{CONT}evolved!	轰隆轰隆——！噗哇吧哩吧哩……！{PARA}看，我模仿引擎的本事又进化了！	
+maps/Route17South.asm:BikerAidenSeenText#1	cd571d8c23	Vroom vroom!{BR}Baribaribaribari!{PARA}What do you think{BR}of my engine{CONT}imitation?	轰！轰！吧哩吧哩吧哩！{PARA}我学引擎学得怎么样？	
+maps/Route17South.asm:BikerAidenBeatenText#1	902789082e	Hnnff… hnnff…{BR}I'm out of breath…	呼……呼……喘不上气了……	
+maps/Route17South.asm:GenericTrainerBikerDan#1	866db1d1a7	I love this melan-{BR}choly melody.{PARA}It really suits me{BR}well…	我最爱这忧伤的旋律。{PARA}跟我真是太配了……	
+maps/Route17South.asm:BikerDanSeenText#1	5816c4b2d1	Parara parapara{BR}para-parara!{PARA}My horn's got a{BR}great sound to it,{CONT}don't you think?	叭啦叭啦叭啦，叭叭啦！{PARA}我的喇叭很好听吧？	
+maps/Route17South.asm:BikerDanBeatenText#1	6d22269513	Paaraaraaaaa…	叭……啦……啦……	
+maps/Route17South.asm:GenericTrainerBikerTeddy#1	5a23b14bb2	I love the way you{BR}do battle, too!{CONT}Consider me a fan!	你的对战方式我也喜欢！{PARA}从今天起，我就是你的粉丝了！	
+maps/Route17South.asm:BikerTeddySeenText#1	2fd5ce763e	Hey, that's a cool{BR}Bike you're riding!	嘿，你骑的这辆车真酷！	
+maps/Route17South.asm:BikerTeddyBeatenText#1	69e57367eb	Great job.	干得漂亮。	
+maps/Route17South.asm:GenericTrainerRoughneckBrian#1	3efec6bb09	See you later!{BR}Come back anytime!	回头见！随时再来啊！	
+maps/Route17South.asm:RoughneckBrianSeenText#1	6550f5c396	Hey, who told you{BR}you could ride{CONT}on this road?	喂，谁准你骑到这条路上来的？	
+maps/Route17South.asm:RoughneckBrianBeatenText#1	4197b1e781	Crash!	撞车啦！	
+maps/Route17South.asm:GenericTrainerRoughneckTheron#1	ac4c1eb875	You wanna join{BR}my team?{PARA}Won't you give it{BR}a try?	要不要加入我的车队？{PARA}来试试看嘛！	
+maps/Route17South.asm:RoughneckTheronSeenText#1	bcb5f8bae5	I'll toughen you{BR}up. Now, you come{CONT}along with me.	我来好好磨练你。走，跟我来。	
+maps/Route17South.asm:RoughneckTheronBeatenText#1	17ed81f0f0	I lost. I lost!	我输了。我输了啊！	
+maps/Route17South.asm:GenericTrainerRoughneckMarkey#1	bfdca8a603	All right!{PARA}That fighting{BR}yell was great!	好！{PARA}刚才那声战吼真带劲！	
+maps/Route17South.asm:RoughneckMarkeySeenText#1	febab826c9	Hey hey hey!{BR}You're in my way!{PARA}IN MY WAY!	喂喂喂！你挡我的路了！{PARA}挡——我——的——路——了！	
+maps/Route17South.asm:RoughneckMarkeyBeatenText#1	1b75d53f13	All right, thanks!	行，谢啦！	
+maps/Route17South.asm:Route17SouthNotice1Text#1	baeab5357b	It's a notice.{PARA}Watch out for{BR}discarded items!	这是一张告示。{PARA}小心地上丢弃的物品！	
+maps/Route17South.asm:Route17SouthTrainerTips1Text#1	2f20342094	Trainer Tips{PARA}All #mon are{BR}unique.{PARA}Two #mon of the{BR}same species and{CONT}level may still{PARA}look, act, and{BR}grow differently.	训练家小知识{PARA}每只宝可梦都是独一无二的。{PARA}就算种类和等级都一样，{PARA}外表、性格和成长也可能不同。	
+maps/Route17South.asm:Route17SouthTrainerTips2Text#1	9c90b81802	Trainer Tips{PARA}Open the Start{BR}menu to stay in{CONT}place while on a{CONT}slope.	训练家小知识{PARA}在斜坡上打开菜单，就能停在原地。	
+maps/Route17South.asm:Route17SouthNotice2Text#1	7d88a55ebc	It's a notice.{PARA}Don't throw the{BR}game, throw #{CONT}Balls instead!	这是一张告示。{PARA}别摔游戏机，要扔就扔精灵球！	

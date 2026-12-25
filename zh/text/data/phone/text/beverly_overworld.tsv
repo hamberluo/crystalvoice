@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/beverly_overworld.asm:BeverlyAskNumber1Text#1	ca21774ec3	Your Marill is so{BR}cute and adorable!{PARA}You love #mon{BR}just like I do!{PARA}Want to trade{BR}phone numbers?{PARA}Let's chat! It'll{BR}be so much fun!	你的玛力露真是太可爱了！{PARA}原来你也跟我一样，喜欢宝可梦啊！{PARA}要不要交换电话号码？{PARA}我们来聊天吧！一定会很开心的！	
+data/phone/text/beverly_overworld.asm:BeverlyAskNumber2Text#1	3f1c3afe79	Your Marill is so{BR}cute and adorable!{PARA}We should chat, it{BR}will be fun.{PARA}Can I have your{BR}phone number?	你的玛力露真是太可爱了！{PARA}我们该好好聊聊，一定很开心。{PARA}可以给我你的电话号码吗？	
+data/phone/text/beverly_overworld.asm:BeverlyNumberAcceptedText#1	e2265f67f4	To be honest, I{BR}want a Marill.{PARA}But I make do with{BR}my cute Snubbull.	说实话，我也想要一只玛力露。{PARA}不过，我有可爱的布鲁就够了。	
+data/phone/text/beverly_overworld.asm:BeverlyNumberDeclinedText#1	ed8faf5be0	Oh… That's{BR}disappointing…{PARA}Goodbye, Marill…	啊……真叫人失望……{PARA}再见了，玛力露……	
+data/phone/text/beverly_overworld.asm:BeverlyPhoneFullText#1	e069d5b6d3	Oh? Your phone's{BR}memory is full.	哎呀？你的电话簿存满了。	
+data/phone/text/beverly_overworld.asm:BeverlyGiftText#1	9dc16095a9	Oh? {PLAYER}?{BR}I waited here for{PARA}you. I brought you{BR}a little gift.	哎呀？是{PLAYER}吗？我在这里等着你呢。{PARA}我给你带了一点小礼物。	
+data/phone/text/beverly_overworld.asm:BeverlyPackFullText#1	e422789e07	Oh?{BR}You have no room.{PARA}Please come back{BR}for it later.	哎呀？你没有地方放了。{PARA}待会儿再来拿吧。	

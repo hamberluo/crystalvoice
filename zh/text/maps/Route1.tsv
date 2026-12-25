@@ -1,0 +1,14 @@
+key	en_hash	en	zh	note
+maps/Route1.asm:GenericTrainerSchoolboyDanny#1	4e7c46c2d5	For trainers, it's{BR}a given that we'll{PARA}battle whenever we{BR}meet.	训练家只要见了面就要对战，这是理所当然的。	
+maps/Route1.asm:GenericTrainerSchoolboySherman#1	66c0218411	I should record{BR}all of today's{CONT}mistakes.	我该把今天犯的错全都记下来。	
+maps/Route1.asm:GenericTrainerCooltrainermFrench#1	188f20156e	That was a great{BR}fight!{CONT}Don't you agree?	真是一场精彩的对战！你说是不是？	
+maps/Route1.asm:GenericTrainerCooltrainerfQuinn#1	2ec93c49af	You're strong.{PARA}You obviously must{BR}have trained hard.	你好强。{PARA}一定训练得很刻苦吧。	
+maps/Route1.asm:SchoolboyDannySeenText#1	2e40c88762	If trainers meet,{BR}the first thing to{CONT}do is battle.	训练家相遇，首先要做的事就是对战。	
+maps/Route1.asm:SchoolboyDannyBeatenText#1	d82b820b66	Awww… I've got a{BR}losing record…	唉……我输的比赢的还多……	
+maps/Route1.asm:SchoolboyShermanSeenText#1	0fc978271b	Right after class,{BR}I head outside to{CONT}practice!	一下课，我就跑到外面来练习！	
+maps/Route1.asm:SchoolboyShermanBeatenText#1	8e13ef396d	I need to follow{BR}the textbook.	我得照着课本来才行。	
+maps/Route1.asm:CooltrainermFrenchSeenText#1	27756efbcd	You!{PARA}I've been waiting{BR}for someone like{CONT}you!	你！{PARA}我一直在等像你这样的人！	
+maps/Route1.asm:CooltrainermFrenchBeatenText#1	2e410f4591	Yep, as strong as{BR}expected!	嗯，果然跟我想的一样强！	
+maps/Route1.asm:CooltrainerfQuinnSeenText#1	be9b6989ee	You there!{BR}Want to battle?	那边那位！要对战吗？	
+maps/Route1.asm:CooltrainerfQuinnBeatenText#1	c00c1e8a10	Down and out…	彻底输了……	
+maps/Route1.asm:Route1SignText#1	ee92b60485	Route 1{PARA}Pallet Town -{BR}Viridian City	1号道路{PARA}真新镇～常青市	

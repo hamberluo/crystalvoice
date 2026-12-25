@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+maps/OlivinePokeCenter1F.asm:PokemonJournalJasmineScript#1	952749f8f7	#mon Journal{PARA}Special Feature:{BR}Leader Jasmine!{PARA}Rumor has it that{BR}Jasmine and Erika,{PARA}the Celadon Gym{BR}Leader, chat about{CONT}fashion together.	宝可梦日志{PARA}本期专题：馆主阿蜜！{PARA}听说阿蜜经常和玉虹道馆的馆主莉佳一起聊时尚。	
+maps/OlivinePokeCenter1F.asm:BeautyCharlotteScript.AfterText#1	1fd2b461b2	How cool is it{BR}to have such a{CONT}special #mon?	有一只这么特别的宝可梦，是不是很棒？	
+maps/OlivinePokeCenter1F.asm:BeautyCharlotteScript.GreetingText#1	5b98bd883f	Oh, are you a{BR}trainer?{PARA}You came at just{BR}the right time!{PARA}My unique and{BR}beautiful #mon{CONT}is all healed.{PARA}Do you want to{BR}battle and be{PARA}amazed by my{BR}#mon?	哎呀，你是训练家吗？{PARA}你来得正是时候！{PARA}我那独一无二的美丽宝可梦，刚刚恢复好。{PARA}要不要来对战，见识一下我的宝可梦有多惊艳？	
+maps/OlivinePokeCenter1F.asm:BeautyCharlotteScript.NoBattleText#1	8a56fb94b1	Oh, really? Talk{BR}to me if you want{PARA}to battle some{BR}time!	哦，是吗？想对战的时候再来找我吧！	
+maps/OlivinePokeCenter1F.asm:BeautyCharlotteScript.SeenText#1	d7f489cf13	All right!{BR}Here I come!	好！我要上了！	
+maps/OlivinePokeCenter1F.asm:BeautyCharlotteScript.BeatenText#1	b266f89137	Amazing battle!	真是精彩的对战！	
+maps/OlivinePokeCenter1F.asm:OlivinePokeCenter1FFisherText#1	6af17f7bb2	There's this guy in{BR}Cianwood City who{CONT}looks weak, but he{PARA}taught my #-{BR}mon Strength.{PARA}Now it can move{BR}big boulders.	湛蓝市有个人，看起来弱不禁风，{PARA}却教会了我的宝可梦怪力。{PARA}现在它能推动大石头了。	
+maps/OlivinePokeCenter1F.asm:OlivinePokeCenter1FTeacherText#1	40d3829408	There's a person{BR}in Cianwood City{CONT}across the sea.{PARA}I heard him brag-{BR}ging about his{CONT}rare #mon.	海对面的湛蓝市有这么一个人。{PARA}我听见他在炫耀自己稀有的宝可梦。	

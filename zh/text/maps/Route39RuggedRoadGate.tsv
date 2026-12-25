@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateSwimmerScript#1	2ee55e0ba9	Keep the goggles.{BR}Thanks again!	那副护目镜你留着吧。再次谢谢你！	
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateSwimmerScript.LovelyDay#1	b3e2f6822f	Lovely day today,{BR}isn't it?{PARA}I heard that the{BR}mountaintop view{CONT}is great!	今天天气真好，对吧？{PARA}听说从山顶看下去，景色棒极了！	
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateSwimmerScript.BadDay#1	c735121b87	Argh! A boat guard{BR}chased me off the{PARA}harbor when I swam{BR}near the boat.{PARA}And I lost my Go-{BR}Goggles too…{PARA}Man, this is not{BR}my day!	啊！我游到船旁边，结果被船上的警卫从港口赶了出来。{PARA}我的GOGO护目镜也弄丢了……{PARA}唉，今天真是倒霉透了！	
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateSwimmerScript.FoundGoggles#1	7ba6c2a381	Oh, you found{BR}them!{PARA}I already bought{BR}new ones, though…{PARA}Here, take this as{BR}thanks!	哦，你找到了！{PARA}不过，我已经买了新的……{PARA}来，这个给你，当作谢礼！	
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateSwimmerScript.NoRoom#1	ebabad417c	Uh-oh, your Bag{BR}looks rather full…	哎呀，你的包包好像已经满了……	
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateOfficerCannotPassText#1	9d19c9b7d7	Whoa, where are{BR}you going?{PARA}The Rugged Road to{BR}Snowtop Mountain{CONT}is really harsh!{PARA}I can't let you{BR}risk it without{CONT}any Go-Goggles.	喂，你要去哪里？{PARA}通往雪顶山的崎岖小道，环境非常恶劣！{PARA}你没有GOGO护目镜，我不能让你去冒险。	
+maps/Route39RuggedRoadGate.asm:Route39RuggedRoadGateOfficerText#1	f0e0fbf2db	The trek to Snow-{BR}top Mountain can{CONT}be dangerous!{PARA}That's why a #-{BR}mon Center was{CONT}built there.	去雪顶山的路可能会很危险！{PARA}所以，那里才建了一座宝可梦中心。	

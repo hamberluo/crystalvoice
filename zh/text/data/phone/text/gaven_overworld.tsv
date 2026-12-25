@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+data/phone/text/gaven_overworld.asm:GavenAskNumber1Text#1	8ba0a5c33c	Wow, you're tough.{BR}I haven't battled{PARA}that seriously in{BR}a long time.{PARA}Could I get your{BR}phone number?{PARA}I'd like to battle{BR}again when I heal{PARA}{RAM:wStringBuffer4} and the{BR}rest of my team.	哇，你真强。我好久没有这么认真地对战过了。{PARA}可以告诉我你的电话号码吗？{PARA}等{RAM:wStringBuffer4}它们恢复了，想再跟你对战。	
+data/phone/text/gaven_overworld.asm:GavenAskNumber2Text#1	b2653e0bf4	Could I get your{BR}phone number?{PARA}I'd like to battle{BR}again when I heal{PARA}{RAM:wStringBuffer4} and the{BR}rest of my team.	可以告诉我你的电话号码吗？{PARA}等{RAM:wStringBuffer4}它们恢复了，想再跟你对战。	
+data/phone/text/gaven_overworld.asm:GavenNumberAcceptedText#1	27b03209ae	How should I beat{BR}you? I'm tormented{PARA}by those thoughts{BR}all the time…	怎样才能赢你呢？{PARA}我一天到晚都在为这个烦恼……	
+data/phone/text/gaven_overworld.asm:GavenNumberDeclinedText#1	62029f3851	OK… I understand…{BR}But if you change{PARA}your mind, give me{BR}a shout anytime.	好吧……我明白了……{PARA}不过，要是改变主意了，随时叫我一声。	
+data/phone/text/gaven_overworld.asm:GavenPhoneFullText#1	32253a467a	Your phone's{BR}memory is full.{PARA}You can't register{BR}my number.	你的电话簿存满了。{PARA}存不了我的号码。	
+data/phone/text/gaven_overworld.asm:GavenRematchText#1	0e6bacb209	Hi! I've been{BR}waiting for you!{PARA}This time, I'm{BR}going to win!	嗨！我一直在等你呢！{PARA}这次，赢的会是我！	

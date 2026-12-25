@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+engine/events/fossils.asm:AskResurrectFossilScript#1	1ddac636ae	Hey! You don't{BR}have any fossils.	喂！你一块化石都没有啊。	
+engine/events/fossils.asm:AskResurrectFossilScript.maybe_later#1	7004059628	Just talk to me{BR}if you change{CONT}your mind.	改变主意了，再来跟我说吧。	
+engine/events/fossils.asm:FinishResurrect#1	446d5b8051	Take good care{BR}of it!	要好好照顾它哦！	
+engine/events/fossils.asm:AskHelixFossilText#1	d7c2d095e6	Do you want to{BR}resurrect the{CONT}Helix Fossil?	要复活贝壳化石吗？	
+engine/events/fossils.asm:AskDomeFossilText#1	ee97febaae	Do you want to{BR}resurrect the{CONT}Dome Fossil?	要复活甲壳化石吗？	
+engine/events/fossils.asm:AskOldAmberText#1	f043f27296	Do you want to{BR}resurrect the{CONT}Old Amber?	要复活秘密琥珀吗？	
+engine/events/fossils.asm:ResurrectingPokemonText#1	f497e77ac5	OK! I'll resurrect{BR}the #mon!	好！我这就复活宝可梦！	
+engine/events/fossils.asm:NoRoomForFossilPokemonText#1	b1a804bcfe	Hey! You can't{BR}carry another{CONT}#mon, and your{CONT}Box is full, too!	喂！你带不了更多宝可梦了，盒子也满了！	

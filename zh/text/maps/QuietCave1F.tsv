@@ -1,0 +1,13 @@
+key	en_hash	en	zh	note
+maps/QuietCave1F.asm:GenericTrainerHexManiacAshley#1	934f3d6b4e	I see things that{BR}others can't see…	我看得见别人看不见的东西……	
+maps/QuietCave1F.asm:GenericTrainerCooltrainermHenri#1	cf1e694b4d	Having a diverse{BR}team to support{PARA}each others' weak-{BR}nesses is key.	关键是组建一支多样化的队伍，来互相弥补弱点。	
+maps/QuietCave1F.asm:GenericTrainerHikerGrady#1	50610d64b6	You could hear a{BR}pin drop in this{CONT}place!	这里静得连一根针掉在地上都听得见！	
+maps/QuietCave1F.asm:GenericTrainerScientistCarl#1	56f4fdfb94	It's interesting{BR}that such a quiet{CONT}environment can{PARA}exist right near{BR}rushing water.	湍急的水流旁边，居然有这么安静的环境，真有意思。	
+maps/QuietCave1F.asm:HexManiacAshleySeenText#1	8cf7a35489	The spirits have{BR}shown me your{CONT}defeat!	灵魂已经让我看见了你的败北！	
+maps/QuietCave1F.asm:HexManiacAshleyBeatenText#1	f5555c0f93	No! The spirits{BR}can't be wrong!	不！灵魂不可能弄错的！	
+maps/QuietCave1F.asm:CooltrainermHenriSeenText#1	cfca0da799	Can you handle my{BR}balanced team of{CONT}#mon?	你对付得了我这支均衡的宝可梦队伍吗？	
+maps/QuietCave1F.asm:CooltrainermHenriBeatenText#1	28532f8b0f	I guess you can!	看来你对付得了！	
+maps/QuietCave1F.asm:HikerGradySeenText#1	b7d3fbdd04	I heard you long{BR}before I saw you!	还没看到你，我老远就听见你的动静了！	
+maps/QuietCave1F.asm:HikerGradyBeatenText#1	dee2246389	Ach!	啊！	
+maps/QuietCave1F.asm:ScientistCarlSeenText#1	8bca27a4bb	I'm studying the{BR}acoustics of this{CONT}cave system.	我在研究这个洞窟的声学特性。	
+maps/QuietCave1F.asm:ScientistCarlBeatenText#1	0291ba268a	My studies don't{BR}apply to battles!	我的研究，在对战里派不上用场！	

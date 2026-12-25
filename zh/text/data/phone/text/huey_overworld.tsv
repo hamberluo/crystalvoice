@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/huey_overworld.asm:HueyAskNumber1Text#1	62a27d66ee	Cool! That's the{BR}first time I've{CONT}lost in a while!{PARA}Hey, give me your{BR}phone number.{PARA}You'd be fun to{BR}battle, so I'll{PARA}call you when I{BR}get stronger!	痛快！我好久没输过了！{PARA}喂，把你的电话号码给我。{PARA}跟你对战肯定很有意思，{PARA}等我变强了，就打给你！	
+data/phone/text/huey_overworld.asm:HueyAskNumber2Text#1	5b1ffc814c	Hey, give me your{BR}phone number.{PARA}You'd be fun to{BR}battle, so I'll{PARA}call you when I{BR}get stronger!	喂，把你的电话号码给我。{PARA}跟你对战肯定很有意思，{PARA}等我变强了，就打给你！	
+data/phone/text/huey_overworld.asm:HueyNumberAcceptedText#1	4ec864999e	Hey, let's battle{BR}again!	喂，再来对战啊！	
+data/phone/text/huey_overworld.asm:HueyNumberDeclinedText#1	8ab98fecdd	Looks like you're{BR}a wimp…	看来你是个胆小鬼啊……	
+data/phone/text/huey_overworld.asm:HueyPhoneFullText#1	736708d561	Hey! Your phone's{BR}already full!	喂！你的电话簿已经满了啊！	
+data/phone/text/huey_overworld.asm:HueyRematchText#1	3f1b28167f	Hey! I'm tired of{BR}waiting for you!	喂！我都等得不耐烦了！	
+data/phone/text/huey_overworld.asm:HueyPackFullText#1	794eb48c0c	Oh… Your Bag's{BR}full. I'll give it{CONT}to you later.	啊……你的包包满了。我待会儿再给你。	
+data/phone/text/huey_overworld.asm:HueyRematchGiftText#1	0c519e602c	Man! You're as{BR}tough as ever!{PARA}I've battled you{BR}over and over, but{PARA}{PLAYER}, I haven't{BR}won once.{PARA}I bought tons of{BR}items to toughen{PARA}up my #mon, but{BR}to no avail…{PARA}Items alone aren't{BR}the answer.{PARA}That must be what{BR}it is…{PARA}Here, take this,{BR}{PLAYER}.{PARA}I won't be needing{BR}it anymore…	可恶！你还是那么强！{PARA}{PLAYER}，我跟你对战了那么多次，一次都没赢过。{PARA}为了锻炼我的宝可梦，我买了一大堆道具，{PARA}可是一点用都没有……{PARA}光靠道具是不行的。{PARA}一定是这样……{PARA}来，{PLAYER}，这个拿去。{PARA}我已经用不着了……	

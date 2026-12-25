@@ -1,0 +1,38 @@
+key	en_hash	en	zh	note
+maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.TutorRefused#1	cc93e15af1	OK then.	那好吧。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.NoSilverLeaf#1	848aa15d85	You don't have a{BR}Silver Leaf!	你没有银色叶子啊！	
+maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.TeachMove#1	4bd6d58d51	Now your #mon{BR}knows how to use{CONT}Hyper Voice!	好了，你的宝可梦学会巨声了！	
+maps/GoldenrodHarbor.asm:GenericTrainerFisherPaton#1	00f5b4885d	You're working{BR}on a #dex?{CONT}That's neat!	你在填图鉴吗？真不错！	
+maps/GoldenrodHarbor.asm:TrainerSwimmerfKatie.Script#1	0b1709fb05	Why is the sea{BR}blue?{PARA}I heard it ref-{BR}lects the sky…{PARA}But then why is{BR}the sky blue?	海为什么是蓝的？{PARA}听说是因为映出了天空的颜色……{PARA}可是，那天空又为什么是蓝的呢？	
+maps/GoldenrodHarbor.asm:GenericTrainerSwimmermJames#1	ceaef28f92	Can't a Swimmer{BR}use a rowboat{CONT}sometimes?	泳裤小伙子偶尔划划小船，不行吗？	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMagikarpScript#1	80e1b8b163	This is a Fish{BR}#mon! Huh?{PARA}It's only a doll…	是鱼类宝可梦！咦？{PARA}只是个玩偶啊……	
+maps/GoldenrodHarbor.asm:GoldenrodHarborSailboatScript.show_text#1	02109f119c	It's a sailboat{BR}named SeaKing.	是一艘叫“金鱼王号”的帆船。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	941c5ef95a	If you're fishing,{BR}you have to be{PARA}quiet so you don't{BR}scare the #mon.{PARA}But to be heard{BR}over the waves,{PARA}you have to say{BR}things LOUD!	钓鱼的时候得安静，不然会吓到宝可梦。{PARA}可是要盖过海浪声，说话又得很大声！	
+maps/GoldenrodHarbor.asm:Text_GoldenrodHarborTutorHyperVoice#1	0c197157e6	I can teach your{BR}#mon how to{PARA}use Hyper Voice{BR}for a Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学巨声。	
+maps/GoldenrodHarbor.asm:Text_GoldenrodHarborTutorQuestion#1	d2bdc4edd5	Should I teach{BR}your #mon{CONT}Hyper Voice?	要让你的宝可梦学习巨声吗？	
+maps/GoldenrodHarbor.asm:FisherPatonSeenText#1	196521dab7	The fish I caught{BR}was attached to{CONT}another #mon!	我钓上来的鱼，身上还连着另一只宝可梦！	
+maps/GoldenrodHarbor.asm:FisherPatonBeatenText#1	af14f38f8d	Aren't #mon{BR}interesting?	宝可梦是不是很有意思？	
+maps/GoldenrodHarbor.asm:SwimmerfKatieSeenText#1	37ba25351a	Swimming in the{BR}deep blue sea{CONT}feels wonderful!	在深蓝的大海里游泳，感觉真棒！	
+maps/GoldenrodHarbor.asm:SwimmerfKatieBeatenText#1	980e2e9c00	I lost…{BR}Now I feel blue…	我输了……连心情都变成忧郁的蓝色了……	
+maps/GoldenrodHarbor.asm:SwimmermJamesSeenText#1	e6ce2af543	I can swim, but{BR}I can also row!	我会游泳，也会划船哦！	
+maps/GoldenrodHarbor.asm:SwimmermJamesBeatenText#1	6853d701b5	Maybe I can't{BR}battle…	也许就是不会对战……	
+maps/GoldenrodHarbor.asm:GoldenrodHarborDollVendorText#1	1acc47ad5c	Welcome! I have{BR}adorable aquatic{CONT}dolls for sale.	欢迎！我这里有可爱的水生宝可梦玩偶。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMagikarpDollText#1	b1983a7279	{PLAYER} bought{BR}Magikarp Doll.	{PLAYER}买下了鲤鱼王玩偶。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMagikarpDollSentText#1	4ed3ede054	Magikarp Doll{BR}was sent home.	鲤鱼王玩偶送到家里了。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMarillDollText#1	333d652957	{PLAYER} bought{BR}Marill Doll.	{PLAYER}买下了玛力露玩偶。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMarillDollSentText#1	e703a90097	Marill Doll{BR}was sent home.	玛力露玩偶送到家里了。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborOctilleryDollText#1	7e29ba121c	{PLAYER} bought{BR}Octillery Doll.	{PLAYER}买下了章鱼桶玩偶。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborOctilleryDollSentText#1	bab5fd68d3	Octillery Doll{BR}was sent home.	章鱼桶玩偶送到家里了。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborNoMoneyText#1	d63e899665	You can't afford{BR}that!	你买不起那个！	
+maps/GoldenrodHarbor.asm:GoldenrodHarborAlreadyBoughtText#1	802509092e	You already have{BR}that!	你已经有那个了！	
+maps/GoldenrodHarbor.asm:GoldenrodHarborPlantVendorText#1	2a9a516fba	Welcome! I have{BR}a selection of{PARA}exotic plants to{BR}adorn your home.	欢迎！我这里有各种异国植物，可以装点你的家。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMagnaPlantText#1	e16a6dca02	{PLAYER} bought{BR}Magna Plant.	{PLAYER}买下了巨大盆栽。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborMagnaPlantSentText#1	446dd92f4d	Magna Plant{BR}was sent home.	巨大盆栽送到家里了。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborTropicPlantText#1	beb68b7825	{PLAYER} bought{BR}Tropic Plant.	{PLAYER}买下了热带盆栽。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborTropicPlantSentText#1	178d735ea6	Tropic Plant{BR}was sent home.	热带盆栽送到家里了。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborJumboPlantText#1	a65e93cf7d	{PLAYER} bought{BR}Jumbo Plant.	{PLAYER}买下了特大盆栽。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborJumboPlantSentText#1	066aec5e1b	Jumbo Plant{BR}was sent home.	特大盆栽送到家里了。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborLass2Text#1	20a0c954eb	All this water,{BR}it's totally…{PARA}bloop-bloop,{BR}splish-splish.{PARA}Don't you agree?	这里到处都是水，简直就是……{PARA}咕噜咕噜，哗啦哗啦。{PARA}你说对吧？	
+maps/GoldenrodHarbor.asm:GoldenrodHarborSignText#1	4d2e4e2389	Goldenrod Harbor	满金港	
+maps/GoldenrodHarbor.asm:GoldenrodHarborAdvancedTipsSignText#1	2a29e938b1	Advanced Tips!{PARA}Sometimes you'll{BR}get lucky with a{PARA}vending machine{BR}and get two drinks{PARA}for the price of{BR}one!	进阶小知识！{PARA}运气好的时候，在自动贩卖机买一瓶饮料，{PARA}会掉出来两瓶！	
+maps/GoldenrodHarbor.asm:GoldenrodHarborCrateSignText#1	dfb012c60b	A crate full of{BR}rare items!	装满稀有道具的箱子！	

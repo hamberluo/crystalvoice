@@ -1,0 +1,7 @@
+key	en_hash	en	zh	note
+maps/Route38EcruteakGate.asm:ProfOaksAide2Script.Explain#1	c3296a8f2f	That Linking Cord{BR}gives certain{PARA}#mon a sense{BR}of connection{PARA}that may help{BR}them evolve.{PARA}Use it to com-{BR}plete the #dex!	联系绳能让某些宝可梦感到彼此相连，{PARA}也许能帮助它们进化。{PARA}用它来把图鉴填满吧！	
+maps/Route38EcruteakGate.asm:ProfOaksAide2Script.NoRoom#1	3fc8a624e2	Oh! I see you{BR}don't have any{CONT}room for this.	哦！你好像没有地方放这个了。	
+maps/Route38EcruteakGate.asm:Route38EcruteakGateOfficerText#1	3a76dd8b2b	Where did you say{BR}you're from?{PARA}New Bark Town?{PARA}Prof.Elm lives{BR}over there, right?{PARA}You've come a long{BR}way to get here.	你说你是从哪里来的？{PARA}若叶镇？{PARA}空木博士就住在那里吧？{PARA}大老远过来，真是辛苦了。	
+maps/Route38EcruteakGate.asm:ProfOaksAide2HiText#1	68e3308f46	Hello there! I'm{BR}Prof.Oak's aide.{PARA}If you caught 30{BR}kinds of #mon,{PARA}I'm supposed to{BR}give you an item.{PARA}So, {PLAYER},{BR}have you caught{PARA}at least 30 kinds{BR}of #mon?	你好！我是大木博士的助手。{PARA}如果你捉到了30种宝可梦，我就要送你一样道具。{PARA}那么，{PLAYER}，你捉到至少30种宝可梦了吗？	
+maps/Route38EcruteakGate.asm:ProfOaksAide2UhOhText#1	c22275acd2	Let's see…{BR}Uh-oh! You've only{PARA}caught {NUM:wTempDexOwn,2,3} kinds{BR}of #mon.{PARA}Come back and see{BR}me when you catch{CONT}30 kinds.	我看看……哎呀！你只捉到了{NUM:wTempDexOwn,2,3}种宝可梦。{PARA}等你捉到30种，再来找我吧。	
+maps/Route38EcruteakGate.asm:ProfOaksAide2HereYouGoText#1	39c37348d3	Let's see…{BR}Great job! You've{PARA}caught {NUM:wTempDexOwn,2,3} kinds{BR}of #mon.{PARA}Congratulations!{BR}Here you go!	我看看……真厉害！你已经捉到{NUM:wTempDexOwn,2,3}种宝可梦了。{PARA}恭喜你！这个给你！	

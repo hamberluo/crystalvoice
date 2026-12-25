@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/parry_caller.asm:ParryNothingCanMatchText#1	8ba140aaaf	Nothing can match{BR}my {RAM:wStringBuffer4} now.	现在，没有谁能比得上我的{RAM:wStringBuffer4}。	
+data/phone/text/parry_caller.asm:ParryDefeatedMonText#1	cdf1fcceb5	Yeah, we KO'd a{BR}wild {RAM:wStringBuffer4}!{PARA}That was OK, but I{BR}wanted to get it…	对了，我们打倒了野生的{RAM:wStringBuffer4}！{PARA}好是好，不过我本来想捉住它的……	
+data/phone/text/parry_caller.asm:ParryLostAMonText#1	c60111bb22	And yesterday, we{BR}spotted a wild{PARA}{RAM:wStringBuffer4}.{BR}We were debating{PARA}whether to catch{BR}it or beat it.{PARA}When along came{BR}another guy who{PARA}caught it!{BR}How about that!	昨天呢，我们看到了一只野生的{RAM:wStringBuffer4}。{PARA}正在商量是该捉住它，还是打倒它，{PARA}结果来了另一个家伙，把它捉走了！{PARA}你说说，这叫什么事！	
+data/phone/text/parry_caller.asm:ParryBattleRematchText#1	695ff43a8e	You're thinking{BR}you'd like to{PARA}battle me. Am I{BR}right or what?{PARA}Yep! We'll meet on{BR}{RAM:wStringBuffer5}!	你正想跟我来场对战，{PARA}我说得没错吧？{PARA}好嘞！我们{RAM:wStringBuffer5}见！	
+data/phone/text/parry_caller.asm:ParryHangUpText#1	10940f0d7c	OK, give me a call{BR}again!	好，下次再打给我啊！	
+data/phone/text/parry_caller.asm:ParryBattleWithMeText#1	43190849f4	You'll battle with{BR}me again, right?	你会再跟我对战的吧？	
+data/phone/text/parry_caller.asm:ParryHaventYouGottenToText#1	52dbea3bd4	Haven't you gotten{BR}to {RAM:wStringBuffer5}?{PARA}Waiting here isn't{BR}bad, but I'd sure{CONT}like to battle!	你还没到{RAM:wStringBuffer5}吗？{PARA}在这里等着也不坏，{PARA}不过我还是很想对战啊！	

@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/parry_overworld.asm:ParryAskNumber1Text#1	7f91222667	Sheesh, the way{BR}you attacked! That{PARA}was something! We{BR}should meet again!{PARA}How about giving{BR}me your number?	哎呀，你那进攻真是了不得！{PARA}我们应该再见个面！{PARA}把你的电话号码给我，怎么样？	
+data/phone/text/parry_overworld.asm:ParryAskNumber2Text#1	2b77b83083	So you want to{BR}register my phone{PARA}number for a re-{BR}match, huh?	这么说，你是想存我的号码，跟我再对战一次吧？	
+data/phone/text/parry_overworld.asm:ParryNumberAcceptedText#1	42883be679	I'll call you{BR}whenever I feel{CONT}like battling!	想对战的时候，我就打给你！	
+data/phone/text/parry_overworld.asm:ParryNumberDeclinedText#1	30fbe3512d	No? That's fine.{PARA}A definite no is{BR}easy to take!{PARA}I'll be right here{BR}when you're ready{CONT}for a rematch.	不要？没关系。{PARA}干脆地说不要，我反而痛快！{PARA}想再对战的时候，我就在这里。	
+data/phone/text/parry_overworld.asm:ParryPhoneFullText#1	88ce05f81f	Oh? There's no{BR}room to register{CONT}my phone number.	哦？没有地方存我的电话号码了。	
+data/phone/text/parry_overworld.asm:ParryRematchText#1	5ed63cfdd6	Hey, here comes{BR}the kid! Let's go!{PARA}Ready for my usual{BR}no-brainer, all-{CONT}out offense?	嘿，小家伙来啦！开始吧！{PARA}我还是老样子，不动脑筋，全力进攻！准备好了吗？	
+data/phone/text/parry_overworld.asm:ParryPackFullText#1	7256d74788	Your Bag looks{BR}stuffed full!{PARA}You can't have{BR}this now.	你的包包塞得满满的！{PARA}现在没办法给你。	
+data/phone/text/parry_overworld.asm:ParryRematchGiftText#1	decc836ea1	Well, you're{BR}special all right.{PARA}If only I'd begun{BR}#mon when I was{CONT}a tad younger…{PARA}I want you to work{BR}and succeed for{PARA}the both of us.{BR}So take this, OK?	嗯，你果然不一般。{PARA}要是我年轻的时候就开始玩宝可梦，该多好……{PARA}你要连我的份一起努力，取得成功。{PARA}所以，这个拿着，好吗？	

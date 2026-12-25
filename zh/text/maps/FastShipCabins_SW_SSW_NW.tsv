@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/FastShipCabins_SW_SSW_NW.asm:GenericTrainerFirebreatherLyle#1	aa26a8031f	I guess fire is{BR}weak on the sea.{PARA}It doesn't matter?{BR}Really?	看来在海上，火就变弱了。{PARA}没有关系？真的吗？	
+maps/FastShipCabins_SW_SSW_NW.asm:GenericTrainerBug_catcherKen#1	aa5153b53e	You can find lots{BR}of #mon in the{CONT}trees of Johto!	在城都的树上，能找到很多宝可梦！	
+maps/FastShipCabins_SW_SSW_NW.asm:GenericTrainerRichBoyWinston#1	1cd631815e	This boat is so{BR}drab.	这艘船真没意思。	
+maps/FastShipCabins_SW_SSW_NW.asm:GenericTrainerBeautyCassie#1	cb0de1869e	A voyage is best{BR}for getting over{CONT}a broken heart.{PARA}But a Fast Ship{BR}trip is too short{CONT}for grieving.	要治好失恋的伤，坐船旅行最合适了。{PARA}可是高速船太快，还来不及伤心就到了。	
+maps/FastShipCabins_SW_SSW_NW.asm:GuitaristmClydeScript#1	26e60a8ef3	Speaking of the{BR}Radio Station,{PARA}what's this week's{BR}lucky number?	说到电台，这个星期的幸运数字是多少？	
+maps/FastShipCabins_SW_SSW_NW.asm:GuitaristmClydeScript.BattleTower#1	97af8434a4	I was going to{BR}make my debut at{CONT}the Battle Tower…{PARA}I should go back{BR}to Vermilion and{CONT}redo my training…	我本来要在对战塔初次亮相的……{PARA}还是回枯叶市，从头开始训练吧……	
+maps/FastShipCabins_SW_SSW_NW.asm:FirebreatherLyleSeenText#1	1b9c49d7b5	I'm going to Kanto{BR}to put on fire-{CONT}breathing shows!	我要去关都表演吹火！	
+maps/FastShipCabins_SW_SSW_NW.asm:FirebreatherLyleBeatenText#1	a83db50fcd	Fizzle… The{BR}flame's tiny…	噗嗤……火苗好小……	
+maps/FastShipCabins_SW_SSW_NW.asm:Bug_catcherKenSeenText#1	ac55952d58	I'm visiting my{BR}grandma to catch{CONT}me some bugs!	我要去奶奶家，在那里捉虫宝可梦！	
+maps/FastShipCabins_SW_SSW_NW.asm:Bug_catcherKenBeatenText#1	8ba35c9cb0	Ooh, wow.{BR}You're tough!	哦，哇。你好厉害！	
+maps/FastShipCabins_SW_SSW_NW.asm:RichBoyWinstonSeenText#1	526c8520f7	There's no way you{BR}could afford a{CONT}ticket.{PARA}It looks like we've{BR}got a stowaway!	你这种人怎么可能买得起船票。{PARA}看来是有人偷偷上船了！	
+maps/FastShipCabins_SW_SSW_NW.asm:RichBoyWinstonBeatenText#1	3045d8a0a9	Wow! Who'd you buy{BR}your #mon from?	哇！你的宝可梦是跟谁买的？	
+maps/FastShipCabins_SW_SSW_NW.asm:BeautyCassieSeenText#1	8e389d1825	I'm trying to{BR}forget my woes.{CONT}Let's battle!	我想忘掉烦恼。来对战吧！	
+maps/FastShipCabins_SW_SSW_NW.asm:BeautyCassieBeatenText#1	c51d77c2b5	My heart weeps…	我的心在哭泣……	
+maps/FastShipCabins_SW_SSW_NW.asm:GuitaristmClydeSeenText#1	dd441cb798	I'm going to audi-{BR}tion my songs at{PARA}Goldenrod's Radio{BR}Station.	我要去满金市的电台，试唱自己写的歌。	
+maps/FastShipCabins_SW_SSW_NW.asm:GuitaristmClydeBeatenText#1	0052bc2450	Yowza!{BR}Total distortion!	哇呀！完全破音了！	
+maps/FastShipCabins_SW_SSW_NW.asm:FastShipBedText1#1	7b944baf46	A comfy bed!{BR}Time to sleep…	好舒服的床！睡觉吧……	
+maps/FastShipCabins_SW_SSW_NW.asm:FastShipBedText2#1	677c8db591	Ah, refreshed and{BR}restored!	啊，精神又恢复了！	
+maps/FastShipCabins_SW_SSW_NW.asm:FastShipArrivedOlivineText#1	d5e3749c12	Fast Ship S.S.Aqua{BR}has arrived in{CONT}Olivine City.	高速船水流号，已抵达浅葱市。	
+maps/FastShipCabins_SW_SSW_NW.asm:FastShipArrivedVermilionText#1	8d3351938d	Fast Ship S.S.Aqua{BR}has arrived in{CONT}Vermilion City.	高速船水流号，已抵达枯叶市。	
