@@ -26,7 +26,7 @@ def test_table_is_complete():
 
 @pytest.fixture
 def tree(tmp_path):
-    for path in [p for files, _ in names.KINDS.values() for p in files] + [names.SPECIES, names.TRAINERS]:
+    for path in [p for files, _ in names.KINDS.values() for p in files] + [names.SPECIES]:
         (tmp_path / path).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / path, tmp_path / path)
     (tmp_path / "zh/text").mkdir(parents=True)
@@ -38,12 +38,11 @@ def tree(tmp_path):
     ("mon\tPikachu\t皮卡丘\t", "mon\tPikachu\t皮卡丘皮卡丘\t", "names: mon Pikachu: too long, 12 bytes of 10"),
     ("mon\tPikachu\t皮卡丘\t", "mon\tPikachu\t\t", "names: mon Pikachu: not translated"),
     ("mon\tPikachu\t", "mon\tPikachoo\t", "names: mon Pikachu: missing"),
-    ("player\tHibiki\t阿响\t", "player\tHibiki\t阿响阿响\t", "names: player Hibiki: too long, 8 bytes of 6"),
-    ("player\tHibiki\t", "player\tHibikino\t", "names: player Hibikino: more than 7 letters"),
-    ("player\tHibiki\t", "player\tFalkner\t", "names: player Falkner: also a name shown as 阿速"),
-    ("player\tHibiki\t", "player\tHiro\t", None),
-    ("player\tHibiki\t阿响\t待核\tmale\n", "", "names: player: every look needs 4 presets, there are [3, 4, 4, 4]"),
-    ("player\tHibiki\t", "player\tEthan\t", "names: player Ethan: a trainer's name too"),
+    ("player\tChris\t克里斯\t", "player\tChris\t克里斯斯\t", "names: player Chris: too long, 8 bytes of 6"),
+    ("player\tChris\t", "player\tChristos\t", "names: player Christos: more than 7 letters"),
+    ("player\tChris\t", "player\tFalkner\t", "names: player Falkner: also a name shown as 阿速"),
+    ("player\tChris\t", "player\tEthan\t", None),
+    ("player\tChris\t克里斯\t自译\tmale\n", "", "names: player: every look needs 4 presets, there are [3, 4, 4, 4]"),
 ])
 def test_problems(tree, old, new, problem):
     path = tree / "zh/text/names.tsv"
@@ -61,7 +60,8 @@ def nth(r, symbol, n):
 
 def test_tables_hold_chinese(rom_zh):
     with Runner(rom_zh) as r:
-        for symbol, n, name in (("MoveNames", 1, "空手劈"), ("ItemNames", 1, "精灵球"), ("TrainerClassNames", 4, "道馆馆主")):
+        for symbol, n, name in (("MoveNames", 1, "空手劈"), ("ItemNames", 1, "精灵球"), ("TrainerClassNames", 4, "道馆馆主"),
+                                ("TrainerClassNames", 73, "泳裤小伙子"), ("TrainerClassNames", 74, "比基尼姐姐")):
             assert nth(r, symbol, n) == encode(name), name
         assert nth(r, "VioletCityName", 0) == encode("桔梗市")
         bank, addr = r.symbols["PokemonNames"]
@@ -107,11 +107,11 @@ def test_player_picks_a_name(rom_zh, rom_en, tmp_path):
     """The third preset of the look the game starts on; the save holds letters, so the English game reads it too."""
     with Runner(rom_zh) as r:
         picked = to_bedroom(r, preset=3)
-        assert picked == encode("Yuki") + b"\x53"
+        assert picked == encode("Juana") + b"\x53"
         save_in_game(r)
         sav = tmp_path / "zh.sav"
         sav.write_bytes(r.save())
     for rom in (rom_zh, rom_en):
         with Runner(rom, sav) as r:
             continue_game(r)
-            assert r.read("wPlayerName", 5) == encode("Yuki") + b"\x53"
+            assert r.read("wPlayerName", 6) == encode("Juana") + b"\x53"

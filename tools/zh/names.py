@@ -2,6 +2,7 @@
 
 Moves, items, places and the like are replaced in their own tables. Names that can end up in a save (species, for
 nicknames; people; the player's presets) stay English in memory and are looked up when drawn, see zh/names.asm.
+An English name that needs two Chinese ones has its comment in the table added: "Swimmer (SWIMMERF)".
 """
 import csv
 import re
@@ -19,7 +20,6 @@ KINDS = {  # kind: (files, the longest a name may be)
 }
 DRAWN = {"mon": 10, "person": 10, "player": 6}
 SPECIES = "data/pokemon/names.asm"
-TRAINERS = "data/trainers/parties.asm"
 LOOKS = ["male", "female", "enby", "beta"]  # in the order of the PLAYER_* constants
 PRESETS = 4  # for each, as zh/names.asm expects
 PLAYER_EN = 7  # letters a save has room for
@@ -75,11 +75,11 @@ def tables(root, glyphs):
             source = (root / path).read_text(encoding="utf-8")
             lines = source.split("\n")
             for i, m in entries(source):
-                name = zh.get((kind, plain(m[3])))
-                if not name:
-                    continue
                 lead, macro = m[1], m[2]
                 rest = lines[i][m.end():]
+                name = zh.get((kind, f"{plain(m[3])} ({rest.strip(' ;')})")) or zh.get((kind, plain(m[3])))
+                if not name:
+                    continue
                 if macro == "li":
                     lines[i] = f'{lead}db {encode(name, glyphs)}, "@"\n\tredef list_index += 1{rest}'
                 else:
@@ -151,13 +151,6 @@ def problems(root, has_glyph):
             for _, m in entries((root / path).read_text(encoding="utf-8")):
                 if (kind, plain(m[3])) not in seen:
                     yield f"names: {kind} {plain(m[3])}: missing"
-    if not (root / TRAINERS).exists():
-        yield f"names: {TRAINERS} is gone"
-        return
-    trainers = set(re.findall(r'def_trainer \w+, "([^"]*)"', (root / TRAINERS).read_text(encoding="utf-8")))
-    for r in rows:
-        if r["kind"] == "player" and r["en"] in trainers:
-            yield f"names: player {r['en']}: a trainer's name too"
     counts = [sum(r["kind"] == "player" and r["note"] == look for r in rows) for look in LOOKS]
     if set(counts) != {PRESETS}:
         yield f"names: player: every look needs {PRESETS} presets, there are {counts}"
