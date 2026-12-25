@@ -37,7 +37,11 @@ _BattleMenuCommon:
 
 BattleMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 12, 19, 17
+else
 	menu_coords 8, 12, 19, 17
+endc
 	dw .MenuData2
 	db 1 ; default option
 

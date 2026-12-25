@@ -134,7 +134,11 @@ DrawEnemyHUDBorder:
 	ld a, [wBattleType]
 	cp BATTLETYPE_GHOST
 	ret z
+if DEF(ZH)
+	hlcoord 0, 2
+else
 	hlcoord 1, 1
+endc
 	ld [hl], '<BALL>'
 	ret
 

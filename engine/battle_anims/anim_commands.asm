@@ -194,7 +194,11 @@ ClearActorHUD:
 	; fallthrough
 ClearEnemyHUD:
 	hlcoord 0, 0
+if DEF(ZH)
+	lb bc, 3, 12
+else
 	lb bc, 3, 11
+endc
 	jmp ClearBox
 
 BattleAnimCmd_ClearOpponentHUD:
@@ -203,6 +207,11 @@ BattleAnimCmd_ClearOpponentHUD:
 	jr z, ClearEnemyHUD
 	; fallthrough
 ClearPlayerHUD:
+if DEF(ZH)
+	hlcoord 8, 7
+	lb bc, 3, 3
+	call ClearBox
+endc
 	hlcoord 11, 7
 	lb bc, 5, 9
 	call ClearBox

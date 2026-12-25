@@ -42,7 +42,7 @@ ENDS = {"done": 0x52, "text_end": 0x53, "prompt": 0x54}
 BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x55}
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
 COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10, "CALC": 3}
-NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『("
+NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『(¥"
 DESCRIPTIONS = ("data/items/descriptions.asm:", "data/moves/descriptions.asm:")  # one page of two lines
 PARTICLES = set("的地得了着过们吗呢吧啊呀啦嘛哦")
 LAYOUT = {*BREAK_BYTES, "PLURAL"}

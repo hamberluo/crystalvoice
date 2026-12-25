@@ -123,17 +123,27 @@ AllStatNames:
 	db   "Health<NEXT>"
 MostStatNames:
 	db   "Attack"
+if DEF(ZH)
+	db   "<NEXT>", "Defense"
+	db   "<NEXT>", "Sp.Atk"
+	db   "<NEXT>", "Sp.Def"
+	db   "<NEXT>", "Speed"
+	db   "<NEXT>", "@"
+else
 	next "Defense"
 	next "Sp.Atk"
 	next "Sp.Def"
 	next "Speed"
 	next "@"
+endc
 
 PrintStatDifferences:
 	ld a, [wTextboxFlags]
 	push af
+if !DEF(ZH)
 	set NO_LINE_SPACING_F, a
 	ld [wTextboxFlags], a
+endc
 
 	; Figure out length of largest modifier (+x, +xx or +xxx)
 	ld hl, wStringBuffer3
@@ -214,7 +224,11 @@ PrintStatDifferences:
 	push de
 	push bc
 	call .PrintStatNames
+if DEF(ZH)
+	ld bc, 3
+else
 	ld bc, 9
+endc
 	add hl, bc
 	pop bc
 	pop de
@@ -222,6 +236,30 @@ PrintStatDifferences:
 	jmp WaitPressAorB_BlinkCursor
 
 .PrintStatNames:
+if DEF(ZH)
+	; two columns of three
+	hlcoord 0, 4
+	lb bc, 6, 18
+	call Textbox
+	hlcoord 10, 6
+	ld de, .RightNames
+	rst PlaceString
+	hlcoord 1, 6
+	push hl
+	ld de, .LeftNames
+	rst PlaceString
+	pop hl
+	ret
+
+.LeftNames:
+	db   "HP"
+	db   "<NEXT>", "Attack"
+	db   "<NEXT>", "Defense@"
+.RightNames:
+	db   "Sp.Atk"
+	db   "<NEXT>", "Sp.Def"
+	db   "<NEXT>", "Speed@"
+else
 	ld a, [wStringBuffer3 + 14]
 	push af
 	hlcoord 6, 4
@@ -248,6 +286,7 @@ PrintStatDifferences:
 	rst PlaceString
 	pop hl
 	ret
+endc
 
 .PrintStats:
 	; Some screen movement is done because internal stat order is different
@@ -259,13 +298,21 @@ PrintStatDifferences:
 	call .PrintStat ; Defense
 
 	push bc
+if DEF(ZH)
+	ld bc, -SCREEN_WIDTH * 2 + 9
+else
 	ld bc, SCREEN_WIDTH * 2
+endc
 	add hl, bc
 	pop bc
 	call .PrintStat ; Speed
 
 	push bc
+if DEF(ZH)
+	ld bc, -SCREEN_WIDTH * 6
+else
 	ld bc, -SCREEN_WIDTH * 3
+endc
 	add hl, bc
 	pop bc
 	call .PrintStat
@@ -302,7 +349,11 @@ PrintStatDifferences:
 .mod_done
 	pop de
 	pop hl
+if DEF(ZH)
+	ld bc, SCREEN_WIDTH * 2
+else
 	ld bc, SCREEN_WIDTH
+endc
 	add hl, bc
 	inc de
 	inc de
@@ -475,7 +526,11 @@ ListMovePP:
 	and a
 	jr z, .skip
 	ld c, a
+if DEF(ZH)
+	call ZhDash
+else
 	ld a, '-'
+endc
 .dash_loop
 	ld [hli], a
 	ld [hld], a
@@ -972,6 +1027,52 @@ GetStatusConditionIndex:
 	inc a ; 1
 	ret
 
+if DEF(ZH)
+ZhListMoves:
+; List moves two by two from hl on, nine tiles apart, and count them in wNumMoves as ListMoves does.
+	ld de, wListMoves_MoveIndicesBuffer
+	ld b, 0
+.loop
+	push bc
+	push de
+	push hl
+	ld a, [de]
+	and a
+	jr z, .none
+	ld a, b
+	ld [wNumMoves], a
+	ld a, [de]
+	ld [wNamedObjectIndex], a
+	call GetMoveName
+	rst PlaceString
+	jr .next
+.none
+	call ZhDash
+	ld [hl], a
+.next
+	pop hl
+	pop de
+	pop bc
+	inc de
+	inc b
+	ld a, b
+	cp NUM_MOVES
+	ret z
+	push bc
+	ld bc, 9
+	bit 0, a
+	jr nz, .same_row
+	ld bc, 2 * SCREEN_WIDTH - 9
+.same_row
+	add hl, bc
+	pop bc
+	jr .loop
+
+ZhDash:
+	ld a, '-'
+	farjp ZhLetterTile
+
+endc
 ListMoves:
 ; List moves at hl, spaced every [wListMovesLineSpacing] tiles.
 	ld de, wListMoves_MoveIndicesBuffer
@@ -1008,7 +1109,12 @@ ListMoves:
 	ld a, b
 .nonmove_loop
 	push af
+if DEF(ZH)
+	call ZhDash
+	ld [hl], a
+else
 	ld [hl], '-'
+endc
 	ld a, [wListMovesLineSpacing]
 	ld c, a
 	ld b, 0

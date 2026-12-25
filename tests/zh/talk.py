@@ -65,6 +65,17 @@ class Talk:
         assert self.r.read("wPartyCount")[0] == had + 1
         self.r.wait(40)
 
+    def wild(self, species, level):
+        """Presses A on a journal that starts a battle with a wild Pokémon."""
+        self.script(command("loadwildmon"), species, 1, level, command("startbattle"), command("reloadmapafterbattle"), END)
+        self.r.press("a")
+
+    def trainer(self, group, number):
+        """The same with a trainer, whose words before and after are the prepared text."""
+        self.script(command("winlosstext"), "TEXT", "TEXT", command("loadtrainer"), group, number,
+                    command("startbattle"), command("reloadmapafterbattle"), END)
+        self.r.press("a")
+
 
 def command(name):
     """A script command's number, from the macros in their order."""

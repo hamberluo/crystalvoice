@@ -3987,7 +3987,11 @@ DrawPlayerHUD:
 
 	; Status icon
 	farcall LoadPlayerStatusIcon
+if DEF(ZH)
+	hlcoord 9, 9
+else
 	hlcoord 12, 8
+endc
 	ld a, $55
 	ld [hli], a
 	ld [hl], $56
@@ -4025,6 +4029,34 @@ CheckDanger:
 
 PrintPlayerHUD:
 	ld de, wBattleMonNickname
+if DEF(ZH)
+	farcall ZhFindName
+	jr nc, .letters
+	; Its upper half would reach into the foe's picture on the usual line, so it shares the level's.
+	ld hl, wZhName
+	ld bc, 0
+.length
+	ld a, [hli]
+	inc c
+	cp '@'
+	jr nz, .length
+	; c - 1 bytes are half as many characters, three tiles for two of them
+	srl c
+	ld a, c
+	inc a
+	srl a
+	add c
+	ld c, a
+	hlcoord 16, 8
+	ld a, l
+	sub c
+	ld l, a
+	jr nc, .short_name
+	dec h
+	jr .short_name
+
+.letters
+endc
 	hlcoord 11, 7
 	ld a, [wBattleMonNickname + MON_NAME_LENGTH - 2]
 	cp '@'
@@ -4069,7 +4101,11 @@ endr
 	farcall CheckShininess
 	jr nc, .not_own_shiny
 	ld a, '<SHINY>'
+if DEF(ZH)
+	hlcoord 19, 10
+else
 	hlcoord 19, 8
+endc
 	ld [hl], a
 
 .not_own_shiny
@@ -4083,10 +4119,17 @@ endr
 	inc a ; "<FEMALE>"
 
 .got_gender_char
+if DEF(ZH)
+	hlcoord 19, 8
+	ld [hl], a
+
+	hlcoord 16, 8
+else
 	hlcoord 18, 8
 	ld [hl], a
 
 	hlcoord 15, 8
+endc
 	ld a, [wBattleMonLevel]
 	ld [wTempMonLevel], a
 	jmp PrintLevel
@@ -4125,7 +4168,11 @@ DrawEnemyHUD:
 	jr z, .got_nickname
 	ld de, wEnemyMonNickname
 .got_nickname
+if DEF(ZH)
+	hlcoord 0, 1
+else
 	hlcoord 1, 0
+endc
 	rst PlaceString
 	ld h, b
 	ld l, c
@@ -4146,7 +4193,11 @@ endr
 	farcall CheckShininess
 	jr nc, .not_shiny
 	ld a, '<SHINY>'
+if DEF(ZH)
+	hlcoord 11, 0
+else
 	hlcoord 9, 1
+endc
 	ld [hl], a
 
 .not_shiny
@@ -4164,10 +4215,17 @@ endr
 	inc a ; "<FEMALE>"
 
 .got_gender
+if DEF(ZH)
+	hlcoord 11, 1
+	ld [hl], a
+
+	hlcoord 8, 1
+else
 	hlcoord 8, 1
 	ld [hl], a
 
 	hlcoord 5, 1
+endc
 	ld a, [wEnemyMonLevel]
 	ld [wTempMonLevel], a
 	call PrintLevel
@@ -4237,7 +4295,11 @@ endr
 	call DrawBattleHPBar
 
 	farcall LoadEnemyStatusIcon
+if DEF(ZH)
+	hlcoord 10, 2
+else
 	hlcoord 2, 1
+endc
 	ld a, $57
 	ld [hli], a
 	ld [hl], $58
@@ -4639,12 +4701,20 @@ BattleMenuPKMN_Loop:
 
 .MenuHeader:
 	db $00 ; flags
+if DEF(ZH)
+	menu_coords 10, 10, 19, 17
+else
 	menu_coords 10, 11, 19, 17
+endc
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 3 ; items
 	db "Switch@"
 	db "Summary@"
@@ -5058,6 +5128,48 @@ MoveSelectionScreen:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 
+if DEF(ZH)
+	; two by two: characters are two tiles high
+	hlcoord 0, 12
+	ld a, [wMoveSelectionMenuType]
+	dec a
+	jr nz, .got_dims
+	hlcoord 0, 6
+.got_dims
+	push hl
+	lb bc, 4, 18
+	call Textbox
+	pop hl
+	ld bc, 2 * SCREEN_WIDTH + 2
+	add hl, bc
+	farcall ZhListMoves
+
+	ld a, [wMoveSelectionMenuType]
+	dec a
+	ld a, 14
+	jr nz, .got_default_coord
+	ld a, 8
+
+.got_default_coord
+	ld [w2DMenuCursorInitY], a
+	ld a, 1
+	ld [w2DMenuCursorInitX], a
+	ld a, [wCurMoveNum]
+	inc a
+	ld [wMenuCursorY], a
+	ld a, 2
+	ld [w2DMenuNumRows], a
+	ld [w2DMenuNumCols], a
+	ld c, $3c
+
+	ld a, [wMoveSelectionMenuType]
+	ld b, PAD_CTRL_PAD | PAD_A | PAD_B | PAD_START
+	and a
+	jr z, .check_link
+	dec a
+	jr z, .okay
+	ld b, PAD_CTRL_PAD | PAD_A | PAD_START
+else
 	hlcoord 4, 17 - NUM_MOVES - 1
 	ld a, [wMoveSelectionMenuType]
 	dec a
@@ -5106,6 +5218,7 @@ MoveSelectionScreen:
 	dec a
 	jr z, .okay
 	ld b, PAD_DOWN | PAD_UP | PAD_A | PAD_START
+endc
 .check_link
 	ld a, [wLinkMode]
 	and a
@@ -5121,7 +5234,11 @@ MoveSelectionScreen:
 	ld [w2DMenuFlags1], a
 	xor a
 	ld [w2DMenuFlags2], a
+if DEF(ZH)
+	ld a, $29
+else
 	ld a, $10
+endc
 	ld [w2DMenuCursorOffsets], a
 .menu_loop
 	ld a, [wMoveSelectionMenuType]
@@ -5132,16 +5249,37 @@ MoveSelectionScreen:
 	ld a, [wMoveSwapBuffer]
 	and a
 	jr z, .interpret_joypad
+if DEF(ZH)
+	hlcoord 1, 14
+	dec a
+	bit 0, a
+	jr z, .swap_left
+	ld l, LOW(wTilemap + 14 * SCREEN_WIDTH + 10)
+	assert HIGH(wTilemap + 14 * SCREEN_WIDTH + 1) == HIGH(wTilemap + 14 * SCREEN_WIDTH + 10)
+.swap_left
+	ld bc, 2 * SCREEN_WIDTH
+	srl a
+	rst AddNTimes
+else
 	hlcoord 5, 13
 	ld bc, SCREEN_WIDTH
 	dec a
 	rst AddNTimes
+endc
 	ld [hl], '▷'
 
 .interpret_joypad
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
+if DEF(ZH)
+	call .GridJoypad
+	bit B_PAD_LEFT, a
+	jmp nz, .menu_loop
+	bit B_PAD_RIGHT, a
+	jmp nz, .menu_loop
+else
 	call DoMenuJoypadLoop
+endc
 	bit B_PAD_UP, a
 	jmp nz, .pressed_up
 	bit B_PAD_DOWN, a
@@ -5257,6 +5395,43 @@ MoveSelectionScreen:
 	call LoadWeatherIconSprite
 	jmp MoveSelectionScreen
 
+if DEF(ZH)
+.GridJoypad:
+; wMenuCursorY is the move's number outside of this, and the row inside.
+; out: a = as DoMenuJoypadLoop
+	ld a, [wMenuCursorY]
+	push af
+	dec a
+	ld b, a
+	and 1
+	inc a
+	ld [wMenuCursorX], a
+	ld a, b
+	srl a
+	inc a
+	ld [wMenuCursorY], a
+	call DoMenuJoypadLoop
+	ld e, a
+	ld a, [wMenuCursorY]
+	dec a
+	add a
+	ld b, a
+	ld a, [wMenuCursorX]
+	add b
+	pop bc
+	ld c, a
+	ld a, [wNumMoves]
+	inc a
+	cp c
+	jr nc, .has_move
+	ld c, b
+.has_move
+	ld a, c
+	ld [wMenuCursorY], a
+	ld a, e
+	ret
+
+endc
 .pressed_up
 	ld a, [wMenuCursorY]
 	and a
@@ -5497,7 +5672,11 @@ MoveInfoBox:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 
+if DEF(ZH)
+	hlcoord 0, 7
+else
 	hlcoord 0, 8
+endc
 	ld a, [hl]
 	cp '┌'
 	push af
@@ -5534,13 +5713,21 @@ MoveInfoBox:
 
 	farcall UpdateMoveData
 
+if DEF(ZH)
+	hlcoord 1, 9
+else
 	hlcoord 1, 10
+endc
 	ld de, .PowAcc
 	rst PlaceString
 
 	ld hl, Moves + MOVE_POWER
 	call GetCurMoveProperty
+if DEF(ZH)
+	hlcoord 1, 9
+else
 	hlcoord 1, 10
+endc
 	cp 2
 	jr c, .no_power
 	ld [wTextDecimalByte], a
@@ -5555,7 +5742,11 @@ MoveInfoBox:
 .place_accuracy
 	ld hl, Moves + MOVE_ACC
 	call GetCurMoveProperty
+if DEF(ZH)
+	hlcoord 6, 9
+else
 	hlcoord 6, 10
+endc
 	cp -1
 	jr nc, .no_acc
 	ld [wTextDecimalByte], a
@@ -5597,7 +5788,11 @@ MoveInfoBox:
 	ld hl, vTiles2 tile $5b
 	lb bc, BANK(TypeIconGFX), 4
 	call Request1bpp
+if DEF(ZH)
+	hlcoord 1, 8
+else
 	hlcoord 1, 9
+endc
 	ld b, 6
 	ld a, $59
 .loop
@@ -5615,7 +5810,11 @@ MoveInfoBox:
 	db "---@"
 
 .PrintPP:
+if DEF(ZH)
+	hlcoord 2, 10
+else
 	hlcoord 2, 11
+endc
 	ld a, '<BOLDP>'
 	ld [hli], a
 	ld [hli], a
@@ -6399,6 +6598,14 @@ BattleWinSlideInEnemyTrainerFrontpic:
 	jmp PopBCDEHL
 
 _LoadBattleFontsHPBar:
+if DEF(ZH)
+	; The bag's mode ends with ClearBGPalettes, which not every way back from it calls.
+	ld a, [wZhBank1]
+	and a
+	jr z, .usual_tiles
+	farcall ZhLeaveBank1
+.usual_tiles
+endc
 	farjp LoadBattleFontsHPBar
 
 _LoadStatusIcons:

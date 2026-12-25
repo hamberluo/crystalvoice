@@ -383,6 +383,8 @@ ZhCollect:
 .no_windows
 
 	; Battles keep a copy of the screen. Elsewhere something else is there.
+	ld a, BANK(wBattleMode)
+	ldh [rWBK], a
 	ld a, [wBattleMode]
 	and a
 	jr z, .no_copy
@@ -748,6 +750,111 @@ rept 4
 	ld [de], a
 	inc de
 endr
+	ret
+
+ZhAbilityCharacter::
+; Draw a character into wAbilityTiles (in the current WRAM bank), white on black.
+; in: hl = character, b = its left edge in pixels, c = 0 to blacken what is there instead
+	ld a, b
+	ld [wZhKey], a
+	ld a, c
+	ld [wZhKey + 1], a
+	ld b, h
+	ld c, l
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhGlyphs)
+	ldh [rWBK], a
+	call ZhGlyphRows
+	ld de, wZhMark ; free outside of ZhCollect
+	ld b, 24
+.copy
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .copy
+	pop af
+	ldh [rWBK], a
+
+	ld de, wZhMark
+	ld a, 2 ; the first pixel row
+.row
+	ld [wZhKey + 2], a
+	ld a, [de]
+	inc de
+	ld b, a
+	ld a, [de]
+	inc de
+	and $f0
+	ld c, a
+	push de
+	ld d, 0
+	ld a, [wZhKey]
+	and 7
+	jr z, .shifted
+.shift
+	srl b
+	rr c
+	rr d
+	dec a
+	jr nz, .shift
+.shifted
+	ld hl, wAbilityTiles
+	ld a, [wZhKey + 2]
+	bit 3, a
+	jr z, .upper
+	ld hl, wAbilityTiles + 11 tiles
+.upper
+	and 7
+	add a
+	ld e, a
+	ld a, [wZhKey]
+	and $f8
+	add a
+	add e
+	add l
+	ld l, a
+	adc h
+	sub l
+	ld h, a
+	ld a, b
+	call .Put
+	ld a, c
+	call .Put
+	ld a, d
+	call .Put
+	pop de
+	ld a, [wZhKey + 2]
+	inc a
+	cp 2 + 12
+	jr nz, .row
+	ret
+
+.Put:
+	ld e, a
+	ld a, [wZhKey + 1]
+	and a
+	ld a, e
+	jr z, .black
+	cpl
+	ld e, a
+	and [hl]
+	ld [hli], a
+	ld a, e
+	and [hl]
+	jr .put
+.black
+	or [hl]
+	ld [hli], a
+	ld a, e
+	or [hl]
+.put
+	ld [hli], a
+	push bc
+	ld bc, TILE_SIZE - 2
+	add hl, bc
+	pop bc
 	ret
 
 ZhGlyphRows:

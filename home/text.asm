@@ -451,7 +451,11 @@ _PlaceBattleNickname:
 	jr PlaceCommandCharacter
 
 .EnemyText:
+if DEF(ZH)
+	db "Foe@"
+else
 	db "Foe" ; fallthrough, no " @"
+endc
 SpaceText::
 	db " " ; fallthrough, no "@"
 EmptyString::

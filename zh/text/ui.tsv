@@ -137,7 +137,7 @@ data/battle/stat_strings.asm	Defense@	防御@
 data/battle/stat_strings.asm	Speed@	速度@	
 data/battle/stat_strings.asm	Sp.Atk@	特攻@	
 data/battle/stat_strings.asm	Sp.Def@	特防@	
-engine/battle/endturn.asm	Your@	我方@	
+engine/battle/endturn.asm	Your@	我方的@	
 engine/battle/endturn.asm	Foe@	对手的@	
 engine/menus/options_menu.asm	Normal @	普通@	
 engine/menus/options_menu.asm	Narrow @	窄体@	
@@ -254,3 +254,19 @@ data/pc/theme_names.asm	Ice@	冰@
 data/pc/theme_names.asm	Dragon@	龙@	
 data/pc/theme_names.asm	Dark@	恶@	
 data/pc/theme_names.asm	Fairy@	妖精@	
+engine/battle/menu.asm	Fight@	战斗@	
+engine/battle/menu.asm	<PK><MN>@	宝可梦@	
+engine/battle/menu.asm	Bag@	包包@	
+engine/battle/menu.asm	Run@	逃走@	
+engine/battle/core.asm	Switch@	替换@	
+engine/battle/core.asm	Summary@	查看能力@	
+engine/battle/core.asm	Cancel@	取消@	
+home/text.asm	Foe@	对手的@	
+home/text.asm	Ghost@	幽灵@	
+engine/pokemon/mon_stats.asm	Attack	攻击	
+engine/pokemon/mon_stats.asm	Defense@	防御@	
+engine/pokemon/mon_stats.asm	Sp.Atk	特攻	
+engine/pokemon/mon_stats.asm	Sp.Def	特防	
+engine/pokemon/mon_stats.asm	Speed@	速度@	
+engine/pokemon/mon_stats.asm	Defense	防御	
+engine/pokemon/mon_stats.asm	Speed	速度	

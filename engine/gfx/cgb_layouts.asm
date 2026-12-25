@@ -279,6 +279,31 @@ _CGB_FinishBattleScreenLayout:
 	ld a, PAL_BATTLE_BG_EXP_GENDER
 	call FillBoxWithByte
 
+if DEF(ZH)
+	hlcoord 8, 7, wAttrmap
+	lb bc, 3, 2
+	ld a, PAL_BATTLE_BG_PLAYER_HP
+	call FillBoxWithByte
+
+	ld a, PAL_BATTLE_BG_ENEMY_HP
+	ldcoord_a 11, 0, wAttrmap
+
+	ld a, PAL_BATTLE_BG_EXP_GENDER
+	ldcoord_a 0, 2, wAttrmap
+	ldcoord_a 11, 1, wAttrmap
+	ldcoord_a 19, 8, wAttrmap
+
+	ld a, PAL_BATTLE_BG_STATUS
+	ldcoord_a 9, 9, wAttrmap
+	ldcoord_a 10, 9, wAttrmap
+	ldcoord_a 10, 2, wAttrmap
+	ldcoord_a 11, 2, wAttrmap
+
+	hlcoord 1, 8, wAttrmap
+	lb bc, 1, 6
+	ld a, PAL_BATTLE_BG_TYPE_CAT
+	call FillBoxWithByte
+else
 	ld a, PAL_BATTLE_BG_EXP_GENDER
 	ldcoord_a 0, 1, wAttrmap
 	ldcoord_a 1, 1, wAttrmap
@@ -299,6 +324,7 @@ _CGB_FinishBattleScreenLayout:
 	lb bc, 1, 6
 	ld a, PAL_BATTLE_BG_TYPE_CAT
 	call FillBoxWithByte
+endc
 
 	hlcoord 0, 12, wAttrmap
 	ld bc, 6 * SCREEN_WIDTH

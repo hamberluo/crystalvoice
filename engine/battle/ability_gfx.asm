@@ -405,6 +405,51 @@ AbilityVWF:
 	ld [wAbilityDisplaySpeed], a
 _AbilityVWF:
 ; Write variable-width names into ability graphics
+if DEF(ZH)
+	; Two lines do not fit, so only the ability: the side it slides out from tells whose it is.
+	ld de, wAbilityName
+	ld b, SLIDEOUT_TEXT_WIDTH / 2 + 1
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .count
+	ld b, SLIDEOUT_TEXT_WIDTH / 2 + TILE_WIDTH
+.count
+	ld a, [de]
+	cp '@'
+	jr z, .counted
+	inc de
+	inc de
+	ld a, b
+	sub 12 / 2
+	ld b, a
+	jr .count
+
+.counted
+	ld a, [wAbilityFlags]
+	and VWF_INVERT
+	ld c, a
+	ld de, wAbilityName
+.character
+	ld a, [de]
+	cp '@'
+	ret z
+	ld h, a
+	inc de
+	ld a, [de]
+	ld l, a
+	inc de
+	push de
+	push bc
+	farcall ZhAbilityCharacter
+	call ApplyAbilityTiles
+	call DelayFrame
+	pop bc
+	pop de
+	ld a, b
+	add 12
+	ld b, a
+	jr .character
+else
 	; First, try to center the combined string with some overlap.
 	ld de, wAbilityPkmn
 	call GetVWFLength
@@ -492,3 +537,4 @@ PlaceAbilityVWFString:
 	pop bc
 	pop de
 	jr PlaceAbilityVWFString
+endc

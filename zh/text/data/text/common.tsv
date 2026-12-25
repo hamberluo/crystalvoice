@@ -409,7 +409,7 @@ data/text/common.asm:_PasswordAskResetClockText#1	b890505976	Reset the clock?	�
 data/text/common.asm:_ClearAllSaveDataText#1	94a7b93fda	Clear all save{BR}data?	要清除所有记录吗？	
 data/text/common.asm:ResetInitialOptionsText#1	d65d2dad1f	Reset the initial{BR}game options?	要重设开头的游戏选项吗？	
 data/text/common.asm:_LearnedMoveText#1	dec3c22d74	{RAM:wMonOrItemNameBuffer} learned{BR}{RAM:wStringBuffer2}!{SOUND:SFX_DEX_FANFARE_50_79}{WAIT}	{RAM:wMonOrItemNameBuffer}学会了{RAM:wStringBuffer2}！{SOUND:SFX_DEX_FANFARE_50_79}{WAIT}	
-data/text/common.asm:_MoveAskForgetText#1	c215ccc516	Which move should{NEXT}be forgotten?{PARA}	要忘记{NEXT}哪个招式？{PARA}	
+data/text/common.asm:_MoveAskForgetText#1	c215ccc516	Which move should{NEXT}be forgotten?{PARA}	要忘记哪个招式？{PARA}	
 data/text/common.asm:_StopLearningMoveText#1	f63a1d28f1	Stop learning{BR}{RAM:wStringBuffer2}?	要放弃学习{RAM:wStringBuffer2}吗？	
 data/text/common.asm:_DidNotLearnMoveText#1	37e4b8a7ee	{RAM:wMonOrItemNameBuffer}{BR}did not learn{CONT}{RAM:wStringBuffer2}.	{RAM:wMonOrItemNameBuffer}没有学会{RAM:wStringBuffer2}。	
 data/text/common.asm:_AskForgetMoveText#1	74a19a04e0	{RAM:wMonOrItemNameBuffer}{BR}wants to learn{CONT}{RAM:wStringBuffer2}!{PARA}Should it forget{BR}an old move for{CONT}{RAM:wStringBuffer2}?	{RAM:wMonOrItemNameBuffer}想学习{RAM:wStringBuffer2}！{PARA}要忘记一个旧招式，来学习{RAM:wStringBuffer2}吗？	

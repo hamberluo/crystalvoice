@@ -1,0 +1,230 @@
+import pytest
+
+from gbrun import Runner
+from oracle import assert_text, codes, render, same
+from talk import END, Talk, command
+from test_menus import fill_bag, item, tile, until
+
+CYNDAQUIL, RATTATA, PIDGEY, EKANS = 155, 19, 16, 23
+TACKLE, LEER, SMOKESCREEN, EMBER = 33, 43, 108, 52
+YOUNGSTER, TUTORIAL = 33, 2
+INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
+LINE_1, LINE_2 = 14, 16  # of the box at the bottom
+OUR_NAME, FOE_NAME = (11, 8), (0, 1)  # three characters, right-aligned; left-aligned
+
+
+@pytest.fixture
+def battle(rom_zh):
+    t = Talk(rom_zh)
+    with t.r as r:
+        fill_bag(r)
+        t.prepare("我认输了。", 3)
+        yield t
+        assert r.read("wZhPoolFail")[0] == 0
+        assert r.read("hCrashCode")[0] == 0
+
+
+def lead(t, level, *moves):
+    """Cyndaquil, first and strong, and Rattata."""
+    t.give(CYNDAQUIL, level)
+    t.give(RATTATA, 9)
+    t.r.write("wPartyMon1Moves", list(moves) + [0] * (4 - len(moves)))
+    t.r.write("wPartyMon1PP", [30] * len(moves))
+    t.r.write("wPartyMon1Attack", [0, 99])
+    t.r.write("wPartyMon1Speed", [0, 99])
+
+
+def almost_next_level(r, level):
+    n = level + 1  # medium slow growth
+    r.write("wPartyMon1Exp", list((6 * n**3 // 5 - 15 * n * n + 100 * n - 140 - 1).to_bytes(3, "big")))
+
+
+def box(r, *lines):
+    return lambda: all(same(r, 1, y, line, 17) for y, line in zip((LINE_1, LINE_2), lines))
+
+
+def menu(r):
+    until(r, lambda: same(r, 8, LINE_1, "战斗", 3), "a")
+    r.wait(30)
+
+
+def names(r, ours="火球鼠", foe=None):
+    assert_text(r, *OUR_NAME, ours, 5)
+    if foe:
+        assert_text(r, *FOE_NAME, foe, 6)
+
+
+def test_wild(battle):
+    r = battle.r
+    lead(battle, 14, TACKLE, LEER, SMOKESCREEN, EMBER)
+    battle.wild(PIDGEY, 6)
+    menu(r)
+    names(r, foe="波波")
+    assert_text(r, 14, LINE_1, "宝可梦\n逃走", 5)
+    assert_text(r, 8, LINE_1, "战斗\n包包", 3)
+
+    r.press("a")
+    r.wait(90)
+    assert_text(r, 2, LINE_1, "撞击\n烟幕", 7)
+    assert_text(r, 11, LINE_1, "瞪眼\n火花", 7)
+    # the cursor goes round the grid
+    places = [(1, LINE_1), (10, LINE_1), (1, LINE_2), (10, LINE_2)]
+    for button, place in (("right", (10, LINE_1)), ("down", (10, LINE_2)), ("left", (1, LINE_2)), ("up", (1, LINE_1))):
+        r.press(button)
+        r.wait(20)
+        assert [p for p in places if tile(r, *p) == codes()["▶"][0]] == [place]
+    r.press("start")
+    r.wait(60)
+    assert_text(r, 1, LINE_1, "用整个身体撞向对手。", 17)
+    r.press("b")
+    r.wait(60)
+    assert_text(r, 2, LINE_1, "撞击\n烟幕", 7)
+    # swap the first two
+    r.press("select")
+    r.wait(30)
+    r.press("right")
+    r.wait(20)
+    r.press("select")
+    r.wait(60)
+    assert_text(r, 2, LINE_1, "瞪眼\n烟幕", 7)
+    assert_text(r, 11, LINE_1, "撞击\n火花", 7)
+    assert list(r.read("wBattleMonMoves", 4)) == [LEER, TACKLE, SMOKESCREEN, EMBER]
+    names(r, foe="波波")
+
+
+def test_few_moves(battle):
+    r = battle.r
+    lead(battle, 12, TACKLE)
+    battle.wild(PIDGEY, 3)
+    menu(r)
+    r.press("a")
+    r.wait(90)
+    assert_text(r, 2, LINE_1, "撞击\n-", 7)
+    assert_text(r, 11, LINE_1, "-\n-", 7)
+
+
+def test_switch(battle):
+    r = battle.r
+    lead(battle, 12, TACKLE)
+    battle.wild(PIDGEY, 3)
+    menu(r)
+    r.press("right")
+    r.wait(20)
+    r.press("a")
+    r.wait(150)
+    r.press("down")
+    r.wait(30)
+    r.press("a")
+    r.wait(60)
+    assert_text(r, 12, 12, "替换\n查看能力\n取消", 6)
+    r.press("a")
+    until(r, box(r, "上吧！小拉达！"))
+    menu(r)
+    names(r, "小拉达", "波波")
+
+
+def test_item(battle):
+    r = battle.r
+    lead(battle, 12, TACKLE)
+    battle.wild(PIDGEY, 3)
+    menu(r)
+    r.press("down")
+    r.wait(20)
+    r.press("a")
+    r.wait(150)
+    r.press("b")
+    r.wait(150)
+    names(r, foe="波波")  # the bag had the screen's other tiles
+    assert_text(r, 8, LINE_1, "战斗\n包包", 3)
+
+
+def test_level_and_new_move(battle):
+    r = battle.r
+    lead(battle, 12, TACKLE, LEER, SMOKESCREEN, EMBER)
+    almost_next_level(r, 12)
+    battle.wild(RATTATA, 2)
+    menu(r)
+    r.press("a")
+    r.wait(90)
+    r.press("a")
+    until(r, box(r, "火球鼠的等级"), "a")
+    until(r, lambda: same(r, 1, 8, "攻击", 3), "a")
+    assert_text(r, 1, 8, "攻击\n防御", 3)
+    assert_text(r, 10, 6, "特攻\n特防\n速度", 3)
+    until(r, box(r, "火球鼠想学习", "电光一闪！"), "a")
+    names(r)  # it was under the box
+    until(r, box(r, "要忘记哪个招式？"), "a")
+    until(r, lambda: same(r, 1, LINE_1, "用整个身体撞向对手。", 17), "a")
+    r.press("a")
+    until(r, box(r, "火球鼠忘记了", "撞击。"), "a")
+    names(r)
+    until(r, box(r, "火球鼠学会了", "电光一闪！"), "a")
+    names(r)
+
+
+def test_ability(battle):
+    r = battle.r
+    lead(battle, 12, TACKLE)
+    bank, addr = r.symbols["BaseData"]
+    r.write_at(bank, addr + BASE_DATA_SIZE * (EKANS - 1) + BASE_ABILITIES, [INTIMIDATE] * 3)
+    battle.wild(EKANS, 5)
+    until(r, box(r, "上吧！火球鼠！"), "a")
+    until(r, box(r, "火球鼠的", "攻击降低了！"))
+    name = render("威吓", 3)
+    name = name.crop(name.getbbox())
+    band = r.image().crop((80, 24, 160, 40)).convert("L").point(lambda v: 255 * (v > 240), "1")
+    assert any(band.crop((x, y, x + name.width, y + name.height)).tobytes() == name.tobytes()
+               for x in range(80 - name.width) for y in range(16 - name.height))
+    menu(r)
+    names(r, foe="阿柏蛇")
+
+
+def test_trainer(battle):
+    r = battle.r
+    lead(battle, 14, TACKLE)
+    battle.trainer(YOUNGSTER, 1)
+    until(r, box(r, "短裤小子 五郎", "派出了小拉达！"), "a")
+    menu(r)
+    names(r, foe="小拉达")
+    r.press("a")
+    r.wait(90)
+    until(r, box(r, "对手的小拉达", "倒下了！"), "a")
+    until(r, box(r, "短裤小子 五郎", "被打败了！"), "a")
+    until(r, box(r, "我认输了。"), "a")
+    until(r, lambda: not r.read("wBattleMode")[0], "a")
+
+
+def test_catch(battle):
+    r = battle.r
+    lead(battle, 14, TACKLE)
+    r.write("wNumBalls", bytes([1, item("MASTER_BALL"), 1, 0xFF]))
+    battle.wild(PIDGEY, 3)
+    menu(r)
+    r.press("down")
+    r.wait(20)
+    r.press("a")
+    r.wait(150)
+    for _ in range(2):
+        r.press("right")
+        r.wait(60)
+    for _ in range(2):
+        r.press("a")
+        r.wait(60)
+    until(r, box(r, "太好了！捉到了", "波波！"))
+    until(r, box(r, "要给波波取", "昵称吗？"), "a")
+    assert_text(r, *FOE_NAME, "波波", 6)
+    r.press("a")
+    until(r, lambda: same(r, 5, 2, "波波", 6))
+
+
+def test_catching_lesson(battle):
+    """Lyra's on Route 29, which opens the bag and throws the ball by itself."""
+    r = battle.r
+    lead(battle, 5, TACKLE)
+    battle.script(command("loadwildmon"), PIDGEY, 1, 5, command("catchtutorial"), TUTORIAL, command("reloadmapafterbattle"), END)
+    r.press("a")
+    until(r, lambda: same(r, 8, LINE_1, "战斗", 3), "a")
+    until(r, lambda: same(r, 1, LINE_1, "用来捕捉宝可梦的球。", 18))
+    until(r, lambda: r.read("wBattleMode")[0] and same(r, *FOE_NAME, "波波", 6))
+    until(r, box(r, "太好了！捉到了", "波波！"))
+    assert_text(r, *FOE_NAME, "波波", 6)
