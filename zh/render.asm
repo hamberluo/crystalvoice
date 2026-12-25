@@ -252,30 +252,58 @@ ZhTakeTile:
 	ret
 
 ZhCollect:
-; Free the pool tiles nothing on the screen shows.
+; Free the pool tiles that neither the screen nor anything it will be restored from shows.
 	ld hl, wZhMark
-	ld bc, $100
+	ld bc, $80
 	xor a
 	rst ByteFill
 	ld de, wTilemap
-	ld h, HIGH(wZhMark)
 	ld bc, SCREEN_AREA
-	inc b
-.mark
-	ld a, [de]
+	call .Mark
+
+	; Windows covered by others, from the pointer (which moves down) to the bottom. Their attributes and headers are
+	; read as tiles too: that can keep a tile too long, not free one too early.
+	ld hl, wWindowStackPointer
+	ld a, [hli]
+	ld e, a
+	ld d, [hl]
 	inc de
-	ld l, a
-	ld [hl], h ; not 0
-	dec c
-	jr nz, .mark
-	dec b
-	jr nz, .mark
+	ld a, LOW(wWindowStackBottom)
+	sub e
+	ld c, a
+	ld a, HIGH(wWindowStackBottom)
+	sbc d
+	ld b, a
+	inc bc
+	cp HIGH(SIZEOF("Window Stack"))
+	jr nc, .no_windows ; not set up yet
+	or c
+	jr z, .no_windows
+	ld a, BANK(wWindowStack)
+	ldh [rWBK], a
+	call .Mark
+.no_windows
+
+	; Battles keep a copy of the screen. Elsewhere something else is there.
+	ld a, [wBattleMode]
+	and a
+	jr z, .no_copy
+	ld a, BANK(wTempTileMap)
+	ldh [rWBK], a
+	ld de, wTempTileMap
+	ld bc, SCREEN_AREA
+	call .Mark
+.no_copy
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
 
 	ld l, ZH_POOL_START
 	ld b, ZH_POOL_SIZE
 .sweep
 	ld h, HIGH(wZhMark)
+	res 7, l
 	ld a, [hl]
+	set 7, l
 	and a
 	jr nz, .used
 	ld h, HIGH(wZhPool0)
@@ -286,6 +314,26 @@ ZhCollect:
 	jr nz, .sweep
 	ret
 
+.Mark:
+; Mark the bc tiles from de on.
+	ld h, HIGH(wZhMark)
+	inc c
+	inc b
+	jr .next
+.loop
+	ld a, [de]
+	inc de
+	sub $80
+	jr c, .next
+	ld l, a
+	ld [hl], h ; not 0
+.next
+	dec c
+	jr nz, .loop
+	dec b
+	jr nz, .loop
+	ret
+
 ZhRedrawPool::
 ; Put the tiles in use back into VRAM after something else was there.
 	ldh a, [hRequestOpaque1bpp]
@@ -294,6 +342,7 @@ ZhRedrawPool::
 	push af
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
+	call ZhCollect
 	ld l, ZH_POOL_START
 .loop
 	ld h, HIGH(wZhPool0)

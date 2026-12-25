@@ -16,6 +16,11 @@ wZhOpaque:: db ; as hRequestOpaque1bpp when the font was loaded
 wZhPoolFail:: db ; how often the pool had no tile left
 
 
+SECTION "Zh Marks", WRAM0, ALIGN[8]
+
+wZhMark:: ds $80 ; for ZhCollect: tiles $80-$ff that are in use
+
+
 SECTION "Zh Pool", WRAMX, BANK[2], ALIGN[8]
 
 ; What each tile shows, indexed by tile id. The first byte is 0 for a free tile.
@@ -28,7 +33,6 @@ wZhPool0:: ds $100
 wZhPool1:: ds $100
 wZhPool2:: ds $100
 wZhPool3:: ds $100
-wZhMark:: ds $100 ; tiles in use, for ZhCollect
 
 wZhTile:: ds TILE_1BPP_SIZE
 wZhGlyphs:: ; the two characters read last

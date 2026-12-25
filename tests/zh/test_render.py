@@ -1,44 +1,10 @@
 import pytest
 
-from conftest import DATA, continue_game
-from gbrun import Runner
-from oracle import DONE, assert_text, encode, same
+from oracle import assert_text, same
+from talk import INSTANT, SLOW, Talk
 
-SLOW, INSTANT = 0, 3
-TEXT = (0xFF, 0x4100)
 TWELVE = "你好欢迎来到宝可梦世界！"
 OTHER = "的世界，可梦来到好你欢迎"
-
-
-class Talk:
-    """The bedroom's journal, made to say any text."""
-
-    def __init__(self, rom):
-        self.r = r = Runner(rom, DATA / "en-3.3.0.sav")
-        continue_game(r)
-        for button, symbol, target in (("right", "wXCoord", 5), ("up", "wYCoord", 2)):
-            for _ in range(12):
-                if r.read(symbol)[0] == target:
-                    break
-                r.press(button)
-            assert r.read(symbol)[0] == target
-        r.press("up")
-        bank, addr = r.symbols["PokemonJournalProfElmScript"]
-        addr += r.read_at(bank, addr, 16).index(0x5D)  # the text's first byte, <CTXT>
-        r.write_at(bank, addr, bytes([0x08, TEXT[1] >> 8 | 0x80, TEXT[1] & 0xFF, TEXT[0]]))  # text_farend
-
-    def prepare(self, text, speed):
-        self.r.write("wOptions1", [self.r.read("wOptions1")[0] & ~0x2F | speed])
-        self.r.write_at(*TEXT, encode(text) + bytes([DONE]))
-
-    def say(self, text, speed=INSTANT, wait=60):
-        self.prepare(text, speed)
-        self.r.press("a")
-        self.r.wait(wait)
-
-    def close(self):
-        self.r.press("b", 2)  # B does not open it again
-        self.r.wait(40)
 
 
 @pytest.fixture(scope="module")
