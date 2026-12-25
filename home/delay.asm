@@ -1,11 +1,5 @@
 ClearBGPalettes::
 	call ClearPalettes
-if DEF(ZH)
-	ld a, [wZhBank1]
-	and a
-	jr z, ApplyTilemapInVBlank
-	farcall ZhLeaveBank1 ; the next screen may use the bank for something else
-endc
 	jr ApplyTilemapInVBlank
 
 ApplyAttrmapInVBlank::

@@ -198,8 +198,23 @@ HPBarAnim_UpdateHPRemaining:
 
 	ld de, SCREEN_WIDTH + 2
 	dec a
+if DEF(ZH)
+	jr nz, .party_number
+else
 	jr nz, .update_hp_number
+endc
 	dec de
+if DEF(ZH)
+	jr .update_hp_number
+.party_number
+	; a long name leaves no room for it
+	push hl
+	ld bc, wAttrmap - wTilemap + 2 * SCREEN_WIDTH - 1
+	add hl, bc
+	bit B_BG_BANK1, [hl]
+	pop hl
+	ret nz
+endc
 .update_hp_number
 	push hl
 	add hl, de
@@ -240,7 +255,11 @@ HPBarAnim_BGMapUpdate:
 	ld a, b
 	ldh [hBGMapHalf], a
 	ld a, c
+if DEF(ZH)
+	hlbgcoord 12, 1, vBGMap2
+else
 	hlbgcoord 12, 2, vBGMap2
+endc
 	ld bc, TILEMAP_WIDTH * 2
 	rst AddNTimes
 	ld a, [wCurHPAnimPal]

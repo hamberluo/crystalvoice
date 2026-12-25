@@ -519,6 +519,11 @@ LoadPartyMenuGFX:
 	lb bc, BANK(GFX_StatusIcons), 8 * 2
 	call DecompressRequest2bpp
 	farcall InitPartyMenuPalettes
+if DEF(ZH)
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+endc
 	jmp ClearSpriteAnims2
 
 WritePartyMenuTilemap:
@@ -536,8 +541,16 @@ WritePartyMenuTilemap:
 	ld a, ' '
 	rst ByteFill
 
+if DEF(ZH)
+	farcall WipeAttrMap
+	hlcoord 0, 14, wAttrmap
+	lb bc, 4, 20
+	farcall ZhBank1Area
+	call ZhPlacePartyMons
+else
 	call PlacePartyNicknames
 	call PlacePartyMonStatus
+endc
 
 	ld a, [wPartyMenuActionText]
 	and $f0
@@ -552,8 +565,13 @@ WritePartyMenuTilemap:
 .default
 	call IndirectHL
 
+if DEF(ZH)
+	ld a, CGB_PARTY_MENU
+	call GetCGBLayout
+else
 	call PlacePartyMonLevel
 	call PlacePartyMonGender
+endc
 
 	pop af
 	ld [wOptions1], a
@@ -574,6 +592,235 @@ PartyMenuActionQualities:
 	dw PlacePartyMonBattleTower           ; PARTYMENUACTION_BATTLE_TOWER
 	assert_table_length NUM_PARTYMENUACTIONS
 
+if DEF(ZH)
+; A Pokémon has two rows. Its name takes both, and what stands beside it depends on the name's length.
+	rsreset
+DEF ZHPARTY_LEVEL  rb
+DEF ZHPARTY_GENDER rb
+DEF ZHPARTY_STATUS rb
+
+ZhPartyShortName: ; up to four characters
+	db 9, 12, SCREEN_WIDTH + 9
+ZhPartyLongName: ; five, in the place of the HP's digits
+	db 11, 14, 15
+ZhPartyLetters: ; in the upper row, with the rest below
+	db SCREEN_WIDTH + 7, SCREEN_WIDTH + 10, SCREEN_WIDTH + 4
+
+ZhPlacePartyMons:
+	hlcoord 0, 0
+	ld a, [wPartyCount]
+	and a
+	jr z, .cancel
+	ld c, a
+	ld b, 0
+.loop
+	push bc
+	push hl
+	call .Mon
+	pop hl
+	ld de, 2 * SCREEN_WIDTH
+	add hl, de
+	pop bc
+	inc b
+	dec c
+	jr nz, .loop
+.cancel
+	ld bc, 3 ; below the names
+	add hl, bc
+	push hl
+	lb bc, 2, 6
+	call ZhPartyTextArea
+	pop hl
+	ld de, SCREEN_WIDTH
+	add hl, de
+	ld de, .Cancel
+	rst PlaceString
+	ret
+
+.Cancel:
+	db "Cancel@"
+
+.Mon:
+; in: b = index, hl = the start of its rows
+	push hl
+	push bc
+	push hl
+	ld hl, wPartyMonNicknames
+	ld a, b
+	call GetNickname
+	pop hl
+	inc hl
+	inc hl
+	inc hl
+	farcall ZhFindName
+	jr nc, .letters
+	push hl
+	ld hl, wZhName
+	ld c, -1
+.length
+	inc c
+	ld a, [hli]
+	cp '@'
+	jr nz, .length
+	pop hl
+	ld a, c ; two bytes a character
+	cp 4 * 2 + 1
+	lb bc, 2, 6
+	push de
+	ld de, ZhPartyShortName
+	jr c, .got_length
+	lb bc, 2, 8
+	ld de, ZhPartyLongName
+.got_length
+	call ZhPartyTextArea
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	jr .place_name
+
+.letters
+	push de
+	lb bc, 1, 10
+	ld de, ZhPartyLetters
+	call ZhPartyTextArea
+.place_name
+	pop bc
+	push de
+	ld d, b
+	ld e, c
+	rst PlaceString
+	pop de
+	pop bc
+	pop hl
+	call PartyMenuCheckEgg
+	ret nz
+
+	; level
+	push de
+	push hl
+	call .Column
+	ld a, MON_LEVEL
+	call .Param
+	ld a, [de]
+	cp 100 ; This is distinct from MAX_LEVEL.
+	jr nc, .three_digits
+	ld a, '<LV>'
+	ld [hli], a
+.three_digits
+	push bc
+	lb bc, PRINTNUM_LEFTALIGN | 1, 3
+	call PrintNum
+	pop bc
+	pop hl
+	pop de
+
+	; gender
+	inc de
+	push de
+	push hl
+	call .Column
+	ld a, [wCurPartyMon]
+	push af
+	ld a, b
+	ld [wCurPartyMon], a
+	push bc
+	push hl
+	ld a, MON_SPECIES
+	call GetPartyParamLocationAndValue
+	ld [wCurPartySpecies], a
+	xor a
+	ld [wMonType], a
+	call GetGender
+	ld a, ' '
+	jr c, .got_gender
+	ld a, '<MALE>'
+	jr nz, .got_gender
+	inc a ; "<FEMALE>"
+.got_gender
+	pop hl
+	ld [hl], a
+	pop bc
+	pop af
+	ld [wCurPartyMon], a
+	pop hl
+	pop de
+
+	; status
+	inc de
+	call .Column
+	ld a, MON_STATUS
+	call .Param
+	push hl
+	call GetStatusConditionOrFaintIndex
+	pop hl
+	push af
+	add a
+	ld [hli], a
+	inc a
+	ld [hl], a
+	pop af
+	srl a
+	add 4
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	ld [hld], a
+	ld [hl], a
+	ret
+
+.Column:
+	ld a, [de]
+	add l
+	ld l, a
+	adc h
+	sub l
+	ld h, a
+	ret
+
+.Param:
+; out: de = field a of Pokémon b
+	push hl
+	push bc
+	add LOW(wPartyMon1)
+	ld l, a
+	adc HIGH(wPartyMon1)
+	sub l
+	ld h, a
+	ld a, b
+	ld bc, PARTYMON_STRUCT_LENGTH
+	rst AddNTimes
+	ld d, h
+	ld e, l
+	pop bc
+	pop hl
+	ret
+
+ZhPartyTextArea:
+; Have b rows of c cells at hl show text. Keeps hl and de.
+	push hl
+	push de
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	ld a, BG_BANK1
+	call FillBoxWithByte
+	pop de
+	pop hl
+	ret
+
+ZhPlacePartyWord:
+; Place de, three characters, at the right end of the row of hl.
+	push bc
+	push hl
+	ld bc, 15 - 12 - SCREEN_WIDTH
+	add hl, bc
+	lb bc, 2, 5
+	call ZhPartyTextArea
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	rst PlaceString
+	pop hl
+	pop bc
+	ret
+
+else
 PlacePartyNicknames:
 	hlcoord 3, 1
 	ld a, [wPartyCount]
@@ -608,6 +855,7 @@ PlacePartyNicknames:
 .Cancel:
 	db "Cancel@"
 
+endc
 PlacePartyHPBar:
 	ld a, [wPartyCount]
 	and a
@@ -615,7 +863,11 @@ PlacePartyHPBar:
 	ld c, a
 	ld b, 0
 	push bc
+if DEF(ZH)
+	hlcoord 11, 1
+else
 	hlcoord 11, 2
+endc
 	xor a
 	ld [wHPPalIndex], a
 .loop
@@ -653,12 +905,25 @@ PlacePartyHPBar:
 
 ; print digits
 	pop bc
+if DEF(ZH)
+	hlcoord 13, 0
+else
 	hlcoord 13, 1
+endc
 .loop2
 	push bc
 	push hl
 	call PartyMenuCheckEgg
 	jr nz, .skip2
+if DEF(ZH)
+	; a long name leaves no room for them
+	push hl
+	ld de, wAttrmap - wTilemap + SCREEN_WIDTH - 3
+	add hl, de
+	bit B_BG_BANK1, [hl]
+	pop hl
+	jr nz, .skip2
+endc
 	push hl
 	ld a, b
 	ld bc, PARTYMON_STRUCT_LENGTH
@@ -712,6 +977,7 @@ PlacePartymonHPBar:
 	ld e, a
 	farjp ComputeHPBarPixels
 
+if !DEF(ZH)
 PlacePartyMonLevel:
 	ld a, [wPartyCount]
 	and a
@@ -801,6 +1067,7 @@ PlacePartyMonStatus:
 	jr nz, .loop
 	ret
 
+endc
 PlacePartyMonTMHMCompatibility:
 	ld a, [wPartyCount]
 	and a
@@ -809,7 +1076,11 @@ PlacePartyMonTMHMCompatibility:
 	ld b, 0
 	xor a
 	ld [wCurPartyMon], a
+if DEF(ZH)
+	hlcoord 12, 1
+else
 	hlcoord 12, 2
+endc
 .loop
 	push bc
 	push hl
@@ -846,7 +1117,11 @@ PlacePartyMonTMHMCompatibility:
 	farcall CanLearnTMHMMove
 	pop hl
 	call .PlaceAbleNotAble
+if DEF(ZH)
+	call ZhPlacePartyWord
+else
 	rst PlaceString
+endc
 
 .next
 	ld hl, wCurPartyMon
@@ -865,7 +1140,11 @@ PlacePartyMonTMHMCompatibility:
 	pop hl
 
 	ld de, .string_learned
+if DEF(ZH)
+	call ZhPlacePartyWord
+else
 	rst PlaceString
+endc
 	jr .next
 
 .PlaceAbleNotAble:
@@ -896,7 +1175,11 @@ PlacePartyMonEvoStoneCompatibility:
 	ret z
 	ld c, a
 	ld b, 0
+if DEF(ZH)
+	hlcoord 12, 1
+else
 	hlcoord 12, 2
+endc
 .loop
 	push bc
 	push hl
@@ -953,7 +1236,11 @@ PlacePartyMonEvoStoneCompatibility:
 	ld de, .string_able
 .done
 	pop hl
+if DEF(ZH)
+	call ZhPlacePartyWord
+else
 	rst PlaceString
+endc
 
 .next
 	pop hl
@@ -970,6 +1257,7 @@ PlacePartyMonEvoStoneCompatibility:
 .string_not_able
 	db "Not able@"
 
+if !DEF(ZH)
 PlacePartyMonGender:
 	ld a, [wPartyCount]
 	and a
@@ -1017,13 +1305,18 @@ PlacePartyMonGender:
 	ld a, CGB_PARTY_MENU
 	jmp GetCGBLayout
 
+endc
 PlacePartyMonRemindable:
 	ld a, [wPartyCount]
 	and a
 	ret z
 	ld c, a
 	ld b, 0
+if DEF(ZH)
+	hlcoord 12, 1
+else
 	hlcoord 12, 2
+endc
 .loop
 	push bc
 	push hl
@@ -1035,7 +1328,11 @@ PlacePartyMonRemindable:
 	farcall GetForgottenMoves
 	pop hl
 	call .PlaceAbleNotAble
+if DEF(ZH)
+	call ZhPlacePartyWord
+else
 	rst PlaceString
+endc
 
 .next
 	pop hl
@@ -1066,7 +1363,11 @@ PlacePartyMonRemindable:
 
 PlacePartyMonBattleTower:
 	ld bc, 0
+if DEF(ZH)
+	hlcoord 12, 1
+else
 	hlcoord 12, 2
+endc
 .loop
 	ld a, [wPartyCount]
 	cp c
@@ -1092,7 +1393,11 @@ PlacePartyMonBattleTower:
 .next
 	push hl
 	push bc
+if DEF(ZH)
+	call ZhPlacePartyWord
+else
 	rst PlaceString
+endc
 	pop bc
 	pop hl
 	ld de, SCREEN_WIDTH * 2

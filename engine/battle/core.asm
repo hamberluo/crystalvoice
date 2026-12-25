@@ -4676,7 +4676,11 @@ BattleMenuPKMN_Loop:
 	call MenuBox
 	call UpdateSprites
 	call PlaceVerticalMenuItems
+if DEF(ZH)
+	call ApplyTilemap ; with the attributes
+else
 	call ApplyTilemapInVBlank
+endc
 	call CopyMenuData2
 	ld a, [wMenuDataFlags]
 	bit 7, a
@@ -6598,14 +6602,6 @@ BattleWinSlideInEnemyTrainerFrontpic:
 	jmp PopBCDEHL
 
 _LoadBattleFontsHPBar:
-if DEF(ZH)
-	; The bag's mode ends with ClearBGPalettes, which not every way back from it calls.
-	ld a, [wZhBank1]
-	and a
-	jr z, .usual_tiles
-	farcall ZhLeaveBank1
-.usual_tiles
-endc
 	farjp LoadBattleFontsHPBar
 
 _LoadStatusIcons:

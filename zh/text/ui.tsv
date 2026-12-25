@@ -270,3 +270,39 @@ engine/pokemon/mon_stats.asm	Sp.Def	特防
 engine/pokemon/mon_stats.asm	Speed@	速度@	
 engine/pokemon/mon_stats.asm	Defense	防御	
 engine/pokemon/mon_stats.asm	Speed	速度	
+engine/pokemon/party_menu.asm	Cancel@	取消@	
+engine/pokemon/party_menu.asm	Able@	可以@	
+engine/pokemon/party_menu.asm	Not able@	不可以@	
+engine/pokemon/party_menu.asm	Learned@	已学会@	
+engine/pokemon/party_menu.asm	Banned@	不能选@	
+engine/pokemon/party_menu.asm	First@	第一只@	
+engine/pokemon/party_menu.asm	Second@	第二只@	
+engine/pokemon/party_menu.asm	Third@	第三只@	
+engine/pokemon/party_menu.asm	Last foe@	刚遇过@	
+engine/pokemon/party_menu.asm	Choose a #mon.@	请选择宝可梦。@	
+engine/pokemon/party_menu.asm	Use on which <PK><MN>?@	要对哪只宝可梦使用？@	
+engine/pokemon/party_menu.asm	Which <PK><MN>?@	选择哪只宝可梦？@	
+engine/pokemon/party_menu.asm	Teach which <PK><MN>?@	要教哪只宝可梦？@	
+engine/pokemon/party_menu.asm	Tutor which <PK><MN>?@	要让哪只宝可梦学习？@	
+engine/pokemon/party_menu.asm	Choose 3 battle <PK><MN>@	请选择3只出战的宝可梦@	
+engine/pokemon/party_menu.asm	Move to where?@	要移到哪里？@	
+engine/pokemon/party_menu.asm	To which <PK><MN>?@	要交给哪只宝可梦？@	
+engine/pokemon/party_menu.asm	You have no <PK><MN>!@	你没有宝可梦！@	
+engine/pokemon/party_menu.asm	Trade which <PK><MN>?   @	要交换哪只宝可梦？@	
+engine/pokemon/party_menu.asm	Enter@	参加@	
+engine/pokemon/party_menu.asm	Summary@	查看能力@	
+engine/pokemon/party_menu.asm	Enter battle?@	要参加对战吗？@	
+engine/pokemon/party_menu.asm	Yes@	是@	
+engine/pokemon/party_menu.asm	No@	否@	
+data/mon_menu.asm	Summary	查看能力	
+data/mon_menu.asm	Switch	替换	
+data/mon_menu.asm	Item	携带道具	
+data/mon_menu.asm	Cancel	取消	
+data/mon_menu.asm	Mail	邮件	
+data/mon_menu.asm	Error!	错误！	
+engine/pokemon/mon_menu.asm	No held item@	没有携带道具@	
+engine/pokemon/mon_menu.asm	Give@	给予@	
+engine/pokemon/mon_menu.asm	Take@	取下@	
+engine/pokemon/mon_menu.asm	Swap@	调换@	
+engine/pokemon/mon_menu.asm	Read@	阅读@	
+engine/pokemon/mon_menu.asm	Quit@	退出@	

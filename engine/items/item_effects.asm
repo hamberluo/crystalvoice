@@ -1055,7 +1055,11 @@ HealHP_SFX_GFX:
 	call WaitPlaySFX
 	pop de
 	ld a, [wCurPartyMon]
+if DEF(ZH)
+	ld hl, wTilemap - SCREEN_WIDTH + 11
+else
 	hlcoord 11, 0
+endc
 	ld bc, SCREEN_WIDTH * 2
 	rst AddNTimes
 	ld a, $2

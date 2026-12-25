@@ -73,7 +73,7 @@ ApplyHPBarPals:
 .PartyMenu:
 	ld e, c
 	inc e
-	hlcoord 11, 1, wAttrmap
+	hlcoord 11, 1, wAttrmap ; the bar's row in the Chinese build, else the one above
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, [wCurPartyMon]
 .loop
@@ -84,7 +84,11 @@ ApplyHPBarPals:
 	jr .loop
 
 .done
+if DEF(ZH)
+	lb bc, 1, 8
+else
 	lb bc, 2, 8
+endc
 	ld a, e
 	jmp FillBoxWithByte
 
@@ -470,7 +474,11 @@ ApplyPartyMenuHPPals:
 	ld h, a
 	ld e, [hl]
 	inc e
+if DEF(ZH)
+	hlcoord 11, 1, wAttrmap
+else
 	hlcoord 11, 2, wAttrmap
+endc
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, [wHPPalIndex]
 .loop
@@ -480,7 +488,11 @@ ApplyPartyMenuHPPals:
 	dec a
 	jr .loop
 .done
+if DEF(ZH)
+	lb bc, 1, 8
+else
 	lb bc, 2, 8
+endc
 	ld a, e
 	jmp FillBoxWithByte
 

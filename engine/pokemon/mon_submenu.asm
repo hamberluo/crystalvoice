@@ -11,8 +11,12 @@ MonSubmenu:
 	call .GetTopCoord
 	call PopulateMonMenu
 
+if DEF(ZH)
+	call ApplyTilemap ; with the attributes
+else
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
+endc
 	call MonMenuLoop
 	ld [wMenuSelection], a
 

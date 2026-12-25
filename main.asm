@@ -298,8 +298,17 @@ INCLUDE "engine/pokemon/mon_stats.asm"
 INCLUDE "engine/pokemon/experience.asm"
 INCLUDE "engine/pokemon/switchpartymons.asm"
 INCLUDE "engine/pokemon/natures.asm"
+if !DEF(ZH)
 INCLUDE "engine/gfx/load_pics.asm"
+endc
 INCLUDE "engine/gfx/load_font.asm"
+
+if DEF(ZH)
+; The bank is full. Nothing in it calls this by a near call, nor the other way round.
+SECTION "Zh Load Pics", ROMX
+
+INCLUDE "engine/gfx/load_pics.asm"
+endc
 
 
 SECTION "Base Data", ROMX

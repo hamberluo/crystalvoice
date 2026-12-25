@@ -29,6 +29,12 @@ endc
 ; Request palette update
 	ld a, 1
 	ldh [hCGBPalUpdate], a
+if DEF(ZH)
+	ld a, [wZhBank1]
+	and a
+	ret z
+	farcall ZhLeaveBank1 ; the next screen may use the bank for something else
+endc
 	ret
 
 SetHPPal::
