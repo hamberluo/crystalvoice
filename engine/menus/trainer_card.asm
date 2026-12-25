@@ -24,6 +24,10 @@ TrainerCard:
 	jr .loop
 
 .quit
+if DEF(ZH)
+	call ClearBGPalettes
+	farcall ZhDex_Exit
+endc
 	pop af
 	ld [wOptions1], a
 	pop af
@@ -35,6 +39,9 @@ TrainerCard:
 	call ClearSprites
 	call ClearTileMap
 	call DisableLCD
+if DEF(ZH)
+	farcall ZhCard_Init ; the covered start menu holds half of the text's tiles
+endc
 
 	farcall GetCardPic
 
@@ -347,8 +354,13 @@ TrainerCard_PrintTopHalfOfCard:
 	db     " Money@"
 
 TrainerCardSetup_ClearBottomHalf:
+if DEF(ZH)
+	hlcoord 1, 9
+	lb bc, 8, 18
+else
 	hlcoord 1, 10
 	lb bc, 7, 18
+endc
 	jmp ClearBox
 
 TrainerCard_Page1_PrintDexCaught_GameTime:
@@ -382,8 +394,13 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	ld a, [wStatusFlags] ; pokedex
 	bit 0, a
 	jr nz, .have_pokedex
+if DEF(ZH)
+	hlcoord 2, 9
+	lb bc, 2, 16
+else
 	hlcoord 2, 10
 	lb bc, 1, 16
+endc
 	call ClearBox
 .have_pokedex
 	ld a, [wBattlePoints]
@@ -391,8 +408,13 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	ld a, [wBattlePoints + 1]
 	or c
 	jr nz, .have_bp
+if DEF(ZH)
+	hlcoord 2, 13
+	lb bc, 2, 16
+else
 	hlcoord 2, 14
 	lb bc, 1, 16
+endc
 	call ClearBox
 .have_bp
 
@@ -410,11 +432,18 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	jr .star_loop
 
 .Dex_PlayTime_BP:
+if DEF(ZH)
+	db "#dex<NEXT>"
+	db "Play Time<NEXT>"
+	db "Battle Pts<NEXT>"
+	db "          Badges@"
+else
 	text "#dex"
 	next "Play Time"
 	next "Battle Pts"
 	next "          Badges"
 	done
+endc
 
 TrainerCard_Page1_PrintGameTime:
 	hlcoord 11, 12

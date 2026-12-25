@@ -165,7 +165,8 @@ def test_inject(tree):
     changed, asm = text.inject(tree, glyphs)
     lines = [line.strip() for line in changed["maps/A.asm"].splitlines() if line.strip()]
     assert lines == [
-        "Intro_MapScriptHeader:", "db 1", "Greeting:", "text_farend ZhText_maps_A_Greeting_1", ".Local:", "text_far ZhText_maps_A_Greeting_Local_1", "Item:",
+        "Intro_MapScriptHeader:", "db 1", "Greeting:", "text_farend ZhText_maps_A_Greeting_1",
+        "DEF _stopped_compressing_text = 0", ".Local:", "text_far ZhText_maps_A_Greeting_Local_1", "Item:",
         "text_far ZhText_maps_A_Item_1", "text_asm", "ld hl, .Local", "ret", 'text "The end."', "done"]
     assert "ZhText_maps_A_Greeting_1::" in asm and "dw wMoney" in asm
     a, b = glyphs.encode("得")

@@ -336,7 +336,7 @@ ZhCollect:
 
 	ld a, [wZhSummary]
 	cp ZH_SCREEN_POKEDEX
-	jmp z, .swept_bank_0
+	jmp nc, .swept_bank_0
 	and a
 	jmp nz, .summary
 

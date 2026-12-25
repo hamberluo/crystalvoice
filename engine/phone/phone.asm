@@ -364,7 +364,11 @@ Phone_CallerTextboxWithName:
 	ld b, a
 	push bc
 	call Phone_CallerTextbox
+if DEF(ZH)
+	hlcoord 1, 2
+else
 	hlcoord 1, 1
+endc
 	ld a, '<PHONE>'
 	ld [hli], a
 	inc hl
@@ -388,11 +392,17 @@ GetCallerClassAndName:
 	push hl
 	push bc
 	rst PlaceString
+if !DEF(ZH)
 	ld a, ':'
 	ld [bc], a
+endc
 	pop bc
 	pop hl
+if DEF(ZH)
+	ld de, 7 ; four characters and a space
+else
 	ld de, SCREEN_WIDTH + 3
+endc
 	add hl, de
 	call GetTrainerClassName
 	rst PlaceString

@@ -56,7 +56,6 @@ data/text/common.asm
 data/text/std_text.asm
 data/options/initial_options_descriptions.asm
 data/options/options_descriptions.asm
-data/phone/non_trainer_names.asm
 data/phone/text/mom.asm
 data/phone/text/elm.asm
 data/phone/text/lyra.asm

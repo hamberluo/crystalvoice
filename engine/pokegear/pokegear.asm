@@ -84,6 +84,11 @@ PokeGear:
 	ld a, $7
 	ldh [hWX], a
 	call Pokegear_LoadGFX
+if DEF(ZH)
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+endc
 	call ClearSpriteAnims
 	call InitPokegearModeIndicatorArrow
 	ld a, 8
@@ -196,6 +201,46 @@ TownMap_InitCursorAndPlayerIconPositions:
 	ld [wPokegearMapCursorLandmark], a
 	ret
 
+if DEF(ZH)
+ZhPokegear_TextAttributes:
+; Where the card has text, use bank 1 and palette 0.
+	ld a, [wPokegearCard]
+	and $3
+	dec a ; POKEGEARCARD_MAP
+	jr nz, .not_map
+	hlcoord 9, 0, wAttrmap
+	lb bc, 2, 11
+	jr .area
+.not_map
+	push af
+	hlcoord 0, 12, wAttrmap
+	lb bc, 6, SCREEN_WIDTH
+	ld a, BG_BANK1
+	call FillBoxWithByte
+	pop af
+	dec a ; POKEGEARCARD_PHONE
+	jr z, .phone
+	dec a ; POKEGEARCARD_RADIO
+	jr z, .radio
+	hlcoord 14, 0, wAttrmap
+	lb bc, 2, 4
+	ld a, BG_BANK1
+	call FillBoxWithByte
+	hlcoord 3, 4, wAttrmap
+	lb bc, 7, 14
+	jr .area
+.phone
+	hlcoord 1, 3, wAttrmap
+	lb bc, 9, 18
+	jr .area
+.radio
+	hlcoord 1, 8, wAttrmap
+	lb bc, 3, 18
+.area
+	ld a, BG_BANK1
+	jmp FillBoxWithByte
+endc
+
 InitPokegearTilemap:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
@@ -204,6 +249,10 @@ InitPokegearTilemap:
 	ld bc, wTilemapEnd - wTilemap
 	ld a, '<BLACK>'
 	rst ByteFill
+if DEF(ZH)
+	; for ZhCollect; TownMapPals takes them away again
+	call ZhPokegear_TextAttributes
+endc
 	ld a, [wPokegearCard]
 	and $3
 	add a
@@ -230,6 +279,9 @@ InitPokegearTilemap:
 	cp 7 ; Orange
 	call z, TownMapOrangeFlips
 .not_town_map
+if DEF(ZH)
+	call ZhPokegear_TextAttributes
+endc
 	ld a, [wPokegearMapRegion]
 	and a
 	jr nz, .transition
@@ -724,6 +776,10 @@ _UpdateLandmarkName:
 	farcall GetLandmarkName
 	pop de
 	pop hl
+if DEF(ZH)
+	ld de, SCREEN_WIDTH
+	add hl, de
+endc
 	ld a, $44 ; up/down arrow
 	ld [hli], a
 	push hl
@@ -1426,6 +1482,19 @@ PlayRadio:
 	hlcoord 0, 12
 	lb bc, 4, 18
 	call Textbox
+if DEF(ZH)
+	ld a, '“'
+	farcall ZhLetterTile
+	ldcoord_a 1, 14
+	pop de
+	hlcoord 2, 14
+	rst PlaceString
+	push bc
+	ld a, '”'
+	farcall ZhLetterTile
+	pop hl
+	ld [hl], a
+else
 	hlcoord 1, 14
 	ld [hl], '“'
 	pop de
@@ -1434,6 +1503,7 @@ PlayRadio:
 	ld h, b
 	ld l, c
 	ld [hl], '”'
+endc
 	jmp ApplyTilemapInVBlank
 
 PlayRadioStationPointers:
@@ -1603,7 +1673,11 @@ TownMapBubble:
 	ld [hl], $43
 
 ; Print "Where?"
+if DEF(ZH)
+	hlcoord 2, 1
+else
 	hlcoord 2, 0
+endc
 	ld de, .Where
 	rst PlaceString
 ; Print the name of the default flypoint
@@ -1632,7 +1706,11 @@ TownMapBubble:
 	farcall GetLandmarkName
 	ld de, wStringBuffer1
 .PlaceName:
+if DEF(ZH)
+	hlcoord 6, 1
+else
 	hlcoord 2, 1
+endc
 	rst PlaceString
 	ret
 

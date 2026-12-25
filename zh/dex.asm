@@ -10,10 +10,15 @@ ENDM
 
 SECTION "Zh Pokedex", ROMX
 
+ZhCard_Init::
+	ld a, ZH_SCREEN_CARD
+	jr ZhDex_Init.got_screen
+
 ZhDex_Init::
-	farcall ZhSetPoolAside
 	ld a, ZH_SCREEN_POKEDEX
+.got_screen
 	ld [wZhSummary], a
+	farcall ZhSetPoolAside
 	ld hl, wZhBank1
 	xor a
 	ld [hli], a

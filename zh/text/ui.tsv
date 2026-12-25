@@ -390,3 +390,28 @@ data/pokedex_bio.asm	Purple@	紫色@
 data/pokedex_bio.asm	Gray@	灰色@	
 data/pokedex_bio.asm	White@	白色@	
 data/pokedex_bio.asm	Pink@	粉红色@	
+engine/pokegear/pokegear.asm	 Switch▶@	  切换▶@	
+engine/pokegear/pokegear.asm	Where?@	飞往@	
+engine/pokegear/pokegear.asm	Buena's Password@	葵妍的暗号@	
+engine/pokegear/pokegear.asm	Oak's <PK><MN> Talk@	大木博士的宝可梦讲座@	
+engine/pokegear/pokegear.asm	#mon Music@	宝可梦音乐@	
+engine/pokegear/pokegear.asm	Lucky Channel@	幸运频道@	
+engine/pokegear/pokegear.asm	Places & People@	各地风物与人@	
+engine/pokegear/pokegear.asm	Let's All Sing!@	大家一起唱！@	
+engine/pokegear/pokegear.asm	# Flute@	宝可梦之笛@	
+engine/pokegear/radio.asm	Buena's Password@	葵妍的暗号@	
+engine/pokegear/phone.asm	Call<NEXT>	打电话<NEXT>	
+engine/pokegear/phone.asm	Delete<NEXT>	删除<NEXT>	
+engine/pokegear/phone.asm	Cancel@	取消@	
+engine/menus/trainer_card.asm	Name/<LNBRK>	名字/<LNBRK>	
+engine/menus/trainer_card.asm	 Money@	 金钱@	
+engine/menus/trainer_card.asm	#dex<NEXT>	图鉴<NEXT>	
+engine/menus/trainer_card.asm	Play Time<NEXT>	游戏时间<NEXT>	
+engine/menus/trainer_card.asm	Battle Pts<NEXT>	对战点数<NEXT>	
+engine/menus/trainer_card.asm	          Badges@	             徽章@	
+data/phone/non_trainer_names.asm	Mom:@	妈妈@	
+data/phone/non_trainer_names.asm	Bill: #maniac@	正辉    怪兽狂@	
+data/phone/non_trainer_names.asm	Prof.Elm: #mon Prof.@	空木博士 宝可梦博士@	
+data/phone/non_trainer_names.asm	Miracle Cycle:@	自行车店@	no official name found
+data/phone/non_trainer_names.asm	Lyra: <PK><MN> Trainer@	琴音    宝可梦训练家@	
+data/phone/non_trainer_names.asm	Buena: Disc Jockey@	葵妍    电台主持人@	

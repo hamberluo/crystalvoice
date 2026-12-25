@@ -10,6 +10,15 @@ NonTrainerCallerNames:
 	dw .buena
 	assert_table_length NUM_NONTRAINER_PHONECONTACTS + 1
 
+if DEF(ZH)
+; the class starts seven columns from the name
+.mom:      db "Mom:@"
+.bill:     db "Bill: #maniac@"
+.elm:      db "Prof.Elm: #mon Prof.@"
+.bikeshop: db "Miracle Cycle:@"
+.lyra:     db "Lyra: <PK><MN> Trainer@"
+.buena:    db "Buena: Disc Jockey@"
+else
 .mom:
 	text  "Mom:"
 	done
@@ -32,3 +41,4 @@ NonTrainerCallerNames:
 	text  "Buena:"
 	next1 "   Disc Jockey"
 	done
+endc

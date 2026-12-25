@@ -24,7 +24,7 @@ wZhHighStart:: db ; the first from $80 on
 wZhWindows:: dw ; wWindowStackPointer when it began
 
 ; See zh/summary.asm.
-wZhSummary:: db ; 1 on the summary screen, 2 when the picture's animation needs the text's tiles, or ZH_SCREEN_POKEDEX
+wZhSummary:: db ; 1 on the summary screen, 2 when the picture's animation needs the text's tiles, or ZH_SCREEN_*
 wZhSummaryRow:: ds SCREEN_WIDTH ; the row below the screen, which SCY brings into view
 
 

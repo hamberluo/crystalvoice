@@ -6,7 +6,7 @@ import dex
 import text
 from conftest import ROOT
 from oracle import assert_line, assert_text, line_at, same
-from talk import Talk
+from talk import END, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
 from test_menus import fill_bag, item, until
 
@@ -487,9 +487,133 @@ def test_new_entry_after_catching(talk):
     r.press("a")
     r.wait(60)
     dex_line(r, 1, 13, "把藏在里面的虫子赶出来", 18, 8)
-    r.shot(ROOT / "build/shots/new.png")
     until(r, box(r, "要给波波取", "昵称吗？"), "a")
-    r.shot(ROOT / "build/shots/new2.png")
+
+
+def open_menu(r, down):
+    r.press("start")
+    r.wait(60)
+    r.press("down", down)
+    r.wait(30)
+    r.press("a")
+    r.wait(200)
+
+
+def test_pokegear(talk):
+    r = talk.r
+    r.write("wPokegearFlags", [0xFF])
+    r.write("wPhoneList", [0xFF] * 5)
+    open_menu(r, 1)
+    assert_line(r, 14, 4, "切换▶", 5)
+    assert_text(r, 1, 14, "按任意键离开。")
+    dex_press(r, "right")
+    assert_line(r, 9, 4, "若叶镇", 11)
+    dex_press(r, "up")
+    assert_line(r, 9, 4, "29号道路", 11)
+    dex_press(r, "down", "right")
+    assert_text(r, 1, 14, "要打给谁？")
+    for i, line in enumerate(("妈妈", "自行车店", "正辉", "空木博士")):
+        assert_line(r, 2, 28 + 16 * i, line, 7)  # the arrow above reaches into the empty rows
+    assert_text(r, 9, 8, "怪兽狂", 9)
+    assert_text(r, 9, 10, "宝可梦博士", 9)
+    dex_press(r, "down", "a")
+    for i, line in enumerate(("打电话", "删除", "取消")):
+        assert_text(r, 11, 6 + 2 * i, line, 7)
+    dex_press(r, "down", "a")
+    assert_text(r, 1, 14, "要删除这个电话号码吗？")
+    dex_press(r, "b")
+    r.press("down", 30)
+    r.wait(60)
+    assert r.read("wPokegearPhoneScrollPosition")[0]
+    dex_press(r, "right")
+    for _ in range(20):
+        if line_at(r, 2, 68, "大木博士的宝可梦讲座", 17):
+            break
+        r.press("up")
+        r.wait(20)
+    assert_line(r, 2, 68, "大木博士的宝可梦讲座", 17)
+    dex_press(r, "b")
+    assert_text(r, 12, 4, "宝可装置", 7)
+
+
+def test_radio_text(talk):
+    r = talk.r
+    r.write("wPokegearFlags", [0xFF])
+    open_menu(r, 1)
+    dex_press(r, "right", "right", "right")
+    r.write("wRadioTuningKnob", [14])
+    r.press("up")
+    until(r, lambda: bytes(r.read("wRadioText", 2)) == bytes([0x57, 0x8C]))  # <LINE>M, not compressed
+    r.wait(60)
+    dex_press(r, "b")
+    assert_text(r, 12, 4, "宝可装置", 7)
+
+
+def test_call_from_the_pokegear(talk):
+    r = talk.r
+    r.write("wPokegearFlags", [0xFF])
+    r.write("wPhoneList", [1, 0, 0, 0, 0])
+    open_menu(r, 1)
+    dex_press(r, "right", "right")
+    assert_line(r, 2, 28, "妈妈", 16)
+    dex_press(r, "a", "a")
+    until(r, lambda: same(r, 1, 14, "要打给谁？", 18), "a", 60)
+
+
+def test_town_map(talk):
+    r = talk.r
+    talk.special("Special_TownMap")
+    r.wait(200)
+    assert_line(r, 1, 4, "若叶镇", 11)
+    dex_press(r, "up")
+    assert_line(r, 1, 4, "29号道路", 11)
+    dex_press(r, "b")
+
+
+def call(talk, routine):
+    """Presses A on a journal that calls a routine."""
+    bank, address = talk.r.symbols[routine]
+    talk.script(command("reanchormap"), command("callasm"), bank, address & 0xFF, address >> 8, END)
+    talk.r.press("a")
+
+
+def test_fly_map(talk):
+    r = talk.r
+    r.write("wVisitedSpawns", [0xFF] * 4)
+    call(talk, "_FlyMap")
+    r.wait(200)
+    assert_line(r, 2, 4, "飞往", 3)
+    assert_line(r, 6, 4, "若叶镇", 11)
+    dex_press(r, "up")
+    assert_line(r, 6, 4, "吉花市", 11)
+
+
+@pytest.mark.parametrize("caller, name, job", [(4, "空木博士", "宝可梦博士"), (15, "五郎", "短裤小子")])
+def test_incoming_call(talk, caller, name, job):
+    r = talk.r
+    r.write("wCurCaller", [caller])
+    call(talk, "RingTwice_StartCall")
+    until(r, lambda: same(r, 3, 2, name, 6))
+    r.wait(4)
+    assert_text(r, 10, 2, job, 9)
+
+
+def test_trainer_card(talk):
+    r = talk.r
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1])
+    r.write("wBattlePoints", [0, 12])
+    open_menu(r, 2)
+    assert_line(r, 2, 12, "名字/", 5)  # below the border
+    for y, label in ((6, "金钱"), (10, "图鉴"), (12, "游戏时间"), (14, "对战点数")):
+        assert_text(r, 2, y, label, 6)
+    assert_text(r, 15, 16, "徽章▶", 4)
+    dex_press(r, "right")
+    assert_text(r, 2, 6, "金钱", 5)
+    dex_press(r, "left")
+    assert_text(r, 2, 12, "游戏时间", 6)
+    dex_press(r, "b")
+    assert_text(r, 12, 2, "图鉴", 7)
+    assert_text(r, 12, 4, "包包", 7)
 
 
 def test_every_pokemon_of_the_first_stage_has_an_entry():

@@ -436,6 +436,8 @@ def inject(root, glyphs):
             room -= size
             asm.append(f"{label(t.key)}::\n" + "\n".join(body) + "\n")
             lines[t.first:t.last] = [f"\t{'text_farend' if t.end else 'text_far'} {label(t.key)}"]
+            if t.end:  # as after "done", or a radio line that follows is compressed, which the radio cannot read
+                lines.insert(t.first + 1, "\tDEF _stopped_compressing_text = 0")
         if lines != source.split("\n"):
             changed[path] = "\n".join(lines)
     return changed, "\n".join(asm)

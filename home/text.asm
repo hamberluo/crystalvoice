@@ -79,6 +79,10 @@ if DEF(ZH)
 	and a
 	ld a, PAL_BG_TEXT
 	jr z, FillBoxWithByte
+	ld a, [wInPokegear] ; its maps use PAL_BG_TEXT
+	and a
+	ld a, BG_BANK1
+	jr nz, FillBoxWithByte
 	ld a, PAL_BG_TEXT | BG_BANK1
 else
 	ld a, PAL_BG_TEXT
