@@ -146,15 +146,8 @@ ZhGetTile:
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
 
-	ld hl, wZhPool1 + ZH_POOL_START
-	lb de, ZH_POOL_SIZE, HIGH(wZhPool1)
-.search
-	ld a, [hli]
-	cp c
-	jr z, .check
-.next
-	dec d
-	jr nz, .search
+	call ZhFindTile
+	jr z, .done
 
 	call ZhDraw
 	ld a, ' '
@@ -165,7 +158,9 @@ ZhGetTile:
 	jr c, .failed
 	ld [wZhFresh], a
 	ld l, a
-	ld h, HIGH(wZhPool0)
+	ld a, [wZhBank1]
+	add HIGH(wZhPool0)
+	ld h, a
 	ld de, wZhKey
 rept 4
 	ld a, [de]
@@ -186,6 +181,43 @@ endr
 	pop hl
 	ret
 
+.failed
+	ld hl, wZhPoolFail
+	inc [hl]
+	ld a, ' '
+	jr .done
+
+ZhFindTile:
+; in: bc = the first half of wZhKey
+; out: z and a = the tile that shows wZhKey, or nz
+	ld a, [wZhBank1]
+	add HIGH(wZhPool1)
+	ld h, a
+	ld l, ZH_POOL_START
+	ld d, ZH_POOL_SIZE
+	call .Search
+	ret z
+	ld a, [wZhLowEnd]
+	and a
+	jr z, .none
+	ld hl, wZhLowStart
+	sub [hl]
+	ld d, a
+	ld l, [hl]
+	ld a, [wZhBank1]
+	add HIGH(wZhPool1)
+	ld h, a
+.Search:
+	ld a, [hli]
+	cp c
+	jr z, .check
+.next
+	dec d
+	jr nz, .Search
+.none
+	or 1
+	ret
+
 .check
 	push hl
 	dec l
@@ -204,16 +236,11 @@ endr
 	jr nz, .different
 	ld a, l
 	pop hl
-	jr .done
+	ret
+
 .different
 	pop hl
 	jr .next
-
-.failed
-	ld hl, wZhPoolFail
-	inc [hl]
-	ld a, ' '
-	jr .done
 
 ZhTakeTile:
 ; Find a free tile, going round the pool so that a tile rests as long as it can before it changes.
@@ -224,20 +251,39 @@ ZhTakeTile:
 .Find:
 	ld a, [wZhPoolNext]
 	ld l, a
-	ld h, HIGH(wZhPool0)
-	ld b, ZH_POOL_SIZE
+	ld a, [wZhBank1]
+	add HIGH(wZhPool0)
+	ld h, a
+	ld b, 0
 .loop
 	ld a, l
-	cp ZH_POOL_START
-	jr c, .wrap
 	cp ZH_POOL_END
-	jr c, .in_range
-.wrap
+	jr c, .not_past_end
+	ld a, [wZhLowStart]
+	ld l, a
+.not_past_end
+	bit 7, l
+	jr nz, .high
+	ld a, [wZhLowEnd]
+	cp l
+	jr z, .to_high
+	jr nc, .in_range
+.to_high
 	ld l, ZH_POOL_START
+.high
+	ld a, [wZhHighStart]
+	cp l
+	jr c, .in_range
+	jr z, .in_range
+	ld l, a
 .in_range
+	ld a, l
+	cp ':'
+	jr z, .next
 	ld a, [hl]
 	and a
 	jr z, .found
+.next
 	inc l
 	dec b
 	jr nz, .loop
@@ -253,6 +299,9 @@ ZhTakeTile:
 
 ZhCollect:
 ; Free the pool tiles that neither the screen nor anything it will be restored from shows.
+	ld a, [wZhBank1]
+	and a
+	jr nz, .bank_1
 	ld hl, wZhMark
 	ld bc, $80
 	xor a
@@ -297,22 +346,84 @@ ZhCollect:
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
 
-	ld l, ZH_POOL_START
-	ld b, ZH_POOL_SIZE
+	ld de, wZhPool0 + $80
+	ld hl, wZhMark
+	; fallthrough
 .sweep
-	ld h, HIGH(wZhMark)
-	res 7, l
-	ld a, [hl]
-	set 7, l
+	ld a, [hli]
 	and a
 	jr nz, .used
-	ld h, HIGH(wZhPool0)
-	ld [hl], a
+	ld [de], a
 .used
-	inc l
-	dec b
+	inc e
 	jr nz, .sweep
 	ret
+
+.bank_1
+	ld hl, wZhScreenMark
+	ld bc, $100
+	xor a
+	rst ByteFill
+	; the screen's tiles from bank 1
+	ld de, wTilemap
+	ld hl, wAttrmap
+	lb bc, HIGH(SCREEN_AREA) + 1, LOW(SCREEN_AREA)
+.screen_loop
+	bit B_BG_BANK1, [hl]
+	inc hl
+	ld a, [de]
+	inc de
+	jr z, .not_text
+	push hl
+	ld h, HIGH(wZhScreenMark)
+	ld l, a
+	ld [hl], h ; not 0
+	pop hl
+.not_text
+	dec c
+	jr nz, .screen_loop
+	dec b
+	jr nz, .screen_loop
+	; and the windows opened since
+	ld hl, wWindowStackPointer
+	ld a, [hli]
+	ld d, [hl]
+	ld e, a
+	inc de
+	ld hl, wZhWindows
+	ld a, [hli]
+	sub e
+	ld c, a
+	ld a, [hl]
+	sbc d
+	ld b, a
+	inc bc
+	or c
+	jr z, .swept_windows
+	bit 7, b
+	jr nz, .swept_windows
+	ld h, HIGH(wZhScreenMark)
+	inc c
+	inc b
+	jr .next_in_window
+.window_loop
+	ld a, BANK(wWindowStack)
+	ldh [rWBK], a
+	ld a, [de]
+	inc de
+	ld l, a
+	ld a, BANK(wZhScreenMark)
+	ldh [rWBK], a
+	ld [hl], h
+.next_in_window
+	dec c
+	jr nz, .window_loop
+	dec b
+	jr nz, .window_loop
+.swept_windows
+	ld de, wZhScreenPool
+	ld hl, wZhScreenMark
+	jr .sweep
 
 .Mark:
 ; Mark the bc tiles from de on.
@@ -334,6 +445,67 @@ ZhCollect:
 	jr nz, .loop
 	ret
 
+ZhEnterBank1::
+; From here on boxes and text use bank 1's tiles, for screens with more text than the usual tiles can show.
+; Boxes drawn with Textbox get the bank's attribute; set it by hand elsewhere, before any text is drawn.
+; in: b, c = the first tile below $80 that is free there and the end; d = the first free one from $80 on
+	ld hl, wZhLowStart
+	ld a, b
+	ld [hli], a
+	ld a, c
+	ld [hli], a
+	ld [hl], d
+	ld hl, wWindowStackPointer
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ld a, l
+	ld [wZhWindows], a
+	ld a, h
+	ld [wZhWindows + 1], a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhScreenPool)
+	ldh [rWBK], a
+	ld hl, wZhScreenPool
+	ld bc, $100
+	xor a
+	rst ByteFill
+	pop af
+	ldh [rWBK], a
+	ld a, HIGH(wZhScreenPool) - HIGH(wZhPool0)
+	ld [wZhBank1], a
+	call LoadFrame
+	jmp LoadStandardFont
+
+ZhBank1Area::
+; Give b rows of c cells at hl (in wAttrmap) the bank's attribute.
+	ld de, SCREEN_WIDTH
+.row
+	push hl
+	push bc
+.cell
+	set B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .cell
+	pop bc
+	pop hl
+	add hl, de
+	dec b
+	jr nz, .row
+	ret
+
+ZhLeaveBank1::
+	ld hl, wZhBank1
+	xor a
+	ld [hli], a
+	ld [hli], a
+	ld [hli], a
+	ld [hl], a
+	; the font may have changed
+	; fallthrough
+
 ZhRedrawPool::
 ; Put the tiles in use back into VRAM after something else was there.
 	ldh a, [hRequestOpaque1bpp]
@@ -343,9 +515,11 @@ ZhRedrawPool::
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
 	call ZhCollect
-	ld l, ZH_POOL_START
+	ld l, 0
 .loop
-	ld h, HIGH(wZhPool0)
+	ld a, [wZhBank1]
+	add HIGH(wZhPool0)
+	ld h, a
 	ld a, [hl]
 	and a
 	jr z, .next
@@ -365,8 +539,6 @@ endr
 	pop hl
 .next
 	inc l
-	ld a, l
-	cp ZH_POOL_END
 	jr nz, .loop
 	pop af
 	ldh [rWBK], a
@@ -609,17 +781,26 @@ ZhGlyphRows:
 
 ZhWriteTile:
 ; Copy wZhTile to tile a, between the lines the LCD is reading.
+	ld h, HIGH(vTiles0)
+	bit 7, a
+	jr nz, .got_block
+	ld h, HIGH(vTiles2)
+.got_block
 	swap a
 	ld l, a
 	and $0f
-	or HIGH(STARTOF(VRAM))
+	or h
 	ld h, a
 	ld a, l
 	and $f0
 	ld l, a
 	ldh a, [rVBK]
 	push af
-	xor a
+	ld a, [wZhBank1]
+	and a
+	jr z, .got_bank
+	ld a, 1
+.got_bank
 	ldh [rVBK], a
 	ld a, [wZhOpaque]
 	and a

@@ -318,7 +318,11 @@ ClearSpritesUnderYesNoBox:
 .loop
 	; Check if YCoord >= 8 * TILE_WIDTH + 1
 	ld a, [hli]
+if DEF(ZH)
+	cp 7 * TILE_WIDTH + 1
+else
 	cp 8 * TILE_WIDTH + 1
+endc
 	jr c, .next
 	; Check if XCoord >= 14 * TILE_WIDTH + 1
 	ld a, [hl]
@@ -356,8 +360,15 @@ HandleYesNoMenu:
 	add 5
 	ld [wMenuBorderRightCoord], a
 	ld a, c
+if DEF(ZH)
+	dec a ; a row more, for the first item's upper half
+endc
 	ld [wMenuBorderTopCoord], a
+if DEF(ZH)
+	add 5
+else
 	add 4
+endc
 	ld [wMenuBorderBottomCoord], a
 	call PushWindow
 	call VerticalMenu
@@ -379,7 +390,11 @@ YesNoMenuDataHeader::
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db STATICMENU_CURSOR ; flags
+else
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
+endc
 	db 2
 YesString::
 	db "Yes@"
@@ -393,7 +408,11 @@ NoYesMenuDataHeader::
 	db 1 ; default option
 
 .MenuData2:
+if DEF(ZH)
+	db STATICMENU_CURSOR ; flags
+else
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
+endc
 	db 2
 	db "No@"
 	db "Yes@"

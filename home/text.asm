@@ -74,7 +74,15 @@ Textbox::
 	inc b
 	inc c
 	inc c
+if DEF(ZH)
+	ld a, [wZhBank1]
+	and a
 	ld a, PAL_BG_TEXT
+	jr z, FillBoxWithByte
+	ld a, PAL_BG_TEXT | BG_BANK1
+else
+	ld a, PAL_BG_TEXT
+endc
 	jr FillBoxWithByte
 
 TextBoxCharacters:
@@ -222,6 +230,8 @@ if DEF(ZH)
 	jr c, .got_tile
 	cp '<ID>'
 	jr nc, .got_tile
+	cp ':' ; menus write it without PlaceString
+	jr z, .got_tile
 	farcall ZhLetterTile
 .got_tile
 endc

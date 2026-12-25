@@ -16,6 +16,13 @@ wZhOpaque:: db ; as hRequestOpaque1bpp when the font was loaded
 wZhName:: ds 2 * 5 + 1 ; what ZhFindName found
 wZhPoolFail:: db ; how often the pool had no tile left
 
+; See ZhEnterBank1.
+wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3
+wZhLowStart:: db ; the tiles below $80 that text may use, none if the end is 0
+wZhLowEnd:: db
+wZhHighStart:: db ; the first from $80 on
+wZhWindows:: dw ; wWindowStackPointer when it began
+
 
 SECTION "Zh Marks", WRAM0, ALIGN[8]
 
@@ -34,6 +41,9 @@ wZhPool0:: ds $100
 wZhPool1:: ds $100
 wZhPool2:: ds $100
 wZhPool3:: ds $100
+
+wZhScreenPool:: ds 4 * $100 ; the same for bank 1
+wZhScreenMark:: ds $100
 
 wZhTile:: ds TILE_1BPP_SIZE
 wZhGlyphs:: ; the two characters read last

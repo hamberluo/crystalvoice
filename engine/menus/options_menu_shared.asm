@@ -1,4 +1,11 @@
+if DEF(ZH)
+DEF OPTIONS_SHARED_VALUE_OFFSET EQU 10
+DEF OPTIONS_SHARED_VALUE_WIDTH EQU 6
+DEF OPTIONS_SHARED_VALUE_ROW EQU 0
+else
 DEF OPTIONS_SHARED_VALUE_OFFSET EQU 9
+DEF OPTIONS_SHARED_VALUE_ROW EQU SCREEN_WIDTH ; below the name
+endc
 
 ; Edge tile graphics shared by both menus
 OptionsShared_LoadEdgeTiles:
@@ -33,6 +40,14 @@ OptionsShared_RunLoop:
 	ld [wOptionsMenuLastSelection], a
 	ld [wMenuScrollPosition], a
 
+if DEF(ZH)
+	lb bc, $03, ' ' ; after the edge tiles
+	ld d, 'A'
+	farcall ZhEnterBank1
+	hlcoord 1, 0, wAttrmap
+	lb bc, TEXTBOX_Y, SCREEN_WIDTH - 2
+	farcall ZhBank1Area
+endc
 	call OptionsShared_DrawEdges
 
 	ld a, 1
@@ -125,6 +140,9 @@ OptionsShared_RunLoop:
 	ld hl, wInitialOptions2
 	res RESET_INIT_OPTS, [hl]
 .common_exit
+if DEF(ZH)
+	farcall ZhLeaveBank1
+endc
 	ld de, SFX_TRANSACTION
 	call PlaySFX
 	jmp WaitSFX
@@ -212,7 +230,7 @@ OptionsShared_PlaceOptionValue:
 	ld a, [wMenuSelection]
 	inc a ; -1?
 	ret z
-	ld hl, SCREEN_WIDTH
+	ld hl, OPTIONS_SHARED_VALUE_ROW
 	add hl, de
 	call OptionsShared_StartValue
 	ldh a, [hJoyPressed]
@@ -247,7 +265,11 @@ OptionsShared_SimpleAdvanceDescription:
 	ld a, [wOptionsMenuDescriptionState]
 	cp OPTDESCSTATE_DONE
 	call z, OptionsShared_DispatchLookupDescription
+if DEF(ZH)
+	jmp OptionsShared_PlaceDescriptionTextInstantly
+else
 	jr OptionsShared_PlaceDescriptionTextInstantly
+endc
 
 OptionsShared_SetSelectionFromCursor:
 	ld a, [wMenuCursorY]
@@ -303,7 +325,7 @@ OptionsShared_SetValueCoordFromCursor:
 	ld a, [wMenuCursorY]
 	dec a
 	rst AddNTimes
-	ld bc, SCREEN_WIDTH + OPTIONS_SHARED_VALUE_OFFSET
+	ld bc, OPTIONS_SHARED_VALUE_ROW + OPTIONS_SHARED_VALUE_OFFSET
 	add hl, bc
 	; fallthrough
 OptionsShared_StartValue:
@@ -325,6 +347,15 @@ OptionsShared_GetValueCoord:
 	ret
 
 OptionsShared_PlaceStringAtValueCoord:
+if DEF(ZH)
+	push de
+	call OptionsShared_GetValueCoord
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
+	lb bc, 2, OPTIONS_SHARED_VALUE_WIDTH
+	call ClearBox
+	pop de
+endc
 	call OptionsShared_GetValueCoord
 	rst PlaceString
 	and a

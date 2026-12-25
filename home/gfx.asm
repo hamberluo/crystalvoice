@@ -18,7 +18,13 @@ ApplyTilemap::
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ld a, [wSpriteUpdatesEnabled]
+if DEF(ZH)
+	ld b, a
+	ld a, [wZhBank1]
+	or b
+else
 	and a
+endc
 	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
 	jr nz, SafeCopyTilemapAtOnce
 	ld b, MAPS_COPY_USE_CUR_PAL_SETTING | MAPS_COPY_NO_ATTRS

@@ -10,12 +10,47 @@ _LoadStandardOpaqueFont::
 _LoadStandardFont::
 	xor a
 _LoadStandardMaybeOpaqueFont:
+if DEF(ZH)
+	push af
+	call ZhLoadSigns
+	pop af
+	ld b, a
+	ld a, [wZhBank1]
+	and a
+	ld a, b
+	call nz, ZhBank1Signs
+	farjp ZhRedrawPool
+
+ZhBank1Signs:
+	ld b, a
+	ld a, 1
+	ldh [rVBK], a
+	ld a, b
+	call ZhLoadSigns
+	xor a
+	ldh [rVBK], a
+	ret
+
+ZhLoadSigns:
+; everything but the letters, whose tiles belong to the pool
+endc
 	push af
 	call LoadStandardFontPointer
 	ld d, h
 	ld e, l
 if DEF(ZH)
-	; the letters' tiles belong to the pool
+	pop af
+	ldh [hRequestOpaque1bpp], a
+	push af
+	push de
+	ld hl, (':' - 'A') * TILE_1BPP_SIZE
+	add hl, de
+	ld d, h
+	ld e, l
+	ld hl, vTiles0 tile ':'
+	lb bc, BANK(FontTiles), 1
+	call GetMaybeOpaque1bpp
+	pop de
 	ld hl, ('<ID>' - 'A') * TILE_1BPP_SIZE
 	add hl, de
 	ld d, h
@@ -35,12 +70,7 @@ endc
 	lb bc, BANK(FontCommon), 6
 	pop af
 	ldh [hRequestOpaque1bpp], a
-if DEF(ZH)
-	call GetMaybeOpaque1bpp
-	farjp ZhRedrawPool
-else
 	jmp GetMaybeOpaque1bpp
-endc
 
 LoadStandardFontPointer::
 	ld hl, .FontPointers
@@ -81,6 +111,17 @@ _LoadFontsBattleExtra::
 	; fallthrough
 
 _LoadFrame::
+if DEF(ZH)
+	ld a, [wZhBank1]
+	and a
+	jr z, .load
+	ld a, 1
+	ldh [rVBK], a
+	call .load
+	xor a
+	ldh [rVBK], a
+.load
+endc
 	ld a, [wTextboxFrame]
 	ld bc, TEXTBOX_FRAME_TILES * TILE_1BPP_SIZE
 	ld hl, Frames

@@ -1,0 +1,158 @@
+file	en	zh	note
+home/menu.asm	Yes@	是@	
+home/menu.asm	No @	否@	
+home/menu.asm	No@	否@	
+engine/menus/main_menu.asm	Continue@	继续游戏@	
+engine/menus/main_menu.asm	New Game@	新的游戏@	
+engine/menus/main_menu.asm	New Game+@	新的游戏+@	
+engine/menus/main_menu.asm	Options@	设置@	
+engine/menus/main_menu.asm	Music Player@	音乐播放器@	
+engine/menus/main_menu.asm	Time not set@	时间未设定@	
+engine/menus/scrolling_menu.asm	Cancel@	取消@	
+engine/menus/options_menu_shared.asm	Done@	完成@	
+engine/menus/options_menu.asm	Slow   @	慢@	
+engine/menus/options_menu.asm	Medium @	中@	
+engine/menus/options_menu.asm	Fast   @	快@	
+engine/menus/options_menu.asm	Instant@	瞬间@	
+engine/menus/options_menu.asm	Set    @	不替换@	
+engine/menus/options_menu.asm	Switch @	可替换@	
+engine/menus/options_menu.asm	Predict@	预告@	
+engine/menus/options_menu.asm	Ask   @	询问@	
+engine/menus/options_menu.asm	Always@	总是@	
+engine/menus/options_menu.asm	Never @	从不@	
+engine/menus/options_menu.asm	Off@	关闭@	
+engine/menus/options_menu.asm	On @	打开@	
+engine/menus/options_menu.asm	Mono  @	单声道@	
+engine/menus/options_menu.asm	Stereo@	立体声@	
+engine/menus/options_menu.asm	12-hour@	12小时@	
+engine/menus/options_menu.asm	24-hour@	24小时@	
+engine/menus/options_menu.asm	Imperial@	英制@	
+engine/menus/options_menu.asm	Metric  @	公制@	
+engine/menus/options_menu.asm	None  @	无@	
+engine/menus/options_menu.asm	Start @	Start@	
+engine/menus/options_menu.asm	B     @	B@	
+engine/menus/options_menu.asm	A or B@	A或B@	
+engine/menus/options_menu.asm	Slow@	慢@	
+engine/menus/options_menu.asm	Fast@	快@	
+data/options/option_names.asm	Text Speed@	文字速度@	
+data/options/option_names.asm	Text Autoscroll@	自动翻页@	
+data/options/option_names.asm	Frame@	边框@	
+data/options/option_names.asm	Typeface@	字母字体@	
+data/options/option_names.asm	Keyboard@	键盘@	
+data/options/option_names.asm	Sound@	声音@	
+data/options/option_names.asm	Battle Effects@	对战动画@	
+data/options/option_names.asm	Battle Style@	对战方式@	
+data/options/option_names.asm	Nicknames@	取昵称@	
+data/options/option_names.asm	Running Shoes@	跑步鞋@	
+data/options/option_names.asm	Turning Speed@	转身速度@	
+data/options/option_names.asm	Clock Format@	时间格式@	
+data/options/option_names.asm	#dex Units@	图鉴单位@	
+data/options/initial_option_names.asm	Natures@	性格@	
+data/options/initial_option_names.asm	Abilities@	特性@	
+data/options/initial_option_names.asm	Phys/Spcl split@	物理特殊区分@	
+data/options/initial_option_names.asm	EV gain@	努力值@	
+data/options/initial_option_names.asm	Experience gain@	经验值@	
+data/options/initial_option_names.asm	Affection bonus@	亲密加成@	
+data/options/initial_option_names.asm	Real-time clock@	实时时钟@	
+data/options/initial_option_names.asm	Perfect stats@	满分个体值@	
+data/options/initial_option_names.asm	Traded <PK><MN> obey@	交换来的听话@	
+data/options/initial_option_names.asm	Evolve in battle@	对战中进化@	
+data/options/initial_option_names.asm	Color variation@	颜色差异@	
+engine/menus/initial_options_menu.asm	All@	不限@	
+engine/menus/initial_options_menu.asm	Old@	旧算法@	
+engine/menus/initial_options_menu.asm	New@	新算法@	
+engine/menus/start_menu.asm	#dex@	图鉴@	
+engine/menus/start_menu.asm	#mon@	宝可梦@	
+engine/menus/start_menu.asm	Bag@	包包@	
+engine/menus/start_menu.asm	Save@	记录@	
+engine/menus/start_menu.asm	Options@	设置@	
+engine/menus/start_menu.asm	Exit@	关闭@	
+engine/menus/start_menu.asm	<PO><KE>gear@	宝可装置@	
+engine/menus/start_menu.asm	Quit@	结束大赛@	
+engine/menus/intro_menu.asm	Player@	主角@	
+engine/menus/intro_menu.asm	Badges@	徽章@	
+engine/menus/intro_menu.asm	#dex@	图鉴@	
+engine/menus/intro_menu.asm	Time@	时间@	
+engine/menus/intro_menu.asm	Player <PLAYER>@	主角@	
+engine/menus/menu_2.asm	 Pts@	点@	
+engine/menus/menu_2.asm	Money@	金钱@	
+engine/menus/menu_2.asm	Coin@	代币@	
+engine/menus/menu_2.asm	Caught@	捉到@	
+engine/menus/menu_2.asm	Balls:@	球:@	
+engine/menus/menu_2.asm	None@	无@	
+engine/menus/menu_2.asm	Level@	等级@	
+engine/menus/lure_menu.asm	Harsh Lure@	苦味诱饵@	
+engine/menus/lure_menu.asm	Potent Lure@	强力诱饵@	
+engine/menus/lure_menu.asm	Malign Lure@	恶意诱饵@	
+engine/menus/naming_screen.asm	Your name?@	你的名字？@	
+engine/menus/naming_screen.asm	Rival's name?@	劲敌的名字？@	
+engine/menus/naming_screen.asm	What's trendy?@	流行什么？@	
+engine/menus/naming_screen.asm	Box name?@	盒子的名字？@	
+engine/rtc/timeset.asm	o'clock@	点@	
+engine/rtc/timeset.asm	min.@	分@	
+engine/rtc/timeset.asm	 Sunday@	星期日@	
+engine/rtc/timeset.asm	 Monday@	星期一@	
+engine/rtc/timeset.asm	 Tuesday@	星期二@	
+engine/rtc/timeset.asm	Wednesday@	星期三@	
+engine/rtc/timeset.asm	Thursday@	星期四@	
+engine/rtc/timeset.asm	 Friday@	星期五@	
+engine/rtc/timeset.asm	Saturday@	星期六@	
+engine/rtc/timeset.asm	Night@	夜晚@	
+engine/rtc/timeset.asm	Morning@	早上@	
+engine/rtc/timeset.asm	Day@	白天@	
+engine/rtc/timeset.asm	Evening@	傍晚@	
+engine/items/mart.asm	Buy@	买@	
+engine/items/mart.asm	Sell@	卖@	
+engine/items/mart.asm	Quit@	离开@	
+engine/items/mart.asm	 Pts@	点@	
+engine/items/pack.asm	By Number@	按编号@	
+engine/items/pack.asm	By Name@	按名称@	
+engine/items/pack.asm	By Type@	按种类@	
+engine/items/pack.asm	Quit@	取消@	
+engine/items/pack.asm	Use@	使用@	
+engine/items/pack.asm	Give@	携带@	
+engine/items/pack.asm	Toss@	扔掉@	
+engine/items/pack.asm	Sel@	登录@	
+engine/items/update_item_description.asm	Bag @	包包 @	
+engine/items/update_item_description.asm	Owned@	已拥有@	
+engine/items/update_item_description.asm	Unowned@	未拥有@	
+engine/items/tmhm2.asm	Cancel@	取消@	
+data/items/pocket_names.asm	Item Pocket@	道具口袋@	
+data/items/pocket_names.asm	Med.Pocket@	回复口袋@	
+data/items/pocket_names.asm	Ball Pocket@	精灵球口袋@	
+data/items/pocket_names.asm	TM Pocket@	招式学习器口袋@	
+data/items/pocket_names.asm	Berry Pocket@	树果口袋@	
+data/items/pocket_names.asm	Key Pocket@	重要物品口袋@	
+data/battle/stat_names.asm	Attack	攻击	
+data/battle/stat_names.asm	Defense	防御	
+data/battle/stat_names.asm	Speed	速度	
+data/battle/stat_names.asm	Sp.Atk	特攻	
+data/battle/stat_names.asm	Sp.Def	特防	
+data/battle/stat_names.asm	Accuracy	命中率	
+data/battle/stat_names.asm	Evasion	闪避率	
+data/battle/stat_names.asm	stats	能力	
+data/battle/stat_strings.asm	Health@	HP@	
+data/battle/stat_strings.asm	Attack@	攻击@	
+data/battle/stat_strings.asm	Defense@	防御@	
+data/battle/stat_strings.asm	Speed@	速度@	
+data/battle/stat_strings.asm	Sp.Atk@	特攻@	
+data/battle/stat_strings.asm	Sp.Def@	特防@	
+engine/battle/endturn.asm	Your@	我方@	
+engine/battle/endturn.asm	Foe@	对手的@	
+engine/menus/options_menu.asm	Normal @	普通@	
+engine/menus/options_menu.asm	Narrow @	窄体@	
+engine/menus/options_menu.asm	Bold   @	粗体@	
+engine/menus/options_menu.asm	Italic @	斜体@	
+engine/menus/options_menu.asm	Serif  @	衬线体@	
+engine/menus/options_menu.asm	Chicago@	芝加哥@	
+engine/menus/options_menu.asm	MICR   @	磁墨体@	
+engine/menus/options_menu.asm	Unown  @	图腾@	
+engine/text/weekday.asm	Sun@	星期日@	
+engine/text/weekday.asm	Mon@	星期一@	
+engine/text/weekday.asm	Tues@	星期二@	
+engine/text/weekday.asm	Wednes@	星期三@	
+engine/text/weekday.asm	Thurs@	星期四@	
+engine/text/weekday.asm	Fri@	星期五@	
+engine/text/weekday.asm	Satur@	星期六@	
+engine/text/weekday.asm	day@	@	
+engine/menus/save.asm	This save does not match the version.<NEXT><NEXT>See how to upgrade it in the documentation.<NEXT><NEXT>Game:<NEXT>Save:<NEXT>A or B: back@	存档和这个版本的游戏<NEXT>对不上。旧存档请按说明<NEXT>文档升级后再用。<NEXT><NEXT><NEXT>游戏版本<NEXT>存档版本<NEXT>按A或B键返回标题@	

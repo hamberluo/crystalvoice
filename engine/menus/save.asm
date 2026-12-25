@@ -679,6 +679,37 @@ VerifyGameVersion:
 
 .needs_upgrade
 	call ClearScreen
+if DEF(ZH)
+	lb bc, 1, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+	hlcoord 0, 0, wAttrmap
+	ld bc, SCREEN_AREA
+	ld a, PAL_BG_TEXT | BG_BANK1
+	rst ByteFill
+	hlcoord 1, 2
+	ld de, .SaveUpgradeScreen
+	rst PlaceString
+	ld de, wStringBuffer1
+	hlcoord 8, 12
+	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
+	call PrintNum
+	ld de, wStringBuffer2
+	hlcoord 8, 14
+	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
+	call PrintNum
+	call ApplyAttrAndTilemapInVBlank
+.wait
+	call DelayFrame
+	call GetJoypad
+	ldh a, [hJoyPressed]
+	and PAD_A | PAD_B
+	jr z, .wait
+	jmp SoftReset ; clears wZhBank1
+
+.SaveUpgradeScreen:
+	db "This save does not match the version.<NEXT><NEXT>See how to upgrade it in the documentation.<NEXT><NEXT>Game:<NEXT>Save:<NEXT>A or B: back@"
+else
 	hlcoord 0, 0
 	ld de, .SaveUpgradeScreen
 	rst PlaceString
@@ -712,6 +743,7 @@ VerifyGameVersion:
 	next1 ""
 	next1 "Save version:"
 	done
+endc
 
 SaveCurrentVersion:
 ; Writes current save version into the save.

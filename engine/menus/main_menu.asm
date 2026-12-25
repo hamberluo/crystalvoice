@@ -175,9 +175,15 @@ MainMenu_PrintCurrentTimeAndDay:
 .using_rtc
 
 	call UpdateTime
+if DEF(ZH)
+	bccoord 1, 16
+	call TextCommand_DAY
+	decoord 7, 16
+else
 	bccoord 1, 15
 	call TextCommand_DAY
 	decoord 4, 16
+endc
 	ldh a, [hHours]
 	ld c, a
 	farcall PrintHour
@@ -188,7 +194,11 @@ MainMenu_PrintCurrentTimeAndDay:
 	jmp PrintNum
 
 .PrintTimeNotSet:
+if DEF(ZH)
+	hlcoord 1, 16
+else
 	hlcoord 1, 14
+endc
 	ld de, .TimeNotSet
 	rst PlaceString
 	ret

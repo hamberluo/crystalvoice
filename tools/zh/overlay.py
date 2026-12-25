@@ -18,6 +18,7 @@ from pathlib import Path
 import font
 import names
 import text
+import ui
 
 ROOT = Path(__file__).resolve().parents[2]
 SKIP = ("docs/", "tests/", "screenshots/", ".github/")
@@ -60,6 +61,7 @@ def main():
         sys.exit(str(error))
     changed, translations = text.inject(root, glyphs)
     changed.update(names.tables(root, glyphs))
+    changed.update(ui.replace(root, changed, glyphs))
     font.write(out / "zh/zh_text.asm", translations.encode())
     font.write(out / "zh/zh_names.asm", names.drawn(root, glyphs).encode())
     with ThreadPoolExecutor(8) as pool:

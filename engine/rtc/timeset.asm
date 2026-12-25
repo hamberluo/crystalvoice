@@ -132,10 +132,16 @@ SetHour:
 	ld [hl], a
 
 .okay
+if DEF(ZH)
+	hlcoord 1, 8
+	lb bc, 2, 18
+	call ClearBox
+else
 	hlcoord 2, 9
 	ld a, ' '
 	ld bc, 17
 	rst ByteFill
+endc
 	call DisplayHourOClock
 	call ApplyTilemapInVBlank
 	and a
@@ -196,10 +202,16 @@ SetMinutes:
 	inc a
 	ld [hl], a
 .finish_dpad
+if DEF(ZH)
+	hlcoord 12, 8
+	lb bc, 2, 7
+	call ClearBox
+else
 	hlcoord 12, 9
 	ld a, ' '
 	ld bc, 7
 	rst ByteFill
+endc
 	hlcoord 12, 9
 	call DisplayMinutesWithMinString
 	call ApplyTilemapInVBlank
