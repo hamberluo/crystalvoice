@@ -60,7 +60,7 @@ class Runner:
         raw = self._do("shot")
         rgb = bytearray()
         for (c,) in struct.iter_unpack("<H", raw):
-            rgb += bytes(((c >> 10 & 31) << 3, (c >> 5 & 31) << 3, (c & 31) << 3))
+            rgb += bytes(((c & 31) << 3, (c >> 5 & 31) << 3, (c >> 10 & 31) << 3))  # mGBA: red lowest
         return Image.frombytes("RGB", (160, 144), bytes(rgb))
 
     def shot(self, path):

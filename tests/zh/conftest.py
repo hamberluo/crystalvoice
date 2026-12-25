@@ -6,6 +6,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools/zh/runner"))
 
+DATA = Path(__file__).with_name("data")
 BEDROOM = (24, 5)  # PLAYERS_HOUSE_2F
 
 
@@ -46,3 +47,21 @@ def to_bedroom(r):
         if i % 4 == 3:
             r.press("start")  # the naming screen's End
     raise AssertionError("never reached the bedroom")
+
+
+def save_in_game(r):
+    """From the map, with the menu's cursor on its first row (no Pokedex, Pokemon or Pokegear yet)."""
+    r.press("start")
+    r.wait(40)
+    r.press("down", 2)
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    r.wait(240)
+
+
+def continue_game(r):
+    r.wait(600)
+    for button in ("start", "start", "a", "a"):
+        r.press(button)
+        r.wait(200)

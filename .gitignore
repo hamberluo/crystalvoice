@@ -76,3 +76,4 @@ deploy.sh
 /tools/zh/runner/obj/
 __pycache__/
 .pytest_cache/
+!/tests/zh/data/*.sav

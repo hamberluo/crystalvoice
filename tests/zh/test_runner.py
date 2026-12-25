@@ -10,6 +10,8 @@ def test_boots_to_bedroom(rom_en, tmp_path):
         image = Image.open(tmp_path / "a.png")
         assert image.size == (160, 144)
         assert len(image.convert("RGB").getcolors()) > 4
+        red, _, blue = image.convert("RGB").getpixel((40, 80))
+        assert red > blue  # the wooden floor
         assert r.info() == {"rom_size": 0x200000, "mbc_type": 0x103}
         assert len(r.vram()) == 0x4000 and len(r.oam()) == 160
 
