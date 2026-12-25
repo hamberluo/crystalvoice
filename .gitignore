@@ -67,3 +67,12 @@ bank_ends.txt
 # local tools
 rgbds/
 deploy.sh
+
+# Chinese version
+/build/
+/.venv/
+/tools/parsemap.h.pch
+/tools/zh/runner/gbrun
+/tools/zh/runner/obj/
+__pycache__/
+.pytest_cache/
