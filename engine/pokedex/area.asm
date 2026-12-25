@@ -81,6 +81,9 @@ _Pokedex_Area:
 	ld hl, DexTilemap_Johto
 .got_tilemap
 	call Pokedex_LoadTilemapWithIconAndForm
+if DEF(ZH)
+	farcall ZhDex_Area
+endc
 
 	pop de
 	call Pokedex_GetMonLocations

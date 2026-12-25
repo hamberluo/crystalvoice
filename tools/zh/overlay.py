@@ -15,6 +15,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import dex
 import font
 import names
 import text
@@ -61,6 +62,7 @@ def main():
         sys.exit(str(error))
     changed, translations = text.inject(root, glyphs)
     changed.update(names.tables(root, glyphs))
+    changed.update(dex.inject(root, glyphs))
     changed.update(ui.replace(root, changed, glyphs))
     font.write(out / "zh/zh_text.asm", translations.encode())
     font.write(out / "zh/zh_names.asm", names.drawn(root, glyphs).encode())

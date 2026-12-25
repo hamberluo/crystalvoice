@@ -335,6 +335,8 @@ ZhCollect:
 	call .MarkBank0
 
 	ld a, [wZhSummary]
+	cp ZH_SCREEN_POKEDEX
+	jmp z, .swept_bank_0
 	and a
 	jmp nz, .summary
 
@@ -1068,6 +1070,21 @@ ZhWriteTile:
 	ld de, wZhTile
 	ld b, TILE_1BPP_SIZE
 .loop
+	; the Pokédex changes palettes and scrolling at certain lines, which must not wait for this
+	ld a, [wZhSummary]
+	cp ZH_SCREEN_POKEDEX
+	jr nz, .no_line
+.busy_line
+	push hl
+	ldh a, [rLYC]
+	ld l, a
+	ldh a, [rLY]
+	sub l
+	pop hl
+	inc a
+	cp 2 ; the line before, and the line itself
+	jr c, .busy_line
+.no_line
 	; VBlank copies the screen to whichever bank it finds, so it must not find this one
 	di
 	ld a, [wZhBank1]

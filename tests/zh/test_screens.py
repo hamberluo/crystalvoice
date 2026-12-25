@@ -1,10 +1,14 @@
+import re
+
 import pytest
 
+import dex
+import text
 from conftest import ROOT
 from oracle import assert_line, assert_text, line_at, same
 from talk import Talk
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
-from test_menus import fill_bag, until
+from test_menus import fill_bag, item, until
 
 HERACROSS, MAGNETON, BULBASAUR, MOLTRES = 214, 82, 1, 146
 ADAMANT = 3
@@ -322,3 +326,178 @@ def test_forget_a_move(talk):
     r.press("a")
     r.wait(100)
     assert_text(r, 3, 1, "火球鼠", 6)
+
+
+def dex_line(r, col, row, text, cols, scy=4):
+    """The Pokédex scrolls its map by a few pixels."""
+    assert_line(r, col - 0.5, row * 8 - 4 - scy, text, cols)
+
+
+def open_dex(r, caught=True):
+    r.write("wPokedexCaught", [0xFF if caught else 0] * 32)
+    r.write("wPokedexSeen", [0xFF] * 36)
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1])
+    r.write("wDexCacheValid", [0])
+    r.press("start")
+    r.wait(60)
+    r.press("a")
+    r.wait(250)
+
+
+def dex_press(r, *buttons):
+    for button in buttons:
+        r.press(button)
+        r.wait(100)
+
+
+def test_pokedex_list(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r)
+    dex_line(r, 9, 3, "菊草叶", 8)
+    dex_line(r, 9, 7, "见", 2)
+    dex_line(r, 15, 7, "捕", 2)
+    dex_press(r, "right", "right", "right", "down", "up", "left")
+    dex_line(r, 9, 3, "大竺葵", 8)
+    r.press("b")
+    r.wait(150)
+    assert_text(r, 12, 2, "图鉴", 7)  # the start menu is as it was
+
+
+def test_pokedex_entry(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r)
+    dex_press(r, "a")
+    rows = {row["key"]: row["zh"] for row in dex.read(ROOT)}
+    for name, key in (("菊草叶", "Chikorita"), ("月桂叶", "Bayleef")):
+        category = "叶子宝可梦"
+        pages = [page.split("{BR}") for page in text.layout(rows[key], text.glossary_words(ROOT)).split("{PARA}")]
+        dex_line(r, 9, 2, name, 9)
+        dex_line(r, 9, 5, category, 11)
+        dex_line(r, 9, 7, "身高", 3)
+        dex_line(r, 9, 9, "体重", 3)
+        for _ in range(2):  # and back again
+            for page in pages:
+                for i, line in enumerate([*page, ""][:2]):
+                    dex_line(r, 1, 13 + 2 * i, line, 18, 8)
+                dex_press(r, "a")
+        dex_press(r, "down")
+    assert r.read("wZhPoolFail")[0] == 0
+
+
+def test_pokedex_unseen_details(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r, caught=False)
+    dex_press(r, "a")
+    dex_line(r, 9, 2, "菊草叶", 9)
+    dex_line(r, 9, 5, "???宝可梦", 11)
+
+
+def test_pokedex_other_pages(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r)
+    dex_press(r, "a", "right")
+    dex_line(r, 4, 2, "菊草叶", 9)
+    dex_line(r, 4, 4, "叶子宝可梦", 11)
+    for row, label in ((6, "捕获率"), (8, "经验值"), (10, "性别"), (12, "蛋群"), (14, "孵化"), (16, "成长")):
+        dex_line(r, 1, row, label, 6)
+    dex_line(r, 8, 14, "较快", 8)
+    dex_line(r, 8, 16, "较慢", 8)
+    dex_press(r, "right")
+    dex_line(r, 4, 2, "菊草叶", 9)
+    for col, row, label in ((1, 7, "攻击"), (1, 9, "防御"), (11, 5, "特攻"), (11, 7, "特防"), (11, 9, "速度"), (1, 11, "特性")):
+        dex_line(r, col, row, label, 3)
+    dex_line(r, 8, 11, "茂盛", 11)
+    dex_press(r, "a", "a", "a")
+    dex_line(r, 8, 11, "茂盛", 11)
+    dex_press(r, "right")
+    dex_line(r, 4, 2, "菊草叶", 9)
+    assert r.read("wZhPoolFail")[0] == 0
+
+
+def test_pokedex_mode_and_search(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r)
+    dex_press(r, "select")
+    for row, text in ((4, "城都图鉴"), (6, "全国图鉴"), (10, "取消")):
+        dex_line(r, 2, row, text, 12, 8)
+    dex_line(r, 1, 14, "按城都图鉴的顺序排列。", 18, 9)
+    dex_press(r, "down")
+    dex_line(r, 1, 14, "按全国图鉴的顺序排列。", 18, 9)
+    dex_press(r, "b", "start")
+    for row, text in ((4, "顺序"), (6, "属性1"), (8, "属性2")):
+        dex_line(r, 2, row, text, 5, 12)
+    for row, text in ((10, "蛋群1"), (12, "蛋群2"), (14, "颜色"), (16, "体形")):
+        dex_line(r, 2, row, text, 5, 8)
+    dex_line(r, 15, 12, "开始", 3, 8)
+    dex_line(r, 7, 4, "按编号", 7, 12)
+    dex_press(r, "right")
+    dex_line(r, 7, 4, "按英文名", 7, 12)
+    dex_press(r, "left", "down", "right")
+    dex_line(r, 7, 6, "一般", 7, 12)
+    r.press("start")
+    r.wait(300)
+    dex_line(r, 9, 7, "结果", 3)
+    assert r.read("wZhPoolFail")[0] == 0
+
+
+def test_pokedex_unown_page(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 2])
+    open_dex(r)
+    dex_press(r, "a", "b", "select", "down", "down")
+    dex_line(r, 2, 8, "未知图腾图鉴", 12, 8)
+    dex_line(r, 1, 14, "查看未知图腾的信息。", 18, 9)
+    dex_press(r, "a")
+    dex_line(r, 10, 4, "未知图腾", 6)
+    glyph = (ROOT / "gfx/font/unown.1bpp").read_bytes()[:8]  # A, in the table of letters
+    tile = r.vram()[0x2000 + 0x800:][:16]
+    assert tile[::2] == glyph
+    dex_press(r, "b")
+    dex_line(r, 1, 14, "查看未知图腾的信息。", 18, 9)
+
+
+def test_new_entry_after_catching(talk):
+    r = talk.r
+    lead(talk, 14, TACKLE)
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1])
+    r.write("wNumBalls", bytes([1, item("MASTER_BALL"), 1, 0xFF]))
+    talk.wild(PIDGEY, 3)
+    menu(r)
+    r.press("down")
+    r.wait(20)
+    r.press("a")
+    r.wait(150)
+    for _ in range(2):
+        r.press("right")
+        r.wait(60)
+    for _ in range(2):
+        r.press("a")
+        r.wait(60)
+    until(r, box(r, "太好了！捉到了", "波波！"))
+    until(r, lambda: line_at(r, 8.5, 48 - 16, "小鸟宝可梦", 11), "a")
+    r.wait(60)
+    dex_line(r, 9, 2, "波波", 9)
+    dex_line(r, 1, 13, "在草丛里用力地拍打翅膀，", 18, 8)
+    r.press("a")
+    r.wait(60)
+    dex_line(r, 1, 13, "把藏在里面的虫子赶出来", 18, 8)
+    r.shot(ROOT / "build/shots/new.png")
+    until(r, box(r, "要给波波取", "昵称吗？"), "a")
+    r.shot(ROOT / "build/shots/new2.png")
+
+
+def test_every_pokemon_of_the_first_stage_has_an_entry():
+    rows = {r["key"]: r["zh"] for r in dex.read(ROOT)}
+    wild = (ROOT / "data/wild/johto_grass.asm").read_text().split("def_grass_wildmons ")
+    maps = {"ROUTE_29", "ROUTE_30", "ROUTE_31", "ROUTE_32", "ROUTE_36", "ROUTE_46", "DARK_CAVE_VIOLET_ENTRANCE",
+            "SPROUT_TOWER_2F", "SPROUT_TOWER_3F", "VIOLET_OUTSKIRTS", "CHERRYGROVE_BAY"}
+    names = {m for part in wild if part.split()[0] in maps for m in re.findall(r"wildmon \d+, (\w+)", part)}
+    assert len(names) > 20
+    missing = [n for n in names if not (rows.get(n.title()) or rows.get(n.title() + "Plain"))]
+    assert not missing

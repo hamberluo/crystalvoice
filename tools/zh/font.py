@@ -44,12 +44,12 @@ def game_chars():
 
 
 def collect(folder):
-    """The characters of every table's zh column that need a code."""
+    """The characters of every table's translations that need a code."""
     chars = set()
     for path in sorted(Path(folder).rglob("*.tsv")):
         with path.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-                chars.update(MARKER.sub("", row["zh"] or ""))
+                chars.update(MARKER.sub("", (row["zh"] or "") + row.get("category", "")))
     return chars - game_chars().keys()
 
 

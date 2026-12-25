@@ -332,3 +332,61 @@ engine/pokemon/summary/egg_page.asm	a lot more time to hatch.@	还要很久很�
 zh/summary.asm	Atk Def Spe@	攻击 防御 速度@	
 zh/summary.asm	SpA SpD@	特攻 特防@	
 engine/pokemon/mon_menu.asm	Switch with?@	要和哪个交换？@	
+zh/dex.asm	Seen@	见@	
+zh/dex.asm	Own@	捕@	
+zh/dex.asm	Results@	结果@	
+zh/dex.asm	Ht@	身高@	
+zh/dex.asm	Wt@	体重@	
+zh/dex.asm	?????@	???宝可梦@	
+zh/dex.asm	Catch@	捕获率@	
+zh/dex.asm	Exp.@	经验值@	
+zh/dex.asm	Gender@	性别@	
+zh/dex.asm	Egg Groups@	蛋群@	
+zh/dex.asm	Hatch@	孵化@	
+zh/dex.asm	Growth@	成长@	
+zh/dex.asm	Atk@	攻击@	
+zh/dex.asm	Def@	防御@	
+zh/dex.asm	SAt@	特攻@	
+zh/dex.asm	SDf@	特防@	
+zh/dex.asm	Spd@	速度@	
+zh/dex.asm	Ability@	特性@	
+zh/dex.asm	Mode@	模式@	
+zh/dex.asm	Johto Mode@	城都图鉴@	
+zh/dex.asm	National Mode@	全国图鉴@	
+zh/dex.asm	Cancel@	取消@	
+zh/dex.asm	In regional order.@	按城都图鉴的顺序排列。@	
+zh/dex.asm	In national order.@	按全国图鉴的顺序排列。@	
+zh/dex.asm	Unown information.@	查看未知图腾的信息。@	
+zh/dex.asm	Back to the list.@	返回宝可梦列表。@	
+zh/dex.asm	Search@	搜索@	
+zh/dex.asm	Order@	顺序@	
+zh/dex.asm	Type1@	属性1@	
+zh/dex.asm	Type2@	属性2@	
+zh/dex.asm	Group1@	蛋群1@	
+zh/dex.asm	Group2@	蛋群2@	
+zh/dex.asm	Color@	颜色@	
+zh/dex.asm	Body@	体形@	
+zh/dex.asm	Start@	开始@	
+zh/dex.asm	by Number@	按编号@	
+zh/dex.asm	Unown@	未知图腾@	
+engine/pokedex/pokedex.asm	Unown Mode@	未知图腾图鉴@	
+engine/pokedex/pokedex.asm	by Name  @	按英文名@	
+data/pokedex_bio.asm	Fastest@	最快@	
+data/pokedex_bio.asm	Faster@	很快@	
+data/pokedex_bio.asm	Fast@	快@	
+data/pokedex_bio.asm	Medium-Fast@	较快@	
+data/pokedex_bio.asm	Medium-Slow@	较慢@	
+data/pokedex_bio.asm	Slow@	慢@	
+data/pokedex_bio.asm	Slower@	很慢@	
+data/pokedex_bio.asm	Slowest@	最慢@	
+data/pokedex_bio.asm	Unknown@	未知@	
+data/pokedex_bio.asm	Red@	红色@	
+data/pokedex_bio.asm	Blue@	蓝色@	
+data/pokedex_bio.asm	Yellow@	黄色@	
+data/pokedex_bio.asm	Green@	绿色@	
+data/pokedex_bio.asm	Black@	黑色@	
+data/pokedex_bio.asm	Brown@	褐色@	
+data/pokedex_bio.asm	Purple@	紫色@	
+data/pokedex_bio.asm	Gray@	灰色@	
+data/pokedex_bio.asm	White@	白色@	
+data/pokedex_bio.asm	Pink@	粉红色@	

@@ -2,6 +2,19 @@ Pokedex_Unown:
 	ld a, DEXDISP_UNOWN
 	ld [wPokedex_DisplayMode], a
 
+if DEF(ZH)
+	; text has been where the Unown font was
+	farcall ZhDex_ForgetBank1
+	ld a, 1
+	ldh [rVBK], a
+	ld de, FontUnown
+	ld hl, vTiles4
+	lb bc, BANK(FontUnown), $20
+	call Get1bpp
+	xor a
+	ldh [rVBK], a
+endc
+
 	; Reset the cursor for Unown Mode.
 	xor a
 	ld [wPokedex_UnownCursor], a
@@ -25,6 +38,9 @@ _Pokedex_Unown:
 	push af
 	ld hl, DexTilemap_Unown
 	call Pokedex_LoadTilemapWithPokepic
+if DEF(ZH)
+	farcall ZhDex_Unown
+endc
 
 	; If we have caught the current Unown, we want to
 	; display the relevant letter and a word alongside.
@@ -45,20 +61,42 @@ _Pokedex_Unown:
 	ld e, l
 	ld d, h
 	hlcoord 10, 5
+if DEF(ZH)
+	; in the Unown font, not in tiles for text
+.word_loop
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .word_done
+	ld [hli], a
+	jr .word_loop
+.word_done
+else
 	rst PlaceString
+endc
 	pop af
 	call Pokedex_GetPrintableUnownChar
 
+if DEF(ZH)
+	hlcoord 17, 4
+else
 	hlcoord 16, 3
+endc
 	ld [hl], a
 	jr .current_done
 
 .not_caught
 	; Remove "UNOWN"
+if DEF(ZH)
+	hlcoord 10, 3
+	lb bc, 2, 7
+	call ClearBox
+else
 	hlcoord 10, 3
 	ld a, ' '
 	ld bc, 5
 	rst ByteFill
+endc
 
 .current_done
 	; Print a table of Unown characters for all forms we've caught.

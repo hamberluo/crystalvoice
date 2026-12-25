@@ -1,3 +1,9 @@
+if DEF(ZH)
+DEF DEX_DOWN EQU 1 ; characters are higher than letters
+else
+DEF DEX_DOWN EQU 0
+endc
+
 Pokedex:
 	ld a, [wDexPrevCursorPos]
 	ld [wPokedex_CursorPos], a
@@ -77,10 +83,12 @@ Pokedex_LoadTilemapWithIconAndForm:
 	ld a, BANK(wStringBuffer1)
 	ldh [rWBK], a
 
+if !DEF(ZH) ; there, each page does
 	; Print species name
 	ld de, wStringBuffer1
 	hlcoord 4, 1
 	rst PlaceString
+endc
 
 	; Set dex number display position
 	ld a, 116
@@ -1075,16 +1083,137 @@ Pokedex_GetDexNumber:
 
 Pokedex_GetFirstIconTile:
 ; Get first icon tile number in a, l, wPokedex_FirstIconTile
+if DEF(ZH)
+	; past the tiles for text
+	ld a, $70
+	ld l, a
+	ld [wPokedex_FirstIconTile], a
+	ret
+else
 	lb bc, 0, 3
 	ld a, DEXPOS_ICONTILE_OFFSET
 	call Pokedex_GetPosData
 	ld a, l
 	ld [wPokedex_FirstIconTile], a
 	ret
+endc
 
 PokedexStr_Feet:
 ; Feet uses its own pelicular display format, so replace the ?s too.
 	db "′??″@"
+
+if DEF(ZH)
+PokedexStr_Pounds:
+	db "lb@"
+endc
+
+if DEF(ZH)
+Pokedex_ShowEntryFrame:
+; Show the page without its text first, which needs the tiles of the last page's.
+	farcall ZhDex_EntryFrame
+	ld a, [wPokedex_MonInfoBank]
+	and a
+	jr nz, .got_bank
+	hlcoord 18, 2, wAttrmap
+	ld b, OAM_BANK1
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	hlcoord 9, 3, wAttrmap
+	assert OAM_BANK1 == 8
+	ld c, b
+.attr_loop
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	dec c
+	jr nz, .attr_loop
+	inc hl
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	ld a, [hl]
+	xor b
+	ld [hli], a
+
+.got_bank
+	ld a, [wPokedex_DisplayMode]
+	cp DEXDISP_NEWDESC
+	jr z, .no_menu
+	; Bottom menu bar
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wDexTilemap)
+	ldh [rWBK], a
+	ld b, 0
+	call Pokedex_SetTilemap
+	hldexcoord 2, 18
+	ld a, $16
+	ld [hli], a
+	ld a, '<BLACK>'
+	ld b, 15
+.botmenu_loop
+	ld [hli], a
+	dec b
+	jr nz, .botmenu_loop
+	ld [hl], $16
+	; "Area" uses tiles $29-$2b in bank 1
+	ld a, $29
+	hldexcoord 15, 18
+	ld [hli], a
+	inc a
+	ld [hli], a
+	inc a
+	ld [hl], a
+	; "Info" uses tiles $2c-$2e in bank 0
+	inc a
+	hldexcoord 4, 18
+	ld [hli], a
+	inc a
+	ld [hli], a
+	inc a
+	ld [hl], a
+	hldexcoord 15, 18, wDexAttrmap
+	set B_OAM_BANK1, [hl]
+	inc hl
+	set B_OAM_BANK1, [hl]
+	inc hl
+	set B_OAM_BANK1, [hl]
+	inc hl
+	set B_OAM_XFLIP, [hl]
+
+	ld b, DEXTILE_FROM_DEXMAP
+	call Pokedex_SetTilemap
+	pop af
+	ldh [rWBK], a
+
+.no_menu
+	ld a, $57
+	ld de, PHB_DescSwitchSCY
+	jmp Pokedex_ScheduleScreenUpdateWithHBlank
+
+Pokedex_PlaceEntryPage:
+; Place the page of an entry at a:de.
+	push af
+	ld h, d
+	ld l, e
+	call GetFarByte
+	cp NGRAMS_START ; the first byte of a character?
+	hlcoord 1, 13
+	jr c, .got_line
+	hlcoord 1, 12 ; three lines in English
+.got_line
+	ld a, HIGH(wZhScreenPool) - HIGH(wZhPool0)
+	ld [wZhBank1], a
+	pop af
+	call FarString
+	xor a
+	ld [wZhBank1], a
+	ret
+endc
 
 Pokedex_SetDispModeUnlessNewMon:
 	ld a, [wPokedex_DisplayMode]
@@ -1116,9 +1245,14 @@ _Pokedex_Description:
 	ld hl, DexTilemap_Description
 	call Pokedex_LoadTilemapWithPokepic
 
+if DEF(ZH)
+	call Pokedex_ShowEntryFrame
+	farcall ZhDex_EntryLabels
+else
 	ld de, wStringBuffer1
 	hlcoord 9, 1
 	rst PlaceString
+endc
 
 	; Possibly adjust units of display.
 	ld a, [wOptions2]
@@ -1129,19 +1263,26 @@ _Pokedex_Description:
 	ld de, PokedexStr_Feet
 	rst PlaceString
 	hlcoord 18, 9
+if DEF(ZH)
+	ld de, PokedexStr_Pounds
+	rst PlaceString
+else
 	ld a, 'l'
 	ld [hli], a
 	ld [hl], 'b'
+endc
 
 .units_ok
 	; Check if we've captured the mon. If not, return "?????" as mon type.
 	call Pokedex_GetCursorSpecies
 	bit MON_CAUGHT_F, b
 	jr nz, .mon_caught
+if !DEF(ZH)
 	hlcoord 9, 5
 	ld a, '?'
 	ld bc, 5
 	rst ByteFill
+endc
 
 	; Clear the P.1 tiles.
 	hlcoord 1, 9
@@ -1305,8 +1446,12 @@ endr
 	pop af
 	push de
 	push af
+if DEF(ZH)
+	call Pokedex_PlaceEntryPage
+else
 	hlcoord 1, 12
 	call FarString
+endc
 	inc de
 	pop af
 	push de
@@ -1316,6 +1461,7 @@ endr
 
 .footprint_bank
 	; Type and footprint should use correct vram bank
+if !DEF(ZH) ; done with the frame
 	ld a, [wPokedex_MonInfoBank]
 	and a
 	jr nz, .sel_shiny
@@ -1344,6 +1490,7 @@ endr
 	xor b
 	ld [hli], a
 
+endc
 .sel_shiny
 	; Don't display bottom menu or shiny hint in new dex entry mode.
 	ld a, [wPokedex_DisplayMode]
@@ -1446,9 +1593,15 @@ endr
 
 .SwitchPage:
 ; Returns nz if switching from page 2 to page 1.
+if DEF(ZH)
+	; its tiles are needed for the other page
+	farcall ZhDex_BlankEntry
+	call Pokedex_RefreshScreen
+else
 	lb bc, 5, 19
 	hlcoord 1, 12
 	call ClearBox
+endc
 	pop hl ; preserve the return address...
 	pop af
 	pop de
@@ -1457,8 +1610,12 @@ endr
 	push bc ; switch page 1 and page 2 on the stack
 	push af
 	push hl ; return the return address to its proper place
+if DEF(ZH)
+	call Pokedex_PlaceEntryPage
+else
 	hlcoord 1, 12
 	call FarString
+endc
 
 	; swap P.1/P.2 tile
 	hlcoord 2, 10
@@ -1556,6 +1713,9 @@ Pokedex_Main:
 
 	ld hl, DexTilemap_Main
 	call Pokedex_LoadTilemapWithPokepic
+if DEF(ZH)
+	farcall ZhDex_List
+endc
 
 	xor a
 	ld [wPokedex_DisplayMode], a
@@ -1570,9 +1730,11 @@ Pokedex_Main:
 	jr z, .print_seen_own
 
 	; Replace with Results/
+if !DEF(ZH)
 	hlcoord 9, 6
 	ld de, .ResultString
 	rst PlaceString
+endc
 
 	xor a
 	ld h, a
@@ -1616,8 +1778,10 @@ Pokedex_Main:
 	ld de, PHB_Row1
 	jmp Pokedex_ScheduleScreenUpdateWithHBlank
 
+if !DEF(ZH)
 .ResultString:
 	db " Results/  @"
+endc
 
 Pokedex_Bio:
 	ld a, DEXDISP_BIO
@@ -1626,17 +1790,24 @@ Pokedex_Bio:
 	; Load the bio tilemap.
 	ld hl, DexTilemap_Bio
 	call Pokedex_LoadTilemapWithIconAndForm
+if DEF(ZH)
+	farcall ZhDex_BioFrame
+	ld a, $84
+	ld de, PHB_BioStatsSwitchSCY
+	call Pokedex_ScheduleScreenUpdateWithHBlank
+	farcall ZhDex_BioLabels
+endc
 
 	call Pokedex_GetCursorSpecies
 	call GetSpeciesAndFormIndex
 
 	; Print category
 	call Pokedex_GetDexEntryPointer
-	hlcoord 4, 3
+	hlcoord 4, 3 + DEX_DOWN
 	call FarString
 
 	; Print catch rate
-	hlcoord 8, 5
+	hlcoord 8, 5 + DEX_DOWN
 	ld de, wBaseCatchRate
 	lb bc, 1, 3
 	call PrintNum
@@ -1660,7 +1831,7 @@ Pokedex_Bio:
 	rlc b
 	rlca
 	add '0'
-	hlcoord 8, 9
+	hlcoord 8, 9 + DEX_DOWN
 	ld [hli], a
 	inc hl
 	inc hl
@@ -1670,20 +1841,20 @@ Pokedex_Bio:
 	jr .base_exp
 
 .all_m
-	hlcoord 12, 9
+	hlcoord 12, 9 + DEX_DOWN
 	ld [hl], $7d
 .all_f
 	ld de, .100PercentString
 	jr .print
 
 .unknown
-	hlcoord 12, 9, wAttrmap
+	hlcoord 12, 9 + DEX_DOWN, wAttrmap
 	ld [hl], 0
 	ld de, Unknown
 .print
-	hlcoord 8, 9
+	hlcoord 8, 9 + DEX_DOWN
 	rst PlaceString
-	hlcoord 9, 9, wAttrmap
+	hlcoord 9, 9 + DEX_DOWN, wAttrmap
 	ld [hl], 0
 
 	; Print base experience
@@ -1711,11 +1882,14 @@ Pokedex_Bio:
 	ldh a, [hMultiplicand + 2]
 	ld e, a
 .got_exp
-	hlcoord 8, 7
+	hlcoord 8, 7 + DEX_DOWN
 	ld bc, 3
 	call PrintNumFromReg
 
 	; Print egg group(s)
+if DEF(ZH)
+	farcall ZhDex_UseBank1
+endc
 	ld a, [wBaseEggGroups]
 	ld c, a
 	swap c
@@ -1723,17 +1897,22 @@ Pokedex_Bio:
 	jr z, .print_group_1
 	push bc
 	call .GetEggGroupName
+if DEF(ZH)
+	hlcoord 14, 12
+	ld a, b
+else
 	hlcoord 6, 12
 	ld a, 's'
 	ld [hli], a
 	inc hl
 	ld a, b
+endc
 	call FarString
 	pop bc
 .print_group_1
 	ld a, c
 	call .GetEggGroupName
-	hlcoord 8, 11
+	hlcoord 8, 11 + DEX_DOWN
 	ld a, b
 	call FarString
 
@@ -1771,6 +1950,9 @@ Pokedex_Bio:
 	ld d, h
 	hlcoord 8, 16
 	rst PlaceString
+if DEF(ZH)
+	farcall ZhDex_UseBank0
+endc
 
 	ld a, $84
 	ld de, PHB_BioStatsSwitchSCY
@@ -1850,6 +2032,14 @@ Pokedex_Bio:
 
 INCLUDE "data/pokedex_bio.asm"
 
+if DEF(ZH)
+DEF DEX_ABILITY_X EQU 8
+DEF DEX_ABILITY_Y EQU 11
+else
+DEF DEX_ABILITY_X EQU 1
+DEF DEX_ABILITY_Y EQU 13
+endc
+
 Pokedex_Stats:
 	xor a
 	ldh [hPokedexStatsCurAbil], a
@@ -1860,6 +2050,44 @@ _Pokedex_Stats:
 	; Load the stats tilemap.
 	ld hl, DexTilemap_Stats
 	call Pokedex_LoadTilemapWithIconAndForm
+if DEF(ZH)
+	farcall ZhDex_StatsFrame
+	; use correct vram bank for types and footprint
+	ld a, [wPokedex_MonInfoBank]
+	and a
+	jr nz, .vbank_1
+	hlcoord 18, 2, wAttrmap
+	ld b, OAM_BANK1
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	hlcoord 4, 3, wAttrmap
+	assert OAM_BANK1 == 8
+	ld c, b
+.attr_loop
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	dec c
+	jr nz, .attr_loop
+	hlcoord 18, 3, wAttrmap
+	ld a, [hl]
+	xor b
+	ld [hli], a
+	ld a, [hl]
+	xor b
+	ld [hli], a
+
+
+.vbank_1
+	ld a, $84
+	ld de, PHB_BioStatsSwitchSCY
+	call Pokedex_ScheduleScreenUpdateWithHBlank
+	farcall ZhDex_StatsLabels
+endc
 
 	call Pokedex_GetCursorSpecies
 	call GetSpeciesAndFormIndex
@@ -1922,9 +2150,10 @@ _Pokedex_Stats:
 	sub l
 	ld h, a
 	ld b, [hl]
-	hlcoord 1, 13
+	hlcoord DEX_ABILITY_X, DEX_ABILITY_Y
 	call Pokedex_PrintAbilityWithDescription
 
+if !DEF(ZH) ; done with the frame
 	; use correct vram bank for types and footprint
 	ld a, [wPokedex_MonInfoBank]
 	and a
@@ -1954,7 +2183,9 @@ _Pokedex_Stats:
 	xor b
 	ld [hli], a
 
+
 .vbank_1
+endc
 	ld a, $84
 	ld de, PHB_BioStatsSwitchSCY
 	call Pokedex_ScheduleScreenUpdateWithHBlank
@@ -2005,10 +2236,17 @@ _Pokedex_Stats:
 	jmp _Pokedex_Stats
 
 .pressed_a
+if DEF(ZH)
+	farcall ZhDex_BlankAbility
+	call Pokedex_RefreshScreen
+	hlcoord DEX_ABILITY_X, DEX_ABILITY_Y
+	push hl
+else
 	lb bc, 4, 19
 	hlcoord 1, 13
 	push hl
 	call ClearBox
+endc
 	ldh a, [hPokedexStatsCurAbil]
 	inc a
 	cp 3
@@ -2038,6 +2276,9 @@ Pokedex_PrintAbilityWithDescription:
 	push bc
 	farcall PrintAbility
 	pop bc
+if DEF(ZH)
+	farcall ZhDex_UseBank1
+endc
 	ld a, [wTextboxFlags]
 	push af
 	set NO_LINE_SPACING_F, a
@@ -2045,6 +2286,9 @@ Pokedex_PrintAbilityWithDescription:
 	farcall PrintAbilityDescription
 	pop af
 	ld [wTextboxFlags], a
+if DEF(ZH)
+	farcall ZhDex_UseBank0
+endc
 	ret
 
 Pokedex_SetModeSearchPals:
@@ -2106,6 +2350,9 @@ Pokedex_Mode_ReloadPals:
 _Pokedex_Mode:
 	ld hl, DexTilemap_Mode
 	call Pokedex_LoadTilemap
+if DEF(ZH)
+	farcall ZhDex_Mode
+endc
 
 	; Maybe add Unown Mode option
 	ld de, ENGINE_UNOWN_DEX
@@ -2119,11 +2366,17 @@ _Pokedex_Mode:
 .done_unown_mode
 	hlcoord 1, 4
 	ld a, [wPokedex_MenuCursorY]
+if !DEF(ZH)
 	push af
+endc
 	ld bc, SCREEN_WIDTH * 2
 	rst AddNTimes
 	ld [hl], '▶'
 
+if DEF(ZH)
+	ld a, $f
+	ld de, PHB_ModeSwitchSCY0
+else
 	; explain menu option
 	pop af
 	ld hl, .MenuDescriptions
@@ -2136,6 +2389,7 @@ _Pokedex_Mode:
 	; disable hblank int
 	ld a, $57
 	ld de, PHB_ModeSwitchSCY
+endc
 	call Pokedex_ScheduleScreenUpdateWithHBlank
 .joypad_loop
 	call Pokedex_GetInput
@@ -2207,6 +2461,7 @@ _Pokedex_Mode:
 .UnownMode:
 	db "Unown Mode@"
 
+if !DEF(ZH)
 .MenuDescriptions:
 	db   "<PK><MN> are listed in"
 	next "regional order.@"
@@ -2219,6 +2474,7 @@ _Pokedex_Mode:
 
 	db   "Return to the <PK><MN>"
 	next "list.@"
+endc
 
 Pokedex_Search:
 ; Call to fully initialize Search page and reset cursor pos
@@ -2246,11 +2502,22 @@ Pokedex_SearchReset:
 _Pokedex_Search:
 	ld hl, DexTilemap_Search
 	call Pokedex_LoadTilemap
+if DEF(ZH)
+	farcall ZhDex_Search
+endc
 
 	; Update body shape tiles.
 	ld a, [wPokedex_SearchBody]
 	and a
+if DEF(ZH)
+	jr nz, .has_shape
+	hlcoord 7, 16
+	farcall ZhDex_SearchDefault
+	jr .shape_done
+.has_shape
+else
 	jr z, .shape_done
+endc
 
 	dec a
 	ld hl, Shapes
@@ -2264,10 +2531,12 @@ _Pokedex_Search:
 	lb bc, BANK(Shapes), 4
 	call Pokedex_Copy1bpp
 
+if !DEF(ZH)
 	; Blank "----" for body.
 	hlcoord 7, 16
 	ld de, .BlankDefaultString
 	rst PlaceString
+endc
 
 	; Display shape tiles and switch tile bank and palette
 	call Pokedex_GetFirstIconTile
@@ -2317,12 +2586,16 @@ _Pokedex_Search:
 	ld bc, 2
 	ld a, BANK(BodyColorPalsIncludingNull)
 	call FarCopyBytesToColorWRAM
+if DEF(ZH)
+	farcall ZhDex_UseBank1
+else
 	; Draw cursor
 	hlcoord 1, 3
 	ld a, [wPokedex_MenuCursorY]
 	ld bc, SCREEN_WIDTH * 2
 	rst AddNTimes
 	ld [hl], '▶'
+endc
 
 	; Fill fields based on current search data
 	hlcoord 7, 4
@@ -2337,10 +2610,18 @@ _Pokedex_Search:
 	push hl
 	ld a, [de]
 	and a
+if DEF(ZH)
+	push af
+	push bc
+	jr nz, .is_set
+	farcall ZhDex_SearchDefault
+.is_set
+else
 	ld de, .BlankDefaultString
 	push af
 	push bc
 	call nz, PlaceString
+endc
 	pop bc
 	ld a, [bc]
 	ld l, a
@@ -2381,6 +2662,9 @@ _Pokedex_Search:
 	pop af
 	dec a
 	jr nz, .print_loop
+if DEF(ZH)
+	farcall ZhDex_UseBank0
+endc
 
 	ld a, $f
 	ld de, PHB_SearchSwitchSCY
@@ -2543,9 +2827,11 @@ _Pokedex_Search:
 .byNameString:
 	db "by Name  @"
 
+if !DEF(ZH)
 .BlankDefaultString:
 	; Blanks the default "----" string.
 	db "    @"
+endc
 
 Pokedex_ResetDexMonsAndTemp:
 ; Resets wDexMons and wTempDex RAM.
@@ -3203,10 +3489,18 @@ Pokedex_GetCursorMon:
 	; Clear existing data.
 	ld a, '@'
 	ld [wStringBuffer1], a
+if DEF(ZH)
+	push bc
+	hlcoord 9, 2
+	lb bc, 2, 9
+	call ClearBox
+	pop bc
+else
 	hlcoord 9, 2
 	ld a, $7f
 	ld c, 10
 	rst ByteFill
+endc
 	xor a
 	ld [wPokedexOAM_IsCaught], a
 	ld [wPokedexOAM_DexNoY], a
@@ -3276,7 +3570,7 @@ endc
 	push bc
 	call GetPokemonName
 	ld de, wStringBuffer1
-	hlcoord 9, 2
+	hlcoord 9, 2 + DEX_DOWN
 	rst PlaceString
 	pop bc
 

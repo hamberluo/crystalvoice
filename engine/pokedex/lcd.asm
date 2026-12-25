@@ -97,7 +97,28 @@ Pokedex_RefreshScreen:
 
 	call SetDefaultBGPAndOBP
 	ld hl, wPokedex_GFXFlags
+if DEF(ZH)
+	; the mode page starts further down; change that with the tilemap
+.wait_other_gfx
+	ld a, [hl]
+	and ~(1 << DEXGFX_DEFERRED)
+	jr z, .ready
+	call DelayFrame
+	jr .wait_other_gfx
+.ready
+	ld a, [wPokedex_DisplayMode]
+	cp DEXDISP_MODE
+	ld a, 4
+	jr nz, .got_scy
+	ld a, 12
+.got_scy
+	di
+	ldh [hSCY], a
 	set DEXGFX_TILEMAP, [hl]
+	ei
+else
+	set DEXGFX_TILEMAP, [hl]
+endc
 .tilemap_delay
 	call DelayFrame
 	bit DEXGFX_TILEMAP, [hl]
@@ -143,6 +164,9 @@ StackDexGraphics:
 	farcall WipeAttrMap
 	call ClearSprites
 	call ClearSpriteAnims
+if DEF(ZH)
+	farcall ZhDex_Init
+endc
 	ld a, [wStateFlags]
 	res SPRITE_UPDATES_DISABLED_F , a
 	ld [wStateFlags], a
@@ -210,7 +234,11 @@ StackDexGraphics:
 	ld hl, wDexNoStrNo
 	ld a, '№'
 	ld [hli], a
+if DEF(ZH)
+	ld [hl], ' '
+else
 	ld [hl], '.'
+endc
 
 	; ensure that vTiles0 $7f is whitespace (for the benefit of area display)
 	pop hl
@@ -326,6 +354,9 @@ StackDexGraphics:
 	ldh [hSCX], a
 	ldh [hSCY], a
 	farcall _DecompressMetatiles
+if DEF(ZH)
+	farcall ZhDex_Exit
+endc
 
 	; If we're in "new dex description" mode, do a couple of more things.
 	ld a, [wPokedex_DisplayMode]
@@ -458,8 +489,13 @@ Pokedex_RefreshOAM:
 	jr nz, .not_stats
 
 	; Ability display
+if DEF(ZH)
+	lb bc, 36, 100
+	lb de, 1, 15
+else
 	lb bc, 76, 100
 	lb de, 1, 15
+endc
 	lb hl, 0, '<BOLDH>'
 
 	ldh a, [hPokedexStatsCurAbil]
@@ -471,7 +507,11 @@ Pokedex_RefreshOAM:
 	call Pokedex_WriteOAM
 
 	; (A) button for ability display
+if DEF(ZH)
+	ld b, 48
+else
 	ld b, 92
+endc
 	ld d, 2
 	lb hl, OAM_BANK1 | 1, $3d
 	jr Pokedex_WriteOAM
@@ -683,6 +723,16 @@ PHB_WaitUntilLY_Mode0:
 	jr nz, .busyloop2
 	ret
 
+if DEF(ZH)
+PHB_ModeSwitchSCY0:
+; Below the title.
+	push hl
+	push de
+	ld de, PHB_ModeSwitchSCY
+	lb hl, 8, $57
+	jr PHB_DoSwitchSCY
+endc
+
 PHB_ModeSwitchSCY:
 	push hl
 	push de
@@ -709,8 +759,13 @@ PHB_ModeSwitchSCY3:
 PHB_ModeSwitchSCY4:
 	push hl
 	push de
+if DEF(ZH)
+	ld de, PHB_ModeSwitchSCY0
+	lb hl, 8, $f
+else
 	ld de, PHB_ModeSwitchSCY
 	lb hl, 8, $57
+endc
 	; fallthrough
 PHB_DoSwitchSCY:
 ; Switch SCY to h, then set next hblank event to de with LYC=l
@@ -755,7 +810,11 @@ PHB_SearchSwitchSCY:
 	push hl
 	push de
 	ld de, PHB_SearchSetOAM
+if DEF(ZH)
+	lb hl, 12, $3f ; characters start higher than letters
+else
 	lb hl, 8, $40
+endc
 	jr PHB_DoSwitchSCY
 
 PHB_SearchSetOAM:
@@ -763,6 +822,14 @@ PHB_SearchSetOAM:
 	push hl
 	push de
 	push bc
+if DEF(ZH)
+.busyloop
+	ldh a, [rSTAT]
+	and STAT_MODE
+	jr nz, .busyloop
+	ld a, 8
+	ldh [rSCY], a
+endc
 	ld a, [wPokedex_SearchInProgress]
 	and a
 	jr z, .oam_done

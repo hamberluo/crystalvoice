@@ -201,6 +201,9 @@ PrintHLNum:
 	ldh [hPrintNum + 4], a
 	ret nz
 	ld a, '.'
+if DEF(ZH)
+	farcall ZhLetterTile
+endc
 	ld [hli], a
 	ret
 .printnum_delay

@@ -444,7 +444,7 @@ data/text/common.asm:Text_BallCaught#1	81abfd8bd0	Gotcha! {RAM:wEnemyMonNickname
 data/text/common.asm:Text_Waitbutton_2#1	8536bcfef2	{WAIT}	{WAIT}	
 data/text/common.asm:_CurBoxFullText#1	b67d84925e	{RAM:wStringBuffer1} is full.	{RAM:wStringBuffer1}已经满了。	
 data/text/common.asm:_MonSentToPCText#1	b4d63d13cd	{RAM:wMonOrItemNameBuffer} was{BR}sent to {RAM:wStringBuffer1}.	{RAM:wMonOrItemNameBuffer}被送到了{RAM:wStringBuffer1}。	
-data/text/common.asm:_NewDexDataText#1	693021f1b8	{RAM:wEnemyMonNickname}'s data{BR}was newly added to{CONT}the #dex.{SOUND:SFX_SLOT_MACHINE_START}{WAIT}	{RAM:wEnemyMonNickname}的数据已经新登记到宝可梦图鉴里！{SOUND:SFX_SLOT_MACHINE_START}{WAIT}	
+data/text/common.asm:_NewDexDataText#1	693021f1b8	{RAM:wEnemyMonNickname}'s data{BR}was newly added to{CONT}the #dex.{SOUND:SFX_SLOT_MACHINE_START}{WAIT}	{RAM:wEnemyMonNickname}的数据已登记到图鉴！{SOUND:SFX_SLOT_MACHINE_START}{WAIT}	
 data/text/common.asm:_AskGiveNicknameText#1	65df888cea	Give a nickname to{BR}{RAM:wStringBuffer1}?	要给{RAM:wStringBuffer1}取昵称吗？	
 data/text/common.asm:_ItemHappinessRoseButStatFellText#1	e73e1ae4f9	{RAM:wStringBuffer1} became{BR}more friendly.{PARA}{RAM:wStringBuffer1}'s base{BR}{RAM:wStringBuffer2} fell!	{RAM:wStringBuffer1}变得更亲近了。{PARA}{RAM:wStringBuffer1}的基础{RAM:wStringBuffer2}降低了！	
 data/text/common.asm:_ItemStatRoseText#1	af1f64baa4	{RAM:wStringBuffer1}'s{BR}{RAM:wStringBuffer2} rose.	{RAM:wStringBuffer1}的{RAM:wStringBuffer2}提高了。	
