@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/erin_callee.asm:ErinAnswerPhoneText#1	d5b76cb6db	Yes, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh. Hi, {PLAYER}!{BR}Good morning!		
+data/phone/text/erin_callee.asm:ErinAnswerPhoneDayText#1	78830fe179	Yes, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, hi, {PLAYER}!{BR}Yahoo!		
+data/phone/text/erin_callee.asm:ErinAnswerPhoneNiteText#1	267be050e6	Yes, this is{BR}{RAM:wStringBuffer3}…{PARA}Oh, hi, {PLAYER}!		
+data/phone/text/erin_callee.asm:ErinGreetText#1	de5e3c6375	{PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Good morning!		
+data/phone/text/erin_callee.asm:ErinGreetDayText#1	56a6bf1391	{PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Working hard?		
+data/phone/text/erin_callee.asm:ErinGreetNiteText#1	fadc5f4cfe	{PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Were you up?		
+data/phone/text/erin_callee.asm:ErinGenericText#1	3d9685feb6	Are you raising{BR}your #mon?{PARA}Hey, {RAM:wStringBuffer3}'s{BR}{RAM:wStringBuffer4} is{CONT}looking good!		

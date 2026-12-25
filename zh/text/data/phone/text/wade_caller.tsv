@@ -1,0 +1,11 @@
+key	en_hash	en	zh	note
+data/phone/text/wade_caller.asm:WadeAreYourMonGrowingText#1	f971963347	Are your #mon{BR}growing?{PARA}My #mon are{BR}growing a bit too{PARA}quickly for me.{BR}It's overwhelming!{PARA}{RAM:wStringBuffer4}'s grow-{BR}ing especially{PARA}quickly. I think{BR}it'll get tough.		
+data/phone/text/wade_caller.asm:WadeDefeatedMonText#1	237c18394a	Oh yeah, we KO'd a{BR}wild {RAM:wStringBuffer4}{PARA}with one hit a{BR}while back.{PARA}It went down so{BR}easily, I felt a{PARA}little sorry for{BR}the poor thing.		
+data/phone/text/wade_caller.asm:WadeLostAMonText#1	1059c23607	Oh yeah, a wild{BR}{RAM:wStringBuffer4} got{PARA}away from me at{BR}the last second.{PARA}I know it's a{BR}common #mon…{PARA}But it does annoy{BR}me that it got{PARA}away when I almost{BR}had it.		
+data/phone/text/wade_caller.asm:WadeBattleRematchText#1	95a2ee938c	Do you feel like a{BR}#mon battle?{PARA}It won't be like{BR}last time!{PARA}{RAM:wStringBuffer5}'s{BR}where I'll be.{PARA}Let me know when{BR}you get there.		
+data/phone/text/wade_caller.asm:WadeHangUpText#1	f7d5235c9a	See you later!		
+data/phone/text/wade_caller.asm:WadeBugCatchingContestText#1	fb454d2daa	The Bug-Catching{BR}Contest is at the{PARA}National Park{BR}today.{PARA}Are you going,{BR}{PLAYER}?{PARA}I'm trying to make{BR}up my mind.		
+data/phone/text/wade_caller.asm:WadeFoundItemText#1	47547a75b7	I found all kinds{BR}of Berries. If you{PARA}want, I'll share{BR}some with you.{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}.		
+data/phone/text/wade_caller.asm:WadeNoBerriesText#1	0914d328bc	Huh? Berries?{PARA}Sorry, I haven't{BR}found any yet.{PARA}I'll call you if I{BR}find any. Will you{CONT}please wait?		
+data/phone/text/wade_caller.asm:WadeQuickBattleText#1	d36f68f565	Let's battle{BR}already!{PARA}{RAM:wStringBuffer5} is{BR}where I am.{PARA}Please get here as{BR}soon as you can!		
+data/phone/text/wade_caller.asm:WadeComeQuickText#1	a6d31e6587	How come you're{BR}not here yet?{PARA}{RAM:wStringBuffer5} is{BR}where I am.{PARA}Please get here as{BR}soon as you can!		

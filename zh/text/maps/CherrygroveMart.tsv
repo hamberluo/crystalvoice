@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+maps/CherrygroveMart.asm:CherrygroveMartCooltrainerMScript#1	343c6e228a	They're fresh out{BR}of # Balls!{PARA}When will they get{BR}more of them?		
+maps/CherrygroveMart.asm:CherrygroveMartCooltrainerMText_PokeBallsInStock#1	ecc2699e97	# Balls are in{BR}stock! Now I can{CONT}catch #mon!		
+maps/CherrygroveMart.asm:CherrygroveMartYoungsterText#1	5552bb1f50	When I was walking{BR}in the grass, a{PARA}bug #mon poi-{BR}soned my #mon!{PARA}I just kept going,{BR}and my #mon{CONT}barely recovered.{PARA}You should keep an{BR}Antidote with you.		

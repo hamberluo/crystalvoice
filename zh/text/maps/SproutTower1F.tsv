@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+maps/SproutTower1F.asm:SproutTower1FGrannyScript#1	002843316a	A Bellsprout over{BR}100 feet tall…{PARA}People say that it{BR}became the center{CONT}pillar here.		
+maps/SproutTower1F.asm:SproutTower1FGrannyScript.MetricText#1	cc5e20df22	A Bellsprout over{BR}30 meters tall…{PARA}People say that it{BR}became the center{CONT}pillar here.		
+maps/SproutTower1F.asm:GenericTrainerSageChow#1	1aae5b676c	All living beings{BR}coexist through{CONT}cooperation.{PARA}We must always be{BR}thankful for this.		
+maps/SproutTower1F.asm:SageChowSeenText#1	47d79e36c3	We stand guard in{BR}this tower.{PARA}Here, we express{BR}our gratitude to{CONT}honor all #mon.		
+maps/SproutTower1F.asm:SageChowBeatenText#1	d7f65890ad	Th-Thank you!		
+maps/SproutTower1F.asm:SproutTower1FSage1Text#1	405999b4ad	Only if you reach{BR}the top will you{CONT}obtain a TM.		
+maps/SproutTower1F.asm:SproutTower1FSage2Text#1	a4dddd2b2a	Sprout Tower was{BR}built long ago{PARA}as a place for{BR}#mon training.		
+maps/SproutTower1F.asm:SproutTower1FTeacherText#1	40d01a2e44	See the pillar{BR}shaking?{PARA}People are train-{BR}ing upstairs.		
+maps/SproutTower1F.asm:SproutTower1FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.		
+maps/SproutTower1F.asm:KimonoGirlMakoScript.OutroText#1	c0ab682a82	We Kimono Girls{BR}dance, but we also{CONT}battle.		
+maps/SproutTower1F.asm:KimonoGirlMakoScript.IntroText#1	167ad55e5e	Hello, trainer.{PARA}I am a Kimono{BR}Girl.{PARA}I journeyed here{BR}from Ecruteak{PARA}City, through for-{BR}est and cavern,{PARA}to train in this{BR}tower.{PARA}Have you met my{BR}five dancing cou-{CONT}sins in Ecruteak?{PARA}Come back and{BR}tell me if you do!		
+maps/SproutTower1F.asm:KimonoGirlMakoScript.SeenText#1	6f8269ad2d	Me oh my…{BR}You defeated my{PARA}five dancing{BR}cousins?{PARA}Then allow me to{BR}challenge you and{CONT}your #mon!		
+maps/SproutTower1F.asm:KimonoGirlMakoScript.BeatenText#1	25f7fd98b7	Oh, you are{BR}truly strong…		
+maps/SproutTower1F.asm:KimonoGirlMakoScript.AfterText#1	c2d4ad2d86	Excellent fighting{BR}spirit!{PARA}You will know what{BR}to do with this!		

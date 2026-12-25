@@ -1,0 +1,18 @@
+key	en_hash	en	zh	note
+maps/Route29.asm:Route29CooltrainerMScript#1	45d6ba9fb0	I'm waiting for{BR}#mon that{PARA}appear only in{BR}the evening or{CONT}at night.		
+maps/Route29.asm:TuscanyScript.MetTuscany#1	11db266890	Tuscany: Wouldn't{BR}you agree that it{CONT}is most elegant?{PARA}It strengthens{BR}Normal-type moves.{PARA}I am certain it{BR}will be of use.		
+maps/Route29.asm:TuscanyNotTuesdayScript#1	cfbf4d72c8	Tuscany: Today is{BR}not Tuesday. That{CONT}is unfortunate…		
+maps/Route29.asm:CatchingTutorialIntroText#1	dac895e64a	Lyra: {PLAYER}!{PARA}You can catch wild{BR}#mon with #{PARA}Balls. Follow me{BR}and I'll show you!		
+maps/Route29.asm:CatchingTutorialDebriefText#1	8679b58bd3	Lyra: See? Just{BR}like that!{PARA}If you weaken them{BR}first, #mon are{CONT}easier to catch.{PARA}I'll give you{BR}these. Good luck!		
+maps/Route29.asm:CatchingTutorialRefusedText#1	94ee8d5b8c	Aww… I wanted to{BR}show off my cap-{CONT}turing skills a{CONT}little…{PARA}Anyway, I'll give{BR}you these.{CONT}Good luck!		
+maps/Route29.asm:CatchingTutorialGoodbyeText#1	4f8ff9c85c	Lyra: See you!		
+maps/Route29.asm:Route29YoungsterText#1	0cee3dbd35	Yo. How are your{BR}#mon?{PARA}If they're weak{BR}and not ready for{PARA}battle, keep out{BR}of the grass.		
+maps/Route29.asm:Route29TeacherText#1	a44000ca79	See those ledges?{BR}It's scary to jump{CONT}off them.{PARA}But you can go to{BR}New Bark without{PARA}walking through{BR}the grass.		
+maps/Route29.asm:Route29FisherText#1	03ff3ec503	I wanted to take a{BR}break, so I saved{PARA}to record my{BR}progress.		
+maps/Route29.asm:Text_WaitingForMorning#1	d514a9ac6a	I'm waiting for{BR}#mon that{PARA}appear only in the{BR}morning.		
+maps/Route29.asm:MeetTuscanyText#1	0a946806f3	Tuscany: I do be-{BR}lieve that this is{PARA}the first time{BR}we've met?{PARA}Please allow me to{BR}introduce myself.{PARA}I am Tuscany of{BR}Tuesday.		
+maps/Route29.asm:TuscanyGivesGiftText#1	a9c15aec72	By way of intro-{BR}duction, please{PARA}accept this gift,{BR}a Silk Scarf.		
+maps/Route29.asm:TuscanyTuesdayText#1	7d9283aefc	Tuscany: Have you{BR}met Monica, my{CONT}older sister?{PARA}Or my younger{BR}brother, Wesley?{PARA}I am the second of{BR}seven children.		
+maps/Route29.asm:Route29Sign1Text#1	566c19e549	Route 29{PARA}New Bark Town -{BR}Cherrygrove City		
+maps/Route29.asm:Route29Sign2Text#1	23188d0f2d	Route 29{PARA}Cherrygrove City -{BR}New Bark Town		
+maps/Route29.asm:Route29AdvancedTipsSignText#1	6fb727ff3c	Advanced Tips!{PARA}Press Down+B at{BR}the title screen{PARA}to reset the{BR}clock!{PARA}Press Left+B to{BR}reset the initial{CONT}game options!		

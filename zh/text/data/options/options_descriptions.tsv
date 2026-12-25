@@ -1,0 +1,15 @@
+key	en_hash	en	zh	note
+data/options/options_descriptions.asm:OptionsDescriptions.TextSpeed#1	d8e9a96b86	How fast text is{BR}displayed.		
+data/options/options_descriptions.asm:OptionsDescriptions.TextAutoscroll#1	7f673bdf33	Auto-advance text{BR}by holding down{CONT}some button(s).		
+data/options/options_descriptions.asm:OptionsDescriptions.Frame#1	3e1e8176cd	The frame around{BR}most text boxes.		
+data/options/options_descriptions.asm:OptionsDescriptions.Typeface#1	4f8b817320	The font used for{BR}ordinary text.		
+data/options/options_descriptions.asm:OptionsDescriptions.Keyboard#1	77e074daa4	The keyboard lay-{BR}out for entering{CONT}names and mail.		
+data/options/options_descriptions.asm:OptionsDescriptions.Sound#1	ec73b5a26b	Audio output:{BR}mono (one channel){PARA}or stereo (two,{BR}left and right).		
+data/options/options_descriptions.asm:OptionsDescriptions.BattleEffects#1	79d2c63023	Move and status{BR}animations.		
+data/options/options_descriptions.asm:OptionsDescriptions.BattleStyle#1	92e8fca389	After you KO an{BR}opponent:{PARA}Set: just sends{BR}out the next foe.{PARA}Switch: lets you{BR}switch first.{PARA}Predict: tells{BR}you the next foe.		
+data/options/options_descriptions.asm:OptionsDescriptions.Nicknames#1	3686b17092	Whether to give{BR}nicknames to new{CONT}#mon.		
+data/options/options_descriptions.asm:OptionsDescriptions.RunningShoes#1	dc666e54d9	Hold B to run if{BR}Running Shoes are{PARA}Off, or to walk{BR}if they are On.		
+data/options/options_descriptions.asm:OptionsDescriptions.TurningSpeed#1	94750a25a8	How fast you can{BR}change direction{CONT}in the overworld.		
+data/options/options_descriptions.asm:OptionsDescriptions.ClockFormat#1	d3de25548f	The clock display{BR}format:{CONT}12-hour has AM/PM.		
+data/options/options_descriptions.asm:OptionsDescriptions.PokedexUnits#1	8d2cf87bd8	#dex height{BR}and weight units:{PARA}Imperial: feet,{BR}inches and pounds.{PARA}Metric: meters{BR}and kilograms.		
+data/options/options_descriptions.asm:OptionsDoneDescription#1	256c94d597	Save options and{BR}exit the menu.		

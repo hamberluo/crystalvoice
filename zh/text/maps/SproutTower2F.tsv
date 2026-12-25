@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/SproutTower2F.asm:GenericTrainerSageNico#1	520c216594	The flexible pil-{BR}lar protects the{PARA}tower, even from{BR}earthquakes.		
+maps/SproutTower2F.asm:GenericTrainerSageEdmond#1	30569e446b	I tried to copy{BR}Bellsprout's{PARA}gentle movements{BR}for battle…{PARA}But I didn't train{BR}well enough.		
+maps/SproutTower2F.asm:SageNicoSeenText#1	ae92f56c26	However hard we{BR}battle, the tower{CONT}will stand strong.		
+maps/SproutTower2F.asm:SageNicoBeatenText#1	dca712f96b	I fought hard but{BR}I'm too weak.		
+maps/SproutTower2F.asm:SageEdmondSeenText#1	7d07a49373	…Sway like leaves{BR}in the wind…		
+maps/SproutTower2F.asm:SageEdmondBeatenText#1	96e7bb2078	Oh, I'm weak!		
+maps/SproutTower2F.asm:SproutTower2FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.		

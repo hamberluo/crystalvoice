@@ -1,0 +1,12 @@
+key	en_hash	en	zh	note
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.Natures#1	620c7ed28b	Natures raise one{BR}stat but lower{CONT}another by 10%.{PARA}Introduced in{BR}Gen 3.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.Abilities#1	7046958dca	Abilities may have{BR}effects inside{PARA}and outside of{BR}battle.{PARA}Introduced in{BR}Gen 3.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.PSS#1	0dda9a3d7f	Moves are physical{BR}or special inde-{CONT}pendently of type.{PARA}Introduced in{BR}Gen 4.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.Experience#1	dc1c5764db	The old experience{BR}gain formula, in{PARA}Gen 1 to Gen 4,{BR}was unscaled.{PARA}The new one, in{BR}Gen 5 and reintro-{CONT}duced in Gen 7,{PARA}gives more Exp. by{BR}defeating higher-{CONT}leveled foes,{PARA}and less from low-{BR}er leveled ones.{PARA}Exp. gain can also{BR}be turned off for{CONT}a challenge, but{PARA}Exp.Candy and Rare{BR}Candy will still{CONT}work if you do so.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.AffectionBonus#1	c7f3e82c27	Your #mon will{BR}gain benefits in{CONT}battle when they{PARA}are close friends{BR}with you.{PARA}Introduced in{BR}Gen 6.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.RTC#1	9c1c041b2e	Use the Real-Time{BR}Clock function to{CONT}track the time.{PARA}If your cartridge{BR}or emulator does{CONT}not support RTC,		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.PerfectIVs#1	1d0ccb313a	Stats are calcu-{BR}lated as if IVs{PARA}were perfect 15s,{BR}for your #mon{CONT}and opponents'.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.TradedMon#1	29166a37c7	Traded #mon{BR}will obey you and{CONT}can be nicknamed,{PARA}but Exp.Points{BR}won't be boosted.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.EvolveInBattle#1	5fbaa69491	Your #mon can{BR}evolve during{CONT}trainer battles.{PARA}Inspired by anime{BR}battles.		
+data/options/initial_options_descriptions.asm:InitialOptionDescriptions.ColorVariation#1	0dd4277161	Individual #-{BR}mon, both regular{CONT}and shiny, will{PARA}have their colors{BR}subtly varied.{PARA}The variation is{BR}pseudorandom, not{PARA}correlated with{BR}stat quality.{PARA}Inspired by{BR}Stadium's color{PARA}variation based{BR}on nicknames.		
+data/options/initial_options_descriptions.asm:InitialOptionsDoneDescription#1	b2d9de120c	Save your choices{BR}and play the game!		

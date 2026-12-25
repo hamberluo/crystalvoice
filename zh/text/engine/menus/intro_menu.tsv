@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+engine/menus/intro_menu.asm:NewGamePlus.text#1	df48acff01	New Game+ will{BR}keep your previous{PARA}game's money,{BR}Battle Points, and{PARA}any #mon stored{BR}in the PC!{PARA}Are you sure you{BR}you want to start{CONT}New Game+?		
+engine/menus/intro_menu.asm:Continue.GoDownstairsText#1	07c4d25e05	Your save was{BR}successfully{CONT}patched.{PARA}Please go straight{BR}downstairs.		
+engine/menus/intro_menu.asm:Continue.NewDestinationText#1	ed9690a693	The stairs now{BR}lead to{CONT}{RAM:wStringBuffer1}.		

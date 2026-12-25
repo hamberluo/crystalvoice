@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerAttackText#1	f008bb0f12	Falkner: Use Wing{BR}Attack, Pidgeotto!		
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerReturnText#1	9a6932873e	Good job,{BR}Pidgeotto.		
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerIntroText#1	bc488036fe	Oh! You must be{BR}a trainer.		
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerDarkIntroText#1	c8258649f6	You must be brave{BR}to come here in{CONT}pitch darkness.		
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerExplanationText#1	ffeae47ec8	I'm Falkner, the{BR}Violet #mon{CONT}Gym Leader.{PARA}I don't explore{BR}caves for fun,{PARA}but that Ursaring{BR}was attacking{PARA}trainers too weak{BR}to defend them-{CONT}selves.{PARA}As a Gym Leader,{BR}it's my job to{PARA}handle this sort{BR}of situation.{PARA}So you're here to{BR}earn a Badge?{PARA}Then meet me at{BR}the Violet Gym.		
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerDarknessText#1	2e393f7fbf	Falkner: Is{BR}someone there?{PARA}Don't come any{BR}closer!{PARA}It's too dark, you{BR}could get hurt.		
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerProgressAnywayText#1	df0aeba840	Falkner: Is{BR}someone there?{PARA}It's reckless to{BR}explore Dark Cave{CONT}without any light!{PARA}I'm in the middle{BR}of a battle, so{CONT}stay back!		

@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+engine/pokegear/phone.asm:PokegearPhoneContactSubmenu.CallDeleteCancelStrings#1	e9e99066ed	Call{NEXT}Delete{NEXT}Cancel		
+engine/pokegear/phone.asm:PokegearPhoneContactSubmenu.CallCancelStrings#1	6430cf2220	Call{NEXT}Cancel		

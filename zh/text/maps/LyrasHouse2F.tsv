@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/LyrasHouse2F.asm:LyrasHouseLyraText#1	bbbae8199a	Lyra: Hi, {PLAYER}!{PARA}Hmm… My #mon{BR}may be putting{PARA}on some weight{BR}lately…		
+maps/LyrasHouse2F.asm:LyrasHousePidgeotText#1	9c34a31bca	Pidgeot: Pijiii!		
+maps/LyrasHouse2F.asm:LyrasHousePCText#1	5a4ad39b9e	You shouldn't mess{BR}with someone{CONT}else's PC!		
+maps/LyrasHouse2F.asm:LyrasHouseN64Text#1	5d650e8e69	It's a limited-{BR}edition Pikachu{CONT}N64!		

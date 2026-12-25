@@ -1,0 +1,22 @@
+key	en_hash	en	zh	note
+maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	d9af739cf0	Hello, hello! You{BR}must be {PLAYER}.{PARA}Prof.Elm said that{BR}you would visit.		
+maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	ee2f84170d	This is what I{BR}want Prof.Elm to{CONT}examine.		
+maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	2497335424	I know a couple{BR}who run a #mon{CONT}Day-Care service.{PARA}They gave me that{BR}Egg.{PARA}I was intrigued,{BR}so I sent mail to{CONT}Prof.Elm.{PARA}For #mon evolu-{BR}tion, Prof.Elm is{CONT}the authority.		
+maps/MrPokemonsHouse.asm:MrPokemonIntroText4#1	d5730e323a	Even Prof.Oak here{BR}recognizes that.		
+maps/MrPokemonsHouse.asm:MrPokemonIntroText5#1	4fcfa05d91	If my assumption{BR}is correct, Prof.{CONT}Elm will know it.		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_MrPokemonHealText#1	323bb4ce48	You are returning{BR}to Prof.Elm?{PARA}Here. Your #mon{BR}should have some{CONT}rest.		
+maps/MrPokemonsHouse.asm:MrPokemonText_OddSouvenir#1	8d2e22ee26	Oh! That souvenir!{PARA}I got one of those{BR}on my trip to the{CONT}Orange Islands.{PARA}I saw some oddly-{BR}formed #mon{CONT}there too!{PARA}Hmm… I wonder…{PARA}Is there a conn-{BR}ection between{PARA}that souvenir and{BR}those unusual{CONT}forms of #mon?		
+maps/MrPokemonsHouse.asm:MrPokemonText_ImDependingOnYou#1	62ce99b43b	I'm depending on{BR}you!		
+maps/MrPokemonsHouse.asm:MrPokemonText_AlwaysNewDiscoveries#1	7298f09f6a	Life is delight-{BR}ful! Always, new{PARA}discoveries to be{BR}made!		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	8a0764ab20	Oak: Aha! So{BR}you're {PLAYER}!		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	3329c3f26e	Go meet many kinds{BR}of #mon and{PARA}complete that{BR}#dex!		
+maps/MrPokemonsHouse.asm:MrPokemonText_GimmeTheScale#1	419ccb7cfa	Hm? That Scale!{BR}What's that?{CONT}A red Gyarados?{PARA}It must have kept{BR}its coloration as{CONT}a Magikarp!{PARA}That could be{BR}one of a kind!{CONT}I, I want it…{PARA}{PLAYER}, would you{BR}care to trade it?{PARA}I can offer you{BR}a rare #mon.		
+maps/MrPokemonsHouse.asm:MrPokemonText_GotShinyDitto#1	98a9c11c31	{PLAYER} received a{BR}#mon.		
+maps/MrPokemonsHouse.asm:MrPokemonText_SentToPC#1	569d9ad832	The #mon was{BR}sent to {RAM:wStringBuffer1}.		
+maps/MrPokemonsHouse.asm:MrPokemonText_PartyAndBoxFull#1	1e079ea474	You don't have any{BR}room for this,{CONT}even in your Box!		
+maps/MrPokemonsHouse.asm:MrPokemonText_Disappointed#1	1e8f278c75	That's disappoint-{BR}ing. That happens{CONT}to be very rare.		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_ForeignMagazinesText#1	983ef7c893	It's packed with{BR}foreign magazines.{PARA}Can't even read{BR}their titles…		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_BrokenComputerText#1	2c7ef8b2a3	It's a big com-{BR}puter. Hmm. It's{CONT}broken.		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_StrangeCoinsText#1	6738af3ff9	A whole pile of{BR}strange coins!{PARA}Maybe they're from{BR}another country…		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_CabinetText#1	f4cb82f908	A collection of{BR}rare curiosities{CONT}from all over!		
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_RedScaleCabinetText#1	f752997c74	One of them is the{BR}shiny Red Scale!		

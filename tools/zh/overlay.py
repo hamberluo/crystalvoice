@@ -4,7 +4,8 @@
 usage: overlay.py --out DIR [--root SOURCE]
 Unchanged files keep their mtime (make rebuilds only what moved); build products in DIR are left alone. It never
 deletes: a file copied earlier that is gone from the source stops it, so a stale include cannot go unnoticed.
-DIR/.overlay lists what was copied. The font is generated into DIR/zh from the characters the tables use.
+DIR/.overlay lists what was copied. Texts that are translated are replaced in the copies,
+and the font and the translations are generated into DIR/zh.
 """
 import argparse
 import filecmp
@@ -15,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import font
+import text
 
 ROOT = Path(__file__).resolve().parents[2]
 SKIP = ("docs/", "tests/", "screenshots/", ".github/")
@@ -26,7 +28,11 @@ def sources(root):
     return {f for f in out.split("\0") if f and not f.startswith(SKIP) and (root / f).is_file()}
 
 
-def mirror(src, dst):
+def mirror(src, dst, changed=None):
+    """Copies src, or writes what `changed` says it should contain."""
+    if changed is not None:
+        font.write(dst, changed.encode())
+        return
     if dst.exists() and filecmp.cmp(src, dst, shallow=False):
         return
     dst.parent.mkdir(parents=True, exist_ok=True)
@@ -47,13 +53,15 @@ def main():
     stale = sorted(name for name in old - files if (out / name).exists())
     if stale:
         sys.exit(f"gone from the source but still in {out}, take them out by hand:\n" + "\n".join(stale))
-    with ThreadPoolExecutor(8) as pool:
-        list(pool.map(lambda name: mirror(root / name, out / name), sorted(files)))
-    manifest.write_text("".join(f"{name}\n" for name in sorted(files)))
     try:
-        font.build(font.collect(root / "zh/text"), out / "zh")
+        glyphs = font.build(font.collect(root / "zh/text"), out / "zh")
     except font.MissingGlyph as error:
         sys.exit(str(error))
+    changed, translations = text.inject(root, glyphs)
+    font.write(out / "zh/zh_text.asm", translations.encode())
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(lambda name: mirror(root / name, out / name, changed.get(name)), sorted(files)))
+    manifest.write_text("".join(f"{name}\n" for name in sorted(files)))
 
 
 if __name__ == "__main__":

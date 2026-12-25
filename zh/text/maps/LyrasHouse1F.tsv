@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+maps/LyrasHouse1F.asm:LyrasDadScript#1	4912cd7501	Hi, {PLAYER}!{BR}Lyra isn't here.{PARA}She's been busy{BR}helping the prof-{CONT}essor.		
+maps/LyrasHouse1F.asm:LyrasDadScript.LyraInside#1	ba1ec3a6fa	Hi, {PLAYER}!{BR}Lyra is upstairs.{PARA}She's playing{BR}with her #mon{CONT}as usual.		
+maps/LyrasHouse1F.asm:LyrasDadScript.LyraTraining#1	6590b762fa	Hi, {PLAYER}!{BR}Lyra isn't here.{PARA}She's collecting{BR}Badges all over{CONT}Johto!		
+maps/LyrasHouse1F.asm:LyrasFridgeScript#1	84190929ee	Let's see what's{BR}in the fridge…{PARA}Fresh Water and{BR}rice balls!		
+maps/LyrasHouse1F.asm:LyrasSinkText#1	0c0a756f66	The sink is spot-{BR}less.		
+maps/LyrasHouse1F.asm:LyrasStoveText#1	1626dcc8ba	Curry is simmering{BR}on the stove.		
+maps/LyrasHouse1F.asm:LyrasTVScript#1	821ea452e8	There's a movie on{BR}TV: A girl with{PARA}her hair in pig-{BR}tails is walking{CONT}up a brick road.{PARA}I'd better get{BR}going too!		

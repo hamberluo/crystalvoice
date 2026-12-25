@@ -25,6 +25,7 @@ ZhFont::
 ENDR
 
 INCLUDE "zh/render.asm"
+INCLUDE "zh/zh_text.asm"
 
 SECTION "Zh Probe High", ROMX
 	db $a5

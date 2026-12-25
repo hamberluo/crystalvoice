@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/wade_overworld.asm:WadeAskNumber1Text#1	3a5492dbca	You're awesome!{BR}I like you!{PARA}I look for #mon{BR}here every day.{PARA}When I'm in the{BR}grass, I find all{CONT}kinds of Berries.{PARA}If you'd like,{BR}I'll share some.{PARA}Could I get your{BR}phone number?		
+data/phone/text/wade_overworld.asm:WadeAskNumber2Text#1	5792e80dfe	When I'm in the{BR}grass, I find all{CONT}kinds of Berries.{PARA}If you'd like,{BR}I'll share some.{PARA}Could I get your{BR}phone number?		
+data/phone/text/wade_overworld.asm:WadeNumberAcceptedText#1	ea660386e7	You'll hear from{BR}me as soon as I{PARA}find anything that{BR}you might like.		
+data/phone/text/wade_overworld.asm:WadeNumberDeclinedText#1	a441e9137b	Oh well. Don't be{BR}shy if you want to{CONT}get my number.		
+data/phone/text/wade_overworld.asm:WadePhoneFullText#1	c8ef6ba6a7	Your phone list{BR}has no room for my{CONT}number.		
+data/phone/text/wade_overworld.asm:WadeRematchText#1	bd1ebe5b3f	I was waiting for{BR}you. Let's battle!		
+data/phone/text/wade_overworld.asm:WadeGiftText#1	62d3fadaba	Good to see you!{BR}See? This is what{PARA}I found.{BR}It's for you!		
+data/phone/text/wade_overworld.asm:WadePackFullText#1	c49a0c5d9a	Oops, your Bag's{BR}full. Too bad.{PARA}You should come{BR}back for it later.		

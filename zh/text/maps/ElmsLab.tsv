@@ -1,0 +1,85 @@
+key	en_hash	en	zh	note
+maps/ElmsLab.asm:ElmEggHatchedScript#1	ffe90006f0	{PLAYER}? I thought{BR}the Egg hatched.{PARA}Where is the{BR}#mon?		
+maps/ElmsLab.asm:ElmCheckGotEggAgain#1	90115cef6f	If a wild #mon{BR}appears, let your{CONT}#mon battle it!		
+maps/ElmsLab.asm:ElmsLabHealingMachine#1	b2f611faec	I wonder what this{BR}does?		
+maps/ElmsLab.asm:ElmAskBattleScript.GotTeam#1	fe2b8d44cf	Elm: I'm proud{BR}of you, {PLAYER}.{PARA}I was right to{BR}trust you with{CONT}a #mon!		
+maps/ElmsLab.asm:ElmsLabLyraScript#1	8b9dc5bfea	Your #mon{BR}looks cute too!		
+maps/ElmsLab.asm:ElmsLabPC#1	8c565aa4b2	Observations On{BR}#mon Evolution{PARA}…It says on the{BR}screen…		
+maps/ElmsLab.asm:ElmText_Intro#1	8cbf18a55d	Elm: {PLAYER}!{BR}There you are!		
+maps/ElmsLab.asm:ElmText_Accepted#1	84553df8f2	Thanks, {PLAYER}!{PARA}You're a great{BR}help!		
+maps/ElmsLab.asm:ElmText_Refused#1	731906a0df	But… Please, I{BR}need your help!		
+maps/ElmsLab.asm:ElmText_ResearchAmbitions#1	357a12dcd2	When I announce my{BR}findings, I'm sure{PARA}we'll delve a bit{BR}deeper into the{PARA}many mysteries of{BR}#mon.{PARA}You can count on{BR}it!		
+maps/ElmsLab.asm:ElmText_GotAnEmail#1	59b2e3636d	Oh, hey! I got an{BR}e-mail!{PARA}………………{BR}Hm… Uh-huh…{PARA}OK…		
+maps/ElmsLab.asm:ElmText_MissionFromMrPokemon#1	de18dcea9e	Hey, listen.{PARA}I have an acquain-{BR}tance called Mr.{CONT}#mon.{PARA}He keeps finding{BR}weird things and{PARA}raving about his{BR}discoveries.{PARA}Anyway, I just got{BR}an e-mail from him{PARA}saying that this{BR}time it's real.{PARA}It is intriguing,{BR}but we're busy{PARA}with our #mon{BR}research…{PARA}Wait!{PARA}I know!{PARA}{PLAYER}, can you{BR}go in our place?		
+maps/ElmsLab.asm:ElmText_ChooseAPokemon#1	68e7994290	I want you to{BR}raise one of the{PARA}#mon contained{BR}in these Balls.{PARA}You'll be that{BR}#mon's first{CONT}partner, {PLAYER}!{PARA}Go on. Pick one!		
+maps/ElmsLab.asm:LabWhereGoingText#1	b3abb6b817	Elm: Wait! Where{BR}are you going?		
+maps/ElmsLab.asm:TakeCyndaquilText#1	59d301632f	Elm: You'll take{BR}Cyndaquil, the{CONT}fire #mon?		
+maps/ElmsLab.asm:TakeTotodileText#1	2676de9382	Elm: Do you want{BR}Totodile, the{CONT}water #mon?		
+maps/ElmsLab.asm:TakeChikoritaText#1	aba2b45d2e	Elm: So, you like{BR}Chikorita, the{CONT}grass #mon?		
+maps/ElmsLab.asm:DidntChooseStarterText#1	0464569d7b	Elm: Think it over{BR}carefully.{PARA}Your partner is{BR}important.		
+maps/ElmsLab.asm:ChoseStarterText#1	b77963975c	Elm: I think{BR}that's a great{CONT}#mon too!		
+maps/ElmsLab.asm:ElmDirectionsText1#1	a68f6112be	Mr.#mon lives a{BR}little bit beyond{PARA}Cherrygrove, the{BR}next city over.{PARA}It's almost a{BR}direct route{PARA}there, so you{BR}can't miss it.{PARA}But just in case,{BR}here's my phone{PARA}number. Call me if{BR}anything comes up!		
+maps/ElmsLab.asm:ElmDirectionsText2#1	1a7829f46e	If your #mon is{BR}hurt, you should{PARA}heal it with this{BR}machine.{PARA}Feel free to use{BR}it anytime.		
+maps/ElmsLab.asm:ElmDirectionsText3#1	e0375a991e	{PLAYER}, I'm{BR}counting on you!		
+maps/ElmsLab.asm:GotElmsNumberText#1	2995ce8595	{PLAYER} got Elm's{BR}phone number.		
+maps/ElmsLab.asm:ElmDescribesMrPokemonText#1	87e77e927c	Mr.#mon goes{BR}everywhere and{CONT}finds rarities.{PARA}Too bad they're{BR}just rare and{CONT}not very useful…		
+maps/ElmsLab.asm:ElmPokeBallText#1	2c40c7b85b	It contains a{BR}#mon caught by{CONT}Prof.Elm.		
+maps/ElmsLab.asm:ElmsLabHealingMachineText2#1	59cbfc32b1	Would you like to{BR}heal your #mon?		
+maps/ElmsLab.asm:ElmAfterTheftText1#1	0247288708	Elm: {PLAYER}, this{BR}is terrible…{PARA}Oh, yes, what was{BR}Mr.#mon's big{CONT}discovery?		
+maps/ElmsLab.asm:ElmAfterTheftText2#1	056761b101	{PLAYER} handed{BR}the Mystery Egg to{CONT}Prof.Elm.		
+maps/ElmsLab.asm:ElmAfterTheftText3#1	18c66c0880	Elm: This?		
+maps/ElmsLab.asm:ElmAfterTheftText4#1	5ee6fc4999	But… Is it a{BR}#mon Egg?{PARA}If it is, it is a{BR}great discovery!		
+maps/ElmsLab.asm:ElmAfterTheftText5#1	792f22b442	Elm: What?!		
+maps/ElmsLab.asm:ElmAfterTheftText6#1	11fbd3bc20	…{PLAYER}. The{BR}road to the{PARA}championship will{BR}be a long one.{PARA}Before you leave,{BR}make sure that you{CONT}talk to your mom.		
+maps/ElmsLab.asm:ElmAfterTheftText7#1	977ab46b0d	And give me a call{BR}sometimes too.{PARA}If you want to{BR}know how your{PARA}#mon might{BR}evolve, then{PARA}my research will{BR}be invaluable!		
+maps/ElmsLab.asm:ElmStudyingEggText#1	ddbebbc950	Elm: Don't give{BR}up! I'll call if{PARA}I learn anything{BR}about that Egg!		
+maps/ElmsLab.asm:ElmAideHasEggText#1	9b35770f8e	Elm: {PLAYER}?{BR}Didn't you meet my{CONT}assistant?{PARA}He should have met{BR}you with the Egg{PARA}at Violet City's{BR}#mon Center.{PARA}You must have just{BR}missed him. Try to{CONT}catch him there.		
+maps/ElmsLab.asm:ElmWaitingEggHatchText#1	6abf49c69f	Elm: Hey, has that{BR}Egg changed any?		
+maps/ElmsLab.asm:ShowElmTogepiText1#1	ce9a38c7d1	Elm: {PLAYER}, you{BR}look great!		
+maps/ElmsLab.asm:ShowElmTogepiText2#1	0557ebcac5	What?{BR}That #mon?!		
+maps/ElmsLab.asm:ShowElmTogepiText3#1	a82dce9eca	The Egg hatched!{BR}So, #mon are{CONT}born from Eggs…{PARA}No, perhaps not{BR}all #mon are.{PARA}Wow, there's still{BR}a lot of research{CONT}to be done.		
+maps/ElmsLab.asm:ElmGiveOddSouvenirText1#1	fb2940ebf4	Thanks, {PLAYER}!{BR}You're helping{PARA}unravel #mon{BR}mysteries for us!{PARA}I want you to have{BR}this as a token of{CONT}our appreciation.		
+maps/ElmsLab.asm:ElmGiveOddSouvenirText2#1	999312b320	That's an oddity{BR}I was given by{CONT}Mr. #mon.{PARA}He told me it's a{BR}souvenir from his{PARA}trip to a tropical{BR}island.{PARA}Supposedly there{BR}are a few species{PARA}of #mon that{BR}like to hold it.		
+maps/ElmsLab.asm:ElmText_CallYou#1	8a3a3dd6a7	Elm: {PLAYER}, I'll{BR}call you if any-{CONT}thing comes up.		
+maps/ElmsLab.asm:AideText_AfterTheft#1	9e628d5b9d	…sigh… That{BR}stolen #mon.{PARA}I wonder how it's{BR}doing.{PARA}They say a #mon{BR}raised by a bad{PARA}person turns bad{BR}itself.		
+maps/ElmsLab.asm:AideText_ThiefReturnedMon#1	d6587b180f	{PLAYER}!{BR}Guess what!{PARA}The boy who took{BR}the Professor's{CONT}#mon…{PARA}…came back to{BR}return it!{PARA}But Prof.Elm said{BR}to him…{PARA}“It seems that{BR}the #mon likes{CONT}you very much.{PARA}#mon do their{BR}best with someone{CONT}they love.{PARA}I think it should{BR}stay with you.”{PARA}…Isn't it moving?{BR}It made me cry!{PARA}I saw the boy's{BR}face as he left.{PARA}He looked so{BR}happy!		
+maps/ElmsLab.asm:ElmGiveMasterBallText1#1	82b06bc2c4	Elm: Hi, {PLAYER}!{BR}Thanks to you, my{PARA}research is going{BR}great!{PARA}Take this as a{BR}token of my{CONT}appreciation.		
+maps/ElmsLab.asm:ElmGiveMasterBallText2#1	9f14ff55c0	The Master Ball is{BR}the best!{PARA}It's the ultimate{BR}Ball! It'll catch{PARA}any #mon with-{BR}out fail.{PARA}It's given only to{BR}recognized #mon{CONT}researchers.{PARA}I think you can{BR}make much better{PARA}use of it than I{BR}can, {PLAYER}!		
+maps/ElmsLab.asm:ElmGiveTicketText1#1	f9e6f6b1f8	Elm: {PLAYER}!{BR}There you are!{PARA}I called because I{BR}have something for{CONT}you.{PARA}See? It's an{BR}S.S.Ticket.{PARA}Now you can catch{BR}#mon in Kanto.{PARA}You can also take{BR}on new Gyms.{PARA}If you earn eight{BR}more Badges,{PARA}the Elite Four{BR}will battle you{PARA}with all their{BR}strength.		
+maps/ElmsLab.asm:ElmGiveTicketText2#1	bd524fa8b6	The ship departs{BR}from Olivine City.{PARA}But you knew that{BR}already, {PLAYER}.{PARA}After all, you've{BR}traveled all over{CONT}with your #mon.{PARA}Oh, that reminds{BR}me!{PARA}Battle Tower has{BR}just opened up{CONT}near Olivine.{PARA}A champ like you{BR}should do well{CONT}competing there!		
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	076ff7a452	Lyra: There you{BR}are, {PLAYER}!{PARA}I saw your battle{BR}with the Champion{CONT}on TV.{PARA}You were incred-{BR}ible!{PARA}It really inspired{BR}me, {PLAYER}.{PARA}Even if I can't{BR}reach that level…{CONT}I want to try.{PARA}I want to see what{BR}I'm capable of.{PARA}Prof.Elm, I'm{BR}sorry I can't keep{CONT}helping out here.{PARA}I'm going to{BR}challenge all the{PARA}Gyms in Johto and{BR}make it to the{CONT}#mon League!{PARA}Wish me luck!{BR}See you later!		
+maps/ElmsLab.asm:ElmAfterTicketText#1	c128eca976	Elm: Well then,{BR}{PLAYER}, you both{PARA}have your own{BR}journeys now.{PARA}I wonder if she'll{BR}reach the League{CONT}first?{PARA}Give my regards to{BR}Prof.Oak in Kanto!		
+maps/ElmsLab.asm:ElmBeforeBattleText#1	0abc33a13f	Elm: {PLAYER}!{BR}How is your #-{CONT}journey so far?		
+maps/ElmsLab.asm:ElmByTheWayText#1	16c54d7334	While you're here,{BR}{PLAYER}…		
+maps/ElmsLab.asm:ElmAskBattleText#1	573d3553e2	I could use some{BR}practice battling{PARA}a talented trainer{BR}like yourself.{PARA}How about it,{BR}{PLAYER}?		
+maps/ElmsLab.asm:ElmSeenText#1	815105714a	Show me how much{BR}you've grown since{PARA}you left New Bark{BR}Town!		
+maps/ElmsLab.asm:ElmWinText#1	5c1d901e72	Astounding!		
+maps/ElmsLab.asm:ElmLoseText#1	69c6bbfa10	Were you going{BR}easy on me?		
+maps/ElmsLab.asm:ElmRefusedBattleText#1	d97f6c0c2d	If your #mon{BR}need healing,{PARA}just use the{BR}machine here.		
+maps/ElmsLab.asm:AideText_GiveYouPotions#1	e31d8dede2	{PLAYER}, I want{BR}you to have this{CONT}for your errand.		
+maps/ElmsLab.asm:AideText_AlwaysBusy#1	605e4f816a	There are only two{BR}of us, so we're{CONT}always busy.		
+maps/ElmsLab.asm:AideText_TheftTestimony#1	3642bb77b1	There was a loud{BR}noise outside…{PARA}When we went to{BR}look, someone{CONT}stole a #mon.{PARA}It's unbelievable{BR}that anyone would{CONT}do that!{PARA}…sigh… That{BR}stolen #mon.{PARA}I wonder how it's{BR}doing.{PARA}They say a #mon{BR}raised by a bad{PARA}person turns bad{BR}itself.		
+maps/ElmsLab.asm:ElmsLabOfficerText1#1	1af37ed981	I heard a #mon{BR}was stolen here.{PARA}Rule number one!{BR}“The criminal will{PARA}always return to{BR}the scene of the{CONT}crime…”{PARA}Oh my… So you're{BR}the thief?		
+maps/ElmsLab.asm:ElmsLabOfficerText2#1	8de22cdea1	What?{PARA}You battled a{BR}trainer like that?{PARA}Did you happen to{BR}get his name?		
+maps/ElmsLab.asm:ElmsLabOfficerText3#1	1047dac9de	OK! So {RIVAL}{BR}was his name.{PARA}Thanks for helping{BR}my investigation!		
+maps/ElmsLab.asm:ElmsLabLyraWhichPokemonText#1	8d7dcf3774	Which #mon are{BR}you going to pick,{CONT}{PLAYER}?		
+maps/ElmsLab.asm:LyraChoosesStarterText#1	b5b495c029	Lyra: Then I'll{BR}pick this one!		
+maps/ElmsLab.asm:LyraReceivedStarterText#1	b4f8df40c1	Lyra received{BR}{RAM:wStringBuffer3}!		
+maps/ElmsLab.asm:LyraNicknamedChikoritaText#1	294adb0cc7	Lyra: It's so{BR}cute! I'll nick-{CONT}name it Chicory!		
+maps/ElmsLab.asm:LyraNicknamedCyndaquilText#1	9a710c4817	Lyra: It's so{BR}cute! I'll nick-{CONT}name it Cinder!		
+maps/ElmsLab.asm:LyraNicknamedTotodileText#1	5e3c278bb9	Lyra: It's so{BR}cute! I'll nick-{CONT}name it Toto!		
+maps/ElmsLab.asm:ElmsLabLyraChallengeText#1	6a650e0057	Lyra: {PLAYER}!{BR}Let's get to know{PARA}our #mon with{BR}a battle!		
+maps/ElmsLab.asm:ElmsLabLyraWinText#1	a5acb7ba74	Good job,{BR}{PLAYER}!		
+maps/ElmsLab.asm:ElmsLabLyraLossText#1	12667cabb7	Yay! I won!		
+maps/ElmsLab.asm:ElmsLabLyraText_YouLost#1	956ce03bac	That was an{BR}exciting battle!		
+maps/ElmsLab.asm:ElmsLabLyraThankYouText#1	d0e6b5de13	Thank you for the{BR}#mon, Prof.{CONT}Elm.		
+maps/ElmsLab.asm:ElmsLabLyraSeeYouText#1	7b20769358	{PLAYER}, I'll{BR}see you later!{PARA}Have fun on your{BR}errand!		
+maps/ElmsLab.asm:ElmsLabLyraTheftInnocentText#1	4d4b841fc7	Lyra: Hold on!{BR}{PLAYER} has noth-{CONT}ing to do with it!{PARA}I saw a red-haired{BR}boy spying on the{CONT}building!		
+maps/ElmsLab.asm:ElmsLabLyraTheftGoodbyeText#1	d73153fd71	Lyra: {PLAYER},{BR}I'm glad he under-{PARA}stood that you're{BR}innocent.{PARA}I hope he makes{BR}the thief return{CONT}that #mon…{PARA}Well then, see{BR}you later!		
+maps/ElmsLab.asm:ElmsLabWindowText1#1	9e5104e0d4	The window's open.{PARA}A pleasant breeze{BR}is blowing in.		
+maps/ElmsLab.asm:ElmsLabWindowText2#1	3f3c083b36	He broke in{BR}through here!		
+maps/ElmsLab.asm:ElmsLabTravelTip1Text#1	3c6bceabc0	{PLAYER} opened a{BR}book.{PARA}Travel Tip 1:{PARA}Press Start to{BR}open the Menu.		
+maps/ElmsLab.asm:ElmsLabTravelTip2Text#1	a007a3d1d2	{PLAYER} opened a{BR}book.{PARA}Travel Tip 2:{PARA}Record your trip{BR}with Save!		
+maps/ElmsLab.asm:ElmsLabTravelTip3Text#1	02eeb155fb	{PLAYER} opened a{BR}book.{PARA}Travel Tip 3:{PARA}Open your Bag and{BR}press Select to{CONT}move items.		
+maps/ElmsLab.asm:ElmsLabTravelTip4Text#1	f53c4a28f0	{PLAYER} opened a{BR}book.{PARA}Travel Tip 4:{PARA}Check your #mon{BR}moves. Press the{PARA}A Button to switch{BR}moves.		
+maps/ElmsLab.asm:ElmsLabTrashcanText#1	5c75e91c8e	The wrapper from{BR}the snack Prof.Elm{CONT}ate is in there…		

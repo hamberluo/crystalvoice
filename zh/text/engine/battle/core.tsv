@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+engine/battle/core.asm:ReadAndPrintLinkBattleRecord.Scores#1	b9caa0634a	   0    0    0		
+engine/battle/core.asm:ReadAndPrintLinkBattleRecord.Format#1	c4c217d1fd	  ---  {NEXT1}         -    -    -		
+engine/battle/core.asm:ReadAndPrintLinkBattleRecord.Record#1	303f61a65c	{PLAYER}'s Record		
+engine/battle/core.asm:ReadAndPrintLinkBattleRecord.Result#1	ea0db01c4e	Result Win Lose Draw		
+engine/battle/core.asm:ReadAndPrintLinkBattleRecord.Total#1	875534cf3e	Total  Win Lose Draw		

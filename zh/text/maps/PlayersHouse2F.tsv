@@ -1,0 +1,6 @@
+key	en_hash	en	zh	note
+maps/PlayersHouse2F.asm:PokemonJournalProfElmScript#1	68445efc30	#mon Journal{PARA}Special Feature:{BR}#mon Prof.Elm!{PARA}Prof.Elm was the{BR}top student of{CONT}Prof.Oak.{PARA}They're said to{BR}often argue about{CONT}research.		
+maps/PlayersHouse2F.asm:InitialRadioText1#1	928361f3f3	Prof.Oak's #mon{BR}Talk! Please tune{CONT}in next time!		
+maps/PlayersHouse2F.asm:InitialRadioText2#1	cc88356489	#mon Channel!		
+maps/PlayersHouse2F.asm:InitialRadioText3#1	d82df94e99	This is DJ Mary,{BR}your co-host!		
+maps/PlayersHouse2F.asm:InitialRadioText4#1	23bc9eec42	#mon!{BR}#mon Channel…		

@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.NoString#1	119b42584e	№.???		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.EggString#1	cc29e1e22a	Egg		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.OTString#1	0900c4b0c5	OT/?????		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.IDString#1	386d73a2a5	{ID}№.?????		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.SoonString#1	53405c8211	It's making sounds{NEXT}inside. It's going{NEXT}to hatch soon!		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.CloseString#1	fd2c9185c7	It moves around{NEXT}sometimes. It's{NEXT}close to hatching.		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.MoreTimeString#1	3abe4f79a2	Wonder what's{NEXT}inside? It needs{NEXT}more time, though.		
+engine/pokemon/summary/egg_page.asm:SummaryScreen_Egg.ALotMoreTimeString#1	599f1df831	This Egg needs a{NEXT}lot more time to{NEXT}hatch.		

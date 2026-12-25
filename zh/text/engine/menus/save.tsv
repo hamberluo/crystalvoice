@@ -1,0 +1,2 @@
+key	en_hash	en	zh	note
+engine/menus/save.asm:VerifyGameVersion.SaveUpgradeScreen#1	87b3501761	Your save file does{NEXT1}not match the game{NEXT1}version of this ROM.{NEXT1}{NEXT1}If your save is old,{NEXT1}please consult the{NEXT1}documentation for{NEXT1}this game release{NEXT1}for instructions to{NEXT1}upgrade your save.{NEXT1}{NEXT1}Game version:{NEXT1}{NEXT1}Save version:		

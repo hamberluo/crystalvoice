@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/erin_caller.asm:ErinMonIsMuchStrongerText#1	0e03ed94f0	{RAM:wStringBuffer3}'s {RAM:wStringBuffer4}{BR}is much stronger{CONT}than before!		
+data/phone/text/erin_caller.asm:ErinDefeatedMonText#1	34af808da9	And, and…{BR}I just battled and{CONT}beat {RAM:wStringBuffer4}!{PARA}I've raised my{BR}#mon properly!		
+data/phone/text/erin_caller.asm:ErinLostAMonText#1	e61cbefaf1	But, but…{PARA}A wild {RAM:wStringBuffer4}{BR}got away from me{PARA}again. It's just{BR}not fair!		
+data/phone/text/erin_caller.asm:ErinBattleRematchText#1	f0eac18964	I'm Erin. Want to{BR}battle me again?{PARA}I won't lose this{BR}time!{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}!		
+data/phone/text/erin_caller.asm:ErinHangUpText#1	ab475bb47a	See you. Bye-bye!		
+data/phone/text/erin_caller.asm:ErinWorkingHardText#1	f2e74bab83	I'm working hard{BR}to raise my{CONT}#mon!{PARA}Come back for{BR}another battle!		
+data/phone/text/erin_caller.asm:ErinComeBattleText#1	aab3703594	Oh, {PLAYER}!{BR}Come battle Erin!{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}!		

@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+maps/VioletMart.asm:VioletMartGrannyText#1	3c5703602a	When you first{BR}catch a #mon,{CONT}it may be weak.{PARA}But it will even-{BR}tually grow to be{CONT}strong.{PARA}It's important to{BR}treat #mon with{CONT}love.		
+maps/VioletMart.asm:VioletMartCooltrainerMText#1	462de79e1b	#mon can hold{BR}items like Potion{CONT}and Antidote.{PARA}But they don't{BR}appear to know how{PARA}to use man-made{BR}items.		

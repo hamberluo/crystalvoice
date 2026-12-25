@@ -1,0 +1,152 @@
+import subprocess
+import sys
+
+import pytest
+
+import font
+import text
+from conftest import ROOT
+
+SOURCE = '''Intro_MapScriptHeader:
+	db 1
+Greeting:
+	text "Hello, <PLAYER>!"
+	line "I'm Falkner."
+
+	para "You have" ; a comment
+	line "¥"
+	text_decimal wMoney, 3, 7
+	text "!"
+	prompt
+
+.Local:
+	text "Got "
+	stop_compressing_text ; fallthrough
+Item:
+	text_ram wStringBuffer1
+	text "."
+	text_asm
+	ld hl, .Local
+	ret
+
+	text "The end."
+	done
+'''
+KEYS = ["maps/A.asm:Greeting#1", "maps/A.asm:Greeting.Local#1", "maps/A.asm:Item#1", "maps/A.asm:Item#2"]
+GOOD = ["你好，{PLAYER}！{BR}我是阿速。{PARA}你有{BR}¥{NUM:wMoney,3,7}！", "得到了", "{RAM:wStringBuffer1}。", "完了。"]
+
+
+@pytest.fixture
+def tree(tmp_path):
+    (tmp_path / "maps").mkdir()
+    (tmp_path / "zh/text").mkdir(parents=True)
+    (tmp_path / "constants").mkdir()
+    (tmp_path / "constants/charmap.asm").write_text((ROOT / "constants/charmap.asm").read_text(encoding="utf-8"),
+                                                    encoding="utf-8")
+    (tmp_path / "maps/A.asm").write_text(SOURCE, encoding="utf-8")
+    (tmp_path / "zh/text/scope.txt").write_text("# comment\nmaps/A.asm\n")
+    (tmp_path / "zh/glossary.tsv").write_text("en\tzh\tsource\tnote\nFalkner\t阿速\t\t\n", encoding="utf-8")
+    assert run(tmp_path, "extract").returncode == 0
+    return tmp_path
+
+
+def run(tree, command, *args):
+    return subprocess.run([sys.executable, ROOT / "tools/zh/text.py", command, "--root", tree, "--scope",
+                           tree / "zh/text/scope.txt", *args], capture_output=True, text=True)
+
+
+def table(tree):
+    return tree / "zh/text/maps/A.tsv"
+
+
+def translate(tree, *zh):
+    rows = text.read_table(table(tree))
+    for row, value in zip(rows, zh):
+        row["zh"] = value
+    text.write_table(table(tree), rows)
+
+
+def test_extract(tree):
+    rows = text.read_table(table(tree))
+    assert [r["key"] for r in rows] == KEYS
+    assert [r["en"] for r in rows] == [
+        "Hello, {PLAYER}!{BR}I'm Falkner.{PARA}You have{BR}¥{NUM:wMoney,3,7}!", "Got ", "{RAM:wStringBuffer1}.", "The end."]
+    before = table(tree).read_bytes()
+    assert run(tree, "extract").returncode == 0
+    assert table(tree).read_bytes() == before
+
+
+def test_all_good(tree):
+    translate(tree, *GOOD)
+    result = run(tree, "check")
+    assert (result.returncode, result.stdout, result.stderr) == (0, "", "")
+
+
+@pytest.mark.parametrize("row, zh, problem", [
+    (3, "", "not translated"),
+    (3, "一二三四五六七八九十甲乙丙", "wide"),
+    (0, "{PLAYER}{PLAYER}你好啊{BR}我是阿速。{PARA}你有¥{NUM:wMoney,3,7}！", "wide"),
+    (3, "完{BR}了{BR}。", "lines"),
+    (3, "完{CONT}了", "lines"),
+    (3, "完\U0002A6D6", "font"),
+    (0, "你好！{BR}我是阿速。{PARA}你有{BR}¥{NUM:wMoney,3,7}！", "markers"),
+    (0, "你好，{PLAYER}！{BR}我是阿素。{PARA}你有{BR}¥{NUM:wMoney,3,7}！", "Falkner"),
+    (3, "完{BROKEN}", "markers"),
+])
+def test_each_mistake_is_found(tree, row, zh, problem):
+    values = list(GOOD)
+    values[row] = zh
+    translate(tree, *values)
+    result = run(tree, "check")
+    assert result.returncode != 0
+    lines = result.stdout.splitlines()
+    assert lines and all(line.startswith(KEYS[row] + ":") for line in lines)
+    assert any(problem in line for line in lines)
+
+
+def test_changed_source_is_stale(tree):
+    translate(tree, *GOOD)
+    source = tree / "maps/A.asm"
+    source.write_text(source.read_text(encoding="utf-8").replace("The end.", "The very end."), encoding="utf-8")
+    assert "stale" in run(tree, "check").stdout  # even before the next extract
+    assert run(tree, "extract").returncode == 0
+    row = text.read_table(table(tree))[3]
+    assert (row["en"], row["zh"], row["en_hash"], row["note"]) == ("The very end.", "完了。", "", "stale")
+    result = run(tree, "check")
+    assert result.returncode != 0 and f"{KEYS[3]}: stale" in result.stdout
+    changed, _ = text.inject(tree, font.Table("你好我是阿速，！。有得到了"))
+    assert 'text "The very end."' in changed["maps/A.asm"]
+    assert 'text "Got "' not in changed["maps/A.asm"]
+
+
+def test_inject(tree):
+    translate(tree, *GOOD[:3])
+    glyphs = font.Table(set("".join(GOOD)) - font.game_chars())
+    changed, asm = text.inject(tree, glyphs)
+    lines = [line.strip() for line in changed["maps/A.asm"].splitlines() if line.strip()]
+    assert lines == [
+        "Intro_MapScriptHeader:", "db 1", "Greeting:", "text_farend ZhText_maps_A_Greeting_1", ".Local:", "text_far ZhText_maps_A_Greeting_Local_1", "Item:",
+        "text_far ZhText_maps_A_Item_1", "text_asm", "ld hl, .Local", "ret", 'text "The end."', "done"]
+    assert "ZhText_maps_A_Greeting_1::" in asm and "dw wMoney" in asm
+    a, b = glyphs.encode("得")
+    assert f"ZhText_maps_A_Greeting_Local_1::\n\tdb ${a:02x}, ${b:02x}," in asm
+
+
+def test_game_shows_the_translation(rom_zh):
+    """VioletGym's first three texts are translated, the rest is still English."""
+    from gbrun import load_symbols
+    symbols, data = load_symbols(rom_zh.with_suffix(".sym")), rom_zh.read_bytes()
+    from oracle import encode
+
+    def at(label, n):
+        bank, addr = symbols[label]
+        return data[bank * 0x4000 + addr - 0x4000:][:n]
+
+    rows = {r["key"].split(":")[1]: r for r in text.read_table(ROOT / "zh/text/maps/VioletGym.tsv")}
+    zh = rows["FalknerIntroText#1"]["zh"]
+    first = zh.split("{")[0]
+    far = at("FalknerIntroText", 4)
+    assert far[0] == 8 and far[1] & 0x80
+    bank, addr = far[3], (far[1] & 0x7F) << 8 | far[2]
+    assert bank >= 0x90
+    assert data[bank * 0x4000 + addr - 0x4000:].startswith(encode(first))

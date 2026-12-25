@@ -1,0 +1,20 @@
+key	en_hash	en	zh	note
+maps/SproutTower3F.asm:ElderLiScript#1	056bffceb0	Flash illuminates{BR}even the darkest{CONT}of all places.{PARA}You need not teach{BR}it to your #mon{PARA}unless you wish{BR}to use Flash in{CONT}battle.{PARA}Simply press A in{BR}the darkness, and{PARA}if any of your{BR}#mon can use{CONT}Flash, they will.		
+maps/SproutTower3F.asm:GenericTrainerSageJin#1	208d09743d	As #mon grow{BR}stronger, so does{CONT}the trainer.{PARA}No, wait. As the{BR}trainer grows{PARA}stronger, so do{BR}the #mon.		
+maps/SproutTower3F.asm:GenericTrainerSageTroy#1	d0efe50d54	It is not far to{BR}the Elder.		
+maps/SproutTower3F.asm:GenericTrainerSageNeal#1	61bc7b1e17	Let there be light{BR}on your journey.		
+maps/SproutTower3F.asm:SproutTowerElderLecturesRivalText#1	874f1bcef1	Elder: You are in-{BR}deed skilled as a{CONT}trainer.{PARA}As promised, here{BR}is your TM.{PARA}But let me say{BR}this: You should{PARA}treat your{BR}#mon better.{PARA}The way you battle{BR}is far too harsh.{PARA}#mon are not{BR}tools of war…		
+maps/SproutTower3F.asm:SproutTowerRivalOnlyCareAboutStrongText#1	261e499f0e	…{BR}…Humph!{PARA}He claims to be{BR}the Elder but{CONT}he's weak.{PARA}It stands to{BR}reason.{PARA}I'd never lose to{BR}fools who babble{PARA}about being nice{BR}to #mon.{PARA}I only care about{BR}strong #mon{CONT}that can win.{PARA}I really couldn't{BR}care less about{CONT}weak #mon.		
+maps/SproutTower3F.asm:SproutTowerRivalUsedEscapeRopeText#1	60c3ab79c1	{RIVAL} used an{BR}Escape Rope!		
+maps/SproutTower3F.asm:SageLiSeenText#1	df8e0207eb	So good of you to{BR}come here!{PARA}Sprout Tower is a{BR}place of training.{PARA}People and #mon{BR}test their bonds{PARA}to build a bright{BR}future together.{PARA}I am the final{BR}test.{PARA}Allow me to check{BR}the ties between{PARA}your #mon and{BR}you!		
+maps/SproutTower3F.asm:SageLiBeatenText#1	32004204cd	Ah, excellent!		
+maps/SproutTower3F.asm:SageLiTakeThisFlashText#1	09f378d21f	You and your #-{BR}mon should have{PARA}no problem using{BR}this move.{PARA}Take this Flash{BR}TM.		
+maps/SproutTower3F.asm:SageLiAfterBattleText#1	d8d6936da9	I hope you learn{BR}and grow from your{CONT}journey.		
+maps/SproutTower3F.asm:SageJinSeenText#1	67b1bda692	I train to find{BR}enlightenment in{CONT}#mon!		
+maps/SproutTower3F.asm:SageJinBeatenText#1	305582de90	My training is{BR}incomplete…		
+maps/SproutTower3F.asm:SageTroySeenText#1	9ac47c412c	Let me see how{BR}much you trust{CONT}your #mon.		
+maps/SproutTower3F.asm:SageTroyBeatenText#1	3744eccc0c	Yes, your trust is{BR}real!		
+maps/SproutTower3F.asm:SageNealSeenText#1	9b59b737da	The Elder's TM{BR}lights even pitch-{CONT}black darkness.		
+maps/SproutTower3F.asm:SageNealBeatenText#1	394ed5a53c	It is my head that{BR}is bright!		
+maps/SproutTower3F.asm:SproutTower3FPaintingText#1	c2e4329b1a	It's a powerful{BR}painting of a{CONT}Bellsprout.		
+maps/SproutTower3F.asm:SproutTower3FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.		

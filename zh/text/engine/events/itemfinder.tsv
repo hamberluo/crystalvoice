@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+engine/events/itemfinder.asm:ItemFinder.Script_FoundSomething#1	3a72796c9f	Yes! Itemfinder{BR}is responding!		
+engine/events/itemfinder.asm:ItemFinder.UnderfootText#1	933cf8f32d	Oh! Itemfinder is{BR}shaking wildly!		
+engine/events/itemfinder.asm:ItemFinder.Script_FoundNothingNearby#1	e0610edab7	…Nope! Itemfinder{BR}isn't responding.		
+engine/events/itemfinder.asm:ItemFinder.Script_FoundNothingAtAll#1	9d261422de	Nope! There's no-{BR}thing hidden here.		

@@ -1,0 +1,9 @@
+key	en_hash	en	zh	note
+data/phone/text/erin_overworld.asm:ErinAskNumber1Text#1	315de0384a	It really made me{BR}angry to lose.{PARA}I'll have to train{BR}much harder…{PARA}Here's my number.{BR}I'm Erin--don't{PARA}forget! Want to{BR}battle me again?		
+data/phone/text/erin_overworld.asm:ErinAskNumber2Text#1	c9bad7ad76	I want to battle{BR}with you again.{PARA}Do you want to{BR}exchange numbers?		
+data/phone/text/erin_overworld.asm:ErinNumberAcceptedText#1	aba589e1d0	I'll remember to{BR}call when I want{CONT}to battle again!		
+data/phone/text/erin_overworld.asm:ErinNumberDeclinedText#1	e70ee1e2bc	Oh… I'm sad…{BR}If you do want to{PARA}battle, come see{BR}Erin--that's me!		
+data/phone/text/erin_overworld.asm:ErinPhoneFullText#1	2744ec6366	Oh no. Your phone{BR}is all filled up.		
+data/phone/text/erin_overworld.asm:ErinRematchText#1	479f451d70	Yay! I waited!{BR}Let's start now!		
+data/phone/text/erin_overworld.asm:ErinPackFullText#1	c7a17a4ad8	That's too bad!{BR}You have no room…{PARA}I'll give it to{BR}you another time.		
+data/phone/text/erin_overworld.asm:ErinRematchGiftText#1	90d5ee92d3	Aww… I lost again!{PARA}I wonder how many{BR}times that is…{PARA}Thanks for coming!{BR}Here's a present!		

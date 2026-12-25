@@ -1,0 +1,4 @@
+key	en_hash	en	zh	note
+engine/pokemon/summary/pink_page.asm:SummaryScreen_PinkPage.OTStr#1	ff53b6d451	OT/		
+engine/pokemon/summary/pink_page.asm:SummaryScreen_PinkPage.IDStr#1	36d3abf696	{ID}№.		
+engine/pokemon/summary/pink_page.asm:SummaryScreen_PinkPage.Rental_OT#1	d840e7d9ef	Rental{NEXT1}  #mon		

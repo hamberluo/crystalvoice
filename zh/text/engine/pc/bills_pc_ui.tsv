@@ -1,0 +1,26 @@
+key	en_hash	en	zh	note
+engine/pc/bills_pc_ui.asm:ManageBoxes.ContinueBoxUse#1	7754ab361f	Continue Box{BR}operations?		
+engine/pc/bills_pc_ui.asm:BillsPC_CantPutMailIntoPackText#1	5e54c18541	The Mail would{BR}lose its message.		
+engine/pc/bills_pc_ui.asm:BillsPC_PackFullText#1	597ad488eb	The Bag is full…		
+engine/pc/bills_pc_ui.asm:BillsPC_MovedToPackText#1	3b9389dada	Moved {RAM:wStringBuffer1}{BR}to Bag.		
+engine/pc/bills_pc_ui.asm:BillsPC_Item.ItemIsSelected#1	f169f0df2b	{RAM:wStringBuffer2} is{BR}selected.		
+engine/pc/bills_pc_ui.asm:BillsPC_Item.ItCanHoldAnItem#1	4112e569d2	{RAM:wTempMonNickname} can{BR}hold an item.		
+engine/pc/bills_pc_ui.asm:BillsPC_EggsCantHoldItemsText#1	eae3244f09	Eggs can't hold{BR}items.		
+engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.ReallyReleaseBox#1	d13d295610	Really release the{BR}entire Box?		
+engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.CantRecallReleasedMons#1	00ae5a2016	You can't recall{BR}released #mon.{CONT}Are you sure?		
+engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.NothingThere#1	f17d2f2da3	The Box is empty.		
+engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.NothingReleased#1	146b3527ae	You can't release{BR}Eggs.		
+engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.ReleasedXMon#1	1c06f12c24	Released {NUM:wTextDecimalByte,1,2}{BR}#mon.		
+engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.TheRestWasnt#1	0270703eef	The rest are Eggs.		
+engine/pc/bills_pc_ui.asm:BillsPC_Release.ReleasedEgg#1	ec8718045f	The Egg was sent{BR}to Prof.Elm.		
+engine/pc/bills_pc_ui.asm:BillsPC_Release.ReallyReleaseMon#1	ee6f19ed6a	Really release{BR}{RAM:wTempMonNickname}?		
+engine/pc/bills_pc_ui.asm:BillsPC_Release.WasReleasedOutside#1	1460d6868e	{RAM:wStringBuffer1} was{BR}released outside.{CONT}Bye, {RAM:wStringBuffer1}!		
+engine/pc/bills_pc_ui.asm:BillsPC_Theme.PickAThemeText#1	b2c4a5b7d8	Please{BR}pick a theme.		
+engine/pc/bills_pc_ui.asm:BillsPC_Change.PickABoxToChangeToText#1	92d46291c9	Pick a{BR}Box to change to.		
+engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.PartyIsFull#1	339ddabd88	The party is full.		
+engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.BoxIsFull#1	d87b6d75d7	The Box is full.		
+engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.IsHoldingMail#1	fcefa25c3b	Held Mail must be{BR}removed first.		
+engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.CantStoreMail#1	895164c245	Can't place Mail in{BR}storage.		
+engine/pc/bills_pc_ui.asm:BillsPC_LastPartyMon#1	7c7d03e5a6	That's your last{BR}healthy #mon!		
+engine/pc/bills_pc_ui.asm:BillsPC_MysteriousEgg#1	b218d29fe9	That's a mysterious{BR}#mon Egg!		
+engine/pc/bills_pc_ui.asm:BillsPC_MustSaveToContinue#1	3877f890a0	Save the game to{BR}do this?		

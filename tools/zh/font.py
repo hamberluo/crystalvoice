@@ -44,11 +44,24 @@ def game_chars():
 def collect(folder):
     """The characters of every table's zh column that need a code."""
     chars = set()
-    for path in sorted(Path(folder).glob("*.tsv")):
+    for path in sorted(Path(folder).rglob("*.tsv")):
         with path.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
                 chars.update(MARKER.sub("", row["zh"] or ""))
     return chars - game_chars()
+
+
+def glyph_test():
+    """A function telling whether the font draws a character."""
+    font = ImageFont.truetype(str(FUSION), SIZE)
+    blank = font.getmask("\U0010FFFD")
+    blank = blank.size, bytes(blank)
+
+    def has_glyph(ch):
+        mask = font.getmask(ch)
+        return mask.getbbox() is not None and (mask.size, bytes(mask)) != blank
+
+    return has_glyph
 
 
 def bitmap(font, ch):
@@ -67,16 +80,10 @@ def write(path, data):
 
 def build(chars, out):
     """Writes zh_charmap.inc and zh_font.bin to `out`, leaving files that would not change alone."""
-    table = Table(chars)
+    table, has_glyph = Table(chars), glyph_test()
     font = ImageFont.truetype(str(FUSION), SIZE)
-    blank = font.getmask("\U0010FFFD")
-    blank = blank.size, bytes(blank)
-    glyphs, missing = [], []
-    for ch in table.chars:
-        mask = font.getmask(ch)
-        if mask.getbbox() is None or (mask.size, bytes(mask)) == blank:
-            missing.append(ch)
-        glyphs.append(bitmap(font, ch))
+    missing = [ch for ch in table.chars if not has_glyph(ch)]
+    glyphs = [bitmap(font, ch) for ch in table.chars]
     if missing:
         raise MissingGlyph("the font has no " + " ".join(missing))
     lines = [f"DEF ZH_GLYPHS EQU {len(glyphs)}\n"]

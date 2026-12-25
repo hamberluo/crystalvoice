@@ -1,0 +1,8 @@
+key	en_hash	en	zh	note
+data/phone/text/joey_callee.asm:JoeyAnswerPhoneText#1	7ac15247d0	Hi, {RAM:wStringBuffer3} here!{PARA}Oh, {PLAYER}? You{BR}doing well?		
+data/phone/text/joey_callee.asm:JoeyAnswerPhoneDayText#1	7ac15247d0	Hi, {RAM:wStringBuffer3} here!{PARA}Oh, {PLAYER}? You{BR}doing well?		
+data/phone/text/joey_callee.asm:JoeyAnswerPhoneNiteText#1	7ac15247d0	Hi, {RAM:wStringBuffer3} here!{PARA}Oh, {PLAYER}? You{BR}doing well?		
+data/phone/text/joey_callee.asm:JoeyGreetText#1	5fec8d1eb8	Yo, {PLAYER}!{BR}How're you doing?{PARA}This is {RAM:wStringBuffer3},{BR}got a minute?		
+data/phone/text/joey_callee.asm:JoeyGreetDayText#1	45290eadd0	Yo, {PLAYER}! How's{BR}it going?{PARA}This is {RAM:wStringBuffer3}.{BR}Got a minute?		
+data/phone/text/joey_callee.asm:JoeyGreetNiteText#1	5fec8d1eb8	Yo, {PLAYER}!{BR}How're you doing?{PARA}This is {RAM:wStringBuffer3},{BR}got a minute?		
+data/phone/text/joey_callee.asm:JoeyGenericText#1	74ac2bc1c8	How are your{BR}#mon doing?{PARA}My {RAM:wStringBuffer4}'s{BR}raring to go, just{CONT}like always.{PARA}It's the only one{BR}I have. I'm going{PARA}to become a great{BR}trainer with it!		

@@ -1,0 +1,21 @@
+key	en_hash	en	zh	note
+maps/NewBarkTown.asm:NewBarkTownTeacherScript#1	e1a1d942aa	There's always{BR}such a refreshing{CONT}breeze here.		
+maps/NewBarkTown.asm:Text_GearIsImpressive#1	70060e7c92	Wow, your #gear{BR}is impressive!{PARA}Did your mom get{BR}it for you?		
+maps/NewBarkTown.asm:Text_WaitPlayer#1	056f4a584c	Wait, {PLAYER}!		
+maps/NewBarkTown.asm:Text_WhatDoYouThinkYoureDoing#1	7499f03688	What do you think{BR}you're doing?		
+maps/NewBarkTown.asm:Text_ItsDangerousToGoAlone#1	9d877209c5	It's dangerous to{BR}go out without a{CONT}#mon!{PARA}Wild #mon{BR}jump out of the{PARA}grass on the way{BR}to the next town.		
+maps/NewBarkTown.asm:Text_YourMonIsAdorable#1	e2b694333f	Oh! Your #mon{BR}is adorable!{CONT}I wish I had one!		
+maps/NewBarkTown.asm:Text_TellMomIfLeaving#1	c261e280f2	Hi, {PLAYER}!{BR}Leaving again?{PARA}You should tell{BR}your mom if you{CONT}are leaving.		
+maps/NewBarkTown.asm:Text_CallMomOnGear#1	d04d30ad40	Call your mom on{BR}your #gear to{PARA}let her know how{BR}you're doing.		
+maps/NewBarkTown.asm:Text_ElmDiscoveredNewMon#1	a8f6c5bf41	Yo, {PLAYER}!{PARA}I hear Prof.Elm{BR}discovered some{CONT}new #mon.		
+maps/NewBarkTown.asm:NewBarkTownRivalText1#1	098867233d	……{PARA}So this is the{BR}famous Elm #mon{CONT}Lab…		
+maps/NewBarkTown.asm:NewBarkTownRivalText2#1	0c5e2fb730	…What are you{BR}staring at?		
+maps/NewBarkTown.asm:Text_LyraIntro#1	c36564ed6a	Lyra: Oh, hello,{BR}{PLAYER}!{PARA}I came by your{BR}house earlier,{PARA}but you were{BR}still sleeping.{PARA}You know how I{BR}assist Prof.Elm{CONT}sometimes?{PARA}He's starting new{BR}#mon research{PARA}and would like us{BR}both to help.{PARA}Let's go and see{BR}what he wants!		
+maps/NewBarkTown.asm:Text_LyraGoodbye1#1	d72c22fb3a	Lyra: {PLAYER}!{PARA}I heard that you{BR}have all the Gym{CONT}Badges in Johto.{PARA}…You're really{BR}something,{CONT}{PLAYER}.{PARA}To think that we{BR}both started our{PARA}journeys in this{BR}town…{PARA}I do what I can{BR}to help the Prof-{CONT}essor, but I could{PARA}never take on the{BR}League Champion.{PARA}…Before you go…{PARA}How about one{BR}more battle?{PARA}I want to see the{BR}kind of trainer{CONT}you've become!		
+maps/NewBarkTown.asm:Text_LyraGoodbyeWin#1	982fe5a76e	You're as talented{BR}as I expected!		
+maps/NewBarkTown.asm:Text_LyraGoodbyeLoss#1	21bcce004b	I hope you didn't{BR}let me win…		
+maps/NewBarkTown.asm:Text_LyraGoodbye2#1	ecd255a433	…Thanks, {PLAYER}.{PARA}I can tell how{BR}much work and{PARA}love you put into{BR}raising your{CONT}#mon.{PARA}…So, this is{BR}goodbye.{PARA}I know you can win{BR}at the #mon{CONT}League!{PARA}You're going to be{BR}a great Champion!		
+maps/NewBarkTown.asm:NewBarkTownSignText#1	36d3304f5e	New Bark Town{PARA}The Town Where the{BR}Winds of a New{CONT}Beginning Blow		
+maps/NewBarkTown.asm:PlayersHouseSignText#1	ecdce71020	{PLAYER}'s House		
+maps/NewBarkTown.asm:ElmsLabSignText#1	0db1bac727	Elm #mon Lab		
+maps/NewBarkTown.asm:LyrasHouseSignText#1	462ee8f094	Lyra's House		

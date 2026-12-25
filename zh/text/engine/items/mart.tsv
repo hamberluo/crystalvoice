@@ -1,0 +1,3 @@
+key	en_hash	en	zh	note
+engine/items/mart.asm:ExpCandyMart.Text_ExpCandyMart_Intro#1	848febd16e	You again? Guess{BR}you liked that{CONT}candy.{PARA}I can hook you up.{BR}For a price, of{CONT}course.		
+engine/items/mart.asm:ExpCandyMart.Text_ExpCandyMart_ComeAgain#1	be4c19fb06	Don't tell anyone{BR}where you got{CONT}these, okay?		

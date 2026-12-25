@@ -1,0 +1,5 @@
+key	en_hash	en	zh	note
+maps/ElmsHouse.asm:ElmsWifeText#1	f50ad9eb75	Hi, {PLAYER}! My{BR}husband's always{PARA}so busy--I hope{BR}he's OK.{PARA}When he's caught{BR}up in his #mon{PARA}research, he even{BR}forgets to eat.		
+maps/ElmsHouse.asm:ElmsSonText#1	066f9ada44	When I grow up,{BR}I'm going to help{CONT}my dad!{PARA}I'm going to be a{BR}great #mon{CONT}professor!		
+maps/ElmsHouse.asm:ElmsHouseFridgeText#1	8c0ec8d79e	There's some food{BR}here. This must be{CONT}for #mon.		
+maps/ElmsHouse.asm:ElmsHousePCText#1	8a801fa068	#mon. Where do{BR}they come from?{PARA}Where are they{BR}going?{PARA}Why has no one{BR}ever witnessed a{CONT}#mon's birth?{PARA}I want to know! I{BR}will dedicate my{PARA}life to the study{BR}of #mon!{PARA}…{PARA}It's a part of{BR}Prof.Elm's re-{CONT}search papers.		

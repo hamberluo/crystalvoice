@@ -1,0 +1,66 @@
+key	en_hash	en	zh	note
+data/text/std_text.asm:NurseMornText#1	41daf3f842	Good morning!{BR}Welcome to our{CONT}#mon Center.		
+data/text/std_text.asm:NurseDayText#1	9d9974f069	Hello!{BR}Welcome to our{CONT}#mon Center.		
+data/text/std_text.asm:NurseEveText#1	72d8033b36	Good evening!{BR}Welcome to our{CONT}#mon Center.		
+data/text/std_text.asm:NurseNiteText#1	6b4714e7f7	Good evening!{BR}You're out late.{PARA}Welcome to our{BR}#mon Center.		
+data/text/std_text.asm:PokeComNurseMornText#1	6eb1e1d9b2	Good morning!{PARA}This is the #-{BR}mon Communication{PARA}Center--or the{BR}#Com Center.		
+data/text/std_text.asm:PokeComNurseDayText#1	84dc314338	Hello!{PARA}This is the #-{BR}mon Communication{PARA}Center--or the{BR}#Com Center.		
+data/text/std_text.asm:PokeComNurseEveText#1	f5c9c02839	Good evening!{PARA}This is the #-{BR}mon Communication{PARA}Center--or the{BR}#Com Center.		
+data/text/std_text.asm:PokeComNurseNiteText#1	414cd8f626	Good to see you{BR}working so late.{PARA}This is the #-{BR}mon Communication{PARA}Center--or the{BR}#Com Center.		
+data/text/std_text.asm:NurseAskHealText#1	f702cafe8c	We can heal your{BR}#mon to perfect{CONT}health.{PARA}Shall we heal your{BR}#mon?		
+data/text/std_text.asm:NurseTrainerStarText#1	a80eefc796	We can heal your{BR}#mon to perfect{CONT}health.{PARA}Shall we…{PARA}Th-that Trainer{BR}Card!{PARA}That wonderful{BR}shade! And that{CONT}shiny star!{PARA}You're an impres-{BR}sive Trainer.{PARA}Please, {PLAYER},{BR}may I heal your{CONT}#mon?		
+data/text/std_text.asm:NurseTheUsualText#1	6876e245c7	Great to see you{BR}again, {PLAYER}!{PARA}You want the{BR}usual, right?		
+data/text/std_text.asm:NurseTakePokemonText#1	7abf1a1cf5	OK, may I see your{BR}#mon?		
+data/text/std_text.asm:NurseReturnPokemonText#1	ebc625d604	Thank you for{BR}waiting.{PARA}Your #mon are{BR}fully healed.		
+data/text/std_text.asm:NurseGoodbyeText#1	abf2c573cb	We hope to see you{BR}again.		
+data/text/std_text.asm:NursePokerusText#1	55d9689c71	Your #mon{BR}appear to be{PARA}infected by tiny{BR}life forms.{PARA}Your #mon are{BR}healthy and seem{CONT}to be fine.{PARA}But we can't tell{BR}you anything more{PARA}at a #mon{BR}Center.		
+data/text/std_text.asm:PokeComNursePokerusText#1	0eebb91095	Your #mon{BR}appear to be{PARA}infected by tiny{BR}life forms.{PARA}Your #mon are{BR}healthy and seem{CONT}to be fine.{PARA}But we can't tell{BR}you anything more.		
+data/text/std_text.asm:DifficultBookshelfText#1	94b013112e	It's full of{BR}difficult books.		
+data/text/std_text.asm:PictureBookshelfText#1	143c2777cf	A whole collection{BR}of #mon picture{CONT}books!		
+data/text/std_text.asm:MagazineBookshelfText#1	2bc69671d2	#mon magazines…{BR}#mon Pal,{PARA}#mon Handbook,{BR}#mon Graph…		
+data/text/std_text.asm:TeamRocketOathText#1	b637019e1a	Team Rocket Oath{PARA}Steal #mon for{BR}profit!{PARA}Exploit #mon{BR}for profit!{PARA}All #mon exist{BR}for the glory of{CONT}Team Rocket!		
+data/text/std_text.asm:IncenseBurnerText#1	46807cc5c2	It's an incense{BR}burner!		
+data/text/std_text.asm:MerchandiseShelfText#1	f15ead5fc9	Lots of #mon{BR}merchandise!		
+data/text/std_text.asm:TownMapText#1	3db0b53068	It's the Town Map.		
+data/text/std_text.asm:DiplomaText#1	e1846f36d3	It's the Diploma.		
+data/text/std_text.asm:WindowText#1	da07e85d20	My reflection!{BR}Lookin' good!		
+data/text/std_text.asm:TVText#1	6befe9fb78	It's a TV.		
+data/text/std_text.asm:WrongSideText#1	f6bc59e540	Oops, wrong side.		
+data/text/std_text.asm:RadioOffAirText#1	b8840cd273	The radio is just{BR}playing static…		
+data/text/std_text.asm:RefrigeratorText#1	2ad1637e2b	It's a fridge.		
+data/text/std_text.asm:SinkText#1	d742d35fa1	It's a sink.		
+data/text/std_text.asm:StoveText#1	f7386b8978	It's a stove.		
+data/text/std_text.asm:TrashCanText#1	468fdbdbe8	There's nothing in{BR}here…		
+data/text/std_text.asm:PokeCenterSignText#1	3acbdd4876	Heal Your #mon!{BR}#mon Center		
+data/text/std_text.asm:MartSignText#1	1aba2ca235	For All Your{BR}#mon Needs{PARA}#mon Mart		
+data/text/std_text.asm:ContestResults_ReadyToJudgeText#1	957854c72c	We will now judge{BR}the #mon you've{CONT}caught.{PARA}……{BR}……{PARA}We have chosen the{BR}winners!{PARA}Are you ready for{BR}this?		
+data/text/std_text.asm:ContestResults_PlayerWonAPrizeText#1	de30a6aac8	{PLAYER}, the No.{RAM:wStringBuffer3}{BR}finisher, wins{CONT}{RAM:wStringBuffer4}!		
+data/text/std_text.asm:ContestResults_JoinUsNextTimeText#1	b426bf8c9f	Please join us for{BR}the next Contest!		
+data/text/std_text.asm:ContestResults_ConsolationPrizeText#1	717eb40c8b	Everyone else gets{BR}a {RAM:wStringBuffer4} as a{CONT}consolation prize!		
+data/text/std_text.asm:ContestResults_DidNotWinText#1	a64df201af	We hope you do{BR}better next time.		
+data/text/std_text.asm:ContestResults_ReturnPartyText#1	aafaac893d	We'll return the{BR}#mon we kept{PARA}for you.{BR}Here you go!		
+data/text/std_text.asm:ContestResults_PartyFullText#1	4fb25d436f	Your party's full,{BR}so the #mon was{CONT}sent to Bill's PC.		
+data/text/std_text.asm:GymStatue_CityGymText#1	f7a113d466	{RAM:wStringBuffer3}{BR}#mon Gym{PARA}Leader: {RAM:wStringBuffer4}		
+data/text/std_text.asm:GymStatue_WinningTrainersText#1	da0f5a3018	Winning Trainers:{BR}{RIVAL}		
+data/text/std_text.asm:GymStatue_TwoWinningTrainersText#1	9c132acc56	Winning Trainers:{BR}{RIVAL}{CONT}{PLAYER}		
+data/text/std_text.asm:GymStatue_ThreeWinningTrainersText#1	b7d563006c	Winning Trainers:{BR}{RIVAL}{CONT}{PLAYER}{CONT}Lyra		
+data/text/std_text.asm:CoinVendor_WelcomeText#1	13994481f8	Welcome to the{BR}Game Corner.		
+data/text/std_text.asm:CoinVendor_NoCoinCaseText#1	bb85906e12	Do you need game{BR}coins?{PARA}Oh, you don't have{BR}a Coin Case for{CONT}your coins.		
+data/text/std_text.asm:CoinVendor_IntroText#1	525830d463	Do you need some{BR}game coins?{PARA}It costs ¥1000 for{BR}50 coins. Do you{CONT}want some?		
+data/text/std_text.asm:CoinVendor_Buy50CoinsText#1	ba42fca340	Thank you!{BR}Here are 50 coins.		
+data/text/std_text.asm:CoinVendor_Buy500CoinsText#1	88ed367088	Thank you! Here{BR}are 500 coins.		
+data/text/std_text.asm:CoinVendor_NotEnoughMoneyText#1	856856d082	You don't have{BR}enough money.		
+data/text/std_text.asm:CoinVendor_CoinCaseFullText#1	29655fb7be	Whoops! Your Coin{BR}Case is full.		
+data/text/std_text.asm:CoinVendor_CancelText#1	27057cca6c	No coins for you?{BR}Come again!		
+data/text/std_text.asm:BugContestPrizeNoRoomText#1	ac4f840a99	Oh? Your Bag is{BR}full.{PARA}We'll keep this{BR}for you today, so{PARA}come back when you{BR}make room for it.		
+data/text/std_text.asm:HappinessText3#1	bb55e53aff	Wow! You and your{BR}#mon are really{CONT}close!		
+data/text/std_text.asm:HappinessText2#1	188cd4e4de	#mon get more{BR}friendly if you{PARA}spend time with{BR}them.		
+data/text/std_text.asm:HappinessText1#1	2a989590e9	You haven't tamed{BR}your #mon.{PARA}If you aren't{BR}nice, it'll pout.		
+data/text/std_text.asm:RegisteredNumber1Text#1	bd4d93c7a1	{PLAYER} registered{BR}{RAM:wStringBuffer3}'s number.		
+data/text/std_text.asm:RegisteredNumber2Text#1	bd4d93c7a1	{PLAYER} registered{BR}{RAM:wStringBuffer3}'s number.		
+data/text/std_text.asm:VendingMachineText#1	a11c950170	A vending machine!{BR}Here's the menu.		
+data/text/std_text.asm:VendingMachineClangText#1	15e87f6b7b	Clang!{PARA}{RAM:wStringBuffer3}{BR}popped out.		
+data/text/std_text.asm:VendingMachineScoreText#1	1d1409b216	Score! An extra{BR}{RAM:wStringBuffer3}{CONT}popped out.		
+data/text/std_text.asm:VendingMachineNoMoneyText#1	70be8a797a	Oops, not enough{BR}money…		
+data/text/std_text.asm:VendingMachineNoSpaceText#1	467faa945e	There's no more{BR}room for stuff…		
+data/text/std_text.asm:HiddenGrottoText#1	63959e8bc9	Look! You've found{BR}a narrow path!{PARA}Will you follow{BR}it?		

@@ -1,0 +1,17 @@
+key	en_hash	en	zh	note
+maps/VioletCity.asm:VioletCityEarlScript#1	a744f20a9e	Ooh, la la!{BR}Very indeed nice!		
+maps/VioletCity.asm:Text_EarlAsksIfYouBeatFalkner#1	ef15540b68	Hello!{BR}You are trainer?{PARA}Battle Gym Leader,{BR}win you did?		
+maps/VioletCity.asm:Text_FollowEarl#1	52d5d4c4ed	Is that so? Then{BR}study shall you!{CONT}Follow me!		
+maps/VioletCity.asm:Text_HereTeacherIAm#1	28a547689c	Here, teacher I{BR}am. Good it is{CONT}you study here!{PARA}Take this and{BR}learn you will!		
+maps/VioletCity.asm:Text_EarlsTypeChart#1	853e37a96e	In battle, type{BR}advantages you{CONT}must know!{PARA}At any time, con-{BR}sult this chart{CONT}you may!		
+maps/VioletCity.asm:VioletCityLassText#1	f5292f7183	Ghosts are rumored{BR}to appear in{CONT}Sprout Tower.{PARA}They said Normal-{BR}type #mon moves{PARA}had no effect on{BR}ghosts.		
+maps/VioletCity.asm:VioletCityCooltrainerM1Text#1	70568447db	Hey, you're a{BR}#mon trainer?{PARA}If you beat the{BR}Gym Leader here,{PARA}you'll be ready{BR}for prime time!		
+maps/VioletCity.asm:VioletCityCooltrainerFText#1	d811fae92c	Bellsprout is a{BR}popular #mon{CONT}in this town.{PARA}It doesn't do well{BR}against our Gym{CONT}Leader, though…		
+maps/VioletCity.asm:VioletCityGrampsText#1	e762dbf300	Falkner, from the{BR}Violet #mon{PARA}Gym, is a fine{BR}trainer!{PARA}He inherited his{BR}father's gym and{PARA}has done a great{BR}job with it.		
+maps/VioletCity.asm:VioletCityYoungsterText#1	4359f241ca	I saw a wiggly{BR}tree up ahead!{PARA}If you touch it,{BR}it squirms and{CONT}dances! Cool!		
+maps/VioletCity.asm:VioletCityFisherText#1	d1cbada13a	How does such a{BR}wobbly building{PARA}survive an earth-{BR}quake? I must be{CONT}missing something.		
+maps/VioletCity.asm:VioletCityCooltrainerM2Text#1	e02398579e	We care about the{BR}traditional build-{CONT}ings around here.{PARA}Even the # Mart{BR}and #mon Center{PARA}are painted som-{BR}berly to blend in.		
+maps/VioletCity.asm:VioletCitySignText#1	e6322c51b1	Violet City{PARA}The City of{BR}Nostalgic Scents		
+maps/VioletCity.asm:VioletGymSignText#1	872aa3f820	Violet City{BR}#mon Gym{CONT}Leader: Falkner{PARA}The Elegant Master{BR}of Flying #mon		
+maps/VioletCity.asm:SproutTowerSignText#1	2a120c6c38	Sprout Tower{PARA}Experience the{BR}Way of #mon		
+maps/VioletCity.asm:EarlsPokemonAcademySignText#1	9f33982ba3	Earl's #mon{BR}Academy		

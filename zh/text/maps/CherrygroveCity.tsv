@@ -1,0 +1,24 @@
+key	en_hash	en	zh	note
+maps/CherrygroveCity.asm:CherrygroveYoungsterScript#1	3868a3af9c	Mr.#mon's house{BR}is still farther{CONT}up ahead.		
+maps/CherrygroveCity.asm:MysticWaterGuyTextAfter#1	c1519f36e7	Back to fishing{BR}for me, then.		
+maps/CherrygroveCity.asm:GuideGentIntroText#1	c22a856c1d	You're a rookie{BR}trainer, aren't{CONT}you? I can tell!{PARA}That's OK! Every-{BR}one is a rookie{CONT}at some point!{PARA}I can teach you{BR}a few things.{CONT}Follow me!		
+maps/CherrygroveCity.asm:GuideGentPokeCenterText#1	21bd4bbb17	This is a #mon{BR}Center. They heal{PARA}your #mon in no{BR}time at all.{PARA}You'll be relying{BR}on them a lot, so{PARA}you better learn{BR}about them.		
+maps/CherrygroveCity.asm:GuideGentMartText#1	79701ac6f0	This is a #mon{BR}Mart, or just{CONT}# Mart.{PARA}They sell Balls{BR}for catching wild{PARA}#mon and other{BR}useful items.		
+maps/CherrygroveCity.asm:GuideGentRoute30Text#1	db4e900d5e	Route 30 is out{BR}this way.{PARA}Trainers will be{BR}battling their{PARA}prized #mon{BR}there.		
+maps/CherrygroveCity.asm:GuideGentAdvancedTipsText#1	49ce768afa	Advanced Tips{BR}signs have this{CONT}unusual look.{PARA}They're full of{BR}helpful advice.		
+maps/CherrygroveCity.asm:GuideGentSeaText#1	96b7e8f2e0	This is the sea,{BR}as you can see.{PARA}Route 32 is just{BR}across the bay.		
+maps/CherrygroveCity.asm:GuideGentGiftText#1	a8474c18c8	Here…{PARA}It's my house!{BR}Thanks for your{CONT}company.{PARA}Let me give you a{BR}small gift.		
+maps/CherrygroveCity.asm:GotMapCardText#1	6d2574c85c	{PLAYER}'s #gear{BR}now has a Map!		
+maps/CherrygroveCity.asm:GuideGentPokegearText#1	67af0a7aed	#gear becomes{BR}more useful as you{CONT}add Cards.{PARA}I wish you luck on{BR}your journey!		
+maps/CherrygroveCity.asm:CherrygroveRivalText_Seen#1	ad254473d4	…… …… ……{PARA}You got a #mon{BR}at the Lab.{PARA}What a waste.{BR}A wimp like you.{PARA}…… …… ……{PARA}Don't you get what{BR}I'm saying?{PARA}Well, I too, have{BR}a good #mon.{PARA}I'll show you{BR}what I mean!		
+maps/CherrygroveCity.asm:RivalCherrygroveWinText#1	7d33dce5b4	Humph. Are you{BR}happy you won?		
+maps/CherrygroveCity.asm:RivalCherrygroveLossText#1	ac91f85b1b	Humph. That was a{BR}waste of time.		
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter1#1	e41920e242	…… …… ……{PARA}You want to know{BR}who I am?{PARA}I'm going to be{BR}the world's great-{CONT}est #mon{CONT}trainer.		
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter2#1	a7aa89b06e	I dropped my{BR}Trainer Card…{PARA}Hey! Give it{BR}back!{PARA}Oh no… You saw{BR}my name…		
+maps/CherrygroveCity.asm:CherrygroveTeacherText_HaveMapCard#1	5f9d8d2b4b	When you're with{BR}#mon, going{CONT}anywhere is fun.		
+maps/CherrygroveCity.asm:CherrygroveYoungsterText_HavePokedex#1	7b82aeeeb1	I battled the{BR}trainers on the{CONT}road.{PARA}My #mon lost.{BR}They're a mess! I{PARA}must take them to{BR}a #mon Center.		
+maps/CherrygroveCity.asm:MysticWaterGuyTextBefore#1	9a8d03c3d4	A #mon I caught{BR}had an item.{PARA}I think it's{BR}Mystic Water.{PARA}I don't need it,{BR}so do you want it?		
+maps/CherrygroveCity.asm:CherrygrovePidgeyText#1	7f3a175424	Pidgey: Pijji!		
+maps/CherrygroveCity.asm:CherrygroveCitySignText#1	feb4077a32	Cherrygrove City{PARA}The City of Cute,{BR}Fragrant Flowers		
+maps/CherrygroveCity.asm:GuideGentsHouseSignText#1	a493f7b7ac	Guide Gent's House		
+maps/CherrygroveCity.asm:CherrygroveCityAdvancedTipsSignText#1	ba0a0c32c4	Advanced Tips!{PARA}# Marts will{BR}give you a free{PARA}Premier Ball with{BR}every purchase of{CONT}ten # Balls!		

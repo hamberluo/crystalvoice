@@ -1,0 +1,19 @@
+key	en_hash	en	zh	note
+maps/Route46.asm:Route46TutorRoute46Script.TutorRefused#1	b6634fa7af	Suit yourself.		
+maps/Route46.asm:Route46TutorRoute46Script.NoSilverLeaf#1	5c7365cdec	Ah well, you don't{BR}have a Silver{CONT}Leaf.		
+maps/Route46.asm:Route46TutorRoute46Script.TeachMove#1	f13d68b19a	All done! Your{BR}#mon learned{CONT}to use Rollout!		
+maps/Route46.asm:GenericTrainerCamperTed#1	ec94edcca4	I did my best but{BR}came up short.{PARA}No excuses--I{BR}admit I lost.		
+maps/Route46.asm:GenericTrainerHikerBailey#1	32c4bb63a2	It's over. I don't{BR}mind. We Hikers{CONT}are like that.		
+maps/Route46.asm:Route46HikerText#1	ffaeee9f89	A Donphan charged{BR}at me and I roll-{PARA}ed all the way{BR}down here!{PARA}Still, it taught{BR}me a lesson…{PARA}Be careful around{BR}angry #mon!		
+maps/Route46.asm:Text_Route46TutorRollout#1	7eb8ce085e	I'll teach your{BR}#mon how to{PARA}use Rollout for{BR}a Silver Leaf.		
+maps/Route46.asm:Text_Route46TutorQuestion#1	a6fd55ec55	Should I teach{BR}your #mon{CONT}Rollout?		
+maps/Route46.asm:HikerBaileySeenText#1	2992412a1e	Awright! I'll show{BR}you the power of{CONT}mountain #mon!		
+maps/Route46.asm:HikerBaileyBeatenText#1	cc9f04ac04	Mercy! You showed{BR}me your power!		
+maps/Route46.asm:CamperTedSeenText#1	fcad37e38e	I'm raising #-{BR}mon too!{PARA}Will you battle{BR}with me?		
+maps/Route46.asm:CamperTedBeatenText#1	b4450ac492	Wha…?		
+maps/Route46.asm:PicnickerErin1SeenText#1	5336d8ba85	I raise #mon{BR}too!{PARA}Will you battle{BR}with me?		
+maps/Route46.asm:PicnickerErin1BeatenText#1	1b4933594e	Oh, rats!		
+maps/Route46.asm:PicnickerErinAfterBattleText#1	73a0fc130b	I've been to many{BR}Gyms, but the Gym{PARA}in Goldenrod is my{BR}favorite.{PARA}It's filled with{BR}pretty flowers!		
+maps/Route46.asm:PicnickerErin2BeatenText#1	6a2b2d547f	Aww… I keep losing{BR}all the time!{PARA}I'll just have to{BR}try harder!{PARA}Anyway, thanks for{BR}battling me again{PARA}and again. Here's{BR}that present from{CONT}the other time.		
+maps/Route46.asm:Route46SignText#1	83355cb9bc	Route 46{BR}Mountain Rd. Ahead		
+maps/Route46.asm:Route46LassText#1	53fbac423b	A dead end…?{PARA}Did I take the{BR}wrong path?{PARA}I didn't know this{BR}was only one way.		

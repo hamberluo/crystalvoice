@@ -1,0 +1,19 @@
+key	en_hash	en	zh	note
+maps/PlayersHouse1F.asm:PlayersHouse1FFridgeText#1	200edcfce4	Let's see what's{BR}in the fridge…{PARA}Fresh Water and{BR}tasty Lemonade!		
+maps/PlayersHouse1F.asm:PlayersHouse1FSinkText#1	798d913193	The sink is spot-{BR}less. Mom likes it{CONT}clean.		
+maps/PlayersHouse1F.asm:PlayersHouse1FStoveText#1	5a16026098	Mom's specialty!{PARA}Cinnabar Volcano{BR}Burger!		
+maps/PlayersHouse1F.asm:PlayersHouse1FTVScript#1	0e5f39d8f2	There's a movie on{BR}TV: Stars dot the{PARA}sky as two boys{BR}ride on a train…{PARA}I'd better get{BR}rolling too!		
+maps/PlayersHouse1F.asm:MomScript#1	cb24ce952d	Prof.Elm is wait-{BR}ing for you.{PARA}Hurry up, baby!		
+maps/PlayersHouse1F.asm:MomIntroText#1	0edd314b04	Don't forget to use{BR}your debug radio!		
+maps/PlayersHouse1F.asm:MomIntroText#2	7fa7c56345	Oh, {PLAYER}!{BR}You're awake.{PARA}Your friend Lyra{BR}was just here.{PARA}She said that our{BR}neighbor, Prof.{PARA}Elm, was looking{BR}for you.{PARA}Oh! I almost for-{BR}got! Your #mon{PARA}Gear is back from{BR}the repair shop.{PARA}Here you go!		
+maps/PlayersHouse1F.asm:MomPokegearText#1	52bf362484	#mon Gear, or{BR}just #gear.{PARA}It's essential if{BR}you want to be a{CONT}good trainer.{PARA}Oh, the day of the{BR}week isn't set.{PARA}You mustn't forget{BR}that!		
+maps/PlayersHouse1F.asm:MomDSTText#1	caf1e6ef67	Is it Daylight{BR}Saving Time now?		
+maps/PlayersHouse1F.asm:MomRunningShoesText#1	208859bcd2	Come home to{BR}adjust your clock{PARA}for Daylight{BR}Saving Time.{PARA}By the way, do{BR}you know how to{PARA}use your new{BR}Running Shoes?		
+maps/PlayersHouse1F.asm:MomInstructionsText#1	83c845ef64	I'll read the{BR}instructions.{PARA}Just hold down the{BR}B Button to run,{CONT}indoors or out.{PARA}Or use the Option{BR}to always run, and{CONT}hold B to walk.		
+maps/PlayersHouse1F.asm:MomOutroText#1	03d8d6400e	Gee, aren't they{BR}convenient?		
+maps/PlayersHouse1F.asm:MomErrandText#1	b88a58f79f	So, what was Prof.{BR}Elm's errand?{PARA}…{PARA}That does sound{BR}challenging.{PARA}But, you should be{BR}proud that people{CONT}rely on you.		
+maps/PlayersHouse1F.asm:MomDoItText#1	a2b8f49d23	{PLAYER}, do it!{PARA}I'm behind you all{BR}the way!		
+maps/PlayersHouse1F.asm:NeighborScript.MornIntroText#1	42478bd49d	Good morning,{BR}{PLAYER}!{PARA}I'm visiting!		
+maps/PlayersHouse1F.asm:NeighborScript.DayIntroText#1	9f6d9db341	Hello, {PLAYER}!{BR}I'm visiting!		
+maps/PlayersHouse1F.asm:NeighborScript.NiteIntroText#1	8a0eb5ed05	Good evening,{BR}{PLAYER}!{PARA}I'm visiting!		
+maps/PlayersHouse1F.asm:NeighborScript.NeighborText#1	3275f177e0	{PLAYER}, have you{BR}heard?{PARA}My daughter is{BR}adamant about{PARA}becoming Prof.{BR}Elm's assistant.{PARA}She really loves{BR}#mon!		

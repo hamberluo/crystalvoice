@@ -1,0 +1,515 @@
+key	en_hash	en	zh	note
+data/text/common.asm:_FruitBearingTreeText#1	d364fb0285	It's a fruit-{BR}bearing tree.		
+data/text/common.asm:_HeyItsFruitText#1	7aedc4dc26	Hey! It's{BR}{RAM:wStringBuffer3}!		
+data/text/common.asm:_ObtainedOneFruitText#1	87ceefc478	Obtained a{BR}{RAM:wStringBuffer3}!		
+data/text/common.asm:_ObtainedTwoFruitText#1	b968a98e9e	Obtained two{BR}{RAM:wStringBuffer3}!		
+data/text/common.asm:_ObtainedThreeFruitText#1	b04087e17d	Obtained three{BR}{RAM:wStringBuffer3}!		
+data/text/common.asm:_FruitPackIsFullText#1	2d2a1f7e63	But the Bag is{BR}full…		
+data/text/common.asm:_NoApricornBoxText#1	f9272af7aa	But there's nothing{BR}to put it in…		
+data/text/common.asm:_ApricornBoxIsFullText#1	d4c2c0d5d8	But the Apricorn{BR}Box is full…		
+data/text/common.asm:_PutAwayTheApricornText#1	04f4c00899	{PLAYER} put the{BR}{RAM:wStringBuffer3} in{CONT}the Apricorn Box.		
+data/text/common.asm:_NothingHereText#1	e51b1a38ec	There's nothing{BR}here…		
+data/text/common.asm:_WantToUseMulchText#1	2151d42fec	Want to use{BR}Mulch?		
+data/text/common.asm:_UsedMulchText#1	ca379b7f18	{PLAYER} used{BR}Mulch!{PARA}The tree was{BR}fertilized!		
+data/text/common.asm:_WhichApricornText#1	fb8d3369e8	Which Apricorn{BR}should I use?		
+data/text/common.asm:_HowManyShouldIMakeText#1	38eb3d53da	How many should I{BR}make?		
+data/text/common.asm:_HowManyDoYouWantToSellText#1	62f4daed64	How many do you{BR}want to sell?		
+data/text/common.asm:_RecoveredSomeHPText#1	dd39594e28	{RAM:wStringBuffer1}{BR}recovered {NUM:wCurHPAnimDeltaHP,2,3}HP!		
+data/text/common.asm:_CuredOfPoisonText#1	273dd596df	{RAM:wStringBuffer1}'s{BR}cured of poison.		
+data/text/common.asm:_RidOfParalysisText#1	3c756b3ca6	{RAM:wStringBuffer1}'s{BR}rid of paralysis.		
+data/text/common.asm:_BurnWasHealedText#1	1d9b29dabc	{RAM:wStringBuffer1}'s{BR}burn was healed.		
+data/text/common.asm:_WasDefrostedText#1	1b9d819d1f	{RAM:wStringBuffer1}{BR}was defrosted.		
+data/text/common.asm:_WokeUpText#1	b09fedaf36	{RAM:wStringBuffer1}{BR}woke up.		
+data/text/common.asm:_HealthReturnedText#1	6866ab2cfb	{RAM:wStringBuffer1}'s{BR}health returned.		
+data/text/common.asm:_RevitalizedText#1	c9f92b1557	{RAM:wStringBuffer1}{BR}is revitalized.		
+data/text/common.asm:_GrewToLevelText#1	e26499a949	{RAM:wStringBuffer1} grew to{BR}level {NUM:wCurPartyLevel,1,3}!{SOUND:SFX_DEX_FANFARE_50_79}{WAIT}		
+data/text/common.asm:_CameToItsSensesText#1	37c5540cbe	{RAM:wStringBuffer1} came{BR}to its senses.		
+data/text/common.asm:_OakTimeWokeUpText#1	05f3e82e51	………………………………{BR}………………………………{PARA}Zzz… Hm? Wha…?{BR}You woke me up!{PARA}Will you check the{BR}clock for me?		
+data/text/common.asm:_OakTimeWhatTimeIsItText#1	4c478863cd	What time is it?		
+data/text/common.asm:_OakTimeHowManyMinutesText#1	1461863559	How many minutes?		
+data/text/common.asm:_OakTimeWhoaText#1	aaa1694e93	Whoa!		
+data/text/common.asm:_OakTimeQuestionMarkText#1	0543c64b67	?		
+data/text/common.asm:_OakTimeOversleptText#1	e87ca02d5e	!{BR}I overslept!		
+data/text/common.asm:_OakTimeYikesText#1	5dd9201827	!{BR}Yikes! I over-{CONT}slept!		
+data/text/common.asm:ProfElmNappedText#1	553d9ab8ab	!{BR}I napped for{CONT}too long!		
+data/text/common.asm:_OakTimeSoDarkText#1	3cc91f379d	!{BR}No wonder it's so{CONT}dark!		
+data/text/common.asm:_OakTimeWhatDayIsItText#1	89bbb99bde	What day is it?		
+data/text/common.asm:_OakTimeIsItText#1	f272f4cc2a	, is it?		
+data/text/common.asm:_NothingToChooseText#1	984f2c6556	There's nothing to{BR}choose.		
+data/text/common.asm:_WhichSidePutOnText#1	5496694ead	Which side do you{BR}want to put it on?		
+data/text/common.asm:_WhichSidePutAwayText#1	5018d55445	Which side do you{BR}want to put away?		
+data/text/common.asm:_PutAwayTheDecoText#1	cde8dfde5a	Put away the{BR}{RAM:wStringBuffer3}.		
+data/text/common.asm:_NothingToPutAwayText#1	9144a9cbaa	There's nothing to{BR}put away.		
+data/text/common.asm:_SetUpTheDecoText#1	e2c254bd6c	Set up the{BR}{RAM:wStringBuffer3}.		
+data/text/common.asm:_PutAwayAndSetUpText#1	52401146bd	Put away the{BR}{RAM:wStringBuffer3}{PARA}and set up the{BR}{RAM:wStringBuffer4}.		
+data/text/common.asm:_AlreadySetUpText#1	13f92a9a10	That's already set{BR}up.		
+data/text/common.asm:_LookTownMapText#1	3db0b53068	It's the Town Map.		
+data/text/common.asm:_LookPikachuPosterText#1	3d9eda24d0	It's a poster of a{BR}cute Pikachu.		
+data/text/common.asm:_LookClefairyPosterText#1	71b541b36b	It's a poster of a{BR}cute Clefairy.		
+data/text/common.asm:_LookJigglypuffPosterText#1	db63085860	It's a poster of a{BR}cute Marill.		
+data/text/common.asm:_LookAdorableDecoText#1	85f2f3c6b7	It's an adorable{BR}{RAM:wStringBuffer3}.		
+data/text/common.asm:DecoConsoleText#1	923366df22	It's a shiny{BR}{RAM:wStringBuffer3}.		
+data/text/common.asm:_LookGiantDecoText#1	520a1234ff	A giant doll! It's{BR}fluffy and cuddly.		
+data/text/common.asm:_MomHiHowAreYouText#1	d0cf1f5535	Hi, {PLAYER}!{BR}How are you?		
+data/text/common.asm:_MomFoundAnItemText#1	036b507b48	I found a useful{BR}item shopping, so		
+data/text/common.asm:_MomBoughtWithYourMoneyText#1	256cac06a9	I bought it with{BR}your money. Sorry!		
+data/text/common.asm:_MomItsInPCText#1	854712012b	It's in your PC.{BR}You'll like it!		
+data/text/common.asm:_MomFoundADollText#1	db27dc49ce	While shopping{BR}today, I saw this{CONT}adorable doll, so		
+data/text/common.asm:_MomItsInYourRoomText#1	01eeafe796	It's in your room.{BR}You'll love it!		
+data/text/common.asm:_MonWasSentToText#1	6b06bc3094	{RAM:wPlayerTrademonSpeciesName} was{BR}sent to {RAM:wOTTrademonSenderName}.		
+data/text/common.asm:_BidsFarewellToMonText#1	acee1d968c	{RAM:wOTTrademonSenderName} bids{BR}farewell to		
+data/text/common.asm:_MonNameBidsFarewellText#1	6bf2199e1a	{RAM:wOTTrademonSpeciesName}.		
+data/text/common.asm:_TakeGoodCareOfMonText#1	48272989f4	Take good care of{BR}{RAM:wOTTrademonSpeciesName}.		
+data/text/common.asm:_ForYourMonSendsText#1	6a074288d0	For {RAM:wPlayerTrademonSenderName}'s{BR}{RAM:wPlayerTrademonSpeciesName},		
+data/text/common.asm:_OTSendsText#1	ace569e82b	{RAM:wOTTrademonSenderName} sends{BR}{RAM:wOTTrademonSpeciesName}.		
+data/text/common.asm:_WillTradeText#1	c147ba6d25	{RAM:wOTTrademonSenderName} will{BR}trade {RAM:wOTTrademonSpeciesName}		
+data/text/common.asm:_ForYourMonWillTradeText#1	7eee14e06e	for {RAM:wPlayerTrademonSenderName}'s{BR}{RAM:wPlayerTrademonSpeciesName}.		
+data/text/common.asm:_OPT_OakText1#1	31c481ad78	{RAM:wMonOrItemNameBuffer}		
+data/text/common.asm:_OPT_OakText3#1	0704bcaa4d	{RAM:wStringBuffer1}.		
+data/text/common.asm:_OPT_MaryText1#1	6165a60978	{RAM:wStringBuffer1}'s		
+data/text/common.asm:_OPT_PokemonChannelText#1	6c5ebe2dbf	#mon		
+data/text/common.asm:_BenFernText1#1	f61c924da2	{DAY},		
+data/text/common.asm:_LC_Text8#1	0504738254	{PAUSE}{RAM:wStringBuffer1}!		
+data/text/common.asm:_PnP_Text4#1	b6285753fb	{RAM:wStringBuffer2} {RAM:wStringBuffer1}		
+data/text/common.asm:_PnP_Text5#1	e02c5d498d	{RAM:wStringBuffer1}		
+data/text/common.asm:_RocketRadioText7#1	2658a17644	{PAUSE}Can you		
+data/text/common.asm:_RocketRadioText8#1	0a5463006b	{PAUSE} We did it!		
+data/text/common.asm:_RocketRadioText9#1	b9d7e73b72	{PAUSE}Where is our boss?		
+data/text/common.asm:_RocketRadioText10#1	acf2142726	{PAUSE}Is he listening?		
+data/text/common.asm:_BuenaRadioText4#1	bba2d64c54	{RAM:wStringBuffer1}!		
+data/text/common.asm:Text_EnemyUsed#1	3b43112f7a	{ENEMY}{BR}used {RAM:wMonOrItemNameBuffer}!		
+data/text/common.asm:Text_EnemyUsedOn#1	d32c25588d	{ENEMY}{BR}used {RAM:wMonOrItemNameBuffer}{CONT}on {RAM:wEnemyMonNickname}!		
+data/text/common.asm:_AskFloorElevatorText#1	ddec8e4e8d	Which floor?		
+data/text/common.asm:_BugCatchingContestTimeUpText#1	9eb25f6566	Announcer: BEEEP!{PARA}Time's up!		
+data/text/common.asm:_BugCatchingContestIsOverText#1	3734460752	Announcer: The{BR}Contest is over!		
+data/text/common.asm:_RepelWoreOffText#1	3d5cc26f52	Repel's effect{BR}wore off.		
+data/text/common.asm:UseAnotherRepelText#1	6b93a7aa55	Repel's effect{BR}wore off.{PARA}Use another?		
+data/text/common.asm:_JustSawSomeRareMonText#1	805c27a930	I just saw some{BR}rare {RAM:wStringBuffer1} in{CONT}{RAM:wStringBuffer2}.{PARA}I'll call you if I{BR}see another rare{CONT}#mon, OK?		
+data/text/common.asm:_SavingRecordText#1	bdacd0ebf3	Saving record…{BR}Don't turn off!		
+data/text/common.asm:_NoCoinsText#1	e44c61ceec	You have no coins.		
+data/text/common.asm:_NoCoinCaseText#1	5a770870f1	You don't have a{BR}Coin Case.		
+data/text/common.asm:_NPCTradeCableText#1	796501d4e5	OK, connect the{BR}Game Link Cable.		
+data/text/common.asm:Text_NPCTraded#1	6cc3f677ee	{PLAYER} traded{BR}{RAM:wMonOrItemNameBuffer} for{CONT}{RAM:wStringBuffer2}.		
+data/text/common.asm:_NPCTradeFanfareText#1	a98396b0cc	{SOUND:SFX_DEX_FANFARE_80_109}{PAUSE}		
+data/text/common.asm:_NPCTradeIntroText1#1	255e4bc45e	I collect #mon.{BR}Do you have{CONT}{RAM:wStringBuffer1}?{PARA}Want to trade it{BR}for my {RAM:wStringBuffer2}?		
+data/text/common.asm:_NPCTradeCancelText1#1	d69c2557fe	You don't want to{BR}trade? Aww…		
+data/text/common.asm:_NPCTradeWrongText1#1	dd6ad9a1bc	Huh? That's not{BR}{RAM:wStringBuffer1}.{CONT}What a letdown…		
+data/text/common.asm:_NPCTradeCompleteText1#1	f0a2f38129	Yay! I got myself{BR}{RAM:wStringBuffer1}!{CONT}Thanks!		
+data/text/common.asm:_NPCTradeAfterText1#1	e5e3ec24a3	Hi, how's my old{BR}{RAM:wStringBuffer2} doing?		
+data/text/common.asm:_NPCTradeIntroText2#1	0d14edd305	Hi, I'm looking{BR}for this #mon.{PARA}If you have{BR}{RAM:wStringBuffer1}, would{PARA}you trade it for{BR}my {RAM:wStringBuffer2}?		
+data/text/common.asm:_NPCTradeCancelText2#1	3c5ffb4de1	You don't have{BR}one either?{PARA}Gee, that's really{BR}disappointing…		
+data/text/common.asm:_NPCTradeWrongText2#1	06e834e6e2	You don't have{BR}{RAM:wStringBuffer1}? That's{CONT}too bad, then.		
+data/text/common.asm:_NPCTradeCompleteText2#1	e6b12006bd	Great! Thank you!{PARA}I finally got{BR}{RAM:wStringBuffer1}.		
+data/text/common.asm:_NPCTradeAfterText2#1	136f100976	Hi! The {RAM:wMonOrItemNameBuffer}{BR}you traded me is{CONT}doing great!		
+data/text/common.asm:_NPCTradeIntroText3#1	5956e00034	{RAM:wMonOrItemNameBuffer}'s cute,{BR}but I don't have{PARA}it. Do you have{BR}{RAM:wStringBuffer1}?{PARA}Want to trade it{BR}for my {RAM:wStringBuffer2}?		
+data/text/common.asm:_NPCTradeCancelText3#1	7a562d9024	You don't want to{BR}trade? Oh, darn…		
+data/text/common.asm:_NPCTradeWrongText3#1	0253d41072	That's not{BR}{RAM:wStringBuffer1}.{PARA}Please trade with{BR}me if you get one.		
+data/text/common.asm:_NPCTradeCompleteText3#1	a0395afb2e	Wow! Thank you!{BR}I always wanted{CONT}{RAM:wMonOrItemNameBuffer}!		
+data/text/common.asm:_NPCTradeAfterText3#1	c8afe7db4f	How is that{BR}{RAM:wStringBuffer2} I{CONT}traded you doing?{PARA}Your {RAM:wMonOrItemNameBuffer}'s{BR}so cute!		
+data/text/common.asm:_NPCTradeCompleteText4#1	614974eb2c	Uh? What happened?		
+data/text/common.asm:_NPCTradeAfterText4#1	259f66e959	Trading is so odd…{PARA}I still have a lot{BR}to learn about it.		
+data/text/common.asm:_MomLeavingText1#1	7071c6b02f	Wow, that's a cute{BR}#mon.{PARA}Where did you get{BR}it?{PARA}…{PARA}So, you're leaving{BR}on an adventure…{PARA}OK!{BR}I'll help too.{PARA}But what can I do{BR}for you?{PARA}I know! I'll save{BR}money for you.{PARA}On a long journey,{BR}money's important.{PARA}Do you want me to{BR}save your money?		
+data/text/common.asm:_MomLeavingText2#1	4cc227c385	OK, I'll take care{BR}of your money.{PARA}………………		
+data/text/common.asm:_MomLeavingText3#1	f2e8467880	Be careful.{PARA}#mon are your{BR}friends. You need{CONT}to work as a team.{PARA}Now, go on!		
+data/text/common.asm:_MomIsThisAboutYourMoneyText#1	838272d389	Hi! Welcome home!{BR}You're trying very{CONT}hard, I see.{PARA}I've kept your{BR}room tidy.{PARA}Or is this about{BR}your money?		
+data/text/common.asm:_MomBankWhatDoYouWantToDoText#1	9186a167ab	What do you want{BR}to do?		
+data/text/common.asm:_MomStoreMoneyText#1	408968ca1d	How much do you{BR}want to save?		
+data/text/common.asm:_MomTakeMoneyText#1	d9d3d89bb2	How much do you{BR}want to take?		
+data/text/common.asm:_MomSaveMoneyText#1	fad5f4033b	Do you want to{BR}save some money?		
+data/text/common.asm:_MomHaventSavedThatMuchText#1	1e64af37ed	You haven't saved{BR}that much.		
+data/text/common.asm:_MomNotEnoughRoomInWalletText#1	31434fea91	You can't take{BR}that much.		
+data/text/common.asm:_MomInsufficientFundsInWalletText#1	b2114659ce	You don't have{BR}that much.		
+data/text/common.asm:_MomNotEnoughRoomInBankText#1	27e4b7ce12	You can't save{BR}that much.		
+data/text/common.asm:_MomStartSavingMoneyText#1	1c5a11973a	OK, I'll save your{BR}money. Trust me!{PARA}{PLAYER}, stick{BR}with it!		
+data/text/common.asm:_MomStoredMoneyText#1	e5cdf251cb	Your money's safe{BR}here! Get going!		
+data/text/common.asm:_MomTakenMoneyText#1	8d712dc88d	{PLAYER}, don't{BR}give up!		
+data/text/common.asm:_MomJustDoWhatYouCanText#1	891f3ef082	Just do what{BR}you can.		
+data/text/common.asm:_DayCareManIntroText#1	14d86ff4de	I'm the Day-Care{BR}Man. Want me to{CONT}raise a #mon?		
+data/text/common.asm:_DayCareManIntroEggText#1	96f46bc07e	I'm the Day-Care{BR}Man. Do you know{CONT}about Eggs?{PARA}I was raising{BR}#mon with my{CONT}wife, you see.{PARA}We were shocked to{BR}find an Egg!{PARA}How incredible is{BR}that?{PARA}So, want me to{BR}raise a #mon?		
+data/text/common.asm:_DayCareLadyIntroText#1	7a68b8b43f	I'm the Day-Care{BR}Lady.{PARA}Should I raise a{BR}#mon for you?		
+data/text/common.asm:_DayCareLadyIntroEggText#1	455aa534fa	I'm the Day-Care{BR}Lady. Do you know{CONT}about Eggs?{PARA}My husband and I{BR}were raising some{CONT}#mon, you see.{PARA}We were shocked to{BR}find an Egg!{PARA}How incredible{BR}could that be?{PARA}Should I raise a{BR}#mon for you?		
+data/text/common.asm:_WhatShouldIRaiseText#1	ff27f2d739	What should I{BR}raise for you?		
+data/text/common.asm:_OnlyOneMonText#1	0adf910678	Oh? But you have{BR}just one #mon.		
+data/text/common.asm:_CantAcceptEggText#1	b71319d113	Sorry, but I can't{BR}accept an Egg.		
+data/text/common.asm:_RemoveMailText#1	46af1b8f7d	Remove Mail before{BR}you come see me.		
+data/text/common.asm:_LastHealthyMonText#1	333799634b	If you give me{BR}that, what will{CONT}you battle with?		
+data/text/common.asm:_IllRaiseYourMonText#1	ca98f6db15	OK. I'll raise{BR}your {RAM:wStringBuffer1}.		
+data/text/common.asm:_ComeBackLaterText#1	10b7f0daee	Come back for it{BR}later.		
+data/text/common.asm:_AreWeGeniusesText#1	34f87410fd	Are we geniuses or{BR}what? Want to see{CONT}your {RAM:wStringBuffer1}?		
+data/text/common.asm:_YourMonHasGrownText#1	6c8135435f	Your {RAM:wStringBuffer1}{BR}has grown a lot.{PARA}Its level grew{BR}by {NUM:wStringBuffer2 + 1,1,3}.{PARA}If you want your{BR}#mon back, it{CONT}will cost ¥{NUM:wStringBuffer2 + 2,3,5}.		
+data/text/common.asm:_PerfectHeresYourMonText#1	d86c5ade95	Perfect! Here's{BR}your #mon.		
+data/text/common.asm:_GotBackMonText#1	a5b3632c2f	{PLAYER} got back{BR}{RAM:wStringBuffer1}.		
+data/text/common.asm:_BackAlreadyText#1	8ed4a8901a	Huh? Back already?{BR}Your {RAM:wStringBuffer1}{PARA}needs a little{BR}more time with us.{PARA}If you want your{BR}#mon back, it{CONT}will cost ¥100.		
+data/text/common.asm:_HaveNoRoomText#1	ce1fda5903	You have no room{BR}for it.		
+data/text/common.asm:_NotEnoughMoneyText#1	0bc016d8e3	You don't have{BR}enough money.		
+data/text/common.asm:_OhFineThenText#1	930fd0099c	Oh, fine then.		
+data/text/common.asm:_ComeAgainText#1	1abcbaab23	Come again.		
+data/text/common.asm:_NotYetText#1	02b371b64c	Not yet…		
+data/text/common.asm:_FoundAnEggAgainText#1	eb3e1616a5	Ah, it's you!{PARA}Your #mon had{BR}another Egg!{PARA}You want it?		
+data/text/common.asm:_FoundAnEggText#1	e886fa610a	Ah, it's you!{PARA}We were raising{BR}your #mon, and{PARA}my goodness, were{BR}we surprised!{PARA}Your #mon had{BR}an Egg!{PARA}We don't know how{BR}it got there, but{PARA}your #mon had{BR}it. You want it?		
+data/text/common.asm:_ReceivedEggText#1	1ef1d74085	{PLAYER} received{BR}the Egg!		
+data/text/common.asm:_TakeGoodCareOfEggText#1	3ae87cb039	Take good care of{BR}it.		
+data/text/common.asm:_IllKeepItThanksText#1	a83ecc024e	Well then, I'll{BR}keep it. Thanks!		
+data/text/common.asm:_NoRoomForEggText#1	f8762711c8	You have no room{BR}in your party{CONT}or your Box.{CONT}Come back later.		
+data/text/common.asm:_NameRaterHelloText#1	bff5c519e6	Hello, hello! I'm{BR}the Name Rater.{PARA}I rate the names{BR}of #mon.{PARA}Would you like me{BR}to rate names?		
+data/text/common.asm:_NameRaterWhichMonText#1	784257becb	Which #mon's{BR}nickname should I{CONT}rate for you?		
+data/text/common.asm:_NameRaterBetterNameText#1	7e88774810	Hm… {RAM:wStringBuffer1}…{BR}That's a fairly{CONT}decent name.{PARA}But, how about a{BR}slightly better{CONT}nickname?{PARA}Want me to give it{BR}a better name?		
+data/text/common.asm:_NameRaterWhatNameText#1	4227eb7eea	All right. What{BR}name should we{CONT}give it, then?		
+data/text/common.asm:_NameRaterFinishedText#1	03ce7f0700	That's a better{BR}name than before!{PARA}Well done!		
+data/text/common.asm:_NameRaterComeAgainText#1	e3b7a69fe6	OK, then. Come{BR}again sometime.		
+data/text/common.asm:_NameRaterPerfectNameText#1	583e816bea	Hm… {RAM:wStringBuffer1}?{BR}What a great name!{CONT}It's perfect.{PARA}Treat {RAM:wStringBuffer1}{BR}with loving care.		
+data/text/common.asm:_NameRaterEggText#1	b86d3b13c0	Whoa… That's just{BR}an Egg.		
+data/text/common.asm:_NameRaterSameNameText#1	139b6c3d86	It might look the{BR}same as before,{PARA}but this new name{BR}is much better!{PARA}Well done!		
+data/text/common.asm:_NameRaterNamedText#1	046064dabf	All right. This{BR}#mon is now{CONT}named {RAM:wStringBuffer1}.		
+data/text/common.asm:Text_Gained#1	06b1cf2f08	{RAM:wStringBuffer1} gained@		
+data/text/common.asm:Text_ABoostedStringBuffer2ExpPoints#1	d96074c618	{NUM:wStringBuffer2,3,6} Exp.Points!		
+data/text/common.asm:Text_StringBuffer2ExpPoints#1	d96074c618	{NUM:wStringBuffer2,3,6} Exp.Points!		
+data/text/common.asm:Text_GoPkmn#1	58aaa0e951	Go! @		
+data/text/common.asm:Text_DoItPkmn#1	8682b2dea8	Do it! @		
+data/text/common.asm:Text_GoForItPkmn#1	3f5c72c8b0	Go for it,{BR}@		
+data/text/common.asm:Text_YourFoesWeakGetmPkmn#1	e0cb272e75	Your foe's weak!{BR}Get'm, @		
+data/text/common.asm:Text_BattleMonNick01#1	565e8f215a	{RAM:wBattleMonNickname}!		
+data/text/common.asm:Text_BattleMonNickComma#1	0f032b01c5	{RAM:wBattleMonNickname},@		
+data/text/common.asm:Text_ThatsEnoughComeBack#1	dd7bf8f2c5	 that's{BR}enough! Come back!@		
+data/text/common.asm:Text_OKComeBack#1	a9de1fb5ee	 OK!{BR}Come back!@		
+data/text/common.asm:Text_GoodComeBack#1	7c5195c9f0	 good!{BR}Come back!@		
+data/text/common.asm:Text_ComeBack#1	0514fa59f2	 come{BR}back!		
+data/text/common.asm:_BootedTMText#1	f06143ec51	Booted up a TM.		
+data/text/common.asm:_BootedHMText#1	a410e5aefa	Booted up an HM.		
+data/text/common.asm:_ContainedMoveText#1	3c5c082cff	It contained{BR}{RAM:wStringBuffer2}.{PARA}Teach {RAM:wStringBuffer2}{BR}to a #mon?		
+data/text/common.asm:_TMHMNotCompatibleText#1	66d904e73d	{RAM:wStringBuffer2} is{BR}not compatible{CONT}with {RAM:wStringBuffer1}.{PARA}It can't learn{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:_BadgeRequiredText#1	3f51610c70	Sorry! A new Badge{BR}is required.		
+data/text/common.asm:_CantUseItemText#1	2b2a1f5cf2	Can't use that{BR}here.		
+data/text/common.asm:_UseCutText#1	79e56a9f92	{RAM:wStringBuffer2} used{BR}Cut!		
+data/text/common.asm:_CutNothingText#1	3fb3d280ee	There's nothing to{BR}Cut here.		
+data/text/common.asm:_AskFlashText#1	bdc4b128ea	It's pitch black.{BR}Want to use Flash?		
+data/text/common.asm:_BlindingFlashText#1	6f95736f6f	A blinding Flash{BR}lights the area!{WAIT}		
+data/text/common.asm:_UsedSurfText#1	606a22580c	{RAM:wStringBuffer2} used{BR}Surf!		
+data/text/common.asm:_CantSurfText#1	535b6a0ad4	You can't Surf{BR}here.		
+data/text/common.asm:_AlreadySurfingText#1	51207f408b	You're already{BR}Surfing.		
+data/text/common.asm:_AskSurfText#1	dcfda1b99d	The water is calm.{BR}Want to Surf?		
+data/text/common.asm:_UseWaterfallText#1	6951d0cf3e	{RAM:wStringBuffer2} used{BR}Waterfall!		
+data/text/common.asm:_HugeWaterfallText#1	da9d3e7481	Wow, it's a huge{BR}waterfall.		
+data/text/common.asm:_AskWaterfallText#1	14333f7fb4	Do you want to use{BR}Waterfall?		
+data/text/common.asm:_UseDigText#1	ddea62a3b9	{RAM:wStringBuffer2} used{BR}Dig!		
+data/text/common.asm:_UseEscapeRopeText#1	b02d8a9479	{PLAYER} used an{BR}Escape Rope.		
+data/text/common.asm:_CantUseDigText#1	8516b5ebf7	Can't use that{BR}here.		
+data/text/common.asm:_CantUseTeleportText#1	8bb07bd3ea	Can't use that{BR}here.{PARA}		
+data/text/common.asm:_UseStrengthText#1	f0e465b6c7	{RAM:wStringBuffer2} used{BR}Strength!		
+data/text/common.asm:_MoveBoulderText#1	48f7476a66	{RAM:wStringBuffer1} can{BR}move boulders.		
+data/text/common.asm:_AskStrengthText#1	3fca3ff1fe	A #mon may be{BR}able to move this.{PARA}Want to use{BR}Strength?		
+data/text/common.asm:_BouldersMoveText#1	69e365e8fe	Boulders may now{BR}be moved!		
+data/text/common.asm:_BouldersMayMoveText#1	adc04242f7	A #mon may be{BR}able to move this.		
+data/text/common.asm:_UseWhirlpoolText#1	5b9fb5b063	{RAM:wStringBuffer2} used{BR}Whirlpool!		
+data/text/common.asm:_MayPassWhirlpoolText#1	b495b609dc	It's a vicious{BR}whirlpool!{PARA}A #mon may be{BR}able to pass it.		
+data/text/common.asm:_AskWhirlpoolText#1	70c5d4d302	A whirlpool is in{BR}the way.{PARA}Want to use{BR}Whirlpool?		
+data/text/common.asm:_UseHeadbuttText#1	59f38dc09c	{RAM:wStringBuffer2} did a{BR}Headbutt!		
+data/text/common.asm:_HeadbuttNothingText#1	7bc11c3309	Nope. Nothing…		
+data/text/common.asm:_AskHeadbuttText#1	67dcddf9e2	A #mon could be{BR}in this tree.{PARA}Want to Headbutt{BR}it?		
+data/text/common.asm:_UseRockSmashText#1	87beeafecb	{RAM:wStringBuffer2} used		
+data/text/common.asm:_MaySmashText#1	47239cdd3b	Maybe a #mon{BR}can break this.		
+data/text/common.asm:_AskRockSmashText#1	dfb0875e47	This rock looks{BR}breakable.		
+data/text/common.asm:_RodBiteText#1	7877d2c3b9	Oh!{BR}A bite!		
+data/text/common.asm:_RodNothingText#1	396220860e	Not even a nibble!{PARA}Keep fishing?		
+data/text/common.asm:_CantGetOffBikeText#1	748145eac3	You can't get off{BR}here!		
+data/text/common.asm:_GotOnBikeText#1	29a5061aff	{PLAYER} got on the{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:_GotOffBikeText#1	6a97de120e	{PLAYER} got off{BR}the {RAM:wStringBuffer2}.		
+data/text/common.asm:_AskCutText#1	746715202d	This tree can be{BR}Cut!{PARA}Want to use Cut?		
+data/text/common.asm:_CanCutText#1	deeace2cc5	This tree can be{BR}Cut!		
+data/text/common.asm:_FoundItemText#1	d97045506a	{PLAYER} found{BR}{RAM:wStringBuffer3}!		
+data/text/common.asm:_GotTheItemText#1	4afbad91fa	{PLAYER} got{BR}the {RAM:wStringBuffer4}.		
+data/text/common.asm:_ReceivedTheBadgeText#1	650e076338	{PLAYER} received{BR}the {RAM:wStringBuffer4} Badge.		
+data/text/common.asm:WhiteoutText#1	a5dfa2fd97	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} blacked{BR}out!		
+data/text/common.asm:WhiteoutToWildText#1	98add7a4d2	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} panicked{BR}and dropped{CONT}¥{NUM:hMoneyTemp,3,7}…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!		
+data/text/common.asm:WhiteoutToTrainerText#1	b47b642837	{PLAYER} is out of{BR}useable #mon!{PARA}{PLAYER} paid{BR}¥{NUM:hMoneyTemp,3,7} to the{CONT}winner…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!		
+data/text/common.asm:ForfeitToTrainerText#1	db69210483	{PLAYER} forfeit-{BR}ed the battle…{PARA}{PLAYER} paid{BR}¥{NUM:hMoneyTemp,3,7} to the{CONT}winner…{PARA}………………{BR}………………{PARA}{PLAYER} blacked{BR}out!		
+data/text/common.asm:_PoisonFaintText#1	425b7776c3	{RAM:wStringBuffer3}{BR}recovered from{CONT}its poisoning!		
+data/text/common.asm:_UseSweetHoneyText#1	7781ff7908	{PLAYER} spread		
+data/text/common.asm:_SweetHoneyNothingText#1	540fd9103e	Looks like there's{BR}nothing here…		
+data/text/common.asm:_SquirtbottleNothingText#1	c0476f0499	{PLAYER} sprinkled{BR}water.{PARA}But nothing{BR}happened…		
+data/text/common.asm:_UseSacredAshText#1	81be3d1ad4	{PLAYER}'s #mon{BR}were all healed!		
+data/text/common.asm:Text_AnEGGCantHoldAnItem#1	aec55d92f6	An Egg can't hold{BR}an item.		
+data/text/common.asm:_AskThrowAwayText#1	cbddaa30b0	Throw away how{BR}many?		
+data/text/common.asm:_AskQuantityThrowAwayText#1	03d6432cff	Throw away {NUM:wItemQuantityChangeBuffer,1,2}{BR}{RAM:wStringBuffer2}{PLURAL}?		
+data/text/common.asm:_ThrewAwayText#1	e15d682723	Threw away{BR}{RAM:wStringBuffer2}{PLURAL}.		
+data/text/common.asm:_OakThisIsntTheTimeText#1	b8adcc7b84	Oak: {PLAYER}!{BR}This isn't the{CONT}time to use that!		
+data/text/common.asm:Text_YouDontHaveAPkmn#1	e3276bfce9	You don't have a{BR}#mon!		
+data/text/common.asm:_RegisteredItemText#1	07eb4b8c5b	Registered the{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:UnregisteredItemText#1	378c088e05	Unregistered the{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:_CantRegisterText#1	b8216c63b9	You can't register{BR}that item.		
+data/text/common.asm:_AskItemMoveText#1	ad5cdbb25b	Where should this{BR}be moved to?		
+data/text/common.asm:Text_AreYouABoyOrAreYouAGirl#1	5689588f72	Which photo is on{BR}your Trainer Card?		
+data/text/common.asm:Text_SoThisIsYou#1	84281bc3a3	So this is you?		
+data/text/common.asm:Text_BattleUser#1	e757bc1516	{USER}@		
+data/text/common.asm:Text_BreedHuh#1	76ac0029bd	Huh?{PARA}@		
+data/text/common.asm:_BreedEggHatchText#1	4276e7aa13	{RAM:wStringBuffer1} came{BR}out of its Egg!{SOUND:SFX_CAUGHT_MON}{WAIT}		
+data/text/common.asm:_BreedAskNicknameText#1	65df888cea	Give a nickname to{BR}{RAM:wStringBuffer1}?		
+data/text/common.asm:_LeftWithDayCareLadyText#1	efbe109a44	It's {RAM:wBreedMon2Nickname}{BR}that was left with{CONT}the Day-Care Lady.		
+data/text/common.asm:_LeftWithDayCareManText#1	0518589145	It's {RAM:wBreedMon1Nickname}{BR}that was left with{CONT}the Day-Care Man.		
+data/text/common.asm:_BreedNoInterestText#1	1ea8c57764	It has no interest{BR}in {RAM:wStringBuffer1}.		
+data/text/common.asm:_BreedAppearsToCareForText#1	f76244d138	It appears to care{BR}for {RAM:wStringBuffer1}.		
+data/text/common.asm:_BreedFriendlyText#1	92a5923ae2	It's friendly with{BR}{RAM:wStringBuffer1}.		
+data/text/common.asm:_BreedShowsInterestText#1	bfdf10dc59	It shows interest{BR}in {RAM:wStringBuffer1}.		
+data/text/common.asm:_EmptyMailboxText#1	5baaa3f0b5	There's no Mail{BR}here.		
+data/text/common.asm:ClearedMailPutAwayText#1	2cf3151641	The cleared Mail{BR}was put away.		
+data/text/common.asm:MailPackFullText#1	b0c1ded58b	The Bag is full.		
+data/text/common.asm:MailMessageLostText#1	f79ddc3dbf	The Mail's message{BR}will be lost. OK?		
+data/text/common.asm:MailAlreadyHoldingItemText#1	b865bca3ac	It's already hold-{BR}ing an item.		
+data/text/common.asm:MailEggText#1	2bca69ed29	An Egg can't hold{BR}any Mail.		
+data/text/common.asm:MailMovedFromBoxText#1	fa88b9a00e	The Mail was moved{BR}from the Mailbox.		
+data/text/common.asm:_ReceivedGiftMonText#1	5c90a530ab	{PLAYER} received{BR}{RAM:wMonOrItemNameBuffer}!		
+data/text/common.asm:_EggSentToPCText#1	2302a73ae8	The Egg was sent{BR}to {RAM:wStringBuffer1}.		
+data/text/common.asm:_PCGottaHavePokemonText#1	d90ed430d7	You gotta have{BR}#mon to call!		
+data/text/common.asm:_ContestCaughtMonText#1	26da83408a	Caught {RAM:wStringBuffer1}!		
+data/text/common.asm:_ContestAskSwitchText#1	7e8a842a84	Switch #mon?		
+data/text/common.asm:_ContestAlreadyCaughtText#1	9101fd35ac	You already caught{BR}a {RAM:wStringBuffer1}.		
+data/text/common.asm:ContestJudging_FirstPlaceText#1	8720b39efc	This Bug-Catching{BR}Contest winner is{PAUSE}…{PARA}{RAM:wBugContestWinnerName},{BR}who caught a{CONT}{RAM:wStringBuffer1}!@		
+data/text/common.asm:ContestJudging_FirstPlaceScoreText#1	024f54d624	{NUM:wBugContestFirstPlaceScore,2,3} points!		
+data/text/common.asm:ContestJudging_SecondPlaceText#1	00dc8cfffb	Placing second was{BR}{RAM:wBugContestWinnerName},{PARA}who caught a{BR}{RAM:wStringBuffer1}!@		
+data/text/common.asm:ContestJudging_SecondPlaceScoreText#1	fb1e046e94	{NUM:wBugContestSecondPlaceScore,2,3} points!		
+data/text/common.asm:ContestJudging_ThirdPlaceText#1	fbb2ad1c60	Placing third was{BR}{RAM:wBugContestWinnerName},{PARA}who caught a{BR}{RAM:wStringBuffer1}!@		
+data/text/common.asm:ContestJudging_ThirdPlaceScoreText#1	ea489ec556	{NUM:wBugContestThirdPlaceScore,2,3} points!		
+data/text/common.asm:_MagikarpGuruMeasureText#1	c3d6d55b6d	Let me measure{BR}that Magikarp.{PARA}…Hm, it measures{BR}{RAM:wStringBuffer1}.		
+data/text/common.asm:_KarpGuruRecordText#1	a38eb5e659	Current Record{PARA}{RAM:wStringBuffer1} caught by{BR}{RAM:wMagikarpRecordHoldersName}{WAIT}		
+data/text/common.asm:_LuckyNumberMatchPartyText#1	ff141a67d1	Congratulations!{PARA}We have a match{BR}with the ID number{PARA}of {RAM:wStringBuffer2} in{BR}your party.		
+data/text/common.asm:_LuckyNumberMatchPCText#1	033b8f6b49	Congratulations!{PARA}We have a match{BR}with the ID number{PARA}of {RAM:wStringBuffer2} in Box{BR}“{RAM:wStringBuffer1}”.		
+data/text/common.asm:_CaughtAskNicknameText#1	a3b008a10a	Give a nickname to{BR}the {RAM:wStringBuffer1} you{CONT}received?		
+data/text/common.asm:_PokecenterPCCantUseText#1	12c4821629	Bzzzzt! You must{BR}have a #mon to{CONT}use this!		
+data/text/common.asm:_PlayersPCTurnOnText#1	6d79ac4600	{PLAYER} turned on{BR}the PC.		
+data/text/common.asm:_PlayersPCAskWhatDoText#1	9186a167ab	What do you want{BR}to do?		
+data/text/common.asm:_PlayersPCHowManyWithdrawText#1	f55394995a	How many do you{BR}want to withdraw?		
+data/text/common.asm:_PlayersPCWithdrewItemsText#1	a6d2a3ede8	Withdrew {NUM:wItemQuantityChangeBuffer,1,2}{BR}{RAM:wStringBuffer2}{PLURAL}.		
+data/text/common.asm:_PlayersPCNoRoomWithdrawText#1	16b126336b	There's no room{BR}for more items.		
+data/text/common.asm:_PlayersPCNoItemsText#1	281a8c0046	No items here!		
+data/text/common.asm:_PlayersPCCantDepositItemText#1	daed1146c1	That item can't{BR}be deposited.		
+data/text/common.asm:_PlayersPCHowManyDepositText#1	41b08f203c	How many do you{BR}want to deposit?		
+data/text/common.asm:_PlayersPCDepositItemsText#1	7c63d3b8a7	Deposited {NUM:wItemQuantityChangeBuffer,1,2}{BR}{RAM:wStringBuffer2}{PLURAL}.		
+data/text/common.asm:_PlayersPCNoRoomDepositText#1	465ae33832	There's no room to{BR}store items.		
+data/text/common.asm:_PokecenterPCTurnOnText#1	6d79ac4600	{PLAYER} turned on{BR}the PC.		
+data/text/common.asm:_PokecenterPCWhoseText#1	cdece2cc78	Access whose PC?		
+data/text/common.asm:_PokecenterBillsPCText#1	0d8e3d09a8	Bill's PC{BR}accessed.{PARA}#mon Storage{BR}System opened.		
+data/text/common.asm:_PokecenterPlayersPCText#1	dca9f6156a	Accessed own PC.{PARA}Item Storage{BR}System opened.		
+data/text/common.asm:_PokecenterOaksPCText#1	f412dfde27	Prof.Oak's PC{BR}accessed.{PARA}#dex Rating{BR}System opened.		
+data/text/common.asm:_PokecenterPCOaksClosedText#1	f8e644cef9	…{BR}Link closed…		
+data/text/common.asm:_OakPCText1#1	4bfb965d1e	Want to get your{BR}#dex rated?		
+data/text/common.asm:_OakPCText2#1	b4e3f16be5	Current #dex{BR}completion level:		
+data/text/common.asm:_OakPCText3#1	413138f818	{NUM:wTempDexSeen,2,3} #mon seen{BR}{NUM:wTempDexOwn,2,3} #mon owned{PARA}Prof.Oak's{BR}Rating:		
+data/text/common.asm:_OakRating01#1	a4b6a89a9e	Look for #mon{BR}in grassy areas!		
+data/text/common.asm:_OakRating02#1	15616a28b7	Good. I see you{BR}understand how to{CONT}use # Balls.		
+data/text/common.asm:_OakRating03#1	7555084640	You're getting{BR}good at this.{PARA}But you have a{BR}long way to go.		
+data/text/common.asm:_OakRating04#1	099b465df5	You need to fill{BR}up the #dex.{PARA}Catch different{BR}kinds of #mon!		
+data/text/common.asm:_OakRating05#1	de04a55092	You're trying--I{BR}can see that.{PARA}Your #dex is{BR}coming together.		
+data/text/common.asm:_OakRating06#1	36f10849e9	To evolve, some{BR}#mon grow,{PARA}others use the{BR}effects of Stones.		
+data/text/common.asm:_OakRating07#1	00845bcf61	Have you gotten a{BR}fishing Rod? You{PARA}can catch #mon{BR}by fishing.		
+data/text/common.asm:_OakRating08#1	10333b7505	Excellent! You{BR}seem to like col-{CONT}lecting things!		
+data/text/common.asm:_OakRating09#1	ba3a3b4be4	Some #mon only{BR}appear during{PARA}certain times of{BR}the day.		
+data/text/common.asm:_OakRating10#1	d1a5bab43f	Your #dex is{BR}filling up. Keep{CONT}up the good work!		
+data/text/common.asm:_OakRating11#1	580bc0f5a0	I'm impressed.{BR}You're evolving{PARA}#mon, not just{BR}catching them.		
+data/text/common.asm:_OakRating12#1	406346f26c	Have you met Kurt?{BR}His custom Balls{CONT}should help.		
+data/text/common.asm:_OakRating13#1	56e85c090c	Wow. You've found{BR}more #mon than{PARA}the last #dex{BR}research project.		
+data/text/common.asm:_OakRating14#1	45ebc902fb	Are you trading{BR}your #mon?{PARA}It's tough to do{BR}this alone!		
+data/text/common.asm:_OakRating15#1	bf0fea23ab	Wow! You've hit{BR}200! Your #dex{CONT}is looking great!		
+data/text/common.asm:_OakRating16#1	13349ab584	You've found so{BR}many #mon!{PARA}You've really{BR}helped my studies!		
+data/text/common.asm:_OakRating17#1	2ad7c59081	Magnificent! You{BR}could become a{PARA}#mon professor{BR}right now!		
+data/text/common.asm:_OakRating18#1	88c1d02232	Your #dex is{BR}amazing! You're{PARA}ready to turn{BR}professional!		
+data/text/common.asm:_OakRating19#1	9e09867335	Whoa! A perfect{BR}#dex! I've{PARA}dreamt about this!{BR}Congratulations!		
+data/text/common.asm:_OakPCText4#1	d5f2182662	The link to Prof.{BR}Oak's PC closed.		
+data/text/common.asm:_StartMenuContestEndText#1	8f87bb4953	Would you like to{BR}end the Contest?		
+data/text/common.asm:_ItemsTossOutHowManyText#1	5b6ee29d0a	Toss out how many{BR}{RAM:wStringBuffer2}{PLURAL}?		
+data/text/common.asm:_ItemsDiscardedText#1	2915fa4bf2	Discarded{BR}{RAM:wStringBuffer1}{PLURAL}.		
+data/text/common.asm:_ItemsOakWarningText#1	edd6e21e21	Oak: {PLAYER}!{BR}This isn't the{CONT}time to use that!		
+data/text/common.asm:_PokemonSwapItemText#1	31d3867c99	Took {RAM:wMonOrItemNameBuffer}'s{BR}{RAM:wStringBuffer1} and{PARA}made it hold{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:_PokemonHoldItemText#1	c026507b97	Made {RAM:wMonOrItemNameBuffer}{BR}hold {RAM:wStringBuffer2}.		
+data/text/common.asm:_PokemonRemoveMailText#1	2bddbbcad5	Please remove the{BR}Mail first.		
+data/text/common.asm:_PokemonNotHoldingText#1	ecbe534bf6	{RAM:wMonOrItemNameBuffer} isn't{BR}holding anything.		
+data/text/common.asm:_ItemStorageFullText#1	b54abf1f34	Item storage space{BR}full.		
+data/text/common.asm:_PokemonTookItemText#1	603c318afb	Took {RAM:wStringBuffer1}{BR}from {RAM:wMonOrItemNameBuffer}.		
+data/text/common.asm:_PokemonAskSwapItemText#1	cc25d0274b	{RAM:wMonOrItemNameBuffer} is{BR}already holding{PARA}{RAM:wStringBuffer1}.{BR}Switch items?		
+data/text/common.asm:_ItemCantHeldText#1	34ef455f29	That item can't be{BR}held.		
+data/text/common.asm:_MailLoseMessageText#1	7b692dffe9	The Mail will lose{BR}its message. OK?		
+data/text/common.asm:_MailDetachedText#1	ca3c87827c	Mail detached from{BR}{RAM:wStringBuffer1}.		
+data/text/common.asm:_MailNoSpaceText#1	ea1e0d31e4	There's no space{BR}for removing Mail.		
+data/text/common.asm:_MailAskSendToPCText#1	0a28d7d0e7	Send the removed{BR}Mail to your PC?		
+data/text/common.asm:_MailboxFullText#1	5d0c121c0d	Your PC's Mailbox{BR}is full.		
+data/text/common.asm:_MailSentToPCText#1	08cfc63799	The Mail was sent{BR}to your PC.		
+data/text/common.asm:_PokemonNotEnoughHPText#1	9fb820efb2	Not enough HP!		
+data/text/common.asm:_MayRegisterItemText#1	e7b4144273	An item in your{BR}Bag may be{PARA}registered for use{BR}on Select Button.		
+data/text/common.asm:_InitialOptionsText#1	bc4dd740e1	Please choose how{BR}you want to play{CONT}Polished Crystal.		
+data/text/common.asm:_ElmText1#1	15b5ee24b0	Hello! Sorry to{BR}keep you waiting!		
+data/text/common.asm:_ElmText2#1	7cc4b9d177	This world is in-{BR}habited by crea-{CONT}tures that we call{CONT}#mon.@		
+data/text/common.asm:_ElmText4#1	f76ba0ce74	People and #mon{BR}live together by{PARA}supporting each{BR}other.{PARA}Some people play{BR}with #mon, some{CONT}battle with them.		
+data/text/common.asm:_ElmText5#1	47c8c51421	But we don't know{BR}everything about{CONT}#mon yet.{PARA}There are still{BR}many mysteries to{CONT}solve.{PARA}That's why I study{BR}#mon every day.		
+data/text/common.asm:_ElmText6#1	8de2d23d60	Please tell me{BR}your name.		
+data/text/common.asm:_ElmText7#1	87b62f5b5d	{PLAYER}, are you{BR}ready?		
+data/text/common.asm:_WarnVBAText#1	7a703fb475	Warning!{PARA}This Game Boy{BR}emulator has bugs{PARA}that may crash{BR}Polished Crystal.{PARA}Please use a more{BR}accurate emulator,{PARA}such as BGB, mGBA,{BR}or Gambatte.		
+data/text/common.asm:_WarnVBAText#2	6581a42b21	Emulator test{BR}failed.		
+data/text/common.asm:_ClockTimeMayBeWrongText#1	0f626cac06	The clock's time{BR}may be wrong.{PARA}Please reset the{BR}time.		
+data/text/common.asm:_ClockSetWithControlPadText#1	66214cc26f	Set with the{BR}Control Pad.{PARA}Confirm: A Button{BR}Cancel:  B Button		
+data/text/common.asm:_ClockIsThisOKText#1	e7de68aa85	Is this OK?		
+data/text/common.asm:_ClockHasResetText#1	87fa955df5	The clock has been{BR}reset.		
+data/text/common.asm:_LinkTimeoutText#1	c226333caa	Too much time has{BR}elapsed. Please{CONT}try again.		
+data/text/common.asm:_LinkTradeCantBattleText#1	ad4c090261	If you trade that{BR}#mon, you won't{CONT}be able to battle.		
+data/text/common.asm:_LinkAbnormalMonText#1	4f8868db42	Your friend's{BR}{RAM:wStringBuffer1} appears{CONT}to be abnormal!		
+data/text/common.asm:_LinkAskTradeForText#1	7d95faf920	Trade {RAM:wBufferTrademonNickname}{BR}for {RAM:wStringBuffer1}?		
+data/text/common.asm:_WouldYouLikeToSaveTheGameText#1	fc790383e3	Would you like to{BR}save the game?		
+data/text/common.asm:_SavedTheGameText#1	d9037465c2	{PLAYER} saved{BR}the game.		
+data/text/common.asm:_AnotherSaveFileText#1	7f3dea596e	Warning! There is{BR}a save file from{CONT}another game.{PARA}Is it OK to over-{BR}write the other{CONT}save file?		
+data/text/common.asm:_SaveFileCorruptedText#1	928751fdbe	The save file is{BR}corrupted!		
+data/text/common.asm:_GainedItemText#1	89b6dbdd20	{PLAYER} gained{BR}{RAM:wStringBuffer4}.		
+data/text/common.asm:_GainedMultipleItemsText#1	e511ec9bd1	{PLAYER} gained{BR}{NUM:wItemQuantityChangeBuffer,1,2} {RAM:wStringBuffer4}.		
+data/text/common.asm:_PutItemInPocketText#1	8f38312748	{PLAYER} put the{BR}{RAM:wStringBuffer1} in{CONT}the {RAM:wStringBuffer3}.		
+data/text/common.asm:_PocketIsFullText#1	fea970cbae	The {RAM:wStringBuffer3}{BR}is full…		
+data/text/common.asm:_FoundWingsText#1	2603da511b	{PLAYER} got {NUM:wCurWingQuantity,1,2}{BR}{RAM:wStringBuffer4}.		
+data/text/common.asm:_CongratulationsYourPokemonText#1	927bb8556b	Congratulations!{BR}Your {RAM:wStringBuffer2}		
+data/text/common.asm:_EvolvedIntoText#1	bba2d64c54	{RAM:wStringBuffer1}!		
+data/text/common.asm:_StoppedEvolvingText#1	0db1c1c5de	Huh? {RAM:wStringBuffer2}{BR}stopped evolving!		
+data/text/common.asm:_EvolvingText#1	9dafa6ee3c	What? {RAM:wStringBuffer2}{BR}is evolving!		
+data/text/common.asm:_MartHowManyText#1	abb1a79db5	How many?		
+data/text/common.asm:_MartFinalPriceText#1	0063948a91	{NUM:wItemQuantityChangeBuffer,1,2} {RAM:wStringBuffer2}{PLURAL}{BR}will be ¥{NUM:hMoneyTemp,3,7}.		
+data/text/common.asm:_HerbShopLadyIntroText#1	0e0aeb5c54	Hello, dear.{PARA}I sell inexpensive{BR}herbal medicine.{PARA}They're good, but{BR}a trifle bitter.{PARA}Your #mon may{BR}not like them.{PARA}Hehehehe…		
+data/text/common.asm:_HerbalLadyFinalPriceText#1	0063948a91	{NUM:wItemQuantityChangeBuffer,1,2} {RAM:wStringBuffer2}{PLURAL}{BR}will be ¥{NUM:hMoneyTemp,3,7}.		
+data/text/common.asm:_HerbalLadyThanksText#1	2183eeb8ba	Thank you, dear.{BR}Hehehehe…		
+data/text/common.asm:_HerbalLadyPackFullText#1	04fd6c300d	Oh? Your Bag is{BR}full, dear.		
+data/text/common.asm:_HerbalLadyNoMoneyText#1	e41003f88b	Hehehe… You don't{BR}have the money.		
+data/text/common.asm:_HerbalLadyComeAgainText#1	5249466306	Come again, dear.{BR}Hehehehe…		
+data/text/common.asm:_BargainShopIntroText#1	bc8e494662	Hiya! Care to see{BR}some bargains?{PARA}I sell rare items{BR}that nobody else{PARA}carries--but only{BR}one of each item.		
+data/text/common.asm:_BargainShopFinalPriceText#1	e75354f306	{RAM:wStringBuffer2} costs{BR}¥{NUM:hMoneyTemp,3,7}. Want it?		
+data/text/common.asm:_BargainShopThanksText#1	36f61f7254	Thanks.		
+data/text/common.asm:_BargainShopPackFullText#1	13e7147276	Uh-oh, your Bag{BR}is chock-full.		
+data/text/common.asm:_BargainShopSoldOutText#1	cad049754a	You bought that{BR}already. I'm all{CONT}sold out of it.		
+data/text/common.asm:_BargainShopNoFundsText#1	7b70c44333	Uh-oh, you're{BR}short on funds.		
+data/text/common.asm:_BargainShopComeAgainText#1	bf7e25eebc	Come by again{BR}sometime.		
+data/text/common.asm:_PharmacyIntroText#1	46a5764e52	What's up? Need{BR}some medicine?		
+data/text/common.asm:_HowManyText#1	abb1a79db5	How many?		
+data/text/common.asm:_PharmacyFinalPriceText#1	1c22229bd5	{NUM:wItemQuantityChangeBuffer,1,2} {RAM:wStringBuffer2}{PLURAL}{BR}will cost ¥{NUM:hMoneyTemp,3,7}.		
+data/text/common.asm:_PharmacyThanksText#1	ae157869d3	Thanks much!		
+data/text/common.asm:_PharmacyPackFullText#1	fed61f9217	You don't have any{BR}more space.		
+data/text/common.asm:_PharmacyNoMoneyText#1	dd0c21a63c	Huh? That's not{BR}enough money.		
+data/text/common.asm:_PharmacyComeAgainText#1	420c22794d	All right.{BR}See you around.		
+data/text/common.asm:_MartSellHowManyText#1	abb1a79db5	How many?		
+data/text/common.asm:_MartSellPriceText#1	279ae57e29	I can pay you{BR}¥{NUM:hMoneyTemp,3,7}.{PARA}Is that OK?		
+data/text/common.asm:_MartWelcomeText#1	c2e8a58746	Welcome! How may I{BR}help you?		
+data/text/common.asm:_MartThanksText#1	18d59f110c	Here you are.{BR}Thank you!		
+data/text/common.asm:_MartNoMoneyText#1	856856d082	You don't have{BR}enough money.		
+data/text/common.asm:_MartPackFullText#1	6c9d64b9a9	You can't carry{BR}any more items.		
+data/text/common.asm:_MartCantBuyText#1	135ae8a0aa	Sorry, I can't buy{BR}that from you.		
+data/text/common.asm:_MartComeAgainText#1	39816820c7	Please come again!		
+data/text/common.asm:_MartAskMoreText#1	2c09179988	Can I do anything{BR}else for you?		
+data/text/common.asm:_MartBoughtText#1	fd3a504f2e	Got ¥{NUM:hMoneyTemp,3,7} for{BR}{RAM:wStringBuffer2}{PLURAL}.		
+data/text/common.asm:_SlotsBetHowManyCoinsText#1	b41da7596e	Bet how many{BR}coins?		
+data/text/common.asm:TMMartCostsThisMuchText#1	a34ed40fa3	{RAM:wStringBuffer2} {RAM:wStringBuffer1}{BR}will be ¥{NUM:hMoneyTemp,3,7}.		
+data/text/common.asm:BTMartHowMayIHelpYouText#1	e8abcedca7	Welcome to the{BR}Exchange Service{CONT}Corner!{PARA}You can trade your{BR}BP for prizes.		
+data/text/common.asm:BTMartCostsThisMuchText#1	164754d907	{NUM:wItemQuantityChangeBuffer,1,2} {RAM:wStringBuffer1}{PLURAL}{BR}will cost {NUM:hMoneyTemp+1,2,4} BP.		
+data/text/common.asm:BTMartInsufficientFundsText#1	66ad8b0e36	I'm sorry, but you{BR}don't have enough{CONT}BP.		
+data/text/common.asm:BTMartBagFullText#1	1e2bfdb903	I'm sorry, but your{BR}Bag is full.		
+data/text/common.asm:BTMartComeAgainText#1	a9ac86599d	Please come back{BR}any time you want!		
+data/text/common.asm:_SlotsStartText#1	095a8ef1a4	Start!		
+data/text/common.asm:_SlotsNotEnoughCoinsText#1	55707ade5f	Not enough{BR}coins.		
+data/text/common.asm:_SlotsRanOutOfCoinsText#1	4ff2f56532	Darn… Ran out of{BR}coins…		
+data/text/common.asm:_SlotsPlayAgainText#1	596bc5178e	Play again?		
+data/text/common.asm:_SlotsLinedUpText#1	3e1cb50bed	lined up!{BR}Won {RAM:wStringBuffer2} coins!		
+data/text/common.asm:_SlotsDarnText#1	fc9ede3b48	Darn!		
+data/text/common.asm:_PhoneWrongNumberText#1	986e8d8a99	Huh? Sorry, wrong{BR}number!		
+data/text/common.asm:_PhoneClickText#1	4cc942122c	Click!		
+data/text/common.asm:_PhoneEllipseText#1	7653d5a99f	……		
+data/text/common.asm:_PhoneOutOfAreaText#1	32c8c5a5a3	That number is out{BR}of the area.		
+data/text/common.asm:_PhoneJustTalkToThemText#1	ee3ef9520a	Just go talk to{BR}that person!		
+data/text/common.asm:_PasswordAskResetText#1	2e40332423	Select Continue to{BR}set the time.		
+data/text/common.asm:_PasswordAskResetClockText#1	b890505976	Reset the clock?		
+data/text/common.asm:_ClearAllSaveDataText#1	94a7b93fda	Clear all save{BR}data?		
+data/text/common.asm:ResetInitialOptionsText#1	d65d2dad1f	Reset the initial{BR}game options?		
+data/text/common.asm:_LearnedMoveText#1	dec3c22d74	{RAM:wMonOrItemNameBuffer} learned{BR}{RAM:wStringBuffer2}!{SOUND:SFX_DEX_FANFARE_50_79}{WAIT}		
+data/text/common.asm:_MoveAskForgetText#1	c215ccc516	Which move should{NEXT}be forgotten?{PARA}		
+data/text/common.asm:_StopLearningMoveText#1	f63a1d28f1	Stop learning{BR}{RAM:wStringBuffer2}?		
+data/text/common.asm:_DidNotLearnMoveText#1	37e4b8a7ee	{RAM:wMonOrItemNameBuffer}{BR}did not learn{CONT}{RAM:wStringBuffer2}.		
+data/text/common.asm:_AskForgetMoveText#1	74a19a04e0	{RAM:wMonOrItemNameBuffer}{BR}wants to learn{CONT}{RAM:wStringBuffer2}!{PARA}Should it forget{BR}an old move for{CONT}{RAM:wStringBuffer2}?		
+data/text/common.asm:Text_MoveForgetCount#1	7dd6e75ab1	1, 2 and…{PAUSE}		
+data/text/common.asm:_MoveForgotText#1	fd3e069fb6	 Poof!{PAUSE}{PARA}{RAM:wMonOrItemNameBuffer} forgot{BR}{RAM:wStringBuffer1}.{PARA}And…		
+data/text/common.asm:_MoveCantForgetHMText#1	5488656197	HM moves can't be{BR}forgotten now.		
+data/text/common.asm:_CardFlipPlayWithThreeCoinsText#1	4545e3eeb1	Play with three{BR}coins?		
+data/text/common.asm:_CardFlipNotEnoughCoinsText#1	b1582ddb68	Not enough coins…		
+data/text/common.asm:_CardFlipChooseACardText#1	990acbe55c	Choose a card.		
+data/text/common.asm:_CardFlipPlaceYourBetText#1	5a94c5d284	Place your bet.		
+data/text/common.asm:_CardFlipPlayAgainText#1	305f0ae509	Want to play{BR}again?		
+data/text/common.asm:_CardFlipShuffledText#1	79a567a9f8	The cards have{BR}been shuffled.		
+data/text/common.asm:_CardFlipYeahText#1	77e8431a03	Yeah!		
+data/text/common.asm:_CardFlipDarnText#1	2ace8a2c26	Darn…		
+data/text/common.asm:_GearTodayText#1	23cbd5e043	{DAY}		
+data/text/common.asm:_GearEllipseText#1	7653d5a99f	……		
+data/text/common.asm:_GearOutOfServiceText#1	4d7fd730d0	You're out of the{BR}service area.		
+data/text/common.asm:_PokegearAskWhoCallText#1	b362e304d8	Whom do you want{BR}to call?		
+data/text/common.asm:_PokegearPressButtonText#1	87fb8e9120	Press any button{BR}to exit.		
+data/text/common.asm:_PokegearAskDeleteText#1	428f216218	Delete this stored{BR}phone number?		
+data/text/common.asm:_BuenaAskWhichPrizeText#1	4361f84d2d	You can cash in{BR}your saved points{PARA}for a lovely prize{BR}of your choice!{PARA}Which prize would{BR}you like?		
+data/text/common.asm:_BuenaIsThatRightText#1	ddc4425025	{RAM:wStringBuffer1}?{BR}Is that right?		
+data/text/common.asm:_BuenaHereYouGoText#1	a60580adf2	Here you go!		
+data/text/common.asm:_BuenaNotEnoughPointsText#1	3cc79b84c0	You don't have{BR}enough points.		
+data/text/common.asm:_BuenaNoRoomText#1	86489ba663	You have no room{BR}for it.		
+data/text/common.asm:_BuenaComeAgainText#1	484b4259be	Oh. Please come{BR}back again!		
+data/text/common.asm:_BallBrokeFreeText#1	e9109fc9d7	Oh no! The #mon{BR}broke free!		
+data/text/common.asm:_BallAppearedCaughtText#1	e022390138	Aww! It appeared{BR}to be caught!		
+data/text/common.asm:_BallAlmostHadItText#1	8a2a1e614e	Aargh!{BR}Almost had it!		
+data/text/common.asm:_BallSoCloseText#1	ee1da838d7	Shoot! It was so{BR}close too!		
+data/text/common.asm:Text_BallCaught#1	81abfd8bd0	Gotcha! {RAM:wEnemyMonNickname}{BR}was caught!{SOUND:SFX_CAUGHT_MON}		
+data/text/common.asm:Text_Waitbutton_2#1	8536bcfef2	{WAIT}		
+data/text/common.asm:_CurBoxFullText#1	b67d84925e	{RAM:wStringBuffer1} is full.		
+data/text/common.asm:_MonSentToPCText#1	b4d63d13cd	{RAM:wMonOrItemNameBuffer} was{BR}sent to {RAM:wStringBuffer1}.		
+data/text/common.asm:_NewDexDataText#1	693021f1b8	{RAM:wEnemyMonNickname}'s data{BR}was newly added to{CONT}the #dex.{SOUND:SFX_SLOT_MACHINE_START}{WAIT}		
+data/text/common.asm:_AskGiveNicknameText#1	65df888cea	Give a nickname to{BR}{RAM:wStringBuffer1}?		
+data/text/common.asm:_ItemHappinessRoseButStatFellText#1	e73e1ae4f9	{RAM:wStringBuffer1} became{BR}more friendly.{PARA}{RAM:wStringBuffer1}'s base{BR}{RAM:wStringBuffer2} fell!		
+data/text/common.asm:_ItemStatRoseText#1	af1f64baa4	{RAM:wStringBuffer1}'s{BR}{RAM:wStringBuffer2} rose.		
+data/text/common.asm:_ItemCantUseOnMonText#1	e83e970b17	That can't be used{BR}on this #mon.		
+data/text/common.asm:Text_RepelUsedEarlierIsStillInEffect#1	d9fe1ba8fa	The Repel used{BR}earlier is still{CONT}in effect.		
+data/text/common.asm:_BlueCardBalanceText#1	51f1a7d885	You now have{BR}{NUM:wBlueCardBalance,1,2} points.		
+data/text/common.asm:_CoinCaseCountText#1	d9ae5cc7ef	Coins:{BR}{NUM:wCoins,2,5}		
+data/text/common.asm:Text_RaiseThePPOfWhichMove#1	22caf5f3cd	Raise the PP of{BR}which move?		
+data/text/common.asm:Text_RestoreThePPOfWhichMove#1	aeef48022a	Restore the PP of{BR}which move?		
+data/text/common.asm:Text_PPIsMaxedOut#1	d95b259b39	{RAM:wStringBuffer2}'s PP{BR}is maxed out.		
+data/text/common.asm:Text_PPsIncreased#1	fccbe6a5a3	{RAM:wStringBuffer2}'s PP{BR}increased.		
+data/text/common.asm:Text_PPsMaximized#1	b7ace12063	{RAM:wStringBuffer2}'s PP{BR}maximized.		
+data/text/common.asm:_PPRestoredText#1	d8e619b23e	PP was restored.		
+data/text/common.asm:_ItemLooksBitterText#1	6826e0bcd0	It looks bitter…		
+data/text/common.asm:_ItemCantUseOnEggText#1	7c40b37ef4	That can't be used{BR}on an Egg.		
+data/text/common.asm:_ItemOakWarningText#1	b8adcc7b84	Oak: {PLAYER}!{BR}This isn't the{CONT}time to use that!		
+data/text/common.asm:_ItemWontHaveEffectText#1	d21a564aac	It won't have any{BR}effect.		
+data/text/common.asm:_BallBlockedText#1	1c352f15cf	The trainer{BR}blocked the Ball!		
+data/text/common.asm:_BallDontBeAThiefText#1	7b15c8a991	Don't be a thief!		
+data/text/common.asm:_BallStorageFullText#1	879c1b38ae	The storage system{BR}is full. That{CONT}can't be used now.		
+data/text/common.asm:_BallDatabaseFullText#1	e2cf31a6e6	The PC database is{BR}overtaxed. Please{CONT}save the game.		
+data/text/common.asm:Text_MonIsHiddenFromBall#1	b082e8aa96	The #mon can't{BR}be seen!		
+data/text/common.asm:Text_MonCantBeCaught#1	4fddee0183	The #mon can't{BR}be caught!		
+data/text/common.asm:_ItemUsedText#1	9a3d2df864	{PLAYER} used the{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:_KnowsMoveText#1	0a6d68b25b	{RAM:wStringBuffer1} knows{BR}{RAM:wStringBuffer2}.		
+data/text/common.asm:_MoveKnowsOneText#1	3bf337047e	That #mon knows{BR}only one move.		
+data/text/common.asm:_AskDeleteMoveText#1	17bcbb5029	Oh, make it forget{BR}{RAM:wStringBuffer1}?		
+data/text/common.asm:_DeleterForgotMoveText#1	21e093090c	Done! Your #mon{BR}forgot the move.		
+data/text/common.asm:_DeleterEggText#1	b3fb1d6116	An Egg doesn't{BR}know any moves!		
+data/text/common.asm:_DeleterNoComeAgainText#1	d7ea389022	No? Come visit me{BR}again.		
+data/text/common.asm:_DeleterAskWhichMoveText#1	edb9b21d96	Which move should{BR}it forget, then?		
+data/text/common.asm:_DeleterIntroText#1	086b0ce2f8	Um… Oh, yes, I'm{BR}the Move Deleter.{PARA}I can make #mon{BR}forget moves.{PARA}Shall I make a{BR}#mon forget?		
+data/text/common.asm:_DeleterAskWhichMonText#1	6fd6a19ca8	Which #mon?		
+data/text/common.asm:Text_DSTIsThatOK#1	ab9c8fa58b	 DST,{BR}is that OK?		
+data/text/common.asm:_TimeAskOkayText#1	82fc633f8e	,{BR}is that OK?		
+data/text/common.asm:_TimesetAskDSTText#1	ac63874a3f	Do you want to{BR}switch to Daylight{CONT}Saving Time?		
+data/text/common.asm:_TimesetDSTText#1	17bf28b008	I set the clock{BR}forward by one{CONT}hour.		
+data/text/common.asm:_TimesetAskNotDSTText#1	938b68c92f	Is Daylight Saving{BR}Time over?		
+data/text/common.asm:_TimesetNotDSTText#1	c5f742f87c	I put the clock{BR}back one hour.		
+data/text/common.asm:_TimesetAskAdjustDSTText#1	28f7bae7dc	Do you want to{BR}adjust your clock{PARA}for Daylight{BR}Saving Time?		
+data/text/common.asm:_MomLostGearBookletText#1	42a0e0d5f0	I lost the in-{BR}struction booklet{CONT}for the #gear.{PARA}Come back again in{BR}a while.		
+data/text/common.asm:WonderTradeQuestionText#1	bdba3b4a2d	Would you like to{BR}trade?		
+data/text/common.asm:WonderTradePromptText#1	5ee07c6e8d	Which #mon do{BR}you want to trade?		
+data/text/common.asm:WonderTradeCantTradeSpikyEaredPichuText#1	afb97ebf4f	This Pichu appears{BR}to have traveled{CONT}through time.{PARA}It would be risky{BR}to transfer it,{PARA}so it's best for{BR}Pichu to stay{CONT}where it is.		
+data/text/common.asm:WonderTradeConfirmText#1	83547d983a	Offer to trade{BR}{RAM:wStringBuffer1}?		
+data/text/common.asm:WonderTradeSetupText#1	445f6794a8	Searching for a{BR}trade partner…		
+data/text/common.asm:WonderTradeReadyText#1	70c1f39b03	A trade partner{BR}has been found.		
+data/text/common.asm:SilphMartIntroText#1	837060b159	Employees like me{BR}have access to{CONT}company swag!{PARA}Want to buy some?		
+data/text/common.asm:SilphMartComeAgainText#1	424bff0e74	Come again! I{BR}could use the{CONT}side income.		
+data/text/common.asm:AdventurerMartIntroText#1	424b2f9e71	I picked up some{BR}rare items abroad!		
+data/text/common.asm:AdventurerMartComeAgainText#1	382da88339	Come by again!		
+data/text/common.asm:InformalMartIntroText#1	0e12905232	What's up? Need{BR}some supplies?		
+data/text/common.asm:BazaarMartIntroText#1	7ab77f289f	Come take a look{BR}at my wares!		
+data/text/common.asm:AlreadyHaveTMText#1	3f9026205f	You already have{BR}that TM.		
+data/text/common.asm:MartPremierBallText#1	beab9e76d8	You also get a{BR}Premier Ball as{SOUND:SFX_TRANSACTION}{CONT}an added bonus.		
+data/text/common.asm:ItemCantBeSelectedText#1	e4e720e2ac	That item can't be{BR}selected.		
+data/text/common.asm:AlreadyInThatBallTextData#1	97b88149bc	Your #mon is in{BR}that Ball already.		
+data/text/common.asm:CantChangeTradedMonBallTextData#1	429b05234b	You can't change{BR}the Ball a traded{CONT}#mon is in.		
