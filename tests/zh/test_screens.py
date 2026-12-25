@@ -279,3 +279,46 @@ def test_summary_in_battle(talk):
     r.wait(200)
     assert_text(r, 0, 1, "阿柏蛇", 6)
     assert_text(r, 11, 8, "火球鼠", 5)
+
+
+def moves(*names):
+    lines = (ROOT / "constants/move_constants.asm").read_text().split("\n")
+    consts = [line.split()[1] for line in lines if line.split()[:1] == ["const"]]
+    return [consts.index(name) for name in names]
+
+
+def test_forget_a_move(talk):
+    r = talk.r
+    talk.give(CYNDAQUIL, 12)
+    r.write("wPartyMon1Moves", moves("TACKLE", "LEER", "SMOKESCREEN", "EMBER"))
+    r.press("start")
+    r.wait(60)
+    r.press("down")
+    r.press("a")
+    r.wait(150)
+    r.press("right", 3)
+    r.wait(60)
+    r.press("down", 2)  # TM03
+    r.wait(60)
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    r.wait(150)
+    for _ in range(12):
+        if same(r, 2, 5, "瞪眼", 4):
+            break
+        r.press("a")
+        r.wait(60)
+    assert_text(r, 5, 1, "火球鼠", 5)
+    for i, name in enumerate(("撞击", "瞪眼", "烟幕", "火花")):
+        assert_line(r, 2, 20 + 16 * i, name, 8)  # the icon's feet reach into the empty rows above
+    assert_text(r, 1, 14, "用整个身体撞向对手。", 17)
+    r.press("down", 4)
+    r.wait(60)
+    assert_text(r, 2, 9, "咒术", 8)
+    assert_text(r, 1, 14, "幽灵属性的宝可梦使用时，\n效果会不同。", 18)
+    r.press("up")
+    r.wait(30)
+    r.press("a")
+    r.wait(100)
+    assert_text(r, 3, 1, "火球鼠", 6)

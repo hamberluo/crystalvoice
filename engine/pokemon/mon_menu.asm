@@ -1457,12 +1457,33 @@ SetUpMoveScreenBG:
 	ld a, [wTempMonForm]
 	ld [wCurForm], a
 	farcall LoadMoveMenuMonMini
+if DEF(ZH)
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+	; the name; bank 0 keeps the level
+	hlcoord 5, 0, wAttrmap
+	lb bc, 2, 9
+	ld a, BG_BANK1 | PAL_BG_TEXT
+	call FillBoxWithByte
+endc
 	hlcoord 0, 1
 	lb bc, 9, 18
 	call Textbox
 	hlcoord 0, 11
 	lb bc, 5, 18
 	call Textbox
+if DEF(ZH)
+	; signs that are only in bank 0
+	hlcoord 15, 1, wAttrmap
+	lb bc, 1, 3
+	ld a, PAL_BG_TEXT
+	call FillBoxWithByte
+	hlcoord 10, 2, wAttrmap
+	lb bc, 9, 3
+	ld a, PAL_BG_TEXT
+	call FillBoxWithByte
+endc
 	hlcoord 2, 0
 	lb bc, 2, 3
 	call ClearBox
@@ -1549,7 +1570,11 @@ MoveScreen_ListMoves:
 
 .got_pp
 	; Now we have things set up correctly
+if DEF(ZH)
+	hlcoord 10, 3
+else
 	hlcoord 10, 4
+endc
 	farcall ListMovePP
 	hlcoord 1, 12, wAttrmap
 	ld bc, 6
@@ -1562,6 +1587,15 @@ MoveScreen_ListMovesFast:
 	hlcoord 0, 11
 	lb bc, 5, 18
 	call Textbox
+if DEF(ZH)
+	; the icons and the P
+	hlcoord 1, 12, wAttrmap
+	ld bc, 6
+	xor a
+	rst ByteFill
+	ld a, PAL_BG_TEXT
+	ldcoord_a 13, 12, wAttrmap
+endc
 	ld hl, wTempMonMoves
 	ld a, [wMoveScreenCursor]
 	ld c, a
