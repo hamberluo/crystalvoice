@@ -1,28 +1,28 @@
 key	en_hash	en	zh	note
-maps/Route31.asm:TrainerCooltrainermFinch.AfterText2#1	7bb010f88d	You saw the effect{BR}of an Air Balloon{CONT}in our battle.{PARA}You may find other{BR}trainers like me{CONT}wandering Johto.{PARA}Searching for{BR}strength.{PARA}You would do well{BR}to challenge them!		
-maps/Route31.asm:TrainerCooltrainermFinch.IntroText#1	f65b16306a	I am a trainer who{BR}uses Air Balloons{CONT}in battle.{PARA}I want to be{BR}swayed by your{CONT}strength…{PARA}If you can defeat{BR}every trainer on{CONT}Route 30 and 31,{CONT}then come face me.		
-maps/Route31.asm:TrainerCooltrainermFinch.QuestionText#1	d8e6c8e985	So you've defeated{BR}all of the train-{CONT}ers here!{PARA}Then you're fit to{BR}challenge me!{PARA}Shall we battle?		
-maps/Route31.asm:TrainerCooltrainermFinch.RefusedText#1	ec38d073cf	You don't want to{BR}test your strength{CONT}with mine?{PARA}I'll give you my{BR}signature item if{CONT}you win…		
-maps/Route31.asm:TrainerCooltrainermFinch.SeenText#1	af3348fdd7	Well met! I will{BR}stand before you{PARA}as an Air Balloon{BR}user!		
-maps/Route31.asm:TrainerCooltrainermFinch.BeatenText#1	d23bff54d9	You've brought me{BR}to the ground…		
-maps/Route31.asm:TrainerCooltrainermFinch.AfterText1#1	3b36c52117	A fine battle!{BR}You are a rising{PARA}star among train-{BR}ers!{PARA}Here is proof of{BR}our battle.{CONT}An Air Balloon!{PARA}Take it, my{BR}strong friend!		
-maps/Route31.asm:Route31MailRecipientScript#1	dfc1104da9	…Hnuurg… Huh?{PARA}I walked too far{BR}today looking for{CONT}#mon.{PARA}My feet hurt and{BR}I'm sleepy…{PARA}If I were a wild{BR}#mon, I'd be{CONT}easy to catch…{PARA}…Zzzz…		
-maps/Route31.asm:Route31MailRecipientScript.TutorRefused#1	c9b405e249	OK then…		
-maps/Route31.asm:Route31MailRecipientScript.NoSilverLeaf#1	0fb47b8821	You don't have a{BR}Silver Leaf,{CONT}though…		
-maps/Route31.asm:Route31MailRecipientScript.TeachMove#1	15ea404a6a	There! Now your{BR}#mon knows{CONT}Sleep Talk!		
-maps/Route31.asm:Route31MailRecipientScript.WrongMail#1	cd1da70e0a	This Mail isn't{BR}for me.		
-maps/Route31.asm:Route31MailRecipientScript.NoMail#1	4fc68c0b85	Why is this #-{BR}mon so special?{PARA}It doesn't have{BR}any Mail.		
-maps/Route31.asm:Route31MailRecipientScript.Refused#1	ad82184c8d	What? You don't{BR}want anything?		
-maps/Route31.asm:Route31MailRecipientScript.LastMon#1	d1d2ce94a8	If I take that{BR}#mon from you,{PARA}what are you going{BR}to use in battle?		
-maps/Route31.asm:Bug_catcherWade1SeenText#1	d2c5324006	I caught a bunch{BR}of #mon. Let me{CONT}battle with you!		
-maps/Route31.asm:Bug_catcherWade1BeatenText#1	c88b6653ef	Awwwww…		
-maps/Route31.asm:Bug_catcherWade1AfterText#1	289dfe6680	You can catch{BR}#mon even if{PARA}you have six with{BR}you.{PARA}If you catch one,{BR}it'll go to your{CONT}Box automatically.		
-maps/Route31.asm:Text_Route31SleepyManGotMail#1	c82d9a76df	…Zzzz… Huh?{PARA}What's that? You{BR}have Mail for me?		
-maps/Route31.asm:Text_Route31HandOverMailMon#1	ba23f7333b	{PLAYER} handed{BR}over the #mon{CONT}holding the Mail.		
-maps/Route31.asm:Text_Route31ReadingMail#1	b0ab16b03e	Let's see…{PARA}…Dark Cave leads{BR}to another road…{PARA}That's good to{BR}know.{PARA}Thanks for bring-{BR}ing this to me.{PARA}My friend's a good{BR}guy, and you're{CONT}swell too!{PARA}I'd like to do{BR}something good in{CONT}return!		
-maps/Route31.asm:Text_Route31TutorSleepTalk#1	00f6e66143	For just one{BR}Silver Leaf,{PARA}I can teach your{BR}#mon to talk{CONT}in their sleep!		
-maps/Route31.asm:Text_Route31TutorQuestion#1	7b98f958a2	Should I teach{BR}your #mon{CONT}Sleep Talk?		
-maps/Route31.asm:Route31YoungsterText#1	adf102b348	I found a good{BR}#mon in Dark{CONT}Cave.{PARA}I'm going to raise{BR}it to take on{CONT}Falkner.{PARA}He's the leader of{BR}Violet City's Gym.		
-maps/Route31.asm:Route31SignText#1	9b22d92220	Route 31{PARA}Violet City -{BR}Cherrygrove City		
-maps/Route31.asm:DarkCaveSignText#1	ec96a67f36	Dark Cave		
-maps/Route31.asm:Route31AdvancedTipsSignText#1	89c236205d	Advanced Tips!{PARA}Press Start in{BR}the Bag to sort{CONT}an item pocket!		
+maps/Route31.asm:TrainerCooltrainermFinch.AfterText2#1	7bb010f88d	You saw the effect{BR}of an Air Balloon{CONT}in our battle.{PARA}You may find other{BR}trainers like me{CONT}wandering Johto.{PARA}Searching for{BR}strength.{PARA}You would do well{BR}to challenge them!	刚才的对战里，你见识到气球的效果了吧。{PARA}你还会在城都各地，遇到像我这样四处游历的训练家。{PARA}他们都在追求更强的力量。{PARA}去挑战他们，对你大有好处！	
+maps/Route31.asm:TrainerCooltrainermFinch.IntroText#1	f65b16306a	I am a trainer who{BR}uses Air Balloons{CONT}in battle.{PARA}I want to be{BR}swayed by your{CONT}strength…{PARA}If you can defeat{BR}every trainer on{CONT}Route 30 and 31,{CONT}then come face me.	我是在对战中使用气球的训练家。{PARA}我想被你的强大打动……{PARA}打败30号道路和31号道路上所有的训练家，再来挑战我吧。	
+maps/Route31.asm:TrainerCooltrainermFinch.QuestionText#1	d8e6c8e985	So you've defeated{BR}all of the train-{CONT}ers here!{PARA}Then you're fit to{BR}challenge me!{PARA}Shall we battle?	看来，你把这里的训练家全都打败了！{PARA}那么，你有资格挑战我了！{PARA}要对战吗？	
+maps/Route31.asm:TrainerCooltrainermFinch.RefusedText#1	ec38d073cf	You don't want to{BR}test your strength{CONT}with mine?{PARA}I'll give you my{BR}signature item if{CONT}you win…	你不想跟我比试比试吗？{PARA}要是你赢了，我就把我的招牌道具送给你……	
+maps/Route31.asm:TrainerCooltrainermFinch.SeenText#1	af3348fdd7	Well met! I will{BR}stand before you{PARA}as an Air Balloon{BR}user!	幸会！我以气球使用者的身份，站在你的面前！	
+maps/Route31.asm:TrainerCooltrainermFinch.BeatenText#1	d23bff54d9	You've brought me{BR}to the ground…	你把我拉回了地面……	
+maps/Route31.asm:TrainerCooltrainermFinch.AfterText1#1	3b36c52117	A fine battle!{BR}You are a rising{PARA}star among train-{BR}ers!{PARA}Here is proof of{BR}our battle.{CONT}An Air Balloon!{PARA}Take it, my{BR}strong friend!	打得真好！你是训练家中冉冉升起的新星！{PARA}这是我们对战过的证明。一个气球！{PARA}收下吧，强大的朋友！	
+maps/Route31.asm:Route31MailRecipientScript#1	dfc1104da9	…Hnuurg… Huh?{PARA}I walked too far{BR}today looking for{CONT}#mon.{PARA}My feet hurt and{BR}I'm sleepy…{PARA}If I were a wild{BR}#mon, I'd be{CONT}easy to catch…{PARA}…Zzzz…	……呼噜……嗯？{PARA}今天到处找宝可梦，走得太远了。{PARA}脚好疼，又好困……{PARA}要是我是野生宝可梦，肯定很容易被捉到……{PARA}……呼……	
+maps/Route31.asm:Route31MailRecipientScript.TutorRefused#1	c9b405e249	OK then…	那好吧……	
+maps/Route31.asm:Route31MailRecipientScript.NoSilverLeaf#1	0fb47b8821	You don't have a{BR}Silver Leaf,{CONT}though…	可是，你没有银色叶子啊……	
+maps/Route31.asm:Route31MailRecipientScript.TeachMove#1	15ea404a6a	There! Now your{BR}#mon knows{CONT}Sleep Talk!	好了！你的宝可梦学会梦话了！	
+maps/Route31.asm:Route31MailRecipientScript.WrongMail#1	cd1da70e0a	This Mail isn't{BR}for me.	这封邮件不是给我的。	
+maps/Route31.asm:Route31MailRecipientScript.NoMail#1	4fc68c0b85	Why is this #-{BR}mon so special?{PARA}It doesn't have{BR}any Mail.	这只宝可梦有什么特别的吗？{PARA}它没有带着邮件啊。	
+maps/Route31.asm:Route31MailRecipientScript.Refused#1	ad82184c8d	What? You don't{BR}want anything?	什么？你什么都不要吗？	
+maps/Route31.asm:Route31MailRecipientScript.LastMon#1	d1d2ce94a8	If I take that{BR}#mon from you,{PARA}what are you going{BR}to use in battle?	要是我收下这只宝可梦，{PARA}你用什么来对战呢？	
+maps/Route31.asm:Bug_catcherWade1SeenText#1	d2c5324006	I caught a bunch{BR}of #mon. Let me{CONT}battle with you!	我捉了一大堆宝可梦！来跟我对战吧！	
+maps/Route31.asm:Bug_catcherWade1BeatenText#1	c88b6653ef	Awwwww…	呜哇……	
+maps/Route31.asm:Bug_catcherWade1AfterText#1	289dfe6680	You can catch{BR}#mon even if{PARA}you have six with{BR}you.{PARA}If you catch one,{BR}it'll go to your{CONT}Box automatically.	就算身边已经带了六只，还是可以捉宝可梦。{PARA}捉到以后，会自动送进盒子里。	
+maps/Route31.asm:Text_Route31SleepyManGotMail#1	c82d9a76df	…Zzzz… Huh?{PARA}What's that? You{BR}have Mail for me?	……呼……嗯？{PARA}那是什么？有我的邮件？	
+maps/Route31.asm:Text_Route31HandOverMailMon#1	ba23f7333b	{PLAYER} handed{BR}over the #mon{CONT}holding the Mail.	{PLAYER}把带着邮件的宝可梦交给了对方。	
+maps/Route31.asm:Text_Route31ReadingMail#1	b0ab16b03e	Let's see…{PARA}…Dark Cave leads{BR}to another road…{PARA}That's good to{BR}know.{PARA}Thanks for bring-{BR}ing this to me.{PARA}My friend's a good{BR}guy, and you're{CONT}swell too!{PARA}I'd like to do{BR}something good in{CONT}return!	我看看……{PARA}……黑暗穴通往另一条路……{PARA}这可真是个好消息。{PARA}谢谢你给我送来。{PARA}我朋友是个好人，你也很棒！{PARA}我也想好好报答你！	
+maps/Route31.asm:Text_Route31TutorSleepTalk#1	00f6e66143	For just one{BR}Silver Leaf,{PARA}I can teach your{BR}#mon to talk{CONT}in their sleep!	只要一片银色叶子，{PARA}我就能教你的宝可梦在睡觉时说梦话！	
+maps/Route31.asm:Text_Route31TutorQuestion#1	7b98f958a2	Should I teach{BR}your #mon{CONT}Sleep Talk?	要让你的宝可梦学习梦话吗？	
+maps/Route31.asm:Route31YoungsterText#1	adf102b348	I found a good{BR}#mon in Dark{CONT}Cave.{PARA}I'm going to raise{BR}it to take on{CONT}Falkner.{PARA}He's the leader of{BR}Violet City's Gym.	我在黑暗穴里找到了一只好宝可梦。{PARA}我要好好培育它，去挑战阿速。{PARA}他是桔梗市的道馆馆主。	
+maps/Route31.asm:Route31SignText#1	9b22d92220	Route 31{PARA}Violet City -{BR}Cherrygrove City	31号道路{PARA}桔梗市～吉花市	
+maps/Route31.asm:DarkCaveSignText#1	ec96a67f36	Dark Cave	黑暗穴	
+maps/Route31.asm:Route31AdvancedTipsSignText#1	89c236205d	Advanced Tips!{PARA}Press Start in{BR}the Bag to sort{CONT}an item pocket!	进阶小知识！{PARA}在包包里按Start键，可以整理道具！	

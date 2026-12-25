@@ -1,20 +1,20 @@
 key	en_hash	en	zh	note
-maps/SproutTower3F.asm:ElderLiScript#1	056bffceb0	Flash illuminates{BR}even the darkest{CONT}of all places.{PARA}You need not teach{BR}it to your #mon{PARA}unless you wish{BR}to use Flash in{CONT}battle.{PARA}Simply press A in{BR}the darkness, and{PARA}if any of your{BR}#mon can use{CONT}Flash, they will.		
-maps/SproutTower3F.asm:GenericTrainerSageJin#1	208d09743d	As #mon grow{BR}stronger, so does{CONT}the trainer.{PARA}No, wait. As the{BR}trainer grows{PARA}stronger, so do{BR}the #mon.		
-maps/SproutTower3F.asm:GenericTrainerSageTroy#1	d0efe50d54	It is not far to{BR}the Elder.		
-maps/SproutTower3F.asm:GenericTrainerSageNeal#1	61bc7b1e17	Let there be light{BR}on your journey.		
-maps/SproutTower3F.asm:SproutTowerElderLecturesRivalText#1	874f1bcef1	Elder: You are in-{BR}deed skilled as a{CONT}trainer.{PARA}As promised, here{BR}is your TM.{PARA}But let me say{BR}this: You should{PARA}treat your{BR}#mon better.{PARA}The way you battle{BR}is far too harsh.{PARA}#mon are not{BR}tools of war…		
-maps/SproutTower3F.asm:SproutTowerRivalOnlyCareAboutStrongText#1	261e499f0e	…{BR}…Humph!{PARA}He claims to be{BR}the Elder but{CONT}he's weak.{PARA}It stands to{BR}reason.{PARA}I'd never lose to{BR}fools who babble{PARA}about being nice{BR}to #mon.{PARA}I only care about{BR}strong #mon{CONT}that can win.{PARA}I really couldn't{BR}care less about{CONT}weak #mon.		
-maps/SproutTower3F.asm:SproutTowerRivalUsedEscapeRopeText#1	60c3ab79c1	{RIVAL} used an{BR}Escape Rope!		
-maps/SproutTower3F.asm:SageLiSeenText#1	df8e0207eb	So good of you to{BR}come here!{PARA}Sprout Tower is a{BR}place of training.{PARA}People and #mon{BR}test their bonds{PARA}to build a bright{BR}future together.{PARA}I am the final{BR}test.{PARA}Allow me to check{BR}the ties between{PARA}your #mon and{BR}you!		
-maps/SproutTower3F.asm:SageLiBeatenText#1	32004204cd	Ah, excellent!		
-maps/SproutTower3F.asm:SageLiTakeThisFlashText#1	09f378d21f	You and your #-{BR}mon should have{PARA}no problem using{BR}this move.{PARA}Take this Flash{BR}TM.		
-maps/SproutTower3F.asm:SageLiAfterBattleText#1	d8d6936da9	I hope you learn{BR}and grow from your{CONT}journey.		
-maps/SproutTower3F.asm:SageJinSeenText#1	67b1bda692	I train to find{BR}enlightenment in{CONT}#mon!		
-maps/SproutTower3F.asm:SageJinBeatenText#1	305582de90	My training is{BR}incomplete…		
-maps/SproutTower3F.asm:SageTroySeenText#1	9ac47c412c	Let me see how{BR}much you trust{CONT}your #mon.		
-maps/SproutTower3F.asm:SageTroyBeatenText#1	3744eccc0c	Yes, your trust is{BR}real!		
-maps/SproutTower3F.asm:SageNealSeenText#1	9b59b737da	The Elder's TM{BR}lights even pitch-{CONT}black darkness.		
-maps/SproutTower3F.asm:SageNealBeatenText#1	394ed5a53c	It is my head that{BR}is bright!		
-maps/SproutTower3F.asm:SproutTower3FPaintingText#1	c2e4329b1a	It's a powerful{BR}painting of a{CONT}Bellsprout.		
-maps/SproutTower3F.asm:SproutTower3FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.		
+maps/SproutTower3F.asm:ElderLiScript#1	056bffceb0	Flash illuminates{BR}even the darkest{CONT}of all places.{PARA}You need not teach{BR}it to your #mon{PARA}unless you wish{BR}to use Flash in{CONT}battle.{PARA}Simply press A in{BR}the darkness, and{PARA}if any of your{BR}#mon can use{CONT}Flash, they will.	闪光能照亮最黑暗的地方。{PARA}不想在对战中使用，就不必教给宝可梦。{PARA}在黑暗中按A键，{PARA}只要身边有宝可梦能学会闪光，它就会替你照亮四周。	
+maps/SproutTower3F.asm:GenericTrainerSageJin#1	208d09743d	As #mon grow{BR}stronger, so does{CONT}the trainer.{PARA}No, wait. As the{BR}trainer grows{PARA}stronger, so do{BR}the #mon.	宝可梦变强了，训练家也会变强。{PARA}不，等等。是训练家变强了，宝可梦也会变强。	
+maps/SproutTower3F.asm:GenericTrainerSageTroy#1	d0efe50d54	It is not far to{BR}the Elder.	离长老不远了。	
+maps/SproutTower3F.asm:GenericTrainerSageNeal#1	61bc7b1e17	Let there be light{BR}on your journey.	愿光明伴随你的旅途。	
+maps/SproutTower3F.asm:SproutTowerElderLecturesRivalText#1	874f1bcef1	Elder: You are in-{BR}deed skilled as a{CONT}trainer.{PARA}As promised, here{BR}is your TM.{PARA}But let me say{BR}this: You should{PARA}treat your{BR}#mon better.{PARA}The way you battle{BR}is far too harsh.{PARA}#mon are not{BR}tools of war…	长老：你这个训练家，确实有本事。{PARA}按照约定，这个招式学习器给你。{PARA}不过，有句话我要说：你应该对宝可梦更好一些。{PARA}你的对战方式，实在太粗暴了。{PARA}宝可梦不是战斗的工具……	
+maps/SproutTower3F.asm:SproutTowerRivalOnlyCareAboutStrongText#1	261e499f0e	…{BR}…Humph!{PARA}He claims to be{BR}the Elder but{CONT}he's weak.{PARA}It stands to{BR}reason.{PARA}I'd never lose to{BR}fools who babble{PARA}about being nice{BR}to #mon.{PARA}I only care about{BR}strong #mon{CONT}that can win.{PARA}I really couldn't{BR}care less about{CONT}weak #mon.	…………哼！{PARA}自称是什么长老，结果这么弱。{PARA}这也难怪。{PARA}我怎么可能输给满口善待宝可梦的蠢货。{PARA}我只在乎能赢的强大宝可梦。{PARA}弱小的宝可梦，我根本不放在眼里。	
+maps/SproutTower3F.asm:SproutTowerRivalUsedEscapeRopeText#1	60c3ab79c1	{RIVAL} used an{BR}Escape Rope!	{RIVAL}使用了离洞绳！	
+maps/SproutTower3F.asm:SageLiSeenText#1	df8e0207eb	So good of you to{BR}come here!{PARA}Sprout Tower is a{BR}place of training.{PARA}People and #mon{BR}test their bonds{PARA}to build a bright{BR}future together.{PARA}I am the final{BR}test.{PARA}Allow me to check{BR}the ties between{PARA}your #mon and{BR}you!	欢迎你来到这里！{PARA}喇叭芽之塔是修行之地。{PARA}人与宝可梦在此考验彼此的羁绊，一同开创光明的未来。{PARA}我就是最后的考验。{PARA}让我来看看，你和你的宝可梦之间的羁绊！	
+maps/SproutTower3F.asm:SageLiBeatenText#1	32004204cd	Ah, excellent!	啊，精彩！	
+maps/SproutTower3F.asm:SageLiTakeThisFlashText#1	09f378d21f	You and your #-{BR}mon should have{PARA}no problem using{BR}this move.{PARA}Take this Flash{BR}TM.	你和你的宝可梦，一定能用好这个招式。{PARA}收下这个闪光的招式学习器吧。	
+maps/SproutTower3F.asm:SageLiAfterBattleText#1	d8d6936da9	I hope you learn{BR}and grow from your{CONT}journey.	愿你在旅途中不断学习，不断成长。	
+maps/SproutTower3F.asm:SageJinSeenText#1	67b1bda692	I train to find{BR}enlightenment in{CONT}#mon!	我在修行，想从宝可梦身上找到开悟之道！	
+maps/SproutTower3F.asm:SageJinBeatenText#1	305582de90	My training is{BR}incomplete…	我的修行还不够……	
+maps/SproutTower3F.asm:SageTroySeenText#1	9ac47c412c	Let me see how{BR}much you trust{CONT}your #mon.	让我看看，你有多信任你的宝可梦。	
+maps/SproutTower3F.asm:SageTroyBeatenText#1	3744eccc0c	Yes, your trust is{BR}real!	没错，你的信任是真的！	
+maps/SproutTower3F.asm:SageNealSeenText#1	9b59b737da	The Elder's TM{BR}lights even pitch-{CONT}black darkness.	长老的招式学习器，能照亮伸手不见五指的黑暗。	
+maps/SproutTower3F.asm:SageNealBeatenText#1	394ed5a53c	It is my head that{BR}is bright!	亮堂堂的，是我的脑袋！	
+maps/SproutTower3F.asm:SproutTower3FPaintingText#1	c2e4329b1a	It's a powerful{BR}painting of a{CONT}Bellsprout.	是一幅气势十足的喇叭芽画像。	
+maps/SproutTower3F.asm:SproutTower3FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.	是一尊宝可梦雕像……{PARA}看起来非常气派。	

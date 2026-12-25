@@ -22,7 +22,7 @@ class Talk:
             assert r.read(symbol)[0] == target
         r.press("up")
         bank, addr = r.symbols["PokemonJournalProfElmScript"]
-        addr += r.read_at(bank, addr, 16).index(0x5D)  # the text's first byte, <CTXT>
+        addr += 4  # past setflag and jumpthistext
         self.far = bytes([0x08, TEXT[1] >> 8 | 0x80, TEXT[1] & 0xFF, TEXT[0]])  # text_farend
         r.write_at(bank, addr, self.far)
 

@@ -1,351 +1,351 @@
 key	en_hash	en	zh	note
-data/text/battle.asm:LinkBattleErrorText#1	acbcbda804	There was a link{BR}error.{PARA}The game will now{BR}be reset.		
-data/text/battle.asm:BattleText_PlayerPickedUpPayDayMoney#1	a10a09bc6b	{PLAYER} picked up{BR}¥{NUM:wPayDayMoney,3,6}!		
-data/text/battle.asm:WildPokemonAppearedText#1	0e7d5fb6ca	A wild 		
-data/text/battle.asm:LegendaryAppearedText#1	7c38168ea2	{RAM:wEnemyMonNickname}{BR}appeared!		
-data/text/battle.asm:GhostAppearedText#1	57ddf62ed1	A Ghost{BR}appeared!		
-data/text/battle.asm:SilphScopeRevealText#1	a35cd84af4	SilphScope2{BR}unveiled the{CONT}Ghost's identity!		
-data/text/battle.asm:HookedPokemonAttackedText#1	5f98441892	The hooked{BR}{RAM:wEnemyMonNickname}{CONT}attacked!		
-data/text/battle.asm:PokemonFellFromTreeText#1	f9be99af3a	{RAM:wEnemyMonNickname} fell{BR}out of the tree!		
-data/text/battle.asm:WantsToBattleText#1	707df5ba85	{ENEMY}{BR}wants to battle!		
-data/text/battle.asm:WantToBattleText#1	ee981ad9ef	{ENEMY}{BR}want to battle!		
-data/text/battle.asm:BattleText_WildFled#1	ae18477cde	Wild 		
-data/text/battle.asm:BattleText_LegendaryFled#1	22c8b429ba	{RAM:wEnemyMonNickname}{BR}fled!		
-data/text/battle.asm:BattleText_EnemyFled#1	708e87915a	The foe {RAM:wEnemyMonNickname}{BR}fled!		
-data/text/battle.asm:BattleText_EnemyCantEscape#1	e77b45e61c	{USER}{BR}can't escape!		
-data/text/battle.asm:DealtXDamageText#1	1c1a8cc0c1	Dealt {NUM:wCurDamage,2,5} dmg{BR}before roll.		
-data/text/battle.asm:HurtByPoisonText#1	cdd53b4a70	{USER} is{BR}hurt by poison!		
-data/text/battle.asm:HurtByBurnText#1	bdb3087985	{USER} is{BR}hurt by its burn!		
-data/text/battle.asm:LeechSeedSapsText#1	e57ec1a1d3	Leech Seed saps{BR}{USER}!		
-data/text/battle.asm:HurtByCurseText#1	af55bae1a0	{USER} is{BR}hurt by the curse!		
-data/text/battle.asm:SandstormHitsText#1	e44c0edb0a	{USER} is{BR}buffeted by{CONT}the sandstorm!		
-data/text/battle.asm:HailHitsText#1	f6f24817b8	{USER} is{BR}buffeted by{CONT}the hail!		
-data/text/battle.asm:PerishCountText#1	011e22a1cc	{USER}'s{BR}Perish count is {NUM:wTextDecimalByte,1,1}!		
-data/text/battle.asm:BattleText_UserLostSomeOfItsHP#1	b038c9e118	{USER}{BR}lost some of its{CONT}HP!		
-data/text/battle.asm:BattleText_PickedUpItem#1	10488cdab5	{USER} picked{BR}up {RAM:wStringBuffer2}.		
-data/text/battle.asm:BattleText_UserRecoveredWithItem#1	066df50ec5	{USER}{BR}recovered with{CONT}{RAM:wStringBuffer1}.		
-data/text/battle.asm:BattleText_UserAteItem#1	31a2ea1807	{USER}{BR}ate {RAM:wStringBuffer1}!		
-data/text/battle.asm:BattleText_UserHurtByItem#1	0b6b7d6756	{USER}{BR}was hurt by{CONT}{RAM:wStringBuffer1}.		
-data/text/battle.asm:BattleText_UserItemLetItMoveFirst#1	a6819d0649	{USER}'s{BR}{RAM:wStringBuffer1} let{CONT}it move first.		
-data/text/battle.asm:BattleText_UserRecoveredPPUsing#1	056085fa93	{USER}{BR}restored PP of{CONT}{RAM:wStringBuffer2} using{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:BrokeLightScreenText#1	ed5a2169c1	{USER}{BR}broke the target's{CONT}Light Screen!		
-data/text/battle.asm:BrokeReflectText#1	5c019f6726	{USER}{BR}broke the target's{CONT}Reflect!		
-data/text/battle.asm:BattleText_ItemLowered#1	7685e5bdfc	The {RAM:wStringBuffer1}{BR}lowered{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_ItemHarshlyLowered#1	4e522954ba	The {RAM:wStringBuffer1}{BR}sharply lowered{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_ItemSeverelyLowered#1	53a3851da3	The {RAM:wStringBuffer1}{BR}severely lowered{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_ItemRaised#1	840d4291d4	The {RAM:wStringBuffer1}{BR}raised{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_ItemSharplyRaised#1	c7447c174a	The {RAM:wStringBuffer1}{BR}sharply raised{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_ItemDrasticallyRaised#1	3d9681ac3a	The {RAM:wStringBuffer1}{BR}drastically raised{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_ItemRaisedCrit#1	6ee5d8a8e2	{USER}{BR}used {RAM:wStringBuffer1}{CONT}to get pumped!		
-data/text/battle.asm:BattleText_MegaSolCharged#1	ea12df98fa	{USER}{BR}was charged up!		
-data/text/battle.asm:BattleText_UserChargedWithItem#1	8bb18add72	{USER}{BR}became charged{CONT}using {RAM:wStringBuffer1}!		
-data/text/battle.asm:BattleText_UsersFutureSightMissed#1	a13f822d2a	The Future Sight{BR}arrived!{PARA}But it failed!		
-data/text/battle.asm:BattleText_TargetWasHitByFutureSight#1	81a5c2662f	{TARGET}{BR}took the{CONT}Future Sight!		
-data/text/battle.asm:BattleText_MistFaded#1	01378995a6	{RAM:wStringBuffer1} #mon's{BR}mist faded!		
-data/text/battle.asm:BattleText_SafeguardFaded#1	71d18cc9ee	{RAM:wStringBuffer1} #mon's{BR}Safeguard faded!		
-data/text/battle.asm:BattleText_LightScreenFell#1	5825a72fc8	{RAM:wStringBuffer1} #mon's{BR}Light Screen fell!		
-data/text/battle.asm:BattleText_ReflectFaded#1	ea76fa2c58	{RAM:wStringBuffer1} #mon's{BR}Reflect faded!		
-data/text/battle.asm:BattleText_TheRainStopped#1	6a08a784a7	The rain stopped.		
-data/text/battle.asm:BattleText_TheSunlightFaded#1	422511ffac	The sunlight{BR}faded.		
-data/text/battle.asm:BattleText_TheSandstormSubsided#1	3261370d09	The sandstorm{BR}subsided.		
-data/text/battle.asm:BattleText_TheHailStopped#1	083ed2e3c4	The hail stopped.		
-data/text/battle.asm:BattleText_EnemyPkmnFainted#1	4cdd469014	The foe {RAM:wEnemyMonNickname}{BR}fainted!		
-data/text/battle.asm:GotMoneyForWinningText#1	3967ab884b	{PLAYER} got ¥{NUM:wBattleReward,3,6}{BR}for winning!		
-data/text/battle.asm:BattleText_EnemyWasDefeated#1	906fa3247c	{ENEMY}{BR}was defeated!		
-data/text/battle.asm:BattleText_EnemyWereDefeated#1	926f250bca	{ENEMY}{BR}were defeated!		
-data/text/battle.asm:TiedAgainstText#1	e57b330a20	Tied against{BR}{ENEMY}!		
-data/text/battle.asm:SentSomeToMomText#1	be4315e570	{PLAYER} got ¥{NUM:wBattleReward,3,6}{BR}for winning!{CONT}Sent some to Mom!		
-data/text/battle.asm:SentHalfToMomText#1	53db5ff52b	Sent half to Mom!		
-data/text/battle.asm:SentAllToMomText#1	24803fe986	Sent all to Mom!		
-data/text/battle.asm:BattleText_PkmnFainted#1	262a6213ac	{RAM:wBattleMonNickname}{BR}fainted!		
-data/text/battle.asm:BattleText_UseNextMon#1	4648a01f9c	Use next #mon?		
-data/text/battle.asm:LostAgainstText#1	b77b0c3ad6	Lost against{BR}{ENEMY}!		
-data/text/battle.asm:BattleText_EnemyIsAboutToUseWillPlayerSwitchPkmn#1	2622dda240	{ENEMY}{BR}is about to use{CONT}{RAM:wEnemyMonNickname}.{PARA}Will you switch{BR}your #mon?		
-data/text/battle.asm:BattleText_EnemyAreAboutToUseWillPlayerSwitchPkmn#1	40b49727b5	{ENEMY}{BR}are about to use{CONT}{RAM:wEnemyMonNickname}.{PARA}Will you switch{BR}your #mon?		
-data/text/battle.asm:BattleText_EnemyIsAboutToSwitchWillPlayerSwitchPkmn#1	a55c586709	{ENEMY}{BR}is about to switch{CONT}#mon.{PARA}Will you switch{BR}your #mon?		
-data/text/battle.asm:BattleText_EnemyAreAboutToSwitchWillPlayerSwitchPkmn#1	1420683512	{ENEMY}{BR}are about to{CONT}switch #mon.{PARA}Will you switch{BR}your #mon?		
-data/text/battle.asm:BattleText_EnemySentOut#1	7b3a2dcd7c	{ENEMY}{BR}sent out{CONT}{RAM:wEnemyMonNickname}!		
-data/text/battle.asm:BattleText_TheresNoWillToBattle#1	aa3c2d4049	There's no will to{BR}battle!		
-data/text/battle.asm:BattleText_AnEGGCantBattle#1	be36096d94	An Egg can't{BR}battle!		
-data/text/battle.asm:BattleText_CantEscape#1	47cb002bb5	Can't escape!		
-data/text/battle.asm:BattleText_AskForfeitTrainerBattle#1	bba46c1529	Are you sure you{BR}want to forfeit?		
-data/text/battle.asm:BattleText_GotAwaySafely#1	2f642f9f24	Got away safely!		
-data/text/battle.asm:BattleText_UserFledUsingAStringBuffer1#1	1d52136042	{USER}{BR}fled using a{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:BattleText_UserHurtBySpikes#1	9e1bd0ea84	{USER} is{BR}hurt by spikes!		
-data/text/battle.asm:RecoveredUsingText#1	42b5a32f47	{USER}{BR}recovered using a{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:AirBalloonPoppedText#1	12ef816f87	{TARGET}'s{BR}Air Balloon{CONT}popped!		
-data/text/battle.asm:BattleText_UsersStringBuffer1Activated#1	36aca64d2e	{USER}'s{BR}{RAM:wStringBuffer1}{CONT}activated!		
-data/text/battle.asm:BattleText_ItemsCantBeUsedHere#1	bb2d8efeb6	Items can't be{BR}used here.		
-data/text/battle.asm:BattleText_PkmnIsAlreadyOut#1	211b730e27	{RAM:wBattleMonNickname}{BR}is already out.		
-data/text/battle.asm:BattleText_PkmnCantBeRecalled#1	178c67e62f	{RAM:wBattleMonNickname}{BR}can't be recalled!		
-data/text/battle.asm:BattleText_PkmnCantBeRecalledAbility#1	db63e95f41	{RAM:wEnemyMonNickname}'s{BR}{RAM:wStringBuffer1}{CONT}prevents escape!		
-data/text/battle.asm:BattleText_TheresNoPPLeftForThisMove#1	80705bc677	There's no PP left{BR}for this move!		
-data/text/battle.asm:BattleText_ItemOnlyAllowsMove#1	52cf8105d4	The {RAM:wStringBuffer1}{BR}only allows use{CONT}of {RAM:wStringBuffer2}!		
-data/text/battle.asm:BattleText_MonCanOnlyUseMove#1	e97f599405	{USER} can{BR}only use{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:BattleText_ItemPreventsStatusMoves#1	06c56aeda1	The {RAM:wStringBuffer1}{BR}prevents usage{CONT}of status moves!		
-data/text/battle.asm:BattleText_TheMoveIsDisabled#1	d1de3869e9	The move is{BR}disabled!		
-data/text/battle.asm:BattleText_PkmnHasNoMovesLeft#1	37e32c210c	{RAM:wBattleMonNickname}{BR}has no moves left!		
-data/text/battle.asm:BattleText_UserEncoreEnded#1	929b41f8f2	{USER}'s{BR}encore ended!		
-data/text/battle.asm:BattleText_StringBuffer1GrewToLevel#1	a728eae050	{RAM:wStringBuffer1} grew to{BR}level {NUM:wCurPartyLevel,1,3}!{SOUND:SFX_DEX_FANFARE_50_79}		
-data/text/battle.asm:BattleText_WildPkmnIsEating#1	507c540441	Wild {RAM:wEnemyMonNickname}{BR}is eating!		
-data/text/battle.asm:BattleText_WildPkmnIsAngry#1	120ba2e7ca	Wild {RAM:wEnemyMonNickname}{BR}is angry!		
-data/text/battle.asm:BattleText_ThrewRock#1	01971fee65	{PLAYER} threw a{BR}rock.		
-data/text/battle.asm:BattleText_ThrewBait#1	4604402561	{PLAYER} threw{BR}some bait.		
-data/text/battle.asm:FastAsleepText#1	20cf1cf3e5	{USER}{BR}is fast asleep!		
-data/text/battle.asm:WokeUpText#1	5317daded9	{USER}{BR}woke up!		
-data/text/battle.asm:WasFrozenText#1	01d5d9b851	{TARGET}{BR}was frozen solid!		
-data/text/battle.asm:FrozenSolidText#1	0fbc6d8d79	{USER}{BR}is frozen solid!		
-data/text/battle.asm:FlinchedText#1	4d412870c5	{USER}{BR}flinched!		
-data/text/battle.asm:MustRechargeText#1	92bc844a8d	{USER}{BR}must recharge!		
-data/text/battle.asm:DisabledNoMoreText#1	7254ff6201	{USER} is{BR}disabled no more!		
-data/text/battle.asm:IsConfusedText#1	8acf483eaf	{USER}{BR}is confused!		
-data/text/battle.asm:HurtItselfText#1	0410fc6bec	It hurt itself in{BR}its confusion!		
-data/text/battle.asm:ConfusedNoMoreText#1	7296736576	{USER} is{BR}confused no more!		
-data/text/battle.asm:BecameConfusedText#1	c8dcc8fe34	{TARGET}{BR}became confused!		
-data/text/battle.asm:BecameConfusedDueToFatigueText#1	01f895e1db	{TARGET}{BR}became confused{CONT}due to fatigue!		
-data/text/battle.asm:AlreadyConfusedText#1	b900bd278c	{TARGET} is{BR}already confused!		
-data/text/battle.asm:BattleText_UsersHurtByStringBuffer1#1	47648147f7	{USER} is{BR}hurt by{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:BattleText_UserWasReleasedFromStringBuffer1#1	51342227f3	{USER}{BR}was released from{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:WhirlpoolTrapText#1	625e19b9ab	{TARGET}{BR}was trapped!		
-data/text/battle.asm:FireSpinTrapText#1	625e19b9ab	{TARGET}{BR}was trapped!		
-data/text/battle.asm:WrappedByText#1	36fccf0e95	{TARGET}{BR}was wrapped by{CONT}{USER}!		
-data/text/battle.asm:HungOnText#1	9340e3b49f	{TARGET}{BR}hung on with{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:EnduredText#1	0c5cbc5752	{TARGET}{BR}endured the hit!		
-data/text/battle.asm:InLoveWithText#1	1db35258a3	{USER}{BR}is in love with{CONT}{TARGET}!		
-data/text/battle.asm:InfatuationText#1	83a33aa633	{USER}'s{BR}infatuation kept{CONT}it from attacking!		
-data/text/battle.asm:NoLongerInfatuatedText#1	7e29b4bafd	{USER}'s{BR}no longer{CONT}infatuated!		
-data/text/battle.asm:ObliviousPreventedDestinyKnot#1	d7d7dd9d79	{USER}'s{BR}{RAM:wStringBuffer1}{CONT}prevents{CONT}{RAM:wStringBuffer2}{CONT}infatuating it!		
-data/text/battle.asm:DestinyKnotInfatuatedUser#1	ee2a8c5df1	{TARGET}'s{BR}{RAM:wStringBuffer1}{CONT}infatuated{PARA}{USER}!		
-data/text/battle.asm:DisabledMoveText#1	74df9f6c07	{USER}'s{BR}{RAM:wStringBuffer1} is{CONT}disabled!		
-data/text/battle.asm:UsedMoveText#1	753931a3a4	{USER}{BR}used {RAM:wStringBuffer2}!		
-data/text/battle.asm:UsedMoveInsteadText#1	606f272a94	{USER}{BR}used {RAM:wStringBuffer2}{CONT}instead!		
-data/text/battle.asm:LoafingAroundText#1	17357e65e5	{RAM:wBattleMonNickname} is{BR}loafing around.		
-data/text/battle.asm:BeganToNapText#1	854692851a	{RAM:wBattleMonNickname} began{BR}to nap!		
-data/text/battle.asm:WontObeyText#1	ec546d5d9d	{RAM:wBattleMonNickname} won't{BR}obey!		
-data/text/battle.asm:TurnedAwayText#1	4cd357826a	{RAM:wBattleMonNickname} turned{BR}away!		
-data/text/battle.asm:IgnoredOrdersText#1	73e62f7fb0	{RAM:wBattleMonNickname} ignored{BR}orders!		
-data/text/battle.asm:IgnoredSleepingText#1	c55e0fcd56	{RAM:wBattleMonNickname} ignored{BR}orders…sleeping!		
-data/text/battle.asm:NoPPLeftText#1	4036f9381c	But no PP is left{BR}for the move!		
-data/text/battle.asm:HasNoPPLeftText#1	1b2311304b	{USER}{BR}has no PP left for{CONT}{RAM:wStringBuffer2}!		
-data/text/battle.asm:WentToSleepText#1	bdf7297b9d	{USER}{BR}went to sleep!		
-data/text/battle.asm:RestedText#1	db9e02b524	{USER}{BR}fell asleep and{CONT}became healthy!		
-data/text/battle.asm:RegainedHealthText#1	0d36436069	{USER}{BR}regained health!		
-data/text/battle.asm:IsHurtText#1	e628f2edf0	{USER}{BR}is hurt!		
-data/text/battle.asm:IsTormentedText#1	dfad8491a1	{TARGET}{BR}is tormented!		
-data/text/battle.asm:AttackMissedText#1	03dc401245	{USER}'s{BR}attack missed!		
-data/text/battle.asm:CrashedText#1	d92966d877	{USER}{BR}kept going and{CONT}crashed!		
-data/text/battle.asm:UnaffectedText#1	51cbe009e7	{TARGET} is{BR}unaffected!		
-data/text/battle.asm:DoesntAffectText#1	a71c5d4491	It doesn't affect{BR}{TARGET}!		
-data/text/battle.asm:CriticalHitText#1	d3c3048bab	A critical hit!		
-data/text/battle.asm:ExtremelyEffectiveText#1	0f5d6306ae	It's extremely{BR}effective!		
-data/text/battle.asm:SuperEffectiveText#1	c33d6cff2b	It's super{BR}effective!		
-data/text/battle.asm:NotVeryEffectiveText#1	b8b31aea91	It's not very{BR}effective…		
-data/text/battle.asm:MostlyIneffectiveText#1	55a298615d	It's mostly{BR}ineffective…		
-data/text/battle.asm:TookDownWithItText#1	9688a669f0	{TARGET}'s{BR}bond took{PARA}{USER}{BR}down with it!		
-data/text/battle.asm:RageBuildingText#1	4ade97e83b	{USER}'s{BR}rage is building!		
-data/text/battle.asm:GotAnEncoreText#1	cc547298ac	{TARGET}{BR}got an encore!		
-data/text/battle.asm:SharedPainText#1	dc1b9c30d8	The battlers{BR}shared pain!		
-data/text/battle.asm:SwappedAbilitiesText#1	3f8ef075a7	The battlers{BR}swapped abilities!		
-data/text/battle.asm:SwappedItemsText#1	4b5f0f09ac	The battlers{BR}swapped items!		
-data/text/battle.asm:ChangeIntoTypeText#1	54beded12d	Change into what{BR}move's type?		
-data/text/battle.asm:InvalidTypeChangeText#1	ae6e80a8e5	You can't choose{BR}that move's type!		
-data/text/battle.asm:SketchedText#1	7a15a58256	{USER}{BR}sketched{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:DestinyBondEffectText#1	516d8f479c	{USER} is{BR}trying to take its{CONT}opponent with it!		
-data/text/battle.asm:BellChimedText#1	44c07e2a84	A bell chimed!{BR}		
-data/text/battle.asm:FellAsleepText#1	76a45081ee	{TARGET}{BR}fell asleep!		
-data/text/battle.asm:AlreadyAsleepText#1	784dfca476	{TARGET} is{BR}already asleep!		
-data/text/battle.asm:WasPoisonedText#1	9511e0cdc0	{TARGET}{BR}was poisoned!		
-data/text/battle.asm:BadlyPoisonedText#1	40dcf4db51	{TARGET} is{BR}badly poisoned!		
-data/text/battle.asm:AlreadyPoisonedText#1	9906970e51	{TARGET} is{BR}already poisoned!		
-data/text/battle.asm:SuckedHealthText#1	b9c48a300b	Sucked health from{BR}{TARGET}!		
-data/text/battle.asm:DreamEatenText#1	d621bc9461	{TARGET}'s{BR}dream was eaten!		
-data/text/battle.asm:WasBurnedText#1	e803539367	{TARGET}{BR}was burned!		
-data/text/battle.asm:AlreadyBurnedText#1	c914f4c8c0	{TARGET} is{BR}already burned!		
-data/text/battle.asm:WontRiseAnymoreText#1	661ce2c8db	{USER}'s{BR}{RAM:wStringBuffer2} won't go{CONT}any higher!		
-data/text/battle.asm:WontDropAnymoreText#1	2bf55248bf	{USER}'s{BR}{RAM:wStringBuffer2} won't go{CONT}any lower!		
-data/text/battle.asm:StatRoseText#1	3c72187330	{USER}'s{BR}{RAM:wStringBuffer2} rose!		
-data/text/battle.asm:StatRoseSharplyText#1	6c76a24fc7	{USER}'s{BR}{RAM:wStringBuffer2} rose{CONT}sharply!		
-data/text/battle.asm:StatRoseDrasticallyText#1	ec7cf8ad10	{USER}'s{BR}{RAM:wStringBuffer2} rose{CONT}drastically!		
-data/text/battle.asm:StatFellText#1	4201631c83	{USER}'s{BR}{RAM:wStringBuffer2} fell!		
-data/text/battle.asm:StatHarshlyFellText#1	e417cb8295	{USER}'s{BR}{RAM:wStringBuffer2} harshly{CONT}fell!		
-data/text/battle.asm:StatSeverelyFellText#1	8fabd45b4b	{USER}'s{BR}{RAM:wStringBuffer2} severely{CONT}fell!		
-data/text/battle.asm:FledFromBattleText#1	ea9e26ea1c	{USER}{BR}fled from battle!		
-data/text/battle.asm:FledInFearText#1	69e15a6799	{TARGET}{BR}fled in fear!		
-data/text/battle.asm:HitNTimesText#1	fb456065d3	Hit {NUM:wItemQuantityChangeBuffer,1,2} time{PLURAL}!		
-data/text/battle.asm:MistText#1	133969b93b	{USER}'s{BR}shrouded in mist!		
-data/text/battle.asm:ProtectedByItemText#1	63a5363641	{TARGET} is{BR}protected by{CONT}{RAM:wStringBuffer1}.		
-data/text/battle.asm:ProtectedByMistText#1	836755d4d3	{TARGET} is{BR}protected by mist.		
-data/text/battle.asm:GettingPumpedText#1	46264d9eff	{PAUSE}{USER} is{BR}getting pumped!		
-data/text/battle.asm:RecoilText#1	b516603bf7	{USER} is{BR}hit with recoil!		
-data/text/battle.asm:MadeSubstituteText#1	45d6120f76	{USER}{BR}made a substitute!		
-data/text/battle.asm:HasSubstituteText#1	915359ca79	{USER}{BR}has a substitute!		
-data/text/battle.asm:TooWeakSubText#1	19ce10a945	Too weak to make{BR}a substitute!		
-data/text/battle.asm:SubTookDamageText#1	bf187cdc93	The substitute{BR}took damage for{CONT}{TARGET}!		
-data/text/battle.asm:SubFadedText#1	88a6c72583	{TARGET}'s{BR}substitute faded!		
-data/text/battle.asm:WasSeededText#1	1c2f7658da	{TARGET}{BR}was seeded!		
-data/text/battle.asm:EvadedText#1	0e903f06bd	{TARGET}{BR}evaded the attack!		
-data/text/battle.asm:WasDisabledText#1	8d23494b61	{TARGET}'s{BR}{RAM:wStringBuffer2} was{CONT}disabled!		
-data/text/battle.asm:CoinsScatteredText#1	96dfccb5e8	Coins scattered{BR}everywhere!		
-data/text/battle.asm:TransformedTypeText#1	4618d7b85e	{USER}{BR}became the{CONT}{RAM:wStringBuffer1}-type!		
-data/text/battle.asm:EliminatedStatsText#1	819917473e	All stat changes{BR}were eliminated!		
-data/text/battle.asm:TransformedText#1	83656fd06b	{USER}{BR}transformed into{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:TrickRoomText#1	05901f1a1f	{USER}{BR}twisted the{CONT}dimensions!		
-data/text/battle.asm:TrickRoomEndedText#1	2cc16174cd	The twisted{BR}dimensions{PARA}returned to{BR}normal!		
-data/text/battle.asm:LightScreenEffectText#1	42ff47f54b	{USER}'s{BR}Sp.Def rose!		
-data/text/battle.asm:ReflectEffectText#1	33441ab0e3	{USER}'s{BR}Defense rose!		
-data/text/battle.asm:NothingHappenedText#1	d6d14c9508	But nothing{BR}happened.		
-data/text/battle.asm:ButItFailedText#1	5a6939f2c8	But it failed!		
-data/text/battle.asm:DidntAffectText#1	d3a0c8cc02	It didn't affect{BR}{TARGET}!		
-data/text/battle.asm:HPIsFullText#1	e35513d4b2	{USER}'s{BR}HP is full!		
-data/text/battle.asm:DraggedOutText#1	1f87604ab9	{USER}{BR}was dragged out!		
-data/text/battle.asm:ParalyzedText#1	66794f907f	{TARGET} is{BR}paralyzed! It{CONT}might not attack!		
-data/text/battle.asm:FullyParalyzedText#1	a3114e9eec	{USER} is{BR}fully paralyzed!		
-data/text/battle.asm:AlreadyParalyzedText#1	e0281eff4b	{TARGET} is{BR}already paralyzed!		
-data/text/battle.asm:ProtectedByText#1	871b2ff337	{TARGET} is{BR}protected by{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:RegainedStatsWithItem#1	ecaf871744	{USER}{BR}regained stats{CONT}with {RAM:wStringBuffer1}!		
-data/text/battle.asm:CuredInfatuationWithItem#1	8101d24d76	{USER}{BR}cured infatuation{CONT}with {RAM:wStringBuffer1}!		
-data/text/battle.asm:CuredEncoreWithItem#1	d2756da23f	{USER}{BR}cured Encore{CONT}with {RAM:wStringBuffer1}!		
-data/text/battle.asm:CuredDisableWithItem#1	b4a997ed89	{USER}{BR}cured Disable{CONT}with {RAM:wStringBuffer1}!		
-data/text/battle.asm:StoleText#1	f67605d48c	{USER}{BR}stole {RAM:wStringBuffer1}{CONT}from its foe!		
-data/text/battle.asm:KnockedOffItemText#1	bfea7b7136	{USER}{BR}knocked off{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:CantEscapeNowText#1	ee09bb2910	{TARGET}{BR}can't escape now!		
-data/text/battle.asm:WasDefrostedText#1	a50c559513	{USER}{BR}was defrosted!		
-data/text/battle.asm:PutACurseText#1	2c6a4a62af	{USER}{BR}cut its own HP and{PARA}put a curse on{BR}{TARGET}!		
-data/text/battle.asm:ProtectedItselfText#1	c5dc978673	{USER}{BR}protected itself!		
-data/text/battle.asm:ProtectingItselfText#1	fd3e461b0a	{TARGET} is{BR}protecting itself!		
-data/text/battle.asm:SpikesText#1	36a2083338	Spikes scattered{BR}all around{CONT}{TARGET}!		
-data/text/battle.asm:ToxicSpikesText#1	9e634de771	Toxic spikes{BR}scattered around{CONT}{TARGET}!		
-data/text/battle.asm:IdentifiedText#1	c48b2d91fe	{USER}{BR}identified{CONT}{TARGET}!		
-data/text/battle.asm:StartPerishSongText#1	8d5e233170	#mon that heard{BR}the song will{CONT}faint in 3 turns!		
-data/text/battle.asm:StartPerishBodyText#1	e127a92f71	Both #mon will{BR}faint in 3 turns!		
-data/text/battle.asm:SandstormBrewedText#1	b0c1caa455	A sandstorm{BR}brewed!		
-data/text/battle.asm:HailStartedText#1	218b4126e4	It started to{BR}hail!		
-data/text/battle.asm:BracedItselfText#1	40d3e5ab9b	{USER}{BR}braced itself!		
-data/text/battle.asm:FellInLoveText#1	8371f83f19	{TARGET}{BR}fell in love!		
-data/text/battle.asm:CoveredByVeilText#1	88d92430c3	{USER} is{BR}covered by a veil!		
-data/text/battle.asm:SafeguardProtectText#1	521c9badf5	{TARGET}{BR}is protected by{CONT}Safeguard!		
-data/text/battle.asm:MagnitudeText#1	6c0bf2f45d	Magnitude {NUM:wTextDecimalByte,1,2}!		
-data/text/battle.asm:ReleasedByText#1	2c65c7e944	{USER}{BR}was released by{CONT}{TARGET}!		
-data/text/battle.asm:ShedLeechSeedText#1	a883971d89	{USER}{BR}shed Leech Seed!		
-data/text/battle.asm:BlewSpikesText#1	43e629d72a	{USER}{BR}blew away Spikes!		
-data/text/battle.asm:BlewToxicSpikesText#1	d5b1eff6ac	{USER}{BR}blew away Toxic{CONT}Spikes!		
-data/text/battle.asm:DownpourText#1	ee7cf5df0d	It started{BR}to rain!		
-data/text/battle.asm:SunGotBrightText#1	88decb95ad	The sunlight{BR}turned harsh!		
-data/text/battle.asm:BellyDrumText#1	eef1eca957	{USER}{BR}cut its HP and{CONT}maximized Attack!		
-data/text/battle.asm:BellyDrumContraryText#1	66835f6d43	{USER}{BR}cut its HP and{CONT}minimized Attack!		
-data/text/battle.asm:ForesawAttackText#1	0628b7323d	{USER}{BR}foresaw an attack!		
-data/text/battle.asm:IgnoredOrders2Text#1	520b79eff2	{USER}{BR}ignored orders!		
-data/text/battle.asm:BecameHealthyText#1	71e4c67f42	{USER}{BR}became healthy!		
-data/text/battle.asm:PlayerAffectionEndureText#1	31e352bf35	{USER}{BR}toughed it out so{PARA}{PLAYER}{BR}wouldn't feel sad!		
-data/text/battle.asm:EnemyAffectionEndureText#1	f9b6d9b77d	{USER}{BR}toughed it out so{PARA}{ENEMY}{BR}wouldn't feel sad!		
-data/text/battle.asm:PlayerAffectionEvasionText#1	967d630f67	{USER}{BR}avoided the move{PARA}in time with{BR}{PLAYER}'s{CONT}shout!		
-data/text/battle.asm:EnemyAffectionEvasionText#1	dfcfe96df5	{USER}{BR}avoided the move{PARA}in time with{BR}{ENEMY}'s{CONT}shout!		
-data/text/battle.asm:PlayerAffectionSelfCureText#1	39476d3325	{USER}{BR}became healthy so{PARA}{PLAYER}{BR}wouldn't worry!		
-data/text/battle.asm:EnemyAffectionSelfCureText#1	523452b8f1	{USER}{BR}became healthy so{PARA}{ENEMY}{BR}wouldn't worry!		
-data/text/battle.asm:AffectionCriticalText#1	385c0fbeb3	{USER}{BR}landed a critical{PARA}hit, wishing to be{BR}praised!		
-data/text/battle.asm:NotifyAirBalloonText#1	2803cada8a	{USER}{BR}floats in the air{CONT}with {RAM:wStringBuffer1}!		
-data/text/battle.asm:TraceActivationText#1	0e1a8e68ca	{USER}{BR}traced{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:BattleText_IntimidateResisted#1	637d1d3378	{TARGET}'s{BR}{RAM:wStringBuffer1}{PARA}protects it from{BR}Intimidate!		
-data/text/battle.asm:NotifyCloudNine#1	7a7b56a34b	The weather was{BR}suppressed!		
-data/text/battle.asm:NotifyPressure#1	fddfb35650	{USER} is{BR}exerting its{CONT}pressure!		
-data/text/battle.asm:NotifyMoldBreaker#1	107ed5b0c4	{USER}{BR}breaks the mold!		
-data/text/battle.asm:NotifyUnnerve#1	62e7b5339c	{TARGET} is{BR}too afraid to eat{CONT}Berries!		
-data/text/battle.asm:NotifyNeutralizingGas#1	393590e3f2	Neutralizing gas{BR}filled the area!		
-data/text/battle.asm:FriskedItemText#1	f388ce89f7	{USER}{BR}frisked its foe{PARA}and found a{BR}{RAM:wStringBuffer1}!		
-data/text/battle.asm:PickedItemText#1	910121e17b	{USER}{BR}picked up{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:HarvestedItemText#1	2324a07923	{USER}{BR}harvested{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:FirePoweredUpText#1	5e21ad7318	{USER}'s{BR}Fire-type moves{CONT}were powered up!		
-data/text/battle.asm:AngerPointMaximizedAttackText#1	b573339235	{USER}{BR}maxed its Attack!		
-data/text/battle.asm:CannotUseText#1	34a707c87e	{TARGET}{BR}cannot use{CONT}{RAM:wStringBuffer1}!		
-data/text/battle.asm:ShudderedText#1	387f20a3f7	{TARGET}{BR}shuddered!		
-data/text/battle.asm:ForewarnText#1	3420d87b2b	{TARGET}{BR}has {RAM:wStringBuffer1}!		
-data/text/battle.asm:BouncedBackText#1	0bce23d9fc	{USER}{BR}bounced the{CONT}{RAM:wStringBuffer1} back!		
-data/text/battle.asm:ItemCantBeStolenText#1	2e8d6e3869	{TARGET}'s{BR}item cannot be{CONT}stolen!		
-data/text/battle.asm:SuckedUpOozeText#1	b9a09d0d38	{USER}{BR}sucked up the{CONT}liquid ooze!		
-data/text/battle.asm:BattleText_EnemyWithdrew#1	d49e8f8d84	{ENEMY}{BR}withdrew{CONT}{RAM:wEnemyMonNickname}!		
-data/text/battle.asm:BattleText_WentBackToPlayer#1	0883ca420d	{USER} went{BR}back to {PLAYER}!		
-data/text/battle.asm:BattleText_WentBackToEnemy#1	e5ba887783	{USER}{BR}went back to{CONT}{ENEMY}!		
-data/text/battle.asm:ScaredText#1	58f0d0a94b	{USER} is too{BR}scared to move!		
-data/text/battle.asm:GetOutText#1	4a4fd4ef98	Ghost: Get out…{BR}Get out…		
-data/text/battle.asm:EunaFinalPkmnText#1	9d7654d6ff	I still have one{BR}#mon!		
-data/text/battle.asm:FalknerFinalPkmnText#1	2ca3ac6e8c	The wind is{BR}finally with us!		
-data/text/battle.asm:BugsyFinalPkmnText#1	413b5afd17	Even though it's{BR}my last #mon,{PARA}Bug #mon are{BR}tough!		
-data/text/battle.asm:WhitneyFinalPkmnText#1	2885b2184a	H-hey! Just one{BR}left? But…{PARA}I ain't losin',{BR}you hear?		
-data/text/battle.asm:MortyFinalPkmnText#1	dff2d8fc8e	I still believe{BR}we can do it!		
-data/text/battle.asm:ChuckFinalPkmnText#1	8375929ebc	We haven't lost{BR}yet!		
-data/text/battle.asm:JasmineFinalPkmnText#1	88b72b634e	Well-tempered{BR}steel will hang on{CONT}to the very last!		
-data/text/battle.asm:PryceFinalPkmnText#1	455e00034f	Humph… You are{BR}quite the Trainer.		
-data/text/battle.asm:ClairFinalPkmnText#1	b4f293c683	One last #mon?{BR}This is where the{CONT}real fight begins!		
-data/text/battle.asm:WillFinalPkmnText#1	425edc5470	We Psychics don't{BR}give up until we{CONT}reach zero!		
-data/text/battle.asm:KogaFinalPkmnText#1	d600252704	Fwahaha! I've been{BR}counting on this{PARA}one from the very{BR}beginning!		
-data/text/battle.asm:BrunoFinalPkmnText#1	948f3c5110	Fight as hard as{BR}you can 'til you{CONT}faint!		
-data/text/battle.asm:KarenFinalPkmnText#1	3b97dda7a0	This is far from{BR}being backed into{CONT}a corner!		
-data/text/battle.asm:ChampionFinalPkmnText#1	93edf5fb30	All right! I{BR}thought this would{CONT}never happen!		
-data/text/battle.asm:BrockFinalPkmnText#1	c2dc035dc1	Ah ha ha!{BR}It itches!		
-data/text/battle.asm:MistyFinalPkmnText#1	824c826e19	Hmm… You're{BR}pretty good…		
-data/text/battle.asm:LtSurgeFinalPkmnText#1	c3fd524d0e	It's not over yet.{BR}It's just getting{CONT}started!		
-data/text/battle.asm:ErikaFinalPkmnText#1	8992568e0f	Don't go easy on{BR}me. Give me every-{CONT}thing you've got!		
-data/text/battle.asm:JanineFinalPkmnText#1	a764f5ce2e	You've got a great{BR}battle technique!		
-data/text/battle.asm:SabrinaFinalPkmnText#1	9b212b4c5a	What will happen{BR}after this?{CONT}I already know.		
-data/text/battle.asm:BlaineFinalPkmnText#1	3da4f7e284	I'll show you the{BR}spirit of my cave{CONT}Gym!		
-data/text/battle.asm:BlueFinalPkmnText#1	d1d6649d47	Heh heh heh…{BR}You're unprepared{PARA}for this. We'll{BR}knock you down!		
-data/text/battle.asm:LeafFinalPkmnText#1	ea4e693779	………………		
-data/text/battle.asm:Rival1_1FinalPkmnText#1	83455c72fd	…Humph!{BR}You're doing OK{CONT}for someone weak.		
-data/text/battle.asm:Rival1_2FinalPkmnText#1	0ceded25ac	Say, you've got a{BR}lot of nerve,{CONT}coming here…		
-data/text/battle.asm:Rival1_3FinalPkmnText#1	f5661ce3d3	Out of despera-{BR}tion, weak people{PARA}sometimes do OK{BR}at fighting back.		
-data/text/battle.asm:Rival1_4FinalPkmnText#1	515c6c8dd5	Hey, hey!{BR}Why so serious?		
-data/text/battle.asm:Rival1_5FinalPkmnText#1	0869a9a8f4	I see. Seems like{BR}it wasn't just luck{PARA}that's gotten you{BR}this far.		
-data/text/battle.asm:Rival2_1FinalPkmnText#1	271419afee	I see. You weren't{BR}coming to Kanto{CONT}just to show off…		
-data/text/battle.asm:Rival2_2FinalPkmnText#1	e14c43c8d4	Why?! I've still{BR}got one left!		
-data/text/battle.asm:Lyra1_1FinalPkmnText#1	7ecef01887	You've never had a{BR}#mon battle{CONT}before, have you?{PARA}I could explain,{BR}but you'll learn{PARA}more from exper-{BR}ience.{PARA}Do your best,{BR}{PLAYER}!		
-data/text/battle.asm:Lyra1_2FinalPkmnText#1	42ca6db4ff	You're learning{BR}quickly, {PLAYER}!		
-data/text/battle.asm:Lyra1_3FinalPkmnText#1	bd3c1a5d29	OK! Time for my{BR}last #mon!		
-data/text/battle.asm:Lyra1_4FinalPkmnText#1	fd983ac4d6	Whether I win or{BR}lose, this has{CONT}been fun!		
-data/text/battle.asm:Lyra2_1FinalPkmnText#1	0f27152e0c	You've brought me{BR}down to my last{CONT}#mon…		
-data/text/battle.asm:Proton1FinalPkmnText#1	e673a2cc48	Seriously, you'd{BR}chase me this far?		
-data/text/battle.asm:Proton2FinalPkmnText#1	586109ef35	Everywhere we go,{BR}someone always{CONT}disagrees with us…		
-data/text/battle.asm:Petrel1FinalPkmnText#1	ef4384257f	What? Am I{BR}losing?		
-data/text/battle.asm:Petrel2FinalPkmnText#1	b917111772	Hey, you're good!		
-data/text/battle.asm:Archer1FinalPkmnText#1	de0af42901	We can't have you{BR}getting in the way{PARA}before Giovanni{BR}rejoins us!		
-data/text/battle.asm:Archer2FinalPkmnText#1	7d52214644	Ah, you are indeed{BR}strong, but…{CONT}I wonder…		
-data/text/battle.asm:Ariana1FinalPkmnText#1	13eaaa2310	Wh… Wha… Why are{BR}you so strong?!		
-data/text/battle.asm:Ariana2FinalPkmnText#1	6b4cd4c522	Hey, what do you{BR}think you're{CONT}doing?!		
-data/text/battle.asm:Giovanni1FinalPkmnText#1	5ecb31c45f	My #mon is{BR}invincible!		
-data/text/battle.asm:Giovanni2FinalPkmnText#1	3699fc099f	Don't tell me some{BR}inexperienced kid{PARA}can possibly be{BR}that strong!		
-data/text/battle.asm:ProfOakFinalPkmnText#1	d2dd20d458	Hm! Excellent!{BR}But we aren't{CONT}done yet!		
-data/text/battle.asm:ProfElmFinalPkmnText#1	40046dca5f	It's almost{BR}over…		
-data/text/battle.asm:ProfIvyFinalPkmnText#1	1a2a3a4889	I'm down, but{BR}not out!		
-data/text/battle.asm:MysticalManFinalPkmnText#1	8c6b4aebf4	Time for a dra-{BR}matic comeback!		
-data/text/battle.asm:KarateKingFinalPkmnText#1	e564cb1a87	Yaaarggh!		
-data/text/battle.asm:PalmerFinalPkmnText#1	eb71316697	Bravo!		
-data/text/battle.asm:ThortonFinalPkmnText#1	fb63523121	Wow!		
-data/text/battle.asm:JessieJamesFinalPkmnText#1	2ac511941b	We have a proud{BR}tradition of fail-{CONT}ure to uphold!		
-data/text/battle.asm:LoreleiFinalPkmnText#1	11ac0e3d3f	You only got a{BR}taste of my power!		
-data/text/battle.asm:AgathaFinalPkmnText#1	771428d83f	Don't assume that{BR}you've won, child!		
-data/text/battle.asm:StevenFinalPkmnText#1	fbc436646e	I knew you would{BR}be strong…		
-data/text/battle.asm:CynthiaFinalPkmnText#1	65def9fb9b	I won't let this{BR}end yet!		
-data/text/battle.asm:InverFinalPkmnText#1	37f5ce0d99	You're getting the{BR}hang of this!		
-data/text/battle.asm:CherylFinalPkmnText#1	89bb041ac2	I can't keep up{BR}with healing…		
-data/text/battle.asm:RileyFinalPkmnText#1	1da85bc0f1	Your team! I sense{BR}your strong aura!		
-data/text/battle.asm:BuckFinalPkmnText#1	ad3a08bf5a	Now this! This is{BR}a smoking-hot sit-{CONT}uation!		
-data/text/battle.asm:MarleyFinalPkmnText#1	20152c7515	…My time with you{BR}is drawing to a{CONT}close.		
-data/text/battle.asm:MiraFinalPkmnText#1	a34b087bd2	Oh, no! You're{BR}too much for me!		
-data/text/battle.asm:AnabelFinalPkmnText#1	7044729f17	Your talent…{BR}It's real.		
-data/text/battle.asm:DarachFinalPkmnText#1	b4286952bf	My last stand!{BR}Allez!		
-data/text/battle.asm:CaitlinFinalPkmnText#1	1cf742615e	Even at this time,{BR}I should stay cool{CONT}and collected…		
-data/text/battle.asm:CandelaFinalPkmnText#1	962af35bb9	Down to the wire!{BR}How exciting!		
-data/text/battle.asm:BlancheFinalPkmnText#1	2bffcc15f3	I am certainly{BR}impressed so far.		
-data/text/battle.asm:SparkFinalPkmnText#1	a946e0a218	You're good!{BR}No doubt about it!		
-data/text/battle.asm:FlanneryFinalPkmnText#1	0d2aefae9d	Um… what should{BR}I do now?		
-data/text/battle.asm:MayleneFinalPkmnText#1	719f29f8c9	This isn't the{BR}end, my friend!		
-data/text/battle.asm:MarlonFinalPkmnText#1	d28363da9d	Awww, dude…{PARA}I know I'm about{BR}done, but I'm still{CONT}just so pumped up!		
-data/text/battle.asm:ValerieFinalPkmnText#1	86dc836259	Oh my…		
-data/text/battle.asm:KukuiFinalPkmnText#1	e2ba7f7464	My soul burns hot,{BR}yeah!		
-data/text/battle.asm:PiersFinalPkmnText#1	1301bbdcec	I don't do encores,{BR}get it?{PARA}Not songs…{BR}Not moves…{CONT}Not #mon!		
-data/text/battle.asm:LarryFinalPkmnText#1	e43a758cf5	I always output{BR}my best results{PARA}when it's crunch{BR}time.		
-data/text/battle.asm:BillFinalPkmnText#1	663e1c3a72	Yeehah!{BR}What a battle!		
-data/text/battle.asm:YellowFinalPkmnText#1	6cc8864d73	My last #mon…{BR}Lend me your{CONT}power!		
-data/text/battle.asm:WalkerFinalPkmnText#1	12f28d0753	We can still fly!		
-data/text/battle.asm:ImakuniFinalPkmnText#1	e7049e7327	I'm running away!{BR}…I can't?		
-data/text/battle.asm:LawrenceFinalPkmnText#1	8276c73d52	Inconceivable!		
-data/text/battle.asm:ReiFinalPkmnText#1	9fbaaf9dd3	I'm not done yet.		
+data/text/battle.asm:LinkBattleErrorText#1	acbcbda804	There was a link{BR}error.{PARA}The game will now{BR}be reset.	通信发生了错误。{PARA}游戏即将重新启动。	
+data/text/battle.asm:BattleText_PlayerPickedUpPayDayMoney#1	a10a09bc6b	{PLAYER} picked up{BR}¥{NUM:wPayDayMoney,3,6}!	{PLAYER}捡到了¥{NUM:wPayDayMoney,3,6}！	
+data/text/battle.asm:WildPokemonAppearedText#1	0e7d5fb6ca	A wild 	野生的	
+data/text/battle.asm:LegendaryAppearedText#1	7c38168ea2	{RAM:wEnemyMonNickname}{BR}appeared!	{RAM:wEnemyMonNickname}{BR}出现了！	break: may follow "a wild"
+data/text/battle.asm:GhostAppearedText#1	57ddf62ed1	A Ghost{BR}appeared!	幽灵出现了！	
+data/text/battle.asm:SilphScopeRevealText#1	a35cd84af4	SilphScope2{BR}unveiled the{CONT}Ghost's identity!	西尔佛检视镜照出了幽灵的真面目！	
+data/text/battle.asm:HookedPokemonAttackedText#1	5f98441892	The hooked{BR}{RAM:wEnemyMonNickname}{CONT}attacked!	上钩的{RAM:wEnemyMonNickname}扑了过来！	
+data/text/battle.asm:PokemonFellFromTreeText#1	f9be99af3a	{RAM:wEnemyMonNickname} fell{BR}out of the tree!	{RAM:wEnemyMonNickname}从树上掉下来了！	
+data/text/battle.asm:WantsToBattleText#1	707df5ba85	{ENEMY}{BR}wants to battle!	{ENEMY}想要对战！	
+data/text/battle.asm:WantToBattleText#1	ee981ad9ef	{ENEMY}{BR}want to battle!	{ENEMY}想要对战！	
+data/text/battle.asm:BattleText_WildFled#1	ae18477cde	Wild 	野生的	
+data/text/battle.asm:BattleText_LegendaryFled#1	22c8b429ba	{RAM:wEnemyMonNickname}{BR}fled!	{RAM:wEnemyMonNickname}{BR}逃走了！	break: may follow "wild"
+data/text/battle.asm:BattleText_EnemyFled#1	708e87915a	The foe {RAM:wEnemyMonNickname}{BR}fled!	对手的{RAM:wEnemyMonNickname}逃走了！	
+data/text/battle.asm:BattleText_EnemyCantEscape#1	e77b45e61c	{USER}{BR}can't escape!	{USER}无法逃走！	
+data/text/battle.asm:DealtXDamageText#1	1c1a8cc0c1	Dealt {NUM:wCurDamage,2,5} dmg{BR}before roll.	造成了{NUM:wCurDamage,2,5}点伤害（随机浮动前）。	
+data/text/battle.asm:HurtByPoisonText#1	cdd53b4a70	{USER} is{BR}hurt by poison!	{USER}受到了毒的伤害！	
+data/text/battle.asm:HurtByBurnText#1	bdb3087985	{USER} is{BR}hurt by its burn!	{USER}受到了灼伤的伤害！	
+data/text/battle.asm:LeechSeedSapsText#1	e57ec1a1d3	Leech Seed saps{BR}{USER}!	寄生种子吸取了{USER}的体力！	
+data/text/battle.asm:HurtByCurseText#1	af55bae1a0	{USER} is{BR}hurt by the curse!	{USER}受到了诅咒！	
+data/text/battle.asm:SandstormHitsText#1	e44c0edb0a	{USER} is{BR}buffeted by{CONT}the sandstorm!	沙暴袭击着{USER}！	
+data/text/battle.asm:HailHitsText#1	f6f24817b8	{USER} is{BR}buffeted by{CONT}the hail!	冰雹袭击着{USER}！	
+data/text/battle.asm:PerishCountText#1	011e22a1cc	{USER}'s{BR}Perish count is {NUM:wTextDecimalByte,1,1}!	{USER}的灭亡计时变成{NUM:wTextDecimalByte,1,1}了！	
+data/text/battle.asm:BattleText_UserLostSomeOfItsHP#1	b038c9e118	{USER}{BR}lost some of its{CONT}HP!	{USER}失去了一些HP！	
+data/text/battle.asm:BattleText_PickedUpItem#1	10488cdab5	{USER} picked{BR}up {RAM:wStringBuffer2}.	{USER}捡到了{RAM:wStringBuffer2}。	
+data/text/battle.asm:BattleText_UserRecoveredWithItem#1	066df50ec5	{USER}{BR}recovered with{CONT}{RAM:wStringBuffer1}.	{USER}用{RAM:wStringBuffer1}回复了体力。	
+data/text/battle.asm:BattleText_UserAteItem#1	31a2ea1807	{USER}{BR}ate {RAM:wStringBuffer1}!	{USER}吃掉了{RAM:wStringBuffer1}！	
+data/text/battle.asm:BattleText_UserHurtByItem#1	0b6b7d6756	{USER}{BR}was hurt by{CONT}{RAM:wStringBuffer1}.	{USER}因{RAM:wStringBuffer1}受到了伤害。	
+data/text/battle.asm:BattleText_UserItemLetItMoveFirst#1	a6819d0649	{USER}'s{BR}{RAM:wStringBuffer1} let{CONT}it move first.	{USER}靠{RAM:wStringBuffer1}抢先行动了。	
+data/text/battle.asm:BattleText_UserRecoveredPPUsing#1	056085fa93	{USER}{BR}restored PP of{CONT}{RAM:wStringBuffer2} using{CONT}{RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}回复了{RAM:wStringBuffer2}的PP！	
+data/text/battle.asm:BrokeLightScreenText#1	ed5a2169c1	{USER}{BR}broke the target's{CONT}Light Screen!	{USER}打碎了对方的光墙！	
+data/text/battle.asm:BrokeReflectText#1	5c019f6726	{USER}{BR}broke the target's{CONT}Reflect!	{USER}打碎了对方的反射壁！	
+data/text/battle.asm:BattleText_ItemLowered#1	7685e5bdfc	The {RAM:wStringBuffer1}{BR}lowered{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!	{RAM:wStringBuffer1}让{USER}的{RAM:wStringBuffer2}降低了！	
+data/text/battle.asm:BattleText_ItemHarshlyLowered#1	4e522954ba	The {RAM:wStringBuffer1}{BR}sharply lowered{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!	{RAM:wStringBuffer1}让{USER}的{RAM:wStringBuffer2}大幅降低了！	
+data/text/battle.asm:BattleText_ItemSeverelyLowered#1	53a3851da3	The {RAM:wStringBuffer1}{BR}severely lowered{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!	{RAM:wStringBuffer1}让{USER}的{RAM:wStringBuffer2}巨幅降低了！	
+data/text/battle.asm:BattleText_ItemRaised#1	840d4291d4	The {RAM:wStringBuffer1}{BR}raised{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!	{RAM:wStringBuffer1}让{USER}的{RAM:wStringBuffer2}提高了！	
+data/text/battle.asm:BattleText_ItemSharplyRaised#1	c7447c174a	The {RAM:wStringBuffer1}{BR}sharply raised{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!	{RAM:wStringBuffer1}让{USER}的{RAM:wStringBuffer2}大幅提高了！	
+data/text/battle.asm:BattleText_ItemDrasticallyRaised#1	3d9681ac3a	The {RAM:wStringBuffer1}{BR}drastically raised{CONT}{USER}'s{CONT}{RAM:wStringBuffer2}!	{RAM:wStringBuffer1}让{USER}的{RAM:wStringBuffer2}巨幅提高了！	
+data/text/battle.asm:BattleText_ItemRaisedCrit#1	6ee5d8a8e2	{USER}{BR}used {RAM:wStringBuffer1}{CONT}to get pumped!	{USER}用{RAM:wStringBuffer1}鼓足了干劲！	
+data/text/battle.asm:BattleText_MegaSolCharged#1	ea12df98fa	{USER}{BR}was charged up!	{USER}充满了力量！	
+data/text/battle.asm:BattleText_UserChargedWithItem#1	8bb18add72	{USER}{BR}became charged{CONT}using {RAM:wStringBuffer1}!	{USER}靠{RAM:wStringBuffer1}充满了力量！	
+data/text/battle.asm:BattleText_UsersFutureSightMissed#1	a13f822d2a	The Future Sight{BR}arrived!{PARA}But it failed!	预知未来的攻击来了！{PARA}但是失败了！	
+data/text/battle.asm:BattleText_TargetWasHitByFutureSight#1	81a5c2662f	{TARGET}{BR}took the{CONT}Future Sight!	{TARGET}受到了预知未来的攻击！	
+data/text/battle.asm:BattleText_MistFaded#1	01378995a6	{RAM:wStringBuffer1} #mon's{BR}mist faded!	{RAM:wStringBuffer1}宝可梦的白雾消失了！	
+data/text/battle.asm:BattleText_SafeguardFaded#1	71d18cc9ee	{RAM:wStringBuffer1} #mon's{BR}Safeguard faded!	{RAM:wStringBuffer1}宝可梦的神秘守护消失了！	
+data/text/battle.asm:BattleText_LightScreenFell#1	5825a72fc8	{RAM:wStringBuffer1} #mon's{BR}Light Screen fell!	{RAM:wStringBuffer1}宝可梦的光墙消失了！	
+data/text/battle.asm:BattleText_ReflectFaded#1	ea76fa2c58	{RAM:wStringBuffer1} #mon's{BR}Reflect faded!	{RAM:wStringBuffer1}宝可梦的反射壁消失了！	
+data/text/battle.asm:BattleText_TheRainStopped#1	6a08a784a7	The rain stopped.	雨停了。	
+data/text/battle.asm:BattleText_TheSunlightFaded#1	422511ffac	The sunlight{BR}faded.	日照复原了。	
+data/text/battle.asm:BattleText_TheSandstormSubsided#1	3261370d09	The sandstorm{BR}subsided.	沙暴平息了。	
+data/text/battle.asm:BattleText_TheHailStopped#1	083ed2e3c4	The hail stopped.	冰雹停了。	
+data/text/battle.asm:BattleText_EnemyPkmnFainted#1	4cdd469014	The foe {RAM:wEnemyMonNickname}{BR}fainted!	对手的{RAM:wEnemyMonNickname}倒下了！	
+data/text/battle.asm:GotMoneyForWinningText#1	3967ab884b	{PLAYER} got ¥{NUM:wBattleReward,3,6}{BR}for winning!	{PLAYER}赢得了¥{NUM:wBattleReward,3,6}！	
+data/text/battle.asm:BattleText_EnemyWasDefeated#1	906fa3247c	{ENEMY}{BR}was defeated!	{ENEMY}被打败了！	
+data/text/battle.asm:BattleText_EnemyWereDefeated#1	926f250bca	{ENEMY}{BR}were defeated!	{ENEMY}被打败了！	
+data/text/battle.asm:TiedAgainstText#1	e57b330a20	Tied against{BR}{ENEMY}!	跟{ENEMY}打成了平手！	
+data/text/battle.asm:SentSomeToMomText#1	be4315e570	{PLAYER} got ¥{NUM:wBattleReward,3,6}{BR}for winning!{CONT}Sent some to Mom!	{PLAYER}赢得了¥{NUM:wBattleReward,3,6}！其中一部分存到了妈妈那里！	
+data/text/battle.asm:SentHalfToMomText#1	53db5ff52b	Sent half to Mom!	一半存到了妈妈那里！	
+data/text/battle.asm:SentAllToMomText#1	24803fe986	Sent all to Mom!	全部存到了妈妈那里！	
+data/text/battle.asm:BattleText_PkmnFainted#1	262a6213ac	{RAM:wBattleMonNickname}{BR}fainted!	{RAM:wBattleMonNickname}倒下了！	
+data/text/battle.asm:BattleText_UseNextMon#1	4648a01f9c	Use next #mon?	要派出下一只宝可梦吗？	
+data/text/battle.asm:LostAgainstText#1	b77b0c3ad6	Lost against{BR}{ENEMY}!	{ENEMY}获胜了！	
+data/text/battle.asm:BattleText_EnemyIsAboutToUseWillPlayerSwitchPkmn#1	2622dda240	{ENEMY}{BR}is about to use{CONT}{RAM:wEnemyMonNickname}.{PARA}Will you switch{BR}your #mon?	{ENEMY}要派出{RAM:wEnemyMonNickname}了。{PARA}要替换宝可梦吗？	
+data/text/battle.asm:BattleText_EnemyAreAboutToUseWillPlayerSwitchPkmn#1	40b49727b5	{ENEMY}{BR}are about to use{CONT}{RAM:wEnemyMonNickname}.{PARA}Will you switch{BR}your #mon?	{ENEMY}要派出{RAM:wEnemyMonNickname}了。{PARA}要替换宝可梦吗？	
+data/text/battle.asm:BattleText_EnemyIsAboutToSwitchWillPlayerSwitchPkmn#1	a55c586709	{ENEMY}{BR}is about to switch{CONT}#mon.{PARA}Will you switch{BR}your #mon?	{ENEMY}要替换宝可梦了。{PARA}要替换宝可梦吗？	
+data/text/battle.asm:BattleText_EnemyAreAboutToSwitchWillPlayerSwitchPkmn#1	1420683512	{ENEMY}{BR}are about to{CONT}switch #mon.{PARA}Will you switch{BR}your #mon?	{ENEMY}要替换宝可梦了。{PARA}要替换宝可梦吗？	
+data/text/battle.asm:BattleText_EnemySentOut#1	7b3a2dcd7c	{ENEMY}{BR}sent out{CONT}{RAM:wEnemyMonNickname}!	{ENEMY}派出了{RAM:wEnemyMonNickname}！	
+data/text/battle.asm:BattleText_TheresNoWillToBattle#1	aa3c2d4049	There's no will to{BR}battle!	没有战斗的意志！	
+data/text/battle.asm:BattleText_AnEGGCantBattle#1	be36096d94	An Egg can't{BR}battle!	蛋无法对战！	
+data/text/battle.asm:BattleText_CantEscape#1	47cb002bb5	Can't escape!	无法逃走！	
+data/text/battle.asm:BattleText_AskForfeitTrainerBattle#1	bba46c1529	Are you sure you{BR}want to forfeit?	真的要认输吗？	
+data/text/battle.asm:BattleText_GotAwaySafely#1	2f642f9f24	Got away safely!	顺利逃走了！	
+data/text/battle.asm:BattleText_UserFledUsingAStringBuffer1#1	1d52136042	{USER}{BR}fled using a{CONT}{RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}逃走了！	
+data/text/battle.asm:BattleText_UserHurtBySpikes#1	9e1bd0ea84	{USER} is{BR}hurt by spikes!	{USER}受到了撒菱的伤害！	
+data/text/battle.asm:RecoveredUsingText#1	42b5a32f47	{USER}{BR}recovered using a{CONT}{RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}回复了体力！	
+data/text/battle.asm:AirBalloonPoppedText#1	12ef816f87	{TARGET}'s{BR}Air Balloon{CONT}popped!	{TARGET}的气球破了！	
+data/text/battle.asm:BattleText_UsersStringBuffer1Activated#1	36aca64d2e	{USER}'s{BR}{RAM:wStringBuffer1}{CONT}activated!	{USER}的{RAM:wStringBuffer1}发动了！	
+data/text/battle.asm:BattleText_ItemsCantBeUsedHere#1	bb2d8efeb6	Items can't be{BR}used here.	这里不能使用道具。	
+data/text/battle.asm:BattleText_PkmnIsAlreadyOut#1	211b730e27	{RAM:wBattleMonNickname}{BR}is already out.	{RAM:wBattleMonNickname}已经在场上了。	
+data/text/battle.asm:BattleText_PkmnCantBeRecalled#1	178c67e62f	{RAM:wBattleMonNickname}{BR}can't be recalled!	{RAM:wBattleMonNickname}无法收回！	
+data/text/battle.asm:BattleText_PkmnCantBeRecalledAbility#1	db63e95f41	{RAM:wEnemyMonNickname}'s{BR}{RAM:wStringBuffer1}{CONT}prevents escape!	{RAM:wEnemyMonNickname}的{RAM:wStringBuffer1}让人无法逃走！	
+data/text/battle.asm:BattleText_TheresNoPPLeftForThisMove#1	80705bc677	There's no PP left{BR}for this move!	这个招式已经没有PP了！	
+data/text/battle.asm:BattleText_ItemOnlyAllowsMove#1	52cf8105d4	The {RAM:wStringBuffer1}{BR}only allows use{CONT}of {RAM:wStringBuffer2}!	{RAM:wStringBuffer1}只允许使用{RAM:wStringBuffer2}！	
+data/text/battle.asm:BattleText_MonCanOnlyUseMove#1	e97f599405	{USER} can{BR}only use{CONT}{RAM:wStringBuffer1}!	{USER}只能使用{RAM:wStringBuffer1}！	
+data/text/battle.asm:BattleText_ItemPreventsStatusMoves#1	06c56aeda1	The {RAM:wStringBuffer1}{BR}prevents usage{CONT}of status moves!	{RAM:wStringBuffer1}让变化招式无法使用！	
+data/text/battle.asm:BattleText_TheMoveIsDisabled#1	d1de3869e9	The move is{BR}disabled!	这个招式被封住了！	
+data/text/battle.asm:BattleText_PkmnHasNoMovesLeft#1	37e32c210c	{RAM:wBattleMonNickname}{BR}has no moves left!	{RAM:wBattleMonNickname}已经没有可用的招式了！	
+data/text/battle.asm:BattleText_UserEncoreEnded#1	929b41f8f2	{USER}'s{BR}encore ended!	{USER}的再来一次状态解除了！	
+data/text/battle.asm:BattleText_StringBuffer1GrewToLevel#1	a728eae050	{RAM:wStringBuffer1} grew to{BR}level {NUM:wCurPartyLevel,1,3}!{SOUND:SFX_DEX_FANFARE_50_79}	{RAM:wStringBuffer1}的等级升到了{NUM:wCurPartyLevel,1,3}！{SOUND:SFX_DEX_FANFARE_50_79}	
+data/text/battle.asm:BattleText_WildPkmnIsEating#1	507c540441	Wild {RAM:wEnemyMonNickname}{BR}is eating!	野生的{RAM:wEnemyMonNickname}正在吃东西！	
+data/text/battle.asm:BattleText_WildPkmnIsAngry#1	120ba2e7ca	Wild {RAM:wEnemyMonNickname}{BR}is angry!	野生的{RAM:wEnemyMonNickname}生气了！	
+data/text/battle.asm:BattleText_ThrewRock#1	01971fee65	{PLAYER} threw a{BR}rock.	{PLAYER}扔出了石头。	
+data/text/battle.asm:BattleText_ThrewBait#1	4604402561	{PLAYER} threw{BR}some bait.	{PLAYER}扔出了诱饵。	
+data/text/battle.asm:FastAsleepText#1	20cf1cf3e5	{USER}{BR}is fast asleep!	{USER}正在呼呼大睡！	
+data/text/battle.asm:WokeUpText#1	5317daded9	{USER}{BR}woke up!	{USER}醒过来了！	
+data/text/battle.asm:WasFrozenText#1	01d5d9b851	{TARGET}{BR}was frozen solid!	{TARGET}冻住了！	
+data/text/battle.asm:FrozenSolidText#1	0fbc6d8d79	{USER}{BR}is frozen solid!	{USER}冻得无法动弹！	
+data/text/battle.asm:FlinchedText#1	4d412870c5	{USER}{BR}flinched!	{USER}畏缩了，无法行动！	
+data/text/battle.asm:MustRechargeText#1	92bc844a8d	{USER}{BR}must recharge!	{USER}因攻击的反作用无法行动！	
+data/text/battle.asm:DisabledNoMoreText#1	7254ff6201	{USER} is{BR}disabled no more!	{USER}的定身法解除了！	
+data/text/battle.asm:IsConfusedText#1	8acf483eaf	{USER}{BR}is confused!	{USER}正在混乱！	
+data/text/battle.asm:HurtItselfText#1	0410fc6bec	It hurt itself in{BR}its confusion!	它在混乱中攻击了自己！	
+data/text/battle.asm:ConfusedNoMoreText#1	7296736576	{USER} is{BR}confused no more!	{USER}的混乱解除了！	
+data/text/battle.asm:BecameConfusedText#1	c8dcc8fe34	{TARGET}{BR}became confused!	{TARGET}混乱了！	
+data/text/battle.asm:BecameConfusedDueToFatigueText#1	01f895e1db	{TARGET}{BR}became confused{CONT}due to fatigue!	{TARGET}因疲惫而混乱了！	
+data/text/battle.asm:AlreadyConfusedText#1	b900bd278c	{TARGET} is{BR}already confused!	{TARGET}已经混乱了！	
+data/text/battle.asm:BattleText_UsersHurtByStringBuffer1#1	47648147f7	{USER} is{BR}hurt by{CONT}{RAM:wStringBuffer1}!	{USER}受到了{RAM:wStringBuffer1}的伤害！	
+data/text/battle.asm:BattleText_UserWasReleasedFromStringBuffer1#1	51342227f3	{USER}{BR}was released from{CONT}{RAM:wStringBuffer1}!	{USER}摆脱了{RAM:wStringBuffer1}！	
+data/text/battle.asm:WhirlpoolTrapText#1	625e19b9ab	{TARGET}{BR}was trapped!	{TARGET}被困住了！	
+data/text/battle.asm:FireSpinTrapText#1	625e19b9ab	{TARGET}{BR}was trapped!	{TARGET}被困住了！	
+data/text/battle.asm:WrappedByText#1	36fccf0e95	{TARGET}{BR}was wrapped by{CONT}{USER}!	{TARGET}被{USER}紧紧束缚了！	
+data/text/battle.asm:HungOnText#1	9340e3b49f	{TARGET}{BR}hung on with{CONT}{RAM:wStringBuffer1}!	{TARGET}靠{RAM:wStringBuffer1}撑住了！	
+data/text/battle.asm:EnduredText#1	0c5cbc5752	{TARGET}{BR}endured the hit!	{TARGET}承受住了攻击！	
+data/text/battle.asm:InLoveWithText#1	1db35258a3	{USER}{BR}is in love with{CONT}{TARGET}!	{USER}迷上了{TARGET}！	
+data/text/battle.asm:InfatuationText#1	83a33aa633	{USER}'s{BR}infatuation kept{CONT}it from attacking!	{USER}着了迷，无法攻击！	
+data/text/battle.asm:NoLongerInfatuatedText#1	7e29b4bafd	{USER}'s{BR}no longer{CONT}infatuated!	{USER}不再着迷了！	
+data/text/battle.asm:ObliviousPreventedDestinyKnot#1	d7d7dd9d79	{USER}'s{BR}{RAM:wStringBuffer1}{CONT}prevents{CONT}{RAM:wStringBuffer2}{CONT}infatuating it!	{USER}的{RAM:wStringBuffer1}，防止了{RAM:wStringBuffer2}让它着迷！	
+data/text/battle.asm:DestinyKnotInfatuatedUser#1	ee2a8c5df1	{TARGET}'s{BR}{RAM:wStringBuffer1}{CONT}infatuated{PARA}{USER}!	{TARGET}的{RAM:wStringBuffer1}，让{USER}着了迷！	
+data/text/battle.asm:DisabledMoveText#1	74df9f6c07	{USER}'s{BR}{RAM:wStringBuffer1} is{CONT}disabled!	{USER}的{RAM:wStringBuffer1}被封住了！	
+data/text/battle.asm:UsedMoveText#1	753931a3a4	{USER}{BR}used {RAM:wStringBuffer2}!	{USER}使用了{RAM:wStringBuffer2}！	
+data/text/battle.asm:UsedMoveInsteadText#1	606f272a94	{USER}{BR}used {RAM:wStringBuffer2}{CONT}instead!	{USER}改为使用{RAM:wStringBuffer2}！	
+data/text/battle.asm:LoafingAroundText#1	17357e65e5	{RAM:wBattleMonNickname} is{BR}loafing around.	{RAM:wBattleMonNickname}正在偷懒。	
+data/text/battle.asm:BeganToNapText#1	854692851a	{RAM:wBattleMonNickname} began{BR}to nap!	{RAM:wBattleMonNickname}打起了瞌睡！	
+data/text/battle.asm:WontObeyText#1	ec546d5d9d	{RAM:wBattleMonNickname} won't{BR}obey!	{RAM:wBattleMonNickname}不听话！	
+data/text/battle.asm:TurnedAwayText#1	4cd357826a	{RAM:wBattleMonNickname} turned{BR}away!	{RAM:wBattleMonNickname}把头扭开了！	
+data/text/battle.asm:IgnoredOrdersText#1	73e62f7fb0	{RAM:wBattleMonNickname} ignored{BR}orders!	{RAM:wBattleMonNickname}无视了命令！	
+data/text/battle.asm:IgnoredSleepingText#1	c55e0fcd56	{RAM:wBattleMonNickname} ignored{BR}orders…sleeping!	{RAM:wBattleMonNickname}无视命令，继续睡觉！	
+data/text/battle.asm:NoPPLeftText#1	4036f9381c	But no PP is left{BR}for the move!	可是这个招式已经没有PP了！	
+data/text/battle.asm:HasNoPPLeftText#1	1b2311304b	{USER}{BR}has no PP left for{CONT}{RAM:wStringBuffer2}!	{USER}的{RAM:wStringBuffer2}已经没有PP了！	
+data/text/battle.asm:WentToSleepText#1	bdf7297b9d	{USER}{BR}went to sleep!	{USER}睡着了！	
+data/text/battle.asm:RestedText#1	db9e02b524	{USER}{BR}fell asleep and{CONT}became healthy!	{USER}睡了一觉，恢复了健康！	
+data/text/battle.asm:RegainedHealthText#1	0d36436069	{USER}{BR}regained health!	{USER}回复了体力！	
+data/text/battle.asm:IsHurtText#1	e628f2edf0	{USER}{BR}is hurt!	{USER}受到了伤害！	
+data/text/battle.asm:IsTormentedText#1	dfad8491a1	{TARGET}{BR}is tormented!	{TARGET}正受到恶梦的折磨！	
+data/text/battle.asm:AttackMissedText#1	03dc401245	{USER}'s{BR}attack missed!	{USER}的攻击没有命中！	
+data/text/battle.asm:CrashedText#1	d92966d877	{USER}{BR}kept going and{CONT}crashed!	{USER}势头过猛，摔倒了！	
+data/text/battle.asm:UnaffectedText#1	51cbe009e7	{TARGET} is{BR}unaffected!	对{TARGET}没有影响！	
+data/text/battle.asm:DoesntAffectText#1	a71c5d4491	It doesn't affect{BR}{TARGET}!	对{TARGET}没有效果！	
+data/text/battle.asm:CriticalHitText#1	d3c3048bab	A critical hit!	击中了要害！	
+data/text/battle.asm:ExtremelyEffectiveText#1	0f5d6306ae	It's extremely{BR}effective!	效果超群！	
+data/text/battle.asm:SuperEffectiveText#1	c33d6cff2b	It's super{BR}effective!	效果绝佳！	
+data/text/battle.asm:NotVeryEffectiveText#1	b8b31aea91	It's not very{BR}effective…	效果不太好……	
+data/text/battle.asm:MostlyIneffectiveText#1	55a298615d	It's mostly{BR}ineffective…	几乎没有效果……	
+data/text/battle.asm:TookDownWithItText#1	9688a669f0	{TARGET}'s{BR}bond took{PARA}{USER}{BR}down with it!	{TARGET}跟{USER}{BR}同归于尽了！	break: two long names
+data/text/battle.asm:RageBuildingText#1	4ade97e83b	{USER}'s{BR}rage is building!	{USER}的怒气正在上升！	
+data/text/battle.asm:GotAnEncoreText#1	cc547298ac	{TARGET}{BR}got an encore!	{TARGET}接受了再来一次！	
+data/text/battle.asm:SharedPainText#1	dc1b9c30d8	The battlers{BR}shared pain!	双方平分了痛苦！	
+data/text/battle.asm:SwappedAbilitiesText#1	3f8ef075a7	The battlers{BR}swapped abilities!	双方交换了特性！	
+data/text/battle.asm:SwappedItemsText#1	4b5f0f09ac	The battlers{BR}swapped items!	双方交换了道具！	
+data/text/battle.asm:ChangeIntoTypeText#1	54beded12d	Change into what{BR}move's type?	要变成哪个招式的属性？	
+data/text/battle.asm:InvalidTypeChangeText#1	ae6e80a8e5	You can't choose{BR}that move's type!	不能选择那个招式的属性！	
+data/text/battle.asm:SketchedText#1	7a15a58256	{USER}{BR}sketched{CONT}{RAM:wStringBuffer1}!	{USER}写生了{RAM:wStringBuffer1}！	
+data/text/battle.asm:DestinyBondEffectText#1	516d8f479c	{USER} is{BR}trying to take its{CONT}opponent with it!	{USER}想跟对手同归于尽！	
+data/text/battle.asm:BellChimedText#1	44c07e2a84	A bell chimed!{BR}	铃声响起了！	
+data/text/battle.asm:FellAsleepText#1	76a45081ee	{TARGET}{BR}fell asleep!	{TARGET}睡着了！	
+data/text/battle.asm:AlreadyAsleepText#1	784dfca476	{TARGET} is{BR}already asleep!	{TARGET}已经睡着了！	
+data/text/battle.asm:WasPoisonedText#1	9511e0cdc0	{TARGET}{BR}was poisoned!	{TARGET}中毒了！	
+data/text/battle.asm:BadlyPoisonedText#1	40dcf4db51	{TARGET} is{BR}badly poisoned!	{TARGET}中了剧毒！	
+data/text/battle.asm:AlreadyPoisonedText#1	9906970e51	{TARGET} is{BR}already poisoned!	{TARGET}已经中毒了！	
+data/text/battle.asm:SuckedHealthText#1	b9c48a300b	Sucked health from{BR}{TARGET}!	吸取了{TARGET}的体力！	
+data/text/battle.asm:DreamEatenText#1	d621bc9461	{TARGET}'s{BR}dream was eaten!	{TARGET}的梦被吃掉了！	
+data/text/battle.asm:WasBurnedText#1	e803539367	{TARGET}{BR}was burned!	{TARGET}灼伤了！	
+data/text/battle.asm:AlreadyBurnedText#1	c914f4c8c0	{TARGET} is{BR}already burned!	{TARGET}已经灼伤了！	
+data/text/battle.asm:WontRiseAnymoreText#1	661ce2c8db	{USER}'s{BR}{RAM:wStringBuffer2} won't go{CONT}any higher!	{USER}的{RAM:wStringBuffer2}已经无法再提高了！	
+data/text/battle.asm:WontDropAnymoreText#1	2bf55248bf	{USER}'s{BR}{RAM:wStringBuffer2} won't go{CONT}any lower!	{USER}的{RAM:wStringBuffer2}已经无法再降低了！	
+data/text/battle.asm:StatRoseText#1	3c72187330	{USER}'s{BR}{RAM:wStringBuffer2} rose!	{USER}的{RAM:wStringBuffer2}提高了！	
+data/text/battle.asm:StatRoseSharplyText#1	6c76a24fc7	{USER}'s{BR}{RAM:wStringBuffer2} rose{CONT}sharply!	{USER}的{RAM:wStringBuffer2}大幅提高了！	
+data/text/battle.asm:StatRoseDrasticallyText#1	ec7cf8ad10	{USER}'s{BR}{RAM:wStringBuffer2} rose{CONT}drastically!	{USER}的{RAM:wStringBuffer2}巨幅提高了！	
+data/text/battle.asm:StatFellText#1	4201631c83	{USER}'s{BR}{RAM:wStringBuffer2} fell!	{USER}的{RAM:wStringBuffer2}降低了！	
+data/text/battle.asm:StatHarshlyFellText#1	e417cb8295	{USER}'s{BR}{RAM:wStringBuffer2} harshly{CONT}fell!	{USER}的{RAM:wStringBuffer2}大幅降低了！	
+data/text/battle.asm:StatSeverelyFellText#1	8fabd45b4b	{USER}'s{BR}{RAM:wStringBuffer2} severely{CONT}fell!	{USER}的{RAM:wStringBuffer2}巨幅降低了！	
+data/text/battle.asm:FledFromBattleText#1	ea9e26ea1c	{USER}{BR}fled from battle!	{USER}从对战中逃走了！	
+data/text/battle.asm:FledInFearText#1	69e15a6799	{TARGET}{BR}fled in fear!	{TARGET}害怕得逃走了！	
+data/text/battle.asm:HitNTimesText#1	fb456065d3	Hit {NUM:wItemQuantityChangeBuffer,1,2} time{PLURAL}!	击中了{NUM:wItemQuantityChangeBuffer,1,2}次！	
+data/text/battle.asm:MistText#1	133969b93b	{USER}'s{BR}shrouded in mist!	{USER}被白雾包围了！	
+data/text/battle.asm:ProtectedByItemText#1	63a5363641	{TARGET} is{BR}protected by{CONT}{RAM:wStringBuffer1}.	{TARGET}受到了{RAM:wStringBuffer1}的保护。	
+data/text/battle.asm:ProtectedByMistText#1	836755d4d3	{TARGET} is{BR}protected by mist.	{TARGET}受到了白雾的保护。	
+data/text/battle.asm:GettingPumpedText#1	46264d9eff	{PAUSE}{USER} is{BR}getting pumped!	{PAUSE}{USER}鼓足了干劲！	
+data/text/battle.asm:RecoilText#1	b516603bf7	{USER} is{BR}hit with recoil!	{USER}受到了反作用力的伤害！	
+data/text/battle.asm:MadeSubstituteText#1	45d6120f76	{USER}{BR}made a substitute!	{USER}放出了替身！	
+data/text/battle.asm:HasSubstituteText#1	915359ca79	{USER}{BR}has a substitute!	{USER}已经有替身了！	
+data/text/battle.asm:TooWeakSubText#1	19ce10a945	Too weak to make{BR}a substitute!	体力不够，放不出替身！	
+data/text/battle.asm:SubTookDamageText#1	bf187cdc93	The substitute{BR}took damage for{CONT}{TARGET}!	替身代替{TARGET}承受了攻击！	
+data/text/battle.asm:SubFadedText#1	88a6c72583	{TARGET}'s{BR}substitute faded!	{TARGET}的替身消失了！	
+data/text/battle.asm:WasSeededText#1	1c2f7658da	{TARGET}{BR}was seeded!	{TARGET}身上种下了种子！	
+data/text/battle.asm:EvadedText#1	0e903f06bd	{TARGET}{BR}evaded the attack!	{TARGET}躲开了攻击！	
+data/text/battle.asm:WasDisabledText#1	8d23494b61	{TARGET}'s{BR}{RAM:wStringBuffer2} was{CONT}disabled!	{TARGET}的{RAM:wStringBuffer2}被封住了！	
+data/text/battle.asm:CoinsScatteredText#1	96dfccb5e8	Coins scattered{BR}everywhere!	金币散落一地！	
+data/text/battle.asm:TransformedTypeText#1	4618d7b85e	{USER}{BR}became the{CONT}{RAM:wStringBuffer1}-type!	{USER}变成了{RAM:wStringBuffer1}属性！	
+data/text/battle.asm:EliminatedStatsText#1	819917473e	All stat changes{BR}were eliminated!	所有能力变化都复原了！	
+data/text/battle.asm:TransformedText#1	83656fd06b	{USER}{BR}transformed into{CONT}{RAM:wStringBuffer1}!	{USER}变身成了{RAM:wStringBuffer1}！	
+data/text/battle.asm:TrickRoomText#1	05901f1a1f	{USER}{BR}twisted the{CONT}dimensions!	{USER}扭曲了空间！	
+data/text/battle.asm:TrickRoomEndedText#1	2cc16174cd	The twisted{BR}dimensions{PARA}returned to{BR}normal!	扭曲的空间复原了！	
+data/text/battle.asm:LightScreenEffectText#1	42ff47f54b	{USER}'s{BR}Sp.Def rose!	{USER}的特防提高了！	
+data/text/battle.asm:ReflectEffectText#1	33441ab0e3	{USER}'s{BR}Defense rose!	{USER}的防御提高了！	
+data/text/battle.asm:NothingHappenedText#1	d6d14c9508	But nothing{BR}happened.	但是什么也没有发生。	
+data/text/battle.asm:ButItFailedText#1	5a6939f2c8	But it failed!	但是失败了！	
+data/text/battle.asm:DidntAffectText#1	d3a0c8cc02	It didn't affect{BR}{TARGET}!	对{TARGET}没有影响！	
+data/text/battle.asm:HPIsFullText#1	e35513d4b2	{USER}'s{BR}HP is full!	{USER}的HP已经满了！	
+data/text/battle.asm:DraggedOutText#1	1f87604ab9	{USER}{BR}was dragged out!	{USER}被拖了出来！	
+data/text/battle.asm:ParalyzedText#1	66794f907f	{TARGET} is{BR}paralyzed! It{CONT}might not attack!	{TARGET}麻痹了！可能无法使出招式！	
+data/text/battle.asm:FullyParalyzedText#1	a3114e9eec	{USER} is{BR}fully paralyzed!	{USER}因身体麻痹而无法行动！	
+data/text/battle.asm:AlreadyParalyzedText#1	e0281eff4b	{TARGET} is{BR}already paralyzed!	{TARGET}已经麻痹了！	
+data/text/battle.asm:ProtectedByText#1	871b2ff337	{TARGET} is{BR}protected by{CONT}{RAM:wStringBuffer1}!	{TARGET}受到了{RAM:wStringBuffer1}的保护！	
+data/text/battle.asm:RegainedStatsWithItem#1	ecaf871744	{USER}{BR}regained stats{CONT}with {RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}恢复了能力！	
+data/text/battle.asm:CuredInfatuationWithItem#1	8101d24d76	{USER}{BR}cured infatuation{CONT}with {RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}解除了着迷！	
+data/text/battle.asm:CuredEncoreWithItem#1	d2756da23f	{USER}{BR}cured Encore{CONT}with {RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}解除了再来一次！	
+data/text/battle.asm:CuredDisableWithItem#1	b4a997ed89	{USER}{BR}cured Disable{CONT}with {RAM:wStringBuffer1}!	{USER}用{RAM:wStringBuffer1}解除了定身法！	
+data/text/battle.asm:StoleText#1	f67605d48c	{USER}{BR}stole {RAM:wStringBuffer1}{CONT}from its foe!	{USER}从对手那里抢走了{RAM:wStringBuffer1}！	
+data/text/battle.asm:KnockedOffItemText#1	bfea7b7136	{USER}{BR}knocked off{CONT}{RAM:wStringBuffer1}!	{USER}拍落了{RAM:wStringBuffer1}！	
+data/text/battle.asm:CantEscapeNowText#1	ee09bb2910	{TARGET}{BR}can't escape now!	{TARGET}逃不掉了！	
+data/text/battle.asm:WasDefrostedText#1	a50c559513	{USER}{BR}was defrosted!	{USER}的冰融化了！	
+data/text/battle.asm:PutACurseText#1	2c6a4a62af	{USER}{BR}cut its own HP and{PARA}put a curse on{BR}{TARGET}!	{USER}削减了自己的HP，{PARA}给{TARGET}施加了诅咒！	
+data/text/battle.asm:ProtectedItselfText#1	c5dc978673	{USER}{BR}protected itself!	{USER}保护了自己！	
+data/text/battle.asm:ProtectingItselfText#1	fd3e461b0a	{TARGET} is{BR}protecting itself!	{TARGET}保护住了自己！	
+data/text/battle.asm:SpikesText#1	36a2083338	Spikes scattered{BR}all around{CONT}{TARGET}!	{TARGET}的周围散落着撒菱！	
+data/text/battle.asm:ToxicSpikesText#1	9e634de771	Toxic spikes{BR}scattered around{CONT}{TARGET}!	{TARGET}的周围散落着毒菱！	
+data/text/battle.asm:IdentifiedText#1	c48b2d91fe	{USER}{BR}identified{CONT}{TARGET}!	{USER}识破了{TARGET}！	
+data/text/battle.asm:StartPerishSongText#1	8d5e233170	#mon that heard{BR}the song will{CONT}faint in 3 turns!	听到歌声的宝可梦，会在3回合后倒下！	
+data/text/battle.asm:StartPerishBodyText#1	e127a92f71	Both #mon will{BR}faint in 3 turns!	双方的宝可梦会在3回合后倒下！	
+data/text/battle.asm:SandstormBrewedText#1	b0c1caa455	A sandstorm{BR}brewed!	刮起了沙暴！	
+data/text/battle.asm:HailStartedText#1	218b4126e4	It started to{BR}hail!	下起了冰雹！	
+data/text/battle.asm:BracedItselfText#1	40d3e5ab9b	{USER}{BR}braced itself!	{USER}摆出了忍耐的架势！	
+data/text/battle.asm:FellInLoveText#1	8371f83f19	{TARGET}{BR}fell in love!	{TARGET}着迷了！	
+data/text/battle.asm:CoveredByVeilText#1	88d92430c3	{USER} is{BR}covered by a veil!	{USER}被神秘的面纱包围了！	
+data/text/battle.asm:SafeguardProtectText#1	521c9badf5	{TARGET}{BR}is protected by{CONT}Safeguard!	{TARGET}受到了神秘守护的保护！	
+data/text/battle.asm:MagnitudeText#1	6c0bf2f45d	Magnitude {NUM:wTextDecimalByte,1,2}!	震级{NUM:wTextDecimalByte,1,2}！	
+data/text/battle.asm:ReleasedByText#1	2c65c7e944	{USER}{BR}was released by{CONT}{TARGET}!	{USER}摆脱了{TARGET}！	
+data/text/battle.asm:ShedLeechSeedText#1	a883971d89	{USER}{BR}shed Leech Seed!	{USER}甩掉了寄生种子！	
+data/text/battle.asm:BlewSpikesText#1	43e629d72a	{USER}{BR}blew away Spikes!	{USER}吹散了撒菱！	
+data/text/battle.asm:BlewToxicSpikesText#1	d5b1eff6ac	{USER}{BR}blew away Toxic{CONT}Spikes!	{USER}吹散了毒菱！	
+data/text/battle.asm:DownpourText#1	ee7cf5df0d	It started{BR}to rain!	下起雨来了！	
+data/text/battle.asm:SunGotBrightText#1	88decb95ad	The sunlight{BR}turned harsh!	日照变强了！	
+data/text/battle.asm:BellyDrumText#1	eef1eca957	{USER}{BR}cut its HP and{CONT}maximized Attack!	{USER}削减HP，把攻击提高到了最大！	
+data/text/battle.asm:BellyDrumContraryText#1	66835f6d43	{USER}{BR}cut its HP and{CONT}minimized Attack!	{USER}削减HP，把攻击降低到了最小！	
+data/text/battle.asm:ForesawAttackText#1	0628b7323d	{USER}{BR}foresaw an attack!	{USER}预知了未来的攻击！	
+data/text/battle.asm:IgnoredOrders2Text#1	520b79eff2	{USER}{BR}ignored orders!	{USER}无视了命令！	
+data/text/battle.asm:BecameHealthyText#1	71e4c67f42	{USER}{BR}became healthy!	{USER}恢复了健康！	
+data/text/battle.asm:PlayerAffectionEndureText#1	31e352bf35	{USER}{BR}toughed it out so{PARA}{PLAYER}{BR}wouldn't feel sad!	{USER}为了不让{PLAYER}难过，{PARA}硬撑了下来！	
+data/text/battle.asm:EnemyAffectionEndureText#1	f9b6d9b77d	{USER}{BR}toughed it out so{PARA}{ENEMY}{BR}wouldn't feel sad!	{USER}为了不让{ENEMY}难过，{PARA}硬撑了下来！	
+data/text/battle.asm:PlayerAffectionEvasionText#1	967d630f67	{USER}{BR}avoided the move{PARA}in time with{BR}{PLAYER}'s{CONT}shout!	{PLAYER}大声呼喊，{PARA}{USER}躲开了招式！	
+data/text/battle.asm:EnemyAffectionEvasionText#1	dfcfe96df5	{USER}{BR}avoided the move{PARA}in time with{BR}{ENEMY}'s{CONT}shout!	{ENEMY}大声呼喊，{PARA}{USER}躲开了招式！	
+data/text/battle.asm:PlayerAffectionSelfCureText#1	39476d3325	{USER}{BR}became healthy so{PARA}{PLAYER}{BR}wouldn't worry!	{USER}为了不让{PLAYER}担心，{PARA}恢复了健康！	
+data/text/battle.asm:EnemyAffectionSelfCureText#1	523452b8f1	{USER}{BR}became healthy so{PARA}{ENEMY}{BR}wouldn't worry!	{USER}为了不让{ENEMY}担心，{PARA}恢复了健康！	
+data/text/battle.asm:AffectionCriticalText#1	385c0fbeb3	{USER}{BR}landed a critical{PARA}hit, wishing to be{BR}praised!	{USER}想得到夸奖，{PARA}击中了要害！	
+data/text/battle.asm:NotifyAirBalloonText#1	2803cada8a	{USER}{BR}floats in the air{CONT}with {RAM:wStringBuffer1}!	{USER}靠{RAM:wStringBuffer1}浮在空中！	
+data/text/battle.asm:TraceActivationText#1	0e1a8e68ca	{USER}{BR}traced{CONT}{RAM:wStringBuffer1}!	{USER}复制了{RAM:wStringBuffer1}！	
+data/text/battle.asm:BattleText_IntimidateResisted#1	637d1d3378	{TARGET}'s{BR}{RAM:wStringBuffer1}{PARA}protects it from{BR}Intimidate!	{TARGET}的{RAM:wStringBuffer1}，{PARA}让它不受威吓影响！	
+data/text/battle.asm:NotifyCloudNine#1	7a7b56a34b	The weather was{BR}suppressed!	天气的影响消失了！	
+data/text/battle.asm:NotifyPressure#1	fddfb35650	{USER} is{BR}exerting its{CONT}pressure!	{USER}正在释放压迫感！	
+data/text/battle.asm:NotifyMoldBreaker#1	107ed5b0c4	{USER}{BR}breaks the mold!	{USER}打破了常规！	
+data/text/battle.asm:NotifyUnnerve#1	62e7b5339c	{TARGET} is{BR}too afraid to eat{CONT}Berries!	{TARGET}紧张得吃不下树果了！	
+data/text/battle.asm:NotifyNeutralizingGas#1	393590e3f2	Neutralizing gas{BR}filled the area!	化学变化气体充满了四周！	
+data/text/battle.asm:FriskedItemText#1	f388ce89f7	{USER}{BR}frisked its foe{PARA}and found a{BR}{RAM:wStringBuffer1}!	{USER}看穿了对手，{PARA}发现它带着{RAM:wStringBuffer1}！	
+data/text/battle.asm:PickedItemText#1	910121e17b	{USER}{BR}picked up{CONT}{RAM:wStringBuffer1}!	{USER}捡来了{RAM:wStringBuffer1}！	
+data/text/battle.asm:HarvestedItemText#1	2324a07923	{USER}{BR}harvested{CONT}{RAM:wStringBuffer1}!	{USER}收获了{RAM:wStringBuffer1}！	
+data/text/battle.asm:FirePoweredUpText#1	5e21ad7318	{USER}'s{BR}Fire-type moves{CONT}were powered up!	{USER}的火属性招式威力提高了！	
+data/text/battle.asm:AngerPointMaximizedAttackText#1	b573339235	{USER}{BR}maxed its Attack!	{USER}的攻击提高到了最大！	
+data/text/battle.asm:CannotUseText#1	34a707c87e	{TARGET}{BR}cannot use{CONT}{RAM:wStringBuffer1}!	{TARGET}无法使用{RAM:wStringBuffer1}！	
+data/text/battle.asm:ShudderedText#1	387f20a3f7	{TARGET}{BR}shuddered!	{TARGET}发抖了！	
+data/text/battle.asm:ForewarnText#1	3420d87b2b	{TARGET}{BR}has {RAM:wStringBuffer1}!	{TARGET}有{RAM:wStringBuffer1}！	
+data/text/battle.asm:BouncedBackText#1	0bce23d9fc	{USER}{BR}bounced the{CONT}{RAM:wStringBuffer1} back!	{USER}把{RAM:wStringBuffer1}反弹了回去！	
+data/text/battle.asm:ItemCantBeStolenText#1	2e8d6e3869	{TARGET}'s{BR}item cannot be{CONT}stolen!	{TARGET}的道具无法抢走！	
+data/text/battle.asm:SuckedUpOozeText#1	b9a09d0d38	{USER}{BR}sucked up the{CONT}liquid ooze!	{USER}吸到了污泥浆！	
+data/text/battle.asm:BattleText_EnemyWithdrew#1	d49e8f8d84	{ENEMY}{BR}withdrew{CONT}{RAM:wEnemyMonNickname}!	{ENEMY}收回了{RAM:wEnemyMonNickname}！	
+data/text/battle.asm:BattleText_WentBackToPlayer#1	0883ca420d	{USER} went{BR}back to {PLAYER}!	{USER}回到了{PLAYER}身边！	
+data/text/battle.asm:BattleText_WentBackToEnemy#1	e5ba887783	{USER}{BR}went back to{CONT}{ENEMY}!	{USER}回到了{ENEMY}身边！	
+data/text/battle.asm:ScaredText#1	58f0d0a94b	{USER} is too{BR}scared to move!	{USER}吓得不敢动！	
+data/text/battle.asm:GetOutText#1	4a4fd4ef98	Ghost: Get out…{BR}Get out…	幽灵：滚出去……滚出去……	
+data/text/battle.asm:EunaFinalPkmnText#1	9d7654d6ff	I still have one{BR}#mon!	我还有一只宝可梦！	
+data/text/battle.asm:FalknerFinalPkmnText#1	2ca3ac6e8c	The wind is{BR}finally with us!	风终于站到我们这边了！	
+data/text/battle.asm:BugsyFinalPkmnText#1	413b5afd17	Even though it's{BR}my last #mon,{PARA}Bug #mon are{BR}tough!	就算只剩最后一只宝可梦，{PARA}虫宝可梦也是很顽强的！	
+data/text/battle.asm:WhitneyFinalPkmnText#1	2885b2184a	H-hey! Just one{BR}left? But…{PARA}I ain't losin',{BR}you hear?	等、等一下！只剩一只了？可是……{PARA}我才不会输呢，听到没有？	
+data/text/battle.asm:MortyFinalPkmnText#1	dff2d8fc8e	I still believe{BR}we can do it!	我仍然相信，我们做得到！	
+data/text/battle.asm:ChuckFinalPkmnText#1	8375929ebc	We haven't lost{BR}yet!	我们还没有输！	
+data/text/battle.asm:JasmineFinalPkmnText#1	88b72b634e	Well-tempered{BR}steel will hang on{CONT}to the very last!	千锤百炼的钢铁，会坚持到最后一刻！	
+data/text/battle.asm:PryceFinalPkmnText#1	455e00034f	Humph… You are{BR}quite the Trainer.	哼……你这个训练家很不简单。	
+data/text/battle.asm:ClairFinalPkmnText#1	b4f293c683	One last #mon?{BR}This is where the{CONT}real fight begins!	最后一只宝可梦？真正的战斗现在才开始！	
+data/text/battle.asm:WillFinalPkmnText#1	425edc5470	We Psychics don't{BR}give up until we{CONT}reach zero!	我们超能力者，在一只不剩之前绝不放弃！	
+data/text/battle.asm:KogaFinalPkmnText#1	d600252704	Fwahaha! I've been{BR}counting on this{PARA}one from the very{BR}beginning!	哇哈哈！我从一开始，就指望着这一只了！	
+data/text/battle.asm:BrunoFinalPkmnText#1	948f3c5110	Fight as hard as{BR}you can 'til you{CONT}faint!	拼尽全力去战斗，直到倒下为止！	
+data/text/battle.asm:KarenFinalPkmnText#1	3b97dda7a0	This is far from{BR}being backed into{CONT}a corner!	这离走投无路还远着呢！	
+data/text/battle.asm:ChampionFinalPkmnText#1	93edf5fb30	All right! I{BR}thought this would{CONT}never happen!	好极了！没想到真的会有这一天！	
+data/text/battle.asm:BrockFinalPkmnText#1	c2dc035dc1	Ah ha ha!{BR}It itches!	啊哈哈！痒痒的！	
+data/text/battle.asm:MistyFinalPkmnText#1	824c826e19	Hmm… You're{BR}pretty good…	嗯……你还挺厉害的……	
+data/text/battle.asm:LtSurgeFinalPkmnText#1	c3fd524d0e	It's not over yet.{BR}It's just getting{CONT}started!	还没结束呢。好戏现在才开始！	
+data/text/battle.asm:ErikaFinalPkmnText#1	8992568e0f	Don't go easy on{BR}me. Give me every-{CONT}thing you've got!	不要手下留情。请使出你的全力！	
+data/text/battle.asm:JanineFinalPkmnText#1	a764f5ce2e	You've got a great{BR}battle technique!	你的对战技巧真棒！	
+data/text/battle.asm:SabrinaFinalPkmnText#1	9b212b4c5a	What will happen{BR}after this?{CONT}I already know.	接下来会发生什么？我早就知道了。	
+data/text/battle.asm:BlaineFinalPkmnText#1	3da4f7e284	I'll show you the{BR}spirit of my cave{CONT}Gym!	让你看看我这洞穴道馆的气魄！	
+data/text/battle.asm:BlueFinalPkmnText#1	d1d6649d47	Heh heh heh…{BR}You're unprepared{PARA}for this. We'll{BR}knock you down!	哼哼哼……你还没有做好准备。{PARA}我们会把你打倒的！	
+data/text/battle.asm:LeafFinalPkmnText#1	ea4e693779	………………	………………	
+data/text/battle.asm:Rival1_1FinalPkmnText#1	83455c72fd	…Humph!{BR}You're doing OK{CONT}for someone weak.	……哼！对弱者来说，你算不错了。	
+data/text/battle.asm:Rival1_2FinalPkmnText#1	0ceded25ac	Say, you've got a{BR}lot of nerve,{CONT}coming here…	你胆子倒不小，敢到这里来……	
+data/text/battle.asm:Rival1_3FinalPkmnText#1	f5661ce3d3	Out of despera-{BR}tion, weak people{PARA}sometimes do OK{BR}at fighting back.	弱者被逼急了，有时也会反咬一口。	
+data/text/battle.asm:Rival1_4FinalPkmnText#1	515c6c8dd5	Hey, hey!{BR}Why so serious?	喂，喂！这么认真干什么？	
+data/text/battle.asm:Rival1_5FinalPkmnText#1	0869a9a8f4	I see. Seems like{BR}it wasn't just luck{PARA}that's gotten you{BR}this far.	原来如此。看来你能走到这里，不只是靠运气。	
+data/text/battle.asm:Rival2_1FinalPkmnText#1	271419afee	I see. You weren't{BR}coming to Kanto{CONT}just to show off…	原来如此。你来关都，不是为了炫耀……	
+data/text/battle.asm:Rival2_2FinalPkmnText#1	e14c43c8d4	Why?! I've still{BR}got one left!	为什么？！我还剩一只！	
+data/text/battle.asm:Lyra1_1FinalPkmnText#1	7ecef01887	You've never had a{BR}#mon battle{CONT}before, have you?{PARA}I could explain,{BR}but you'll learn{PARA}more from exper-{BR}ience.{PARA}Do your best,{BR}{PLAYER}!	你是第一次进行宝可梦对战吧？{PARA}我可以给你讲解，{PARA}不过亲身体验能学到更多。{PARA}加油，{PLAYER}！	
+data/text/battle.asm:Lyra1_2FinalPkmnText#1	42ca6db4ff	You're learning{BR}quickly, {PLAYER}!	{PLAYER}，你学得真快！	
+data/text/battle.asm:Lyra1_3FinalPkmnText#1	bd3c1a5d29	OK! Time for my{BR}last #mon!	好！轮到我最后一只宝可梦上场了！	
+data/text/battle.asm:Lyra1_4FinalPkmnText#1	fd983ac4d6	Whether I win or{BR}lose, this has{CONT}been fun!	不管是赢是输，这场对战都很开心！	
+data/text/battle.asm:Lyra2_1FinalPkmnText#1	0f27152e0c	You've brought me{BR}down to my last{CONT}#mon…	你把我逼到只剩最后一只宝可梦了……	
+data/text/battle.asm:Proton1FinalPkmnText#1	e673a2cc48	Seriously, you'd{BR}chase me this far?	真是的，你居然一路追到这里来？	
+data/text/battle.asm:Proton2FinalPkmnText#1	586109ef35	Everywhere we go,{BR}someone always{CONT}disagrees with us…	走到哪里，都有人跟我们作对……	
+data/text/battle.asm:Petrel1FinalPkmnText#1	ef4384257f	What? Am I{BR}losing?	什么？我要输了？	
+data/text/battle.asm:Petrel2FinalPkmnText#1	b917111772	Hey, you're good!	喂，你还不错嘛！	
+data/text/battle.asm:Archer1FinalPkmnText#1	de0af42901	We can't have you{BR}getting in the way{PARA}before Giovanni{BR}rejoins us!	在坂木大人归来之前，{PARA}不能让你来碍事！	
+data/text/battle.asm:Archer2FinalPkmnText#1	7d52214644	Ah, you are indeed{BR}strong, but…{CONT}I wonder…	啊，你确实很强，不过……我倒想看看……	
+data/text/battle.asm:Ariana1FinalPkmnText#1	13eaaa2310	Wh… Wha… Why are{BR}you so strong?!	为、为什么……你怎么会这么强？！	
+data/text/battle.asm:Ariana2FinalPkmnText#1	6b4cd4c522	Hey, what do you{BR}think you're{CONT}doing?!	喂，你以为你在干什么？！	
+data/text/battle.asm:Giovanni1FinalPkmnText#1	5ecb31c45f	My #mon is{BR}invincible!	我的宝可梦是无敌的！	
+data/text/battle.asm:Giovanni2FinalPkmnText#1	3699fc099f	Don't tell me some{BR}inexperienced kid{PARA}can possibly be{BR}that strong!	难道说，一个没有经验的小孩子，{PARA}竟然能强到这种地步？！	
+data/text/battle.asm:ProfOakFinalPkmnText#1	d2dd20d458	Hm! Excellent!{BR}But we aren't{CONT}done yet!	嗯！打得好！不过，我们还没结束呢！	
+data/text/battle.asm:ProfElmFinalPkmnText#1	40046dca5f	It's almost{BR}over…	快要结束了……	
+data/text/battle.asm:ProfIvyFinalPkmnText#1	1a2a3a4889	I'm down, but{BR}not out!	我只是倒下，可没有认输！	
+data/text/battle.asm:MysticalManFinalPkmnText#1	8c6b4aebf4	Time for a dra-{BR}matic comeback!	该来一场戏剧性的大逆转了！	
+data/text/battle.asm:KarateKingFinalPkmnText#1	e564cb1a87	Yaaarggh!	呀啊啊！	
+data/text/battle.asm:PalmerFinalPkmnText#1	eb71316697	Bravo!	太棒了！	
+data/text/battle.asm:ThortonFinalPkmnText#1	fb63523121	Wow!	哇！	
+data/text/battle.asm:JessieJamesFinalPkmnText#1	2ac511941b	We have a proud{BR}tradition of fail-{CONT}ure to uphold!	我们屡战屡败的光荣传统，可不能断送！	
+data/text/battle.asm:LoreleiFinalPkmnText#1	11ac0e3d3f	You only got a{BR}taste of my power!	你才刚尝到一点我的力量！	
+data/text/battle.asm:AgathaFinalPkmnText#1	771428d83f	Don't assume that{BR}you've won, child!	别以为你已经赢了，孩子！	
+data/text/battle.asm:StevenFinalPkmnText#1	fbc436646e	I knew you would{BR}be strong…	我就知道你会很强……	
+data/text/battle.asm:CynthiaFinalPkmnText#1	65def9fb9b	I won't let this{BR}end yet!	我还不会让这一切结束！	
+data/text/battle.asm:InverFinalPkmnText#1	37f5ce0d99	You're getting the{BR}hang of this!	你渐渐抓到窍门了！	
+data/text/battle.asm:CherylFinalPkmnText#1	89bb041ac2	I can't keep up{BR}with healing…	治疗已经跟不上了……	
+data/text/battle.asm:RileyFinalPkmnText#1	1da85bc0f1	Your team! I sense{BR}your strong aura!	你的队伍！我感觉到了强大的波导！	
+data/text/battle.asm:BuckFinalPkmnText#1	ad3a08bf5a	Now this! This is{BR}a smoking-hot sit-{CONT}uation!	这可真是！局势热得要冒烟了！	
+data/text/battle.asm:MarleyFinalPkmnText#1	20152c7515	…My time with you{BR}is drawing to a{CONT}close.	……跟你在一起的时光，就快结束了。	
+data/text/battle.asm:MiraFinalPkmnText#1	a34b087bd2	Oh, no! You're{BR}too much for me!	啊，不好！你太厉害了！	
+data/text/battle.asm:AnabelFinalPkmnText#1	7044729f17	Your talent…{BR}It's real.	你的才能……是真的。	
+data/text/battle.asm:DarachFinalPkmnText#1	b4286952bf	My last stand!{BR}Allez!	最后的坚守！Allez！	
+data/text/battle.asm:CaitlinFinalPkmnText#1	1cf742615e	Even at this time,{BR}I should stay cool{CONT}and collected…	就算到了这个时候，我也要保持冷静……	
+data/text/battle.asm:CandelaFinalPkmnText#1	962af35bb9	Down to the wire!{BR}How exciting!	到了紧要关头！真让人兴奋！	
+data/text/battle.asm:BlancheFinalPkmnText#1	2bffcc15f3	I am certainly{BR}impressed so far.	到目前为止，你确实让我佩服。	
+data/text/battle.asm:SparkFinalPkmnText#1	a946e0a218	You're good!{BR}No doubt about it!	你真厉害！绝对没错！	
+data/text/battle.asm:FlanneryFinalPkmnText#1	0d2aefae9d	Um… what should{BR}I do now?	呃……现在该怎么办才好？	
+data/text/battle.asm:MayleneFinalPkmnText#1	719f29f8c9	This isn't the{BR}end, my friend!	还没有结束呢，朋友！	
+data/text/battle.asm:MarlonFinalPkmnText#1	d28363da9d	Awww, dude…{PARA}I know I'm about{BR}done, but I'm still{CONT}just so pumped up!	哎呀呀……{PARA}我知道自己快不行了，可还是兴奋得不得了！	
+data/text/battle.asm:ValerieFinalPkmnText#1	86dc836259	Oh my…	哎呀……	
+data/text/battle.asm:KukuiFinalPkmnText#1	e2ba7f7464	My soul burns hot,{BR}yeah!	我的灵魂正在熊熊燃烧！	
+data/text/battle.asm:PiersFinalPkmnText#1	1301bbdcec	I don't do encores,{BR}get it?{PARA}Not songs…{BR}Not moves…{CONT}Not #mon!	我是不接受安可的，懂吗？{PARA}歌曲不行……招式不行……宝可梦也不行！	
+data/text/battle.asm:LarryFinalPkmnText#1	e43a758cf5	I always output{BR}my best results{PARA}when it's crunch{BR}time.	越到紧要关头，{PARA}我越能拿出最好的成果。	
+data/text/battle.asm:BillFinalPkmnText#1	663e1c3a72	Yeehah!{BR}What a battle!	呀哈！多精彩的对战！	
+data/text/battle.asm:YellowFinalPkmnText#1	6cc8864d73	My last #mon…{BR}Lend me your{CONT}power!	我最后的宝可梦……把力量借给我！	
+data/text/battle.asm:WalkerFinalPkmnText#1	12f28d0753	We can still fly!	我们还能飞！	
+data/text/battle.asm:ImakuniFinalPkmnText#1	e7049e7327	I'm running away!{BR}…I can't?	我要逃走了！……逃不掉？	
+data/text/battle.asm:LawrenceFinalPkmnText#1	8276c73d52	Inconceivable!	不可思议！	
+data/text/battle.asm:ReiFinalPkmnText#1	9fbaaf9dd3	I'm not done yet.	我还没有结束。	

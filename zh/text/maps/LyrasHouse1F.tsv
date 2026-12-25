@@ -1,8 +1,8 @@
 key	en_hash	en	zh	note
-maps/LyrasHouse1F.asm:LyrasDadScript#1	4912cd7501	Hi, {PLAYER}!{BR}Lyra isn't here.{PARA}She's been busy{BR}helping the prof-{CONT}essor.		
-maps/LyrasHouse1F.asm:LyrasDadScript.LyraInside#1	ba1ec3a6fa	Hi, {PLAYER}!{BR}Lyra is upstairs.{PARA}She's playing{BR}with her #mon{CONT}as usual.		
-maps/LyrasHouse1F.asm:LyrasDadScript.LyraTraining#1	6590b762fa	Hi, {PLAYER}!{BR}Lyra isn't here.{PARA}She's collecting{BR}Badges all over{CONT}Johto!		
-maps/LyrasHouse1F.asm:LyrasFridgeScript#1	84190929ee	Let's see what's{BR}in the fridge…{PARA}Fresh Water and{BR}rice balls!		
-maps/LyrasHouse1F.asm:LyrasSinkText#1	0c0a756f66	The sink is spot-{BR}less.		
-maps/LyrasHouse1F.asm:LyrasStoveText#1	1626dcc8ba	Curry is simmering{BR}on the stove.		
-maps/LyrasHouse1F.asm:LyrasTVScript#1	821ea452e8	There's a movie on{BR}TV: A girl with{PARA}her hair in pig-{BR}tails is walking{CONT}up a brick road.{PARA}I'd better get{BR}going too!		
+maps/LyrasHouse1F.asm:LyrasDadScript#1	4912cd7501	Hi, {PLAYER}!{BR}Lyra isn't here.{PARA}She's been busy{BR}helping the prof-{CONT}essor.	你好，{PLAYER}！琴音不在家。{PARA}她一直忙着给博士帮忙呢。	
+maps/LyrasHouse1F.asm:LyrasDadScript.LyraInside#1	ba1ec3a6fa	Hi, {PLAYER}!{BR}Lyra is upstairs.{PARA}She's playing{BR}with her #mon{CONT}as usual.	你好，{PLAYER}！琴音在楼上。{PARA}她又在跟宝可梦玩呢。	
+maps/LyrasHouse1F.asm:LyrasDadScript.LyraTraining#1	6590b762fa	Hi, {PLAYER}!{BR}Lyra isn't here.{PARA}She's collecting{BR}Badges all over{CONT}Johto!	你好，{PLAYER}！琴音不在家。{PARA}她正在城都各地收集徽章！	
+maps/LyrasHouse1F.asm:LyrasFridgeScript#1	84190929ee	Let's see what's{BR}in the fridge…{PARA}Fresh Water and{BR}rice balls!	看看冰箱里有什么……{PARA}有美味之水，还有饭团！	
+maps/LyrasHouse1F.asm:LyrasSinkText#1	0c0a756f66	The sink is spot-{BR}less.	水槽擦得一尘不染。	
+maps/LyrasHouse1F.asm:LyrasStoveText#1	1626dcc8ba	Curry is simmering{BR}on the stove.	炉子上正炖着咖喱。	
+maps/LyrasHouse1F.asm:LyrasTVScript#1	821ea452e8	There's a movie on{BR}TV: A girl with{PARA}her hair in pig-{BR}tails is walking{CONT}up a brick road.{PARA}I'd better get{BR}going too!	电视上在放电影。扎着辫子的女孩走在砖块铺成的路上。{PARA}我也该走了！	

@@ -1,8 +1,8 @@
 key	en_hash	en	zh	note
-maps/SproutTower2F.asm:GenericTrainerSageNico#1	520c216594	The flexible pil-{BR}lar protects the{PARA}tower, even from{BR}earthquakes.		
-maps/SproutTower2F.asm:GenericTrainerSageEdmond#1	30569e446b	I tried to copy{BR}Bellsprout's{PARA}gentle movements{BR}for battle…{PARA}But I didn't train{BR}well enough.		
-maps/SproutTower2F.asm:SageNicoSeenText#1	ae92f56c26	However hard we{BR}battle, the tower{CONT}will stand strong.		
-maps/SproutTower2F.asm:SageNicoBeatenText#1	dca712f96b	I fought hard but{BR}I'm too weak.		
-maps/SproutTower2F.asm:SageEdmondSeenText#1	7d07a49373	…Sway like leaves{BR}in the wind…		
-maps/SproutTower2F.asm:SageEdmondBeatenText#1	96e7bb2078	Oh, I'm weak!		
-maps/SproutTower2F.asm:SproutTower2FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.		
+maps/SproutTower2F.asm:GenericTrainerSageNico#1	520c216594	The flexible pil-{BR}lar protects the{PARA}tower, even from{BR}earthquakes.	柔韧的柱子保护着这座塔，连地震都不怕。	
+maps/SproutTower2F.asm:GenericTrainerSageEdmond#1	30569e446b	I tried to copy{BR}Bellsprout's{PARA}gentle movements{BR}for battle…{PARA}But I didn't train{BR}well enough.	我想在对战中模仿喇叭芽轻柔的动作……{PARA}可是我的修行还不够。	
+maps/SproutTower2F.asm:SageNicoSeenText#1	ae92f56c26	However hard we{BR}battle, the tower{CONT}will stand strong.	无论我们打得多激烈，这座塔都稳稳当当。	
+maps/SproutTower2F.asm:SageNicoBeatenText#1	dca712f96b	I fought hard but{BR}I'm too weak.	我尽了全力，可还是太弱了。	
+maps/SproutTower2F.asm:SageEdmondSeenText#1	7d07a49373	…Sway like leaves{BR}in the wind…	……像风中的树叶一样摇摆吧……	
+maps/SproutTower2F.asm:SageEdmondBeatenText#1	96e7bb2078	Oh, I'm weak!	啊，我真弱！	
+maps/SproutTower2F.asm:SproutTower2FStatueText#1	f9dd38a11c	A #mon statue…{PARA}It looks very{BR}distinguished.	是一尊宝可梦雕像……{PARA}看起来非常气派。	

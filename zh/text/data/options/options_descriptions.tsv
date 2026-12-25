@@ -1,15 +1,15 @@
 key	en_hash	en	zh	note
-data/options/options_descriptions.asm:OptionsDescriptions.TextSpeed#1	d8e9a96b86	How fast text is{BR}displayed.		
-data/options/options_descriptions.asm:OptionsDescriptions.TextAutoscroll#1	7f673bdf33	Auto-advance text{BR}by holding down{CONT}some button(s).		
-data/options/options_descriptions.asm:OptionsDescriptions.Frame#1	3e1e8176cd	The frame around{BR}most text boxes.		
-data/options/options_descriptions.asm:OptionsDescriptions.Typeface#1	4f8b817320	The font used for{BR}ordinary text.		
-data/options/options_descriptions.asm:OptionsDescriptions.Keyboard#1	77e074daa4	The keyboard lay-{BR}out for entering{CONT}names and mail.		
-data/options/options_descriptions.asm:OptionsDescriptions.Sound#1	ec73b5a26b	Audio output:{BR}mono (one channel){PARA}or stereo (two,{BR}left and right).		
-data/options/options_descriptions.asm:OptionsDescriptions.BattleEffects#1	79d2c63023	Move and status{BR}animations.		
-data/options/options_descriptions.asm:OptionsDescriptions.BattleStyle#1	92e8fca389	After you KO an{BR}opponent:{PARA}Set: just sends{BR}out the next foe.{PARA}Switch: lets you{BR}switch first.{PARA}Predict: tells{BR}you the next foe.		
-data/options/options_descriptions.asm:OptionsDescriptions.Nicknames#1	3686b17092	Whether to give{BR}nicknames to new{CONT}#mon.		
-data/options/options_descriptions.asm:OptionsDescriptions.RunningShoes#1	dc666e54d9	Hold B to run if{BR}Running Shoes are{PARA}Off, or to walk{BR}if they are On.		
-data/options/options_descriptions.asm:OptionsDescriptions.TurningSpeed#1	94750a25a8	How fast you can{BR}change direction{CONT}in the overworld.		
-data/options/options_descriptions.asm:OptionsDescriptions.ClockFormat#1	d3de25548f	The clock display{BR}format:{CONT}12-hour has AM/PM.		
-data/options/options_descriptions.asm:OptionsDescriptions.PokedexUnits#1	8d2cf87bd8	#dex height{BR}and weight units:{PARA}Imperial: feet,{BR}inches and pounds.{PARA}Metric: meters{BR}and kilograms.		
-data/options/options_descriptions.asm:OptionsDoneDescription#1	256c94d597	Save options and{BR}exit the menu.		
+data/options/options_descriptions.asm:OptionsDescriptions.TextSpeed#1	d8e9a96b86	How fast text is{BR}displayed.	文字显示的速度。	
+data/options/options_descriptions.asm:OptionsDescriptions.TextAutoscroll#1	7f673bdf33	Auto-advance text{BR}by holding down{CONT}some button(s).	按住按键时，自动显示下一段文字。	
+data/options/options_descriptions.asm:OptionsDescriptions.Frame#1	3e1e8176cd	The frame around{BR}most text boxes.	大部分对话框的边框样式。	
+data/options/options_descriptions.asm:OptionsDescriptions.Typeface#1	4f8b817320	The font used for{BR}ordinary text.	普通文字使用的字体。	
+data/options/options_descriptions.asm:OptionsDescriptions.Keyboard#1	77e074daa4	The keyboard lay-{BR}out for entering{CONT}names and mail.	输入名字和邮件时的键盘布局。	
+data/options/options_descriptions.asm:OptionsDescriptions.Sound#1	ec73b5a26b	Audio output:{BR}mono (one channel){PARA}or stereo (two,{BR}left and right).	声音输出：单声道，或者左右立体声。	
+data/options/options_descriptions.asm:OptionsDescriptions.BattleEffects#1	79d2c63023	Move and status{BR}animations.	招式和状态的动画。	
+data/options/options_descriptions.asm:OptionsDescriptions.BattleStyle#1	92e8fca389	After you KO an{BR}opponent:{PARA}Set: just sends{BR}out the next foe.{PARA}Switch: lets you{BR}switch first.{PARA}Predict: tells{BR}you the next foe.	打倒对手以后：{PARA}不替换：对手直接派出下一只。{PARA}可替换：可以先换宝可梦。{PARA}预告：告知对手的下一只。	
+data/options/options_descriptions.asm:OptionsDescriptions.Nicknames#1	3686b17092	Whether to give{BR}nicknames to new{CONT}#mon.	是否给新的宝可梦取昵称。	
+data/options/options_descriptions.asm:OptionsDescriptions.RunningShoes#1	dc666e54d9	Hold B to run if{BR}Running Shoes are{PARA}Off, or to walk{BR}if they are On.	跑步鞋关闭时，按住B键跑步；{PARA}打开时，按住B键走路。	
+data/options/options_descriptions.asm:OptionsDescriptions.TurningSpeed#1	94750a25a8	How fast you can{BR}change direction{CONT}in the overworld.	在地图上转换方向的速度。	
+data/options/options_descriptions.asm:OptionsDescriptions.ClockFormat#1	d3de25548f	The clock display{BR}format:{CONT}12-hour has AM/PM.	时钟的显示格式：12小时制带有AM/PM。	
+data/options/options_descriptions.asm:OptionsDescriptions.PokedexUnits#1	8d2cf87bd8	#dex height{BR}and weight units:{PARA}Imperial: feet,{BR}inches and pounds.{PARA}Metric: meters{BR}and kilograms.	图鉴里身高和体重的单位：{PARA}英制：英尺、英寸、磅。{PARA}公制：米、千克。	
+data/options/options_descriptions.asm:OptionsDoneDescription#1	256c94d597	Save options and{BR}exit the menu.	保存选项并关闭菜单。	

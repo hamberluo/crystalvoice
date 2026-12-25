@@ -161,7 +161,7 @@ def test_changed_source_is_stale(tree):
 
 def test_inject(tree):
     translate(tree, *GOOD[:3])
-    glyphs = font.Table(set("".join(GOOD)) - font.game_chars())
+    glyphs = font.Table(set("".join(GOOD)) - font.game_chars().keys())
     changed, asm = text.inject(tree, glyphs)
     lines = [line.strip() for line in changed["maps/A.asm"].splitlines() if line.strip()]
     assert lines == [
@@ -190,3 +190,50 @@ def test_game_shows_the_translation(rom_zh):
     bank, addr = far[3], (far[1] & 0x7F) << 8 | far[2]
     assert bank >= 0x90
     assert data[bank * 0x4000 + addr - 0x4000:].startswith(encode(first))
+
+
+def texts(source):
+    return [(t.key.split(":")[1], t.en, source.split("\n")[t.first:t.last]) for t in text.parse("A.asm", source)]
+
+
+def test_reads_the_branch_that_is_built():
+    source = ('A:\n\ttext "Learn"\nif DEF(FAITHFUL)\n\tline "Rock Smash!"\nelse\n\tline "Brick Break!"\nendc\n\tdone\n'
+              'B:\n\ttext "One"\nif !DEF(FAITHFUL)\n\tline "two"\nendc\n\tdone\n'
+              'C:\n\ttext "One"\nif DEF(FAITHFUL)\n\tline "two"\nendc\n\tdone\n')
+    found = texts(source)
+    assert [(k, en) for k, en, _ in found] == [
+        ("A#1", "Learn{BR}Brick Break!"), ("B#1", "One{BR}two"), ("C#1", "One")]
+    assert found[0][2][0] == '\ttext "Learn"' and found[0][2][-1] == "\tdone"
+
+
+def test_a_text_may_start_with_a_line():
+    assert [en for _, en, _ in texts('A:\n\tline "a boosted"\n\tcont "one"\n\tprompt\n')] == ["{BR}a boosted{CONT}one"]
+
+
+def test_computed_number_is_a_marker():
+    source = 'A:\n\ttext "Now"\n\n\tassert 24 % X == 0\n\tpara "last"\n\tcont STRFMT("%d hours.", 24 / X) ; four\n\tprompt\n'
+    assert [en for _, en, _ in texts(source)] == ["Now{PARA}last{CONT}{CALC:24 / X} hours."]
+    lines, _ = text.assemble("{CALC:24 / X}", "prompt", None)
+    assert lines == ['\tdb STRFMT("%d", 24 / X)', "\tdb $54"]
+
+
+def test_scope_can_leave_labels_out(tree):
+    scope = tree / "part.txt"
+    scope.write_text("maps/A.asm:!*\n", encoding="utf-8")
+    assert text.in_scope(tree, scope)[0][1] == []
+
+
+def test_longest_name_counts(tmp_path):
+    terms = [("Silver", ["小银"]), ("Silver Leaf", ["银色叶子"]), ("Don", ["树泰"]), ("?", ["？"]), ("Route 2", ["2号道路"])]
+    for en, zh, bad in (("A Silver Leaf!", "银色叶子！", []), ("Silver!", "你！", ["Silver"]), ("Don't? Route 29", "别？", []),
+                        ("Don's", "你的", ["Don"])):
+        t = text.Text("k", 0)
+        t.en = en
+        found = [p.split(" is ")[0] for p in text.problems(t, {"zh": zh, "en_hash": t.hash, "note": ""}, terms, (), lambda c: True)]
+        assert found == bad
+
+
+def test_text_that_runs_on():
+    """The string's end and the text's end: with one, the game reads on into the next translation."""
+    lines, size = text.assemble("A", None, None)
+    assert lines == ["\tdb $80, $53, $53"] and size == 3

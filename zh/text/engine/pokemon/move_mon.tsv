@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
-engine/pokemon/move_mon.asm:Special_HyperTrain.TrainWhichStat#1	e55ce8615f	Train which of{BR}{RAM:wStringBuffer1}'s stats?		
-engine/pokemon/move_mon.asm:Special_HyperTrain.TextCantTrainEgg#1	2a68522a8b	An Egg? I get that{BR}you're hyped to{CONT}have it, but I{CONT}can't train it yet!		
-engine/pokemon/move_mon.asm:Special_HyperTrain.TextNotEnoughLevels#1	bb815589c5	Oh no… No, no, no!{BR}{RAM:wStringBuffer1} hasn't{CONT}leveled up enough{CONT}to be ready!		
-engine/pokemon/move_mon.asm:Special_HyperTrain.TextNotMaxEffort#1	3a4f7a977f	Oh no… No, no, no!{BR}{RAM:wStringBuffer1} hasn't{CONT}maxed their effort{CONT}in that stat!		
-engine/pokemon/move_mon.asm:Special_HyperTrain.TextAlreadyHypedUp#1	f32578aec4	But {RAM:wStringBuffer1} is{BR}already hyped up{CONT}in that stat!		
+engine/pokemon/move_mon.asm:Special_HyperTrain.TrainWhichStat#1	e55ce8615f	Train which of{BR}{RAM:wStringBuffer1}'s stats?	要锻炼{RAM:wStringBuffer1}的哪项能力？	
+engine/pokemon/move_mon.asm:Special_HyperTrain.TextCantTrainEgg#1	2a68522a8b	An Egg? I get that{BR}you're hyped to{CONT}have it, but I{CONT}can't train it yet!	蛋？我懂你为它兴奋的心情，不过现在还不能锻炼它！	
+engine/pokemon/move_mon.asm:Special_HyperTrain.TextNotEnoughLevels#1	bb815589c5	Oh no… No, no, no!{BR}{RAM:wStringBuffer1} hasn't{CONT}leveled up enough{CONT}to be ready!	哦，不……不，不，不！{RAM:wStringBuffer1}的等级还不够高！	
+engine/pokemon/move_mon.asm:Special_HyperTrain.TextNotMaxEffort#1	3a4f7a977f	Oh no… No, no, no!{BR}{RAM:wStringBuffer1} hasn't{CONT}maxed their effort{CONT}in that stat!	哦，不……不，不，不！{RAM:wStringBuffer1}在这项能力上的努力还没到极限！	
+engine/pokemon/move_mon.asm:Special_HyperTrain.TextAlreadyHypedUp#1	f32578aec4	But {RAM:wStringBuffer1} is{BR}already hyped up{CONT}in that stat!	可是{RAM:wStringBuffer1}的这项能力已经锻炼到家了！	

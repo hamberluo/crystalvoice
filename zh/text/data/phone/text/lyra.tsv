@@ -1,18 +1,18 @@
 key	en_hash	en	zh	note
-data/phone/text/lyra.asm:LyraPhoneGreetingText_Morn#1	c342c015d7	Oh, {PLAYER}!{BR}Good morning!		
-data/phone/text/lyra.asm:LyraPhoneGreetingText_Day#1	1ec0c1fdca	Oh, {PLAYER}!{BR}How are you?		
-data/phone/text/lyra.asm:LyraPhoneGreetingText_Eve#1	32f5075e1d	Oh, {PLAYER}!{BR}Good evening!		
-data/phone/text/lyra.asm:LyraPhoneGreetingText_Nite#1	88e2a30e64	…{PLAYER}!{BR}Good evening!{CONT}You're up late.		
-data/phone/text/lyra.asm:LyraPhoneLandmarkText#1	c5e4f8feb1	Where are you now?{BR}{RAM:wStringBuffer4}?		
-data/phone/text/lyra.asm:LyraPhoneKantoText#1	9d18bd1b02	So you're all the{BR}way over in Kanto!		
-data/phone/text/lyra.asm:LyraPhoneIslandsText#1	e989387c44	You're exploring a{BR}tropical island…{PARA}I'm jealous,{BR}{PLAYER}!		
-data/phone/text/lyra.asm:LyraPhoneJohtoText_Generic#1	f39ee8e349	Tell me all about{BR}it later, OK?		
-data/phone/text/lyra.asm:LyraPhoneNextMoveQuestionText#1	8037da855c	So, {PLAYER}…{PARA}Want me to tell{BR}you when your{PARA}#mon will learn{BR}its next move?		
-data/phone/text/lyra.asm:LyraPhoneNextMoveRefusedText#1	bfdf676c24	Haha, I won't{BR}spoil it, then!		
-data/phone/text/lyra.asm:LyraPhoneNextMoveLevelText#1	d46ff3656b	{RAM:wStringBuffer3}{BR}learns its next{CONT}move at level {NUM:hScriptVar,1,3}:{CONT}{RAM:wStringBuffer1}!		
-data/phone/text/lyra.asm:LyraPhoneNoNextMoveText#1	b0b1983d9a	{RAM:wStringBuffer3}{BR}won't learn any{PARA}more moves just{BR}by leveling up.		
-data/phone/text/lyra.asm:LyraPhoneNoEggMovesText#1	db5aeb1bd7	Eggs don't learn{BR}moves! …Do they?		
-data/phone/text/lyra.asm:LyraPhoneEndText#1	1892c1b1c2	Anyway… So nice{BR}to catch up with{CONT}you, {PLAYER}.{PARA}Call me again{BR}sometime!		
-data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	5faa8daff5	Hi, {PLAYER}!{BR}How are you?{PARA}Have you been to{BR}see Yellow Forest?{PARA}I was going to{BR}visit, but I heard{PARA}Team Rocket was{BR}up to something{CONT}there.{PARA}I don't want to{BR}get mixed up in{CONT}that!{PARA}You've faced Team{BR}Rocket before,{PARA}haven't you,{BR}{PLAYER}?{PARA}That's so brave{BR}of you!{PARA}Anyway, good luck{BR}on your journey!		
-data/phone/text/lyra.asm:LyraPhoneSpecialText_FirstBadge#1	55715cc08c	{PLAYER}! Hi!{PARA}I just got my{BR}first Gym Badge!{PARA}Falkner's Pidgeot{BR}is strong, but{CONT}mine beat him!{PARA}I just had to tell{BR}you, {PLAYER}.{PARA}Oh, you got your{BR}first Badge in{CONT}Kanto? Good going!{PARA}Let's both keep on{BR}winning Badges.{PARA}I'll see you at{BR}the League!		
-data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	c1bdd742fc	{PLAYER}! Hi!{PARA}Are you doing well{BR}against Kanto's{CONT}Gym Leaders?{PARA}I'm sure you are!{PARA}Listen, listen!{PARA}I left my {RAM:wStringBuffer4}{BR}at the Day-Care{PARA}with Grandma and{BR}Grandpa, and they{CONT}found an Egg!{PARA}Isn't that neat?{PARA}I'm raising a full{BR}party of #mon,{PARA}so, um, if you'd{BR}like to have it…{PARA}That is… Anyway,{BR}I left the Egg at{PARA}the Day-Care if{BR}you want it!{PARA}I know you'll take{BR}good care of it,{CONT}{PLAYER}.{PARA}Bye-bye!		
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Morn#1	c342c015d7	Oh, {PLAYER}!{BR}Good morning!	啊，{PLAYER}！早上好！	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Day#1	1ec0c1fdca	Oh, {PLAYER}!{BR}How are you?	啊，{PLAYER}！你好吗？	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Eve#1	32f5075e1d	Oh, {PLAYER}!{BR}Good evening!	啊，{PLAYER}！晚上好！	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Nite#1	88e2a30e64	…{PLAYER}!{BR}Good evening!{CONT}You're up late.	……{PLAYER}！晚上好！这么晚还没睡呀。	
+data/phone/text/lyra.asm:LyraPhoneLandmarkText#1	c5e4f8feb1	Where are you now?{BR}{RAM:wStringBuffer4}?	你现在在哪里？{RAM:wStringBuffer4}？	
+data/phone/text/lyra.asm:LyraPhoneKantoText#1	9d18bd1b02	So you're all the{BR}way over in Kanto!	原来你跑到关都那么远的地方去了！	
+data/phone/text/lyra.asm:LyraPhoneIslandsText#1	e989387c44	You're exploring a{BR}tropical island…{PARA}I'm jealous,{BR}{PLAYER}!	你在热带小岛上探险呀……{PARA}好羡慕你，{PLAYER}！	
+data/phone/text/lyra.asm:LyraPhoneJohtoText_Generic#1	f39ee8e349	Tell me all about{BR}it later, OK?	回头要好好讲给我听哦！	
+data/phone/text/lyra.asm:LyraPhoneNextMoveQuestionText#1	8037da855c	So, {PLAYER}…{PARA}Want me to tell{BR}you when your{PARA}#mon will learn{BR}its next move?	对了，{PLAYER}……{PARA}想不想知道，你的宝可梦什么时候会学会下一个招式？	
+data/phone/text/lyra.asm:LyraPhoneNextMoveRefusedText#1	bfdf676c24	Haha, I won't{BR}spoil it, then!	哈哈，那我就先不告诉你啦！	
+data/phone/text/lyra.asm:LyraPhoneNextMoveLevelText#1	d46ff3656b	{RAM:wStringBuffer3}{BR}learns its next{CONT}move at level {NUM:hScriptVar,1,3}:{CONT}{RAM:wStringBuffer1}!	{RAM:wStringBuffer3}升到{NUM:hScriptVar,1,3}级，就会学会下一个招式{RAM:wStringBuffer1}！	
+data/phone/text/lyra.asm:LyraPhoneNoNextMoveText#1	b0b1983d9a	{RAM:wStringBuffer3}{BR}won't learn any{PARA}more moves just{BR}by leveling up.	{RAM:wStringBuffer3}光靠升级，已经学不会新招式了。	
+data/phone/text/lyra.asm:LyraPhoneNoEggMovesText#1	db5aeb1bd7	Eggs don't learn{BR}moves! …Do they?	蛋是不会学招式的！……应该不会吧？	
+data/phone/text/lyra.asm:LyraPhoneEndText#1	1892c1b1c2	Anyway… So nice{BR}to catch up with{CONT}you, {PLAYER}.{PARA}Call me again{BR}sometime!	总之……能跟你聊聊真开心，{PLAYER}。{PARA}下次再打给我哦！	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	5faa8daff5	Hi, {PLAYER}!{BR}How are you?{PARA}Have you been to{BR}see Yellow Forest?{PARA}I was going to{BR}visit, but I heard{PARA}Team Rocket was{BR}up to something{CONT}there.{PARA}I don't want to{BR}get mixed up in{CONT}that!{PARA}You've faced Team{BR}Rocket before,{PARA}haven't you,{BR}{PLAYER}?{PARA}That's so brave{BR}of you!{PARA}Anyway, good luck{BR}on your journey!	嗨，{PLAYER}！你好吗？{PARA}你去过黄色森林了吗？{PARA}我本来想去看看，可是听说火箭队在那里打什么坏主意。{PARA}我可不想卷进去！{PARA}{PLAYER}，你跟火箭队交过手吧？{PARA}你真勇敢！{PARA}总之，祝你旅途顺利！	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_FirstBadge#1	55715cc08c	{PLAYER}! Hi!{PARA}I just got my{BR}first Gym Badge!{PARA}Falkner's Pidgeot{BR}is strong, but{CONT}mine beat him!{PARA}I just had to tell{BR}you, {PLAYER}.{PARA}Oh, you got your{BR}first Badge in{CONT}Kanto? Good going!{PARA}Let's both keep on{BR}winning Badges.{PARA}I'll see you at{BR}the League!	{PLAYER}！嗨！{PARA}我刚刚拿到第一枚道馆徽章！{PARA}阿速的大比鸟很强，可是我的赢了它！{PARA}{PLAYER}，我就是想马上告诉你。{PARA}哇，你也拿到关都的第一枚徽章了？真棒！{PARA}我们一起继续赢徽章吧。{PARA}联盟见！	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	c1bdd742fc	{PLAYER}! Hi!{PARA}Are you doing well{BR}against Kanto's{CONT}Gym Leaders?{PARA}I'm sure you are!{PARA}Listen, listen!{PARA}I left my {RAM:wStringBuffer4}{BR}at the Day-Care{PARA}with Grandma and{BR}Grandpa, and they{CONT}found an Egg!{PARA}Isn't that neat?{PARA}I'm raising a full{BR}party of #mon,{PARA}so, um, if you'd{BR}like to have it…{PARA}That is… Anyway,{BR}I left the Egg at{PARA}the Day-Care if{BR}you want it!{PARA}I know you'll take{BR}good care of it,{CONT}{PLAYER}.{PARA}Bye-bye!	{PLAYER}！嗨！{PARA}跟关都的道馆馆主对战，还顺利吗？{PARA}肯定很顺利吧！{PARA}你听我说！{PARA}我把{RAM:wStringBuffer4}寄放在爷爷奶奶的培育屋里，结果他们发现了一颗蛋！{PARA}是不是很棒？{PARA}不过我身边的宝可梦已经满了，{PARA}所以，那个，要是你想要的话……{PARA}就是说……总之，我把蛋留在培育屋了，想要就去拿吧！{PARA}{PLAYER}，我知道你一定会好好照顾它的。{PARA}拜拜！	

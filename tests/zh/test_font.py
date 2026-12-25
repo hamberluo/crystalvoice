@@ -71,3 +71,9 @@ def test_font_in_rom(rom_zh):
     data = rom_zh.read_bytes()
     built = (ROOT / "build/zh/zh/zh_font.bin").read_bytes()
     assert data[0x80 * 0x4000:][:min(len(built), font.BANK_BYTES)] == built[:font.BANK_BYTES]
+
+
+def test_signs_of_the_battle_screen_are_not_text(tmp_path):
+    """The game's own dash is a corner of the HP bar, drawn only in battle."""
+    (tmp_path / "a.tsv").write_text("key\ten_hash\ten\tzh\tnote\nk\t\t\t哔—— @\t\n", encoding="utf-8")
+    assert font.collect(tmp_path) == set("哔—")

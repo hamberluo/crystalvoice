@@ -1,13 +1,13 @@
 key	en_hash	en	zh	note
-maps/Route32.asm:Route32CooltrainerMTrigger.AfterText2#1	8cd9e75803	Your experiences{BR}in Violet City{PARA}should be useful{BR}for your journey.		
-maps/Route32.asm:Route32CooltrainerMTrigger.IntroText#1	1dfb5d19d2	You have some good{BR}#mon there.{PARA}It must be from{BR}the training you{PARA}gave them around{BR}Violet City.{PARA}You should have no{BR}trouble beating{PARA}all the trainers{BR}on this route.{PARA}If you can do{BR}that, I'll face you{CONT}myself.		
-maps/Route32.asm:Route32CooltrainerMTrigger.QuestionText#1	802364ef5f	It looks like you{BR}beat everyone else{CONT}here.{PARA}Your training at{BR}the Gym must have{PARA}been especially{BR}helpful.{PARA}I, too, have a{BR}Zephyr Badge.{PARA}Will you battle{BR}with me?		
-maps/Route32.asm:Route32CooltrainerMTrigger.RefusedText#1	cdd0f0520f	So you would ra-{BR}ther journey on…		
-maps/Route32.asm:Route32CooltrainerMTrigger.SeenText#1	0698fa3faa	My training in{BR}Sprout Tower over-{CONT}came even Falkner.{PARA}Let's see how you{BR}compare!		
-maps/Route32.asm:Route32CooltrainerMTrigger.BeatenText#1	967149cb52	My team was up-{BR}rooted!		
-maps/Route32.asm:Route32CooltrainerMTrigger.AfterText1#1	68c39ebf8b	Your training was{BR}superior to mine.{PARA}As a souvenir of{BR}our battle, take{CONT}this.{PARA}It increases the{BR}power of Grass-{CONT}type moves.		
-maps/Route32.asm:Route32CooltrainerMText_WhatsTheHurry#1	15a5c326b1	Wait up!{BR}What's the hurry?		
-maps/Route32.asm:Route32CooltrainerMText_AideIsWaiting#1	0e3f9a7788	{PLAYER}, right?{BR}Some guy wearing{PARA}glasses was look-{BR}ing for you.{PARA}See for yourself.{BR}He's waiting for{PARA}you at the #mon{BR}Center.		
-maps/Route32.asm:Route32CooltrainerMText_VioletGym#1	22f7f73d8e	Have you gone to{BR}the #mon Gym?{PARA}You can test your{BR}#mon and your-{CONT}self there.{PARA}It's a rite of{BR}passage for all{CONT}trainers!		
-maps/Route32.asm:Route32SignText#1	470c4aae1e	Route 32{PARA}Violet City -{BR}Azalea Town		
-maps/Route32.asm:Route32AdvancedTips1Text#1	49a682eb6a	Advanced Tips!{PARA}Items may be found{BR}by fishing or by{CONT}smashing rocks!		
+maps/Route32.asm:Route32CooltrainerMTrigger.AfterText2#1	8cd9e75803	Your experiences{BR}in Violet City{PARA}should be useful{BR}for your journey.	你在桔梗市的经历，一定会对今后的旅途有帮助。	
+maps/Route32.asm:Route32CooltrainerMTrigger.IntroText#1	1dfb5d19d2	You have some good{BR}#mon there.{PARA}It must be from{BR}the training you{PARA}gave them around{BR}Violet City.{PARA}You should have no{BR}trouble beating{PARA}all the trainers{BR}on this route.{PARA}If you can do{BR}that, I'll face you{CONT}myself.	你的宝可梦真不错。{PARA}一定是在桔梗市一带好好锻炼过吧。{PARA}这条路上的训练家，你应该都能轻松打败。{PARA}要是你做得到，我就亲自跟你对战。	
+maps/Route32.asm:Route32CooltrainerMTrigger.QuestionText#1	802364ef5f	It looks like you{BR}beat everyone else{CONT}here.{PARA}Your training at{BR}the Gym must have{PARA}been especially{BR}helpful.{PARA}I, too, have a{BR}Zephyr Badge.{PARA}Will you battle{BR}with me?	看来你已经打败这里所有的人了。{PARA}道馆里的修炼，一定特别有用吧。{PARA}我也有飞翼徽章。{PARA}要跟我对战吗？	
+maps/Route32.asm:Route32CooltrainerMTrigger.RefusedText#1	cdd0f0520f	So you would ra-{BR}ther journey on…	看来你更想继续赶路啊……	
+maps/Route32.asm:Route32CooltrainerMTrigger.SeenText#1	0698fa3faa	My training in{BR}Sprout Tower over-{CONT}came even Falkner.{PARA}Let's see how you{BR}compare!	我在喇叭芽之塔里修炼，连阿速都打败了。{PARA}就让我看看，你又怎么样！	
+maps/Route32.asm:Route32CooltrainerMTrigger.BeatenText#1	967149cb52	My team was up-{BR}rooted!	我的队伍被连根拔起了！	
+maps/Route32.asm:Route32CooltrainerMTrigger.AfterText1#1	68c39ebf8b	Your training was{BR}superior to mine.{PARA}As a souvenir of{BR}our battle, take{CONT}this.{PARA}It increases the{BR}power of Grass-{CONT}type moves.	你的修炼胜过了我。{PARA}这个给你，就当是我们对战的纪念。{PARA}它能提升草属性招式的威力。	
+maps/Route32.asm:Route32CooltrainerMText_WhatsTheHurry#1	15a5c326b1	Wait up!{BR}What's the hurry?	等一下！这么急做什么？	
+maps/Route32.asm:Route32CooltrainerMText_AideIsWaiting#1	0e3f9a7788	{PLAYER}, right?{BR}Some guy wearing{PARA}glasses was look-{BR}ing for you.{PARA}See for yourself.{BR}He's waiting for{PARA}you at the #mon{BR}Center.	你是{PLAYER}吧？有个戴眼镜的人在找你。{PARA}你自己去看看吧。他在宝可梦中心等你。	
+maps/Route32.asm:Route32CooltrainerMText_VioletGym#1	22f7f73d8e	Have you gone to{BR}the #mon Gym?{PARA}You can test your{BR}#mon and your-{CONT}self there.{PARA}It's a rite of{BR}passage for all{CONT}trainers!	你去过宝可梦道馆了吗？{PARA}可以在那里考验你的宝可梦，还有你自己。{PARA}那是每个训练家的必经之路！	
+maps/Route32.asm:Route32SignText#1	470c4aae1e	Route 32{PARA}Violet City -{BR}Azalea Town	32号道路{PARA}桔梗市～桧皮镇	
+maps/Route32.asm:Route32AdvancedTips1Text#1	49a682eb6a	Advanced Tips!{PARA}Items may be found{BR}by fishing or by{CONT}smashing rocks!	进阶小知识！{PARA}钓鱼或者打碎岩石，有时能找到道具！	

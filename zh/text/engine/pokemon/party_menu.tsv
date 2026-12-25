@@ -1,5 +1,5 @@
 key	en_hash	en	zh	note
-engine/pokemon/party_menu.asm:BT_SwapRentals.MustSwapBetweenTeams#1	6551d26316	You must trade {PK}{MN}{BR}between the teams!		
-engine/pokemon/party_menu.asm:BT_PartySelect.too_many_mons_text#1	e33a5d5f51	You may only enter{BR}with 3 #mon!		
-engine/pokemon/party_menu.asm:BTText_SameSpecies#1	76956878d3	The #mon must{BR}be of different{CONT}species!		
-engine/pokemon/party_menu.asm:BTText_SameItem#1	255e457151	The #mon's held{BR}items must differ!		
+engine/pokemon/party_menu.asm:BT_SwapRentals.MustSwapBetweenTeams#1	6551d26316	You must trade {PK}{MN}{BR}between the teams!	两支队伍之间必须交换宝可梦！	
+engine/pokemon/party_menu.asm:BT_PartySelect.too_many_mons_text#1	e33a5d5f51	You may only enter{BR}with 3 #mon!	只能带3只宝可梦参加！	
+engine/pokemon/party_menu.asm:BTText_SameSpecies#1	76956878d3	The #mon must{BR}be of different{CONT}species!	宝可梦的种类不能重复！	
+engine/pokemon/party_menu.asm:BTText_SameItem#1	255e457151	The #mon's held{BR}items must differ!	宝可梦带着的道具不能重复！	

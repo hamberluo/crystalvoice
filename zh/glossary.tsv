@@ -22,7 +22,7 @@ Falkner	阿速	PKHeX
 Walker	阿翔	自译	阿速的父亲
 Bill	正辉	PKHeX	
 Kurt	钢铁	PKHeX	做精灵球的老人
-Earl	初始先生	52poke	宝可梦学校的老师
+Earl	初始先生/初始	52poke	宝可梦学校的老师
 Buena	葵妍	PKHeX	电台主持人
 DJ Mary	胡桃	PKHeX	
 Giovanni	坂木	PKHeX	
@@ -62,3 +62,7 @@ Coin Case	代币盒	PokéAPI
 Santos	星琪柳	PKHeX	星期六
 Sunny	星琪天	PKHeX	星期日
 #mon Academy	宝可梦学校	52poke	桔梗市
+Silver Leaves	银色叶子	PokéAPI	复数
+Gold Leaves	金色叶子	PokéAPI	复数
+fishing Rod	钓竿	自译	
+HM moves	秘传招式	PKHeX	

@@ -1,8 +1,8 @@
 key	en_hash	en	zh	note
-data/phone/text/wade_callee.asm:WadeAnswerPhoneText#1	f958beda58	Hello? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Oh. Hi, {PLAYER}!{BR}Good morning!		
-data/phone/text/wade_callee.asm:WadeAnswerPhoneDayText#1	b7719da566	Hello? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Oh, hi, {PLAYER}!		
-data/phone/text/wade_callee.asm:WadeAnswerPhoneNiteText#1	fe6ea32414	Hello? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Oh, hi, {PLAYER}!{BR}Good evening!		
-data/phone/text/wade_callee.asm:WadeGreetText#1	c070c51e01	{PLAYER}, good{BR}morning!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Isn't it nice out?		
-data/phone/text/wade_callee.asm:WadeGreetDayText#1	3f02ff6782	{PLAYER}, howdy!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Isn't it nice out?		
-data/phone/text/wade_callee.asm:WadeGreetNiteText#1	1490fea8ed	Good evening,{BR}{PLAYER}!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Were you awake?		
-data/phone/text/wade_callee.asm:WadeGenericText#1	d3a99fe280	How are your{BR}#mon doing?{PARA}My #mon have{BR}too much energy to{PARA}burn. It gets to{BR}be a problem.{PARA}Of all my #mon,{BR}{RAM:wStringBuffer4} is the{CONT}hardest to handle.{PARA}Working with it is{BR}exhausting.		
+data/phone/text/wade_callee.asm:WadeAnswerPhoneText#1	f958beda58	Hello? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Oh. Hi, {PLAYER}!{BR}Good morning!	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}！早上好！	
+data/phone/text/wade_callee.asm:WadeAnswerPhoneDayText#1	b7719da566	Hello? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Oh, hi, {PLAYER}!	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}，你好！	
+data/phone/text/wade_callee.asm:WadeAnswerPhoneNiteText#1	fe6ea32414	Hello? This is{BR}{RAM:wStringBuffer3} speaking.{PARA}Oh, hi, {PLAYER}!{BR}Good evening!	喂？我是{RAM:wStringBuffer3}。{PARA}啊，{PLAYER}！晚上好！	
+data/phone/text/wade_callee.asm:WadeGreetText#1	c070c51e01	{PLAYER}, good{BR}morning!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Isn't it nice out?	{PLAYER}，早上好！{PARA}是我，{RAM:wStringBuffer3}。今天天气真好，对吧？	
+data/phone/text/wade_callee.asm:WadeGreetDayText#1	3f02ff6782	{PLAYER}, howdy!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Isn't it nice out?	{PLAYER}，你好！{PARA}是我，{RAM:wStringBuffer3}。今天天气真好，对吧？	
+data/phone/text/wade_callee.asm:WadeGreetNiteText#1	1490fea8ed	Good evening,{BR}{PLAYER}!{PARA}It's me, {RAM:wStringBuffer3}.{BR}Were you awake?	晚上好，{PLAYER}！{PARA}是我，{RAM:wStringBuffer3}。你还没睡吧？	
+data/phone/text/wade_callee.asm:WadeGenericText#1	d3a99fe280	How are your{BR}#mon doing?{PARA}My #mon have{BR}too much energy to{PARA}burn. It gets to{BR}be a problem.{PARA}Of all my #mon,{BR}{RAM:wStringBuffer4} is the{CONT}hardest to handle.{PARA}Working with it is{BR}exhausting.	你的宝可梦怎么样？{PARA}我的宝可梦精力太旺盛了，真伤脑筋。{PARA}所有宝可梦里，{RAM:wStringBuffer4}最难管。{PARA}陪它训练，累死我了。	

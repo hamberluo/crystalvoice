@@ -1,21 +1,21 @@
 key	en_hash	en	zh	note
-maps/PokeCenter2F.asm:LinkReceptionistScript_HasMail#1	ce1b6b9af5	I am sorry, but{BR}we are unable to{PARA}trade #mon{BR}carrying mail{CONT}at this time.		
-maps/PokeCenter2F.asm:Script_TradeCenterClosed#1	891363a2bc	I'm sorry--the{BR}Trade Machine is{CONT}being adjusted.		
-maps/PokeCenter2F.asm:LinkReceptionistScript_Battle.BattleRoomClosed#1	e99e0f5976	I'm sorry--the{BR}Battle Machine is{CONT}being adjusted.		
-maps/PokeCenter2F.asm:Text_BattleReceptionistIntro#1	ed5246c142	Welcome to Cable{BR}Club Colosseum.{PARA}You may battle a{BR}friend here.{PARA}Would you like to{BR}battle?		
-maps/PokeCenter2F.asm:Text_TradeReceptionistIntro#1	587b67f70d	Welcome to Cable{BR}Trade Center.{PARA}You may trade your{BR}#mon here with{CONT}a friend.{PARA}Would you like to{BR}trade?		
-maps/PokeCenter2F.asm:Text_FriendNotReady#1	5680d4e4e0	Your friend is not{BR}ready.		
-maps/PokeCenter2F.asm:Text_MustSaveGame#1	a2559ad320	Before opening the{BR}link, you must{CONT}save your game.		
-maps/PokeCenter2F.asm:Text_PleaseWait#1	a86e307b9a	Please wait.		
-maps/PokeCenter2F.asm:Text_LinkTimedOut#1	39f96af6d7	The link has been{BR}closed because of{CONT}inactivity.{PARA}Please contact{BR}your friend and{CONT}come again.		
-maps/PokeCenter2F.asm:Text_PleaseComeAgain#1	552a483741	Please come again.		
-maps/PokeCenter2F.asm:Text_PleaseComeIn#1	299a9d44ba	Please come in.		
-maps/PokeCenter2F.asm:Text_CantLinkToThePast#1	f08cee96b7	You can't link to{BR}the past here.		
-maps/PokeCenter2F.asm:Text_OldVersionDetected#1	3298a0dc03	You are connected{BR}to an old{PARA}version of{BR}Polished Crystal.		
-maps/PokeCenter2F.asm:Text_WrongGameID#1	5f8f2929ed	Your game is not{BR}compatible with{CONT}the other game.		
-maps/PokeCenter2F.asm:Text_WrongVersion#1	520a336e72	Your game versions{BR}do not match.{PARA}In order to play{BR}Link Colosseum,{PARA}your game versions{BR}must match.		
-maps/PokeCenter2F.asm:Text_WrongMinVersion#1	12efce785e	Your game does not{BR}meet the minimum{CONT}version{PARA}requirement for{BR}the other game.		
-maps/PokeCenter2F.asm:Text_OtherPlayerWrongMinVersion#1	7f00cfb689	The other game{BR}system does not{PARA}meet the{BR}minimum version{CONT}requirement.		
-maps/PokeCenter2F.asm:Text_WrongOptions#1	740b2e3839	Your game options{BR}are not compatible{PARA}with the other{BR}player.		
-maps/PokeCenter2F.asm:Text_IncompatibleRooms#1	4761b3eb03	Incompatible rooms{BR}were chosen.		
-maps/PokeCenter2F.asm:Text_TimeCapsuleClosed#1	ba94becf15	I'm sorry--the{BR}Time Capsule is{CONT}inoperative.		
+maps/PokeCenter2F.asm:LinkReceptionistScript_HasMail#1	ce1b6b9af5	I am sorry, but{BR}we are unable to{PARA}trade #mon{BR}carrying mail{CONT}at this time.	很抱歉，带着邮件的宝可梦目前无法交换。	
+maps/PokeCenter2F.asm:Script_TradeCenterClosed#1	891363a2bc	I'm sorry--the{BR}Trade Machine is{CONT}being adjusted.	很抱歉，交换机器正在调整。	
+maps/PokeCenter2F.asm:LinkReceptionistScript_Battle.BattleRoomClosed#1	e99e0f5976	I'm sorry--the{BR}Battle Machine is{CONT}being adjusted.	很抱歉，对战机器正在调整。	
+maps/PokeCenter2F.asm:Text_BattleReceptionistIntro#1	ed5246c142	Welcome to Cable{BR}Club Colosseum.{PARA}You may battle a{BR}friend here.{PARA}Would you like to{BR}battle?	欢迎光临连线俱乐部对战场。{PARA}可以在这里跟朋友对战。{PARA}要对战吗？	
+maps/PokeCenter2F.asm:Text_TradeReceptionistIntro#1	587b67f70d	Welcome to Cable{BR}Trade Center.{PARA}You may trade your{BR}#mon here with{CONT}a friend.{PARA}Would you like to{BR}trade?	欢迎光临连线交换中心。{PARA}可以在这里跟朋友交换宝可梦。{PARA}要交换吗？	
+maps/PokeCenter2F.asm:Text_FriendNotReady#1	5680d4e4e0	Your friend is not{BR}ready.	朋友还没有准备好。	
+maps/PokeCenter2F.asm:Text_MustSaveGame#1	a2559ad320	Before opening the{BR}link, you must{CONT}save your game.	开始连线之前，必须先记录游戏。	
+maps/PokeCenter2F.asm:Text_PleaseWait#1	a86e307b9a	Please wait.	请稍等。	
+maps/PokeCenter2F.asm:Text_LinkTimedOut#1	39f96af6d7	The link has been{BR}closed because of{CONT}inactivity.{PARA}Please contact{BR}your friend and{CONT}come again.	由于长时间没有操作，连线已关闭。{PARA}请联系你的朋友，再来一次。	
+maps/PokeCenter2F.asm:Text_PleaseComeAgain#1	552a483741	Please come again.	欢迎再次光临。	
+maps/PokeCenter2F.asm:Text_PleaseComeIn#1	299a9d44ba	Please come in.	请进。	
+maps/PokeCenter2F.asm:Text_CantLinkToThePast#1	f08cee96b7	You can't link to{BR}the past here.	在这里无法与过去连线。	
+maps/PokeCenter2F.asm:Text_OldVersionDetected#1	3298a0dc03	You are connected{BR}to an old{PARA}version of{BR}Polished Crystal.	对方使用的是旧版本的Polished Crystal。	
+maps/PokeCenter2F.asm:Text_WrongGameID#1	5f8f2929ed	Your game is not{BR}compatible with{CONT}the other game.	你的游戏与对方的游戏无法连线。	
+maps/PokeCenter2F.asm:Text_WrongVersion#1	520a336e72	Your game versions{BR}do not match.{PARA}In order to play{BR}Link Colosseum,{PARA}your game versions{BR}must match.	双方的游戏版本不一致。{PARA}要使用连线对战场，{PARA}双方的游戏版本必须相同。	
+maps/PokeCenter2F.asm:Text_WrongMinVersion#1	12efce785e	Your game does not{BR}meet the minimum{CONT}version{PARA}requirement for{BR}the other game.	你的游戏版本，低于对方游戏要求的最低版本。	
+maps/PokeCenter2F.asm:Text_OtherPlayerWrongMinVersion#1	7f00cfb689	The other game{BR}system does not{PARA}meet the{BR}minimum version{CONT}requirement.	对方的游戏，没有达到最低版本要求。	
+maps/PokeCenter2F.asm:Text_WrongOptions#1	740b2e3839	Your game options{BR}are not compatible{PARA}with the other{BR}player.	你的游戏选项与对方不兼容。	
+maps/PokeCenter2F.asm:Text_IncompatibleRooms#1	4761b3eb03	Incompatible rooms{BR}were chosen.	选择的房间不一致。	
+maps/PokeCenter2F.asm:Text_TimeCapsuleClosed#1	ba94becf15	I'm sorry--the{BR}Time Capsule is{CONT}inoperative.	很抱歉，时光胶囊目前无法使用。	

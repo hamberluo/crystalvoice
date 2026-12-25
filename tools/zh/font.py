@@ -37,8 +37,10 @@ class Table:
 
 
 def game_chars():
-    """The characters the game's own map already has a byte for."""
-    return set(re.findall(r'^\s*charmap "(.)"', (ROOT / "constants/charmap.asm").read_text(encoding="utf-8"), re.M))
+    """{character: byte} of the game's own font. Bytes below the space are parts of the battle screen; @ ends a string."""
+    source = (ROOT / "constants/charmap.asm").read_text(encoding="utf-8")
+    codes = {ch: int(v, 16) for ch, v in re.findall(r'^\s*charmap "(.)",\s*\$(..)', source, re.M)}
+    return {ch: code for ch, code in codes.items() if code >= 0x7F or ch == "@"}
 
 
 def collect(folder):
@@ -48,7 +50,7 @@ def collect(folder):
         with path.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
                 chars.update(MARKER.sub("", row["zh"] or ""))
-    return chars - game_chars()
+    return chars - game_chars().keys()
 
 
 def glyph_test():

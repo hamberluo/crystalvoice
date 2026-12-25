@@ -1,18 +1,18 @@
 key	en_hash	en	zh	note
-maps/Route36.asm:Route36RockSmashGuyScript#1	7543662da0	Wa-hey!{PARA}I was going to{BR}snap that tree{PARA}with my straight-{BR}arm punch.{PARA}But I couldn't!{BR}I'm a failure!		
-maps/Route36.asm:Route36RockSmashGuyScript.AlreadyGotRockSmash#1	9bbf72ccb3	That happens to be		
-maps/Route36.asm:Route36LassScript#1	20b5a41f47	An odd tree is{BR}blocking the way{CONT}to Goldenrod City.{PARA}I wanted to go see{BR}the huge #mon{PARA}Center they just{BR}opened…		
-maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	0e4e7f969d	I still have a{BR}lot to learn.		
-maps/Route36.asm:ArthurScript.MetArthur#1	2f3c2a2cbc	Arthur: A #mon{BR}that uses Rock-{PARA}type moves should{BR}hold on to that.{PARA}It pumps up Rock-{BR}type attacks.		
-maps/Route36.asm:ArthurNotThursdayScript#1	14b278e513	Arthur: Today's{BR}not Thursday. How{CONT}disappointing.		
-maps/Route36.asm:UseSquirtbottleText#1	44d6f6d69f	It's a weird tree.{BR}Use SquirtBottle?		
-maps/Route36.asm:UsedSquirtbottleText#1	464f5c21d5	{PLAYER} used the{BR}SquirtBottle.		
-maps/Route36.asm:Route36LassText_ClearedSudowoodo#1	53309fd18f	That odd tree dis-{BR}appeared without a{CONT}trace.{PARA}Oh! That tree was{BR}really a #mon?		
-maps/Route36.asm:SchoolgirlMollySeenText#1	b1b2dc29af	Mr.Earl taught me{BR}how to battle with{CONT}#mon!		
-maps/Route36.asm:SchoolgirlMollyBeatenText#1	bc30879a9f	My studying…		
-maps/Route36.asm:MeetArthurText#1	7074a4e87e	Arthur: Who are{BR}you?{PARA}I'm Arthur of{BR}Thursday.		
-maps/Route36.asm:ArthurGivesGiftText#1	3abe3cbe8d	Here. You can have{BR}this.		
-maps/Route36.asm:ArthurThursdayText#1	77895420a4	Arthur: I'm Arthur{BR}of Thursday. I'm{PARA}the second son out{BR}of seven children.		
-maps/Route36.asm:Route36SignText#1	58e1beaedc	Route 36		
-maps/Route36.asm:RuinsOfAlphNorthSignText#1	b6a0c258ea	Ruins of Alph{BR}North Entrance		
-maps/Route36.asm:Route36AdvancedTips1Text#1	5911dfaf0d	Advanced Tips!		
+maps/Route36.asm:Route36RockSmashGuyScript#1	7543662da0	Wa-hey!{PARA}I was going to{BR}snap that tree{PARA}with my straight-{BR}arm punch.{PARA}But I couldn't!{BR}I'm a failure!	哇哈！{PARA}我本来想用我的直拳，把那棵树打断。{PARA}结果打不断！我真没用！	
+maps/Route36.asm:Route36RockSmashGuyScript.AlreadyGotRockSmash#1	3556301e66	That happens to be{BR}Brick Break.{PARA}You can shatter{BR}rocks with just a{PARA}single well-aimed{BR}smack.{PARA}If any rocks are{BR}in your way, just{CONT}break 'em up!	那就是劈瓦。{PARA}只要看准了打一下，就能劈碎岩石。{PARA}要是有岩石挡路，把它们劈开就行！	
+maps/Route36.asm:Route36LassScript#1	20b5a41f47	An odd tree is{BR}blocking the way{CONT}to Goldenrod City.{PARA}I wanted to go see{BR}the huge #mon{PARA}Center they just{BR}opened…	有棵奇怪的树，挡住了去满金市的路。{PARA}我还想去看看刚开业的大型宝可梦中心呢……	
+maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	0e4e7f969d	I still have a{BR}lot to learn.	我还有好多东西要学。	
+maps/Route36.asm:ArthurScript.MetArthur#1	2f3c2a2cbc	Arthur: A #mon{BR}that uses Rock-{PARA}type moves should{BR}hold on to that.{PARA}It pumps up Rock-{BR}type attacks.	星琪思：会用岩石属性招式的宝可梦，应该带着它。{PARA}它能提升岩石属性招式的威力。	
+maps/Route36.asm:ArthurNotThursdayScript#1	14b278e513	Arthur: Today's{BR}not Thursday. How{CONT}disappointing.	星琪思：今天不是星期四。真可惜。	
+maps/Route36.asm:UseSquirtbottleText#1	44d6f6d69f	It's a weird tree.{BR}Use SquirtBottle?	是一棵奇怪的树。要用杰尼龟喷壶吗？	
+maps/Route36.asm:UsedSquirtbottleText#1	464f5c21d5	{PLAYER} used the{BR}SquirtBottle.	{PLAYER}使用了杰尼龟喷壶。	
+maps/Route36.asm:Route36LassText_ClearedSudowoodo#1	53309fd18f	That odd tree dis-{BR}appeared without a{CONT}trace.{PARA}Oh! That tree was{BR}really a #mon?	那棵奇怪的树消失得无影无踪了。{PARA}哦！原来那棵树是宝可梦呀？	
+maps/Route36.asm:SchoolgirlMollySeenText#1	b1b2dc29af	Mr.Earl taught me{BR}how to battle with{CONT}#mon!	初始先生教过我怎样用宝可梦对战！	
+maps/Route36.asm:SchoolgirlMollyBeatenText#1	bc30879a9f	My studying…	我的功课……	
+maps/Route36.asm:MeetArthurText#1	7074a4e87e	Arthur: Who are{BR}you?{PARA}I'm Arthur of{BR}Thursday.	星琪思：你是谁？{PARA}我是星期四的星琪思。	
+maps/Route36.asm:ArthurGivesGiftText#1	3abe3cbe8d	Here. You can have{BR}this.	来，这个给你。	
+maps/Route36.asm:ArthurThursdayText#1	77895420a4	Arthur: I'm Arthur{BR}of Thursday. I'm{PARA}the second son out{BR}of seven children.	星琪思：我是星期四的星琪思。{PARA}七个兄弟姐妹中的次子。	
+maps/Route36.asm:Route36SignText#1	58e1beaedc	Route 36	36号道路	
+maps/Route36.asm:RuinsOfAlphNorthSignText#1	b6a0c258ea	Ruins of Alph{BR}North Entrance	阿露福遗迹{BR}北侧入口	break: sign, two lines
+maps/Route36.asm:Route36AdvancedTips1Text#1	cecb76daa2	Advanced Tips!{PARA}You can pick from{BR}twenty different{CONT}textbox frames and{PARA}eight different{BR}text typefaces in{CONT}the Options!	进阶小知识！{PARA}在选项里，可以从二十种对话框边框{PARA}和八种字体中挑选！	

@@ -1,19 +1,19 @@
 key	en_hash	en	zh	note
-maps/PlayersHouse1F.asm:PlayersHouse1FFridgeText#1	200edcfce4	Let's see what's{BR}in the fridge…{PARA}Fresh Water and{BR}tasty Lemonade!		
-maps/PlayersHouse1F.asm:PlayersHouse1FSinkText#1	798d913193	The sink is spot-{BR}less. Mom likes it{CONT}clean.		
-maps/PlayersHouse1F.asm:PlayersHouse1FStoveText#1	5a16026098	Mom's specialty!{PARA}Cinnabar Volcano{BR}Burger!		
-maps/PlayersHouse1F.asm:PlayersHouse1FTVScript#1	0e5f39d8f2	There's a movie on{BR}TV: Stars dot the{PARA}sky as two boys{BR}ride on a train…{PARA}I'd better get{BR}rolling too!		
-maps/PlayersHouse1F.asm:MomScript#1	cb24ce952d	Prof.Elm is wait-{BR}ing for you.{PARA}Hurry up, baby!		
-maps/PlayersHouse1F.asm:MomIntroText#1	0edd314b04	Don't forget to use{BR}your debug radio!		
-maps/PlayersHouse1F.asm:MomIntroText#2	7fa7c56345	Oh, {PLAYER}!{BR}You're awake.{PARA}Your friend Lyra{BR}was just here.{PARA}She said that our{BR}neighbor, Prof.{PARA}Elm, was looking{BR}for you.{PARA}Oh! I almost for-{BR}got! Your #mon{PARA}Gear is back from{BR}the repair shop.{PARA}Here you go!		
-maps/PlayersHouse1F.asm:MomPokegearText#1	52bf362484	#mon Gear, or{BR}just #gear.{PARA}It's essential if{BR}you want to be a{CONT}good trainer.{PARA}Oh, the day of the{BR}week isn't set.{PARA}You mustn't forget{BR}that!		
-maps/PlayersHouse1F.asm:MomDSTText#1	caf1e6ef67	Is it Daylight{BR}Saving Time now?		
-maps/PlayersHouse1F.asm:MomRunningShoesText#1	208859bcd2	Come home to{BR}adjust your clock{PARA}for Daylight{BR}Saving Time.{PARA}By the way, do{BR}you know how to{PARA}use your new{BR}Running Shoes?		
-maps/PlayersHouse1F.asm:MomInstructionsText#1	83c845ef64	I'll read the{BR}instructions.{PARA}Just hold down the{BR}B Button to run,{CONT}indoors or out.{PARA}Or use the Option{BR}to always run, and{CONT}hold B to walk.		
-maps/PlayersHouse1F.asm:MomOutroText#1	03d8d6400e	Gee, aren't they{BR}convenient?		
-maps/PlayersHouse1F.asm:MomErrandText#1	b88a58f79f	So, what was Prof.{BR}Elm's errand?{PARA}…{PARA}That does sound{BR}challenging.{PARA}But, you should be{BR}proud that people{CONT}rely on you.		
-maps/PlayersHouse1F.asm:MomDoItText#1	a2b8f49d23	{PLAYER}, do it!{PARA}I'm behind you all{BR}the way!		
-maps/PlayersHouse1F.asm:NeighborScript.MornIntroText#1	42478bd49d	Good morning,{BR}{PLAYER}!{PARA}I'm visiting!		
-maps/PlayersHouse1F.asm:NeighborScript.DayIntroText#1	9f6d9db341	Hello, {PLAYER}!{BR}I'm visiting!		
-maps/PlayersHouse1F.asm:NeighborScript.NiteIntroText#1	8a0eb5ed05	Good evening,{BR}{PLAYER}!{PARA}I'm visiting!		
-maps/PlayersHouse1F.asm:NeighborScript.NeighborText#1	3275f177e0	{PLAYER}, have you{BR}heard?{PARA}My daughter is{BR}adamant about{PARA}becoming Prof.{BR}Elm's assistant.{PARA}She really loves{BR}#mon!		
+maps/PlayersHouse1F.asm:PlayersHouse1FFridgeText#1	200edcfce4	Let's see what's{BR}in the fridge…{PARA}Fresh Water and{BR}tasty Lemonade!	看看冰箱里有什么……{PARA}有美味之水，还有好喝的果汁牛奶！	
+maps/PlayersHouse1F.asm:PlayersHouse1FSinkText#1	798d913193	The sink is spot-{BR}less. Mom likes it{CONT}clean.	水槽擦得一尘不染。妈妈很爱干净。	
+maps/PlayersHouse1F.asm:PlayersHouse1FStoveText#1	5a16026098	Mom's specialty!{PARA}Cinnabar Volcano{BR}Burger!	妈妈的拿手好菜！{PARA}红莲火山汉堡！	
+maps/PlayersHouse1F.asm:PlayersHouse1FTVScript#1	0e5f39d8f2	There's a movie on{BR}TV: Stars dot the{PARA}sky as two boys{BR}ride on a train…{PARA}I'd better get{BR}rolling too!	电视上在放电影。星星挂满夜空，两个男孩坐在火车上……{PARA}我也该出发了！	
+maps/PlayersHouse1F.asm:MomScript#1	cb24ce952d	Prof.Elm is wait-{BR}ing for you.{PARA}Hurry up, baby!	空木博士在等你呢。{PARA}快去吧，宝贝！	
+maps/PlayersHouse1F.asm:MomIntroText#1	0edd314b04	Don't forget to use{BR}your debug radio!	别忘了用你的调试收音机哦！	
+maps/PlayersHouse1F.asm:MomIntroText#2	7fa7c56345	Oh, {PLAYER}!{BR}You're awake.{PARA}Your friend Lyra{BR}was just here.{PARA}She said that our{BR}neighbor, Prof.{PARA}Elm, was looking{BR}for you.{PARA}Oh! I almost for-{BR}got! Your #mon{PARA}Gear is back from{BR}the repair shop.{PARA}Here you go!	哎呀，{PLAYER}！你醒啦。{PARA}你的好朋友琴音刚刚来过。{PARA}她说住在隔壁的空木博士正在找你。{PARA}对了，差点忘了！你的宝可梦装置修好送回来了。{PARA}来，给你！	
+maps/PlayersHouse1F.asm:MomPokegearText#1	52bf362484	#mon Gear, or{BR}just #gear.{PARA}It's essential if{BR}you want to be a{CONT}good trainer.{PARA}Oh, the day of the{BR}week isn't set.{PARA}You mustn't forget{BR}that!	宝可梦装置，大家都叫它宝可装置。{PARA}想当一名优秀的训练家，可少不了它。{PARA}哎呀，星期几还没设定呢。{PARA}这个可不能忘哦！	
+maps/PlayersHouse1F.asm:MomDSTText#1	caf1e6ef67	Is it Daylight{BR}Saving Time now?	现在是夏令时吗？	
+maps/PlayersHouse1F.asm:MomRunningShoesText#1	208859bcd2	Come home to{BR}adjust your clock{PARA}for Daylight{BR}Saving Time.{PARA}By the way, do{BR}you know how to{PARA}use your new{BR}Running Shoes?	夏令时开始或结束的时候，记得回家来调时钟哦。{PARA}对了，新的跑步鞋，你知道怎么用吗？	
+maps/PlayersHouse1F.asm:MomInstructionsText#1	83c845ef64	I'll read the{BR}instructions.{PARA}Just hold down the{BR}B Button to run,{CONT}indoors or out.{PARA}Or use the Option{BR}to always run, and{CONT}hold B to walk.	我来读一读说明书。{PARA}只要按住B键就能跑，屋里屋外都可以。{PARA}也可以在选项里设成一直跑，这时按住B键就是走。	
+maps/PlayersHouse1F.asm:MomOutroText#1	03d8d6400e	Gee, aren't they{BR}convenient?	哎呀，真是方便呢！	
+maps/PlayersHouse1F.asm:MomErrandText#1	b88a58f79f	So, what was Prof.{BR}Elm's errand?{PARA}…{PARA}That does sound{BR}challenging.{PARA}But, you should be{BR}proud that people{CONT}rely on you.	对了，空木博士托你办什么事呀？{PARA}……{PARA}听起来很不容易呢。{PARA}不过，有人信赖你，你应该感到骄傲哦。	
+maps/PlayersHouse1F.asm:MomDoItText#1	a2b8f49d23	{PLAYER}, do it!{PARA}I'm behind you all{BR}the way!	{PLAYER}，加油！{PARA}妈妈会一直支持你的！	
+maps/PlayersHouse1F.asm:NeighborScript.MornIntroText#1	42478bd49d	Good morning,{BR}{PLAYER}!{PARA}I'm visiting!	早上好，{PLAYER}！{PARA}我来串门啦！	
+maps/PlayersHouse1F.asm:NeighborScript.DayIntroText#1	9f6d9db341	Hello, {PLAYER}!{BR}I'm visiting!	你好，{PLAYER}！我来串门啦！	
+maps/PlayersHouse1F.asm:NeighborScript.NiteIntroText#1	8a0eb5ed05	Good evening,{BR}{PLAYER}!{PARA}I'm visiting!	晚上好，{PLAYER}！{PARA}我来串门啦！	
+maps/PlayersHouse1F.asm:NeighborScript.NeighborText#1	3275f177e0	{PLAYER}, have you{BR}heard?{PARA}My daughter is{BR}adamant about{PARA}becoming Prof.{BR}Elm's assistant.{PARA}She really loves{BR}#mon!	{PLAYER}，你听说了吗？{PARA}我女儿一心想当空木博士的助手呢。{PARA}她是真的很喜欢宝可梦！	

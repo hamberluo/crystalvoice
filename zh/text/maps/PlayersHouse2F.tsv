@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
-maps/PlayersHouse2F.asm:PokemonJournalProfElmScript#1	68445efc30	#mon Journal{PARA}Special Feature:{BR}#mon Prof.Elm!{PARA}Prof.Elm was the{BR}top student of{CONT}Prof.Oak.{PARA}They're said to{BR}often argue about{CONT}research.		
-maps/PlayersHouse2F.asm:InitialRadioText1#1	928361f3f3	Prof.Oak's #mon{BR}Talk! Please tune{CONT}in next time!		
-maps/PlayersHouse2F.asm:InitialRadioText2#1	cc88356489	#mon Channel!		
-maps/PlayersHouse2F.asm:InitialRadioText3#1	d82df94e99	This is DJ Mary,{BR}your co-host!		
-maps/PlayersHouse2F.asm:InitialRadioText4#1	23bc9eec42	#mon!{BR}#mon Channel…		
+maps/PlayersHouse2F.asm:PokemonJournalProfElmScript#1	68445efc30	#mon Journal{PARA}Special Feature:{BR}#mon Prof.Elm!{PARA}Prof.Elm was the{BR}top student of{CONT}Prof.Oak.{PARA}They're said to{BR}often argue about{CONT}research.	宝可梦日志{PARA}本期专题：宝可梦博士空木！{PARA}空木博士是大木博士最得意的学生。{PARA}听说两人常为研究的事争论不休。	
+maps/PlayersHouse2F.asm:InitialRadioText1#1	928361f3f3	Prof.Oak's #mon{BR}Talk! Please tune{CONT}in next time!	大木博士的宝可梦讲座！下次也请准时收听！	
+maps/PlayersHouse2F.asm:InitialRadioText2#1	cc88356489	#mon Channel!	宝可梦频道！	
+maps/PlayersHouse2F.asm:InitialRadioText3#1	d82df94e99	This is DJ Mary,{BR}your co-host!	我是主持人DJ胡桃！	
+maps/PlayersHouse2F.asm:InitialRadioText4#1	23bc9eec42	#mon!{BR}#mon Channel…	宝可梦！宝可梦频道……	

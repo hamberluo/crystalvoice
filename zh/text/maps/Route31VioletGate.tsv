@@ -1,3 +1,3 @@
 key	en_hash	en	zh	note
-maps/Route31VioletGate.asm:Route31VioletGateOfficerText#1	96e74ec183	Hi there!{BR}Did you visit{CONT}Sprout Tower?		
-maps/Route31VioletGate.asm:Route31VioletGateCooltrainerFText#1	04e4955975	I came too far{BR}out. I'd better{CONT}phone home!		
+maps/Route31VioletGate.asm:Route31VioletGateOfficerText#1	96e74ec183	Hi there!{BR}Did you visit{CONT}Sprout Tower?	你好！去过喇叭芽之塔了吗？	
+maps/Route31VioletGate.asm:Route31VioletGateCooltrainerFText#1	04e4955975	I came too far{BR}out. I'd better{CONT}phone home!	我走得太远了。得给家里打个电话！	

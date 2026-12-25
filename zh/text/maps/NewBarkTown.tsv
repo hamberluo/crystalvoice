@@ -1,21 +1,21 @@
 key	en_hash	en	zh	note
-maps/NewBarkTown.asm:NewBarkTownTeacherScript#1	e1a1d942aa	There's always{BR}such a refreshing{CONT}breeze here.		
-maps/NewBarkTown.asm:Text_GearIsImpressive#1	70060e7c92	Wow, your #gear{BR}is impressive!{PARA}Did your mom get{BR}it for you?		
-maps/NewBarkTown.asm:Text_WaitPlayer#1	056f4a584c	Wait, {PLAYER}!		
-maps/NewBarkTown.asm:Text_WhatDoYouThinkYoureDoing#1	7499f03688	What do you think{BR}you're doing?		
-maps/NewBarkTown.asm:Text_ItsDangerousToGoAlone#1	9d877209c5	It's dangerous to{BR}go out without a{CONT}#mon!{PARA}Wild #mon{BR}jump out of the{PARA}grass on the way{BR}to the next town.		
-maps/NewBarkTown.asm:Text_YourMonIsAdorable#1	e2b694333f	Oh! Your #mon{BR}is adorable!{CONT}I wish I had one!		
-maps/NewBarkTown.asm:Text_TellMomIfLeaving#1	c261e280f2	Hi, {PLAYER}!{BR}Leaving again?{PARA}You should tell{BR}your mom if you{CONT}are leaving.		
-maps/NewBarkTown.asm:Text_CallMomOnGear#1	d04d30ad40	Call your mom on{BR}your #gear to{PARA}let her know how{BR}you're doing.		
-maps/NewBarkTown.asm:Text_ElmDiscoveredNewMon#1	a8f6c5bf41	Yo, {PLAYER}!{PARA}I hear Prof.Elm{BR}discovered some{CONT}new #mon.		
-maps/NewBarkTown.asm:NewBarkTownRivalText1#1	098867233d	……{PARA}So this is the{BR}famous Elm #mon{CONT}Lab…		
-maps/NewBarkTown.asm:NewBarkTownRivalText2#1	0c5e2fb730	…What are you{BR}staring at?		
-maps/NewBarkTown.asm:Text_LyraIntro#1	c36564ed6a	Lyra: Oh, hello,{BR}{PLAYER}!{PARA}I came by your{BR}house earlier,{PARA}but you were{BR}still sleeping.{PARA}You know how I{BR}assist Prof.Elm{CONT}sometimes?{PARA}He's starting new{BR}#mon research{PARA}and would like us{BR}both to help.{PARA}Let's go and see{BR}what he wants!		
-maps/NewBarkTown.asm:Text_LyraGoodbye1#1	d72c22fb3a	Lyra: {PLAYER}!{PARA}I heard that you{BR}have all the Gym{CONT}Badges in Johto.{PARA}…You're really{BR}something,{CONT}{PLAYER}.{PARA}To think that we{BR}both started our{PARA}journeys in this{BR}town…{PARA}I do what I can{BR}to help the Prof-{CONT}essor, but I could{PARA}never take on the{BR}League Champion.{PARA}…Before you go…{PARA}How about one{BR}more battle?{PARA}I want to see the{BR}kind of trainer{CONT}you've become!		
-maps/NewBarkTown.asm:Text_LyraGoodbyeWin#1	982fe5a76e	You're as talented{BR}as I expected!		
-maps/NewBarkTown.asm:Text_LyraGoodbyeLoss#1	21bcce004b	I hope you didn't{BR}let me win…		
-maps/NewBarkTown.asm:Text_LyraGoodbye2#1	ecd255a433	…Thanks, {PLAYER}.{PARA}I can tell how{BR}much work and{PARA}love you put into{BR}raising your{CONT}#mon.{PARA}…So, this is{BR}goodbye.{PARA}I know you can win{BR}at the #mon{CONT}League!{PARA}You're going to be{BR}a great Champion!		
-maps/NewBarkTown.asm:NewBarkTownSignText#1	36d3304f5e	New Bark Town{PARA}The Town Where the{BR}Winds of a New{CONT}Beginning Blow		
-maps/NewBarkTown.asm:PlayersHouseSignText#1	ecdce71020	{PLAYER}'s House		
-maps/NewBarkTown.asm:ElmsLabSignText#1	0db1bac727	Elm #mon Lab		
-maps/NewBarkTown.asm:LyrasHouseSignText#1	462ee8f094	Lyra's House		
+maps/NewBarkTown.asm:NewBarkTownTeacherScript#1	e1a1d942aa	There's always{BR}such a refreshing{CONT}breeze here.	这里总是吹着清爽的风。	
+maps/NewBarkTown.asm:Text_GearIsImpressive#1	70060e7c92	Wow, your #gear{BR}is impressive!{PARA}Did your mom get{BR}it for you?	哇，你的宝可装置真棒！{PARA}是妈妈给你买的吗？	
+maps/NewBarkTown.asm:Text_WaitPlayer#1	056f4a584c	Wait, {PLAYER}!	等一下，{PLAYER}！	
+maps/NewBarkTown.asm:Text_WhatDoYouThinkYoureDoing#1	7499f03688	What do you think{BR}you're doing?	你这是要做什么呀？	
+maps/NewBarkTown.asm:Text_ItsDangerousToGoAlone#1	9d877209c5	It's dangerous to{BR}go out without a{CONT}#mon!{PARA}Wild #mon{BR}jump out of the{PARA}grass on the way{BR}to the next town.	没带宝可梦就出门，太危险了！{PARA}去下一座城镇的路上，草丛里会跳出野生宝可梦来的。	
+maps/NewBarkTown.asm:Text_YourMonIsAdorable#1	e2b694333f	Oh! Your #mon{BR}is adorable!{CONT}I wish I had one!	哇！你的宝可梦好可爱！我也好想要一只！	
+maps/NewBarkTown.asm:Text_TellMomIfLeaving#1	c261e280f2	Hi, {PLAYER}!{BR}Leaving again?{PARA}You should tell{BR}your mom if you{CONT}are leaving.	嗨，{PLAYER}！又要出门了吗？{PARA}出门前应该跟妈妈说一声哦。	
+maps/NewBarkTown.asm:Text_CallMomOnGear#1	d04d30ad40	Call your mom on{BR}your #gear to{PARA}let her know how{BR}you're doing.	用宝可装置给妈妈打个电话，告诉她你过得怎么样吧。	
+maps/NewBarkTown.asm:Text_ElmDiscoveredNewMon#1	a8f6c5bf41	Yo, {PLAYER}!{PARA}I hear Prof.Elm{BR}discovered some{CONT}new #mon.	哟，{PLAYER}！{PARA}听说空木博士又发现了新的宝可梦。	
+maps/NewBarkTown.asm:NewBarkTownRivalText1#1	098867233d	……{PARA}So this is the{BR}famous Elm #mon{CONT}Lab…	……{PARA}这里就是有名的空木宝可梦研究所……	
+maps/NewBarkTown.asm:NewBarkTownRivalText2#1	0c5e2fb730	…What are you{BR}staring at?	……你看什么看？	
+maps/NewBarkTown.asm:Text_LyraIntro#1	c36564ed6a	Lyra: Oh, hello,{BR}{PLAYER}!{PARA}I came by your{BR}house earlier,{PARA}but you were{BR}still sleeping.{PARA}You know how I{BR}assist Prof.Elm{CONT}sometimes?{PARA}He's starting new{BR}#mon research{PARA}and would like us{BR}both to help.{PARA}Let's go and see{BR}what he wants!	琴音：啊，你好，{PLAYER}！{PARA}我刚才去过你家，{PARA}可是你还在睡觉。{PARA}你知道的吧？我有时会给空木博士帮忙。{PARA}博士要开始一项新的宝可梦研究，{PARA}想请我们两个一起帮忙。{PARA}走，去看看是什么事吧！	
+maps/NewBarkTown.asm:Text_LyraGoodbye1#1	d72c22fb3a	Lyra: {PLAYER}!{PARA}I heard that you{BR}have all the Gym{CONT}Badges in Johto.{PARA}…You're really{BR}something,{CONT}{PLAYER}.{PARA}To think that we{BR}both started our{PARA}journeys in this{BR}town…{PARA}I do what I can{BR}to help the Prof-{CONT}essor, but I could{PARA}never take on the{BR}League Champion.{PARA}…Before you go…{PARA}How about one{BR}more battle?{PARA}I want to see the{BR}kind of trainer{CONT}you've become!	琴音：{PLAYER}！{PARA}听说城都的道馆徽章你全都拿到了。{PARA}……{PLAYER}，你真了不起。{PARA}想想看，我们俩都是从这座小镇出发的呢……{PARA}我会尽力给博士帮忙，{PARA}可是要挑战联盟冠军，我肯定做不到。{PARA}……在你走之前……{PARA}再跟我对战一次好吗？{PARA}我想看看，你成了一名怎样的训练家！	
+maps/NewBarkTown.asm:Text_LyraGoodbyeWin#1	982fe5a76e	You're as talented{BR}as I expected!	跟我想的一样，你真厉害！	
+maps/NewBarkTown.asm:Text_LyraGoodbyeLoss#1	21bcce004b	I hope you didn't{BR}let me win…	你该不会是故意让我赢的吧……	
+maps/NewBarkTown.asm:Text_LyraGoodbye2#1	ecd255a433	…Thanks, {PLAYER}.{PARA}I can tell how{BR}much work and{PARA}love you put into{BR}raising your{CONT}#mon.{PARA}…So, this is{BR}goodbye.{PARA}I know you can win{BR}at the #mon{CONT}League!{PARA}You're going to be{BR}a great Champion!	……谢谢你，{PLAYER}。{PARA}我看得出来，你在宝可梦身上花了多少心血，又有多爱它们。{PARA}……那么，该说再见了。{PARA}在宝可梦联盟，你一定能赢！{PARA}你会成为一位了不起的冠军！	
+maps/NewBarkTown.asm:NewBarkTownSignText#1	36d3304f5e	New Bark Town{PARA}The Town Where the{BR}Winds of a New{CONT}Beginning Blow	若叶镇{PARA}吹起崭新开始之风的小镇	
+maps/NewBarkTown.asm:PlayersHouseSignText#1	ecdce71020	{PLAYER}'s House	{PLAYER}的家	
+maps/NewBarkTown.asm:ElmsLabSignText#1	0db1bac727	Elm #mon Lab	空木宝可梦研究所	
+maps/NewBarkTown.asm:LyrasHouseSignText#1	462ee8f094	Lyra's House	琴音的家	

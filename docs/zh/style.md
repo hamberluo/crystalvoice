@@ -48,7 +48,7 @@
 
 **阿速**
 > People say you can clip Flying-type #mon's wings with a jolt of electricity… I won't allow such insults to bird #mon!
-> 听说有人觉得，只要放电，就能击落飞行属性宝可梦的翅膀……/我可不允许别人这样小看鸟宝可梦！
+> 听说有人觉得，只要放电，就能折断飞行属性宝可梦的翅膀……/我可不允许别人这样小看鸟宝可梦！
 
 > The Zephyr Badge enables you to command #mon, even traded ones, up to Lv.20. Here--take this too.
 > 有了飞翼徽章，Lv.20以下的宝可梦都会听你的话，交换来的也一样。/来，这个也拿去吧。

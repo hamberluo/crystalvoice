@@ -1,22 +1,22 @@
 key	en_hash	en	zh	note
-maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	d9af739cf0	Hello, hello! You{BR}must be {PLAYER}.{PARA}Prof.Elm said that{BR}you would visit.		
-maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	ee2f84170d	This is what I{BR}want Prof.Elm to{CONT}examine.		
-maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	2497335424	I know a couple{BR}who run a #mon{CONT}Day-Care service.{PARA}They gave me that{BR}Egg.{PARA}I was intrigued,{BR}so I sent mail to{CONT}Prof.Elm.{PARA}For #mon evolu-{BR}tion, Prof.Elm is{CONT}the authority.		
-maps/MrPokemonsHouse.asm:MrPokemonIntroText4#1	d5730e323a	Even Prof.Oak here{BR}recognizes that.		
-maps/MrPokemonsHouse.asm:MrPokemonIntroText5#1	4fcfa05d91	If my assumption{BR}is correct, Prof.{CONT}Elm will know it.		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_MrPokemonHealText#1	323bb4ce48	You are returning{BR}to Prof.Elm?{PARA}Here. Your #mon{BR}should have some{CONT}rest.		
-maps/MrPokemonsHouse.asm:MrPokemonText_OddSouvenir#1	8d2e22ee26	Oh! That souvenir!{PARA}I got one of those{BR}on my trip to the{CONT}Orange Islands.{PARA}I saw some oddly-{BR}formed #mon{CONT}there too!{PARA}Hmm… I wonder…{PARA}Is there a conn-{BR}ection between{PARA}that souvenir and{BR}those unusual{CONT}forms of #mon?		
-maps/MrPokemonsHouse.asm:MrPokemonText_ImDependingOnYou#1	62ce99b43b	I'm depending on{BR}you!		
-maps/MrPokemonsHouse.asm:MrPokemonText_AlwaysNewDiscoveries#1	7298f09f6a	Life is delight-{BR}ful! Always, new{PARA}discoveries to be{BR}made!		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	8a0764ab20	Oak: Aha! So{BR}you're {PLAYER}!		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	3329c3f26e	Go meet many kinds{BR}of #mon and{PARA}complete that{BR}#dex!		
-maps/MrPokemonsHouse.asm:MrPokemonText_GimmeTheScale#1	419ccb7cfa	Hm? That Scale!{BR}What's that?{CONT}A red Gyarados?{PARA}It must have kept{BR}its coloration as{CONT}a Magikarp!{PARA}That could be{BR}one of a kind!{CONT}I, I want it…{PARA}{PLAYER}, would you{BR}care to trade it?{PARA}I can offer you{BR}a rare #mon.		
-maps/MrPokemonsHouse.asm:MrPokemonText_GotShinyDitto#1	98a9c11c31	{PLAYER} received a{BR}#mon.		
-maps/MrPokemonsHouse.asm:MrPokemonText_SentToPC#1	569d9ad832	The #mon was{BR}sent to {RAM:wStringBuffer1}.		
-maps/MrPokemonsHouse.asm:MrPokemonText_PartyAndBoxFull#1	1e079ea474	You don't have any{BR}room for this,{CONT}even in your Box!		
-maps/MrPokemonsHouse.asm:MrPokemonText_Disappointed#1	1e8f278c75	That's disappoint-{BR}ing. That happens{CONT}to be very rare.		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_ForeignMagazinesText#1	983ef7c893	It's packed with{BR}foreign magazines.{PARA}Can't even read{BR}their titles…		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_BrokenComputerText#1	2c7ef8b2a3	It's a big com-{BR}puter. Hmm. It's{CONT}broken.		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_StrangeCoinsText#1	6738af3ff9	A whole pile of{BR}strange coins!{PARA}Maybe they're from{BR}another country…		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_CabinetText#1	f4cb82f908	A collection of{BR}rare curiosities{CONT}from all over!		
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_RedScaleCabinetText#1	f752997c74	One of them is the{BR}shiny Red Scale!		
+maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	d9af739cf0	Hello, hello! You{BR}must be {PLAYER}.{PARA}Prof.Elm said that{BR}you would visit.	你好，你好！你就是{PLAYER}吧。{PARA}空木博士说过你会来。	
+maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	ee2f84170d	This is what I{BR}want Prof.Elm to{CONT}examine.	想请空木博士调查的，就是这个。	
+maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	2497335424	I know a couple{BR}who run a #mon{CONT}Day-Care service.{PARA}They gave me that{BR}Egg.{PARA}I was intrigued,{BR}so I sent mail to{CONT}Prof.Elm.{PARA}For #mon evolu-{BR}tion, Prof.Elm is{CONT}the authority.	我认识一对开宝可梦培育屋的夫妇。{PARA}这颗蛋就是他们给我的。{PARA}我觉得很有意思，就给空木博士发了邮件。{PARA}说到宝可梦的进化，空木博士可是权威啊。	
+maps/MrPokemonsHouse.asm:MrPokemonIntroText4#1	d5730e323a	Even Prof.Oak here{BR}recognizes that.	就连这位大木博士也这么认为。	
+maps/MrPokemonsHouse.asm:MrPokemonIntroText5#1	4fcfa05d91	If my assumption{BR}is correct, Prof.{CONT}Elm will know it.	要是我猜得没错，空木博士一定会明白的。	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_MrPokemonHealText#1	323bb4ce48	You are returning{BR}to Prof.Elm?{PARA}Here. Your #mon{BR}should have some{CONT}rest.	你要回空木博士那里去吗？{PARA}来，让你的宝可梦休息一下吧。	
+maps/MrPokemonsHouse.asm:MrPokemonText_OddSouvenir#1	8d2e22ee26	Oh! That souvenir!{PARA}I got one of those{BR}on my trip to the{CONT}Orange Islands.{PARA}I saw some oddly-{BR}formed #mon{CONT}there too!{PARA}Hmm… I wonder…{PARA}Is there a conn-{BR}ection between{PARA}that souvenir and{BR}those unusual{CONT}forms of #mon?	哦！是那个摆设！{PARA}我去橘子群岛旅行的时候，也得到过一个。{PARA}我在那里还见过样子很奇特的宝可梦呢！{PARA}嗯……我在想……{PARA}那个摆设，跟那些样子特别的宝可梦会不会有什么关系？	
+maps/MrPokemonsHouse.asm:MrPokemonText_ImDependingOnYou#1	62ce99b43b	I'm depending on{BR}you!	就拜托你啦！	
+maps/MrPokemonsHouse.asm:MrPokemonText_AlwaysNewDiscoveries#1	7298f09f6a	Life is delight-{BR}ful! Always, new{PARA}discoveries to be{BR}made!	人生真是愉快啊！总有新的发现在等着我们！	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	c30370a7b5	Oak: Aha! So{BR}you're {PLAYER}!{PARA}I'm Oak! A #mon{BR}researcher.{PARA}I was just visit-{BR}ing my old friend{CONT}Mr.#mon.{PARA}I heard you were{BR}running an errand{PARA}for Prof.Elm, so I{BR}waited here.{PARA}Oh! What's this?{BR}A rare #mon!{PARA}Let's see…{PARA}Hm, I see!{PARA}I understand why{BR}Prof.Elm gave you{PARA}a #mon for this{BR}errand.{PARA}To researchers{BR}like Prof.Elm and{PARA}I, #mon are our{BR}friends.{PARA}He saw that you{BR}would treat your{PARA}#mon with love{BR}and care.{PARA}…Ah!{PARA}You seem to be{BR}dependable.{PARA}How would you like{BR}to help me out?{PARA}See? This is the{BR}latest version of{CONT}#dex.{PARA}It automatically{BR}records data on{PARA}#mon you've{BR}seen or caught.{PARA}It's a hi-tech{BR}encyclopedia!	大木博士：哦哦！原来你就是{PLAYER}啊！{PARA}我是大木！研究宝可梦的。{PARA}我正好来拜访老朋友宝可梦爷爷。{PARA}听说你在替空木博士跑腿，我就在这里等着了。{PARA}哦！这是什么？稀有的宝可梦！{PARA}我来看看……{PARA}嗯，原来如此！{PARA}我明白空木博士为什么会给你一只宝可梦了。{PARA}对空木博士和我这样的研究者来说，宝可梦就是朋友。{PARA}他看得出来，你会用心爱护自己的宝可梦。{PARA}……啊！{PARA}看来你是个靠得住的人。{PARA}愿不愿意帮我一个忙？{PARA}你看，这是最新型的宝可梦图鉴。{PARA}见过或捉到的宝可梦，它都会自动把数据记录下来。{PARA}是一本高科技的百科全书！	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	c73153b4aa	Go meet many kinds{BR}of #mon and{PARA}complete that{BR}#dex!{PARA}But I've stayed{BR}too long.{PARA}I have to get to{BR}Goldenrod for my{CONT}usual radio show.{PARA}{PLAYER}, I'm{BR}counting on you!	去认识各种各样的宝可梦，把那本图鉴填满吧！{PARA}哎呀，待得太久了。{PARA}我得赶去满金市，录我的广播节目。{PARA}{PLAYER}，拜托你了！	
+maps/MrPokemonsHouse.asm:MrPokemonText_GimmeTheScale#1	419ccb7cfa	Hm? That Scale!{BR}What's that?{CONT}A red Gyarados?{PARA}It must have kept{BR}its coloration as{CONT}a Magikarp!{PARA}That could be{BR}one of a kind!{CONT}I, I want it…{PARA}{PLAYER}, would you{BR}care to trade it?{PARA}I can offer you{BR}a rare #mon.	嗯？那片鳞片！是什么呀？红色的暴鲤龙？{PARA}一定是它还是鲤鱼王时的颜色留下来了！{PARA}说不定全世界只有这一片！我、我好想要……{PARA}{PLAYER}，愿意跟我交换吗？{PARA}我可以给你一只稀有的宝可梦。	
+maps/MrPokemonsHouse.asm:MrPokemonText_GotShinyDitto#1	98a9c11c31	{PLAYER} received a{BR}#mon.	{PLAYER}得到了宝可梦。	
+maps/MrPokemonsHouse.asm:MrPokemonText_SentToPC#1	569d9ad832	The #mon was{BR}sent to {RAM:wStringBuffer1}.	宝可梦被送到了{RAM:wStringBuffer1}。	
+maps/MrPokemonsHouse.asm:MrPokemonText_PartyAndBoxFull#1	1e079ea474	You don't have any{BR}room for this,{CONT}even in your Box!	你带不下它了，连盒子里都放满了！	
+maps/MrPokemonsHouse.asm:MrPokemonText_Disappointed#1	1e8f278c75	That's disappoint-{BR}ing. That happens{CONT}to be very rare.	真可惜。那可是非常稀有的东西啊。	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_ForeignMagazinesText#1	983ef7c893	It's packed with{BR}foreign magazines.{PARA}Can't even read{BR}their titles…	书架上塞满了外国杂志。{PARA}连标题都看不懂……	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_BrokenComputerText#1	2c7ef8b2a3	It's a big com-{BR}puter. Hmm. It's{CONT}broken.	是一台大电脑。嗯……坏掉了。	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_StrangeCoinsText#1	6738af3ff9	A whole pile of{BR}strange coins!{PARA}Maybe they're from{BR}another country…	好大一堆奇怪的硬币！{PARA}说不定是外国的……	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_CabinetText#1	f4cb82f908	A collection of{BR}rare curiosities{CONT}from all over!	从各地收集来的稀奇宝贝！	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_RedScaleCabinetText#1	f752997c74	One of them is the{BR}shiny Red Scale!	其中有一片就是闪闪发光的红色鳞片！	

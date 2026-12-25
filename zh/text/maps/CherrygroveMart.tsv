@@ -1,4 +1,4 @@
 key	en_hash	en	zh	note
-maps/CherrygroveMart.asm:CherrygroveMartCooltrainerMScript#1	343c6e228a	They're fresh out{BR}of # Balls!{PARA}When will they get{BR}more of them?		
-maps/CherrygroveMart.asm:CherrygroveMartCooltrainerMText_PokeBallsInStock#1	ecc2699e97	# Balls are in{BR}stock! Now I can{CONT}catch #mon!		
-maps/CherrygroveMart.asm:CherrygroveMartYoungsterText#1	5552bb1f50	When I was walking{BR}in the grass, a{PARA}bug #mon poi-{BR}soned my #mon!{PARA}I just kept going,{BR}and my #mon{CONT}barely recovered.{PARA}You should keep an{BR}Antidote with you.		
+maps/CherrygroveMart.asm:CherrygroveMartCooltrainerMScript#1	343c6e228a	They're fresh out{BR}of # Balls!{PARA}When will they get{BR}more of them?	精灵球刚好卖完了！{PARA}什么时候才会进货呢？	
+maps/CherrygroveMart.asm:CherrygroveMartCooltrainerMText_PokeBallsInStock#1	ecc2699e97	# Balls are in{BR}stock! Now I can{CONT}catch #mon!	精灵球到货了！这下可以捉宝可梦了！	
+maps/CherrygroveMart.asm:CherrygroveMartYoungsterText#1	5552bb1f50	When I was walking{BR}in the grass, a{PARA}bug #mon poi-{BR}soned my #mon!{PARA}I just kept going,{BR}and my #mon{CONT}barely recovered.{PARA}You should keep an{BR}Antidote with you.	我在草丛里走着，宝可梦中了虫宝可梦的毒！{PARA}我没停下来，继续赶路，差点就来不及救它了。{PARA}你最好随身带着解毒药。	

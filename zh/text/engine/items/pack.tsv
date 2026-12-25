@@ -1,3 +1,3 @@
 key	en_hash	en	zh	note
-engine/items/pack.asm:Text_SortItemsHow#1	0857df6fbf	How do you want{BR}to sort items?		
-engine/items/pack.asm:Text_NoEmptySlot#1	e89aa5e84f	There are no free{BR}register slots.{PARA}Unregister another{BR}item first.		
+engine/items/pack.asm:Text_SortItemsHow#1	0857df6fbf	How do you want{BR}to sort items?	要按什么顺序整理道具？	
+engine/items/pack.asm:Text_NoEmptySlot#1	e89aa5e84f	There are no free{BR}register slots.{PARA}Unregister another{BR}item first.	没有空的登录位置了。{PARA}请先取消登录别的道具。	

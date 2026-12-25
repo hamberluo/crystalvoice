@@ -85,3 +85,22 @@ engine/pokemon/move_mon.asm
 engine/pokemon/party_menu.asm
 engine/pokemon/summary/egg_page.asm
 engine/pokemon/summary/pink_page.asm
+# radio shows: the radio card is in Goldenrod (stage 2)
+data/text/common.asm:!_OPT_*
+data/text/common.asm:!OPT_*
+data/text/common.asm:!_Ben*
+data/text/common.asm:!_Fern*
+data/text/common.asm:!_LC_*
+data/text/common.asm:!_PnP_*
+data/text/common.asm:!_RocketRadio*
+data/text/common.asm:!_BuenaRadio*
+data/text/common.asm:!_BuenaOff*
+# drawn into the cells of a screen: with that screen (tasks 8 to 10)
+data/phone/non_trainer_names.asm:!*
+engine/battle/core.asm:!ReadAndPrintLinkBattleRecord*
+engine/items/item_effects.asm:!ApricornBox.Text
+engine/menus/save.asm:!*
+engine/menus/trainer_card.asm:!*
+engine/pokegear/phone.asm:!*
+engine/pokemon/summary/egg_page.asm:!*
+engine/pokemon/summary/pink_page.asm:!*

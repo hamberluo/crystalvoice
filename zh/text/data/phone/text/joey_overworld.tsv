@@ -1,10 +1,10 @@
 key	en_hash	en	zh	note
-data/phone/text/joey_overworld.asm:JoeyAskNumber1Text#1	ad2c5264e9	Listen, can I get{BR}your phone number?{PARA}I'll ring you for{BR}some battles.{PARA}I'm a rookie too,{BR}so I think it'd be{CONT}a good motivator.		
-data/phone/text/joey_overworld.asm:JoeyAskNumber2Text#1	734dbbb81c	Can I get your{BR}phone number?{PARA}I don't want to{BR}lose against you!{PARA}We have to battle{BR}again, OK?		
-data/phone/text/joey_overworld.asm:JoeyNumberAcceptedText#1	3135b6c79e	I'll ring you{BR}whenever I get the{CONT}urge to battle!		
-data/phone/text/joey_overworld.asm:JoeyNumberDeclinedText#1	b1b3b03851	Oh, all right…{PARA}But I won't lose{BR}to you again!		
-data/phone/text/joey_overworld.asm:JoeyPhoneFullText#1	4592cb6434	Huh, what? Your{BR}phone's full.		
-data/phone/text/joey_overworld.asm:JoeyTopPercentageText#1	c807bb2848	Hey, do you remem-{BR}ber my super cool{CONT}{RAM:wStringBuffer4}?{PARA}My {RAM:wStringBuffer4} is{BR}different from{CONT}regular {RAM:wStringBuffer4}.{PARA}It's in the top{BR}percentage of{CONT}{RAM:wStringBuffer4}.{PARA}Do you know what{BR}I'm saying?		
-data/phone/text/joey_overworld.asm:JoeyRematchText#1	6ef40908e8	I've been waiting!{BR}Let's battle now!		
-data/phone/text/joey_overworld.asm:JoeyPackFullText#1	c6efd2d63a	Hey, wait! Your{BR}Bag is stuffed!{PARA}Well, we'll leave{BR}it till next time.		
-data/phone/text/joey_overworld.asm:JoeyRematchGiftText#1	1ecebd5101	And yet another{BR}loss…{PARA}No doubt about{BR}it--you're tough.{PARA}Being beaten this{BR}often actually{CONT}feels good now!{PARA}Here, take this.{BR}Use it to get even{PARA}tougher. That will{BR}toughen me up too!		
+data/phone/text/joey_overworld.asm:JoeyAskNumber1Text#1	ad2c5264e9	Listen, can I get{BR}your phone number?{PARA}I'll ring you for{BR}some battles.{PARA}I'm a rookie too,{BR}so I think it'd be{CONT}a good motivator.	喂，能告诉我你的电话号码吗？{PARA}想对战的时候，我就打给你。{PARA}我也是新手，我们可以互相激励。	
+data/phone/text/joey_overworld.asm:JoeyAskNumber2Text#1	734dbbb81c	Can I get your{BR}phone number?{PARA}I don't want to{BR}lose against you!{PARA}We have to battle{BR}again, OK?	能告诉我你的电话号码吗？{PARA}我不想输给你！{PARA}我们一定要再对战一次，好吗？	
+data/phone/text/joey_overworld.asm:JoeyNumberAcceptedText#1	3135b6c79e	I'll ring you{BR}whenever I get the{CONT}urge to battle!	想对战的时候，我就打给你！	
+data/phone/text/joey_overworld.asm:JoeyNumberDeclinedText#1	b1b3b03851	Oh, all right…{PARA}But I won't lose{BR}to you again!	啊，好吧……{PARA}不过，下次我可不会再输给你了！	
+data/phone/text/joey_overworld.asm:JoeyPhoneFullText#1	4592cb6434	Huh, what? Your{BR}phone's full.	咦，怎么回事？你的电话簿满了。	
+data/phone/text/joey_overworld.asm:JoeyTopPercentageText#1	c807bb2848	Hey, do you remem-{BR}ber my super cool{CONT}{RAM:wStringBuffer4}?{PARA}My {RAM:wStringBuffer4} is{BR}different from{CONT}regular {RAM:wStringBuffer4}.{PARA}It's in the top{BR}percentage of{CONT}{RAM:wStringBuffer4}.{PARA}Do you know what{BR}I'm saying?	喂，还记得我那只超帅的{RAM:wStringBuffer4}吗？{PARA}我的{RAM:wStringBuffer4}跟普通的{RAM:wStringBuffer4}可不一样。{PARA}它在所有{RAM:wStringBuffer4}里，绝对是顶尖的。{PARA}你懂我的意思吧？	
+data/phone/text/joey_overworld.asm:JoeyRematchText#1	6ef40908e8	I've been waiting!{BR}Let's battle now!	我一直在等你呢！现在就来对战吧！	
+data/phone/text/joey_overworld.asm:JoeyPackFullText#1	c6efd2d63a	Hey, wait! Your{BR}Bag is stuffed!{PARA}Well, we'll leave{BR}it till next time.	喂，等等！你的包包塞满了！{PARA}好吧，那就下次再说。	
+data/phone/text/joey_overworld.asm:JoeyRematchGiftText#1	1ecebd5101	And yet another{BR}loss…{PARA}No doubt about{BR}it--you're tough.{PARA}Being beaten this{BR}often actually{CONT}feels good now!{PARA}Here, take this.{BR}Use it to get even{PARA}tougher. That will{BR}toughen me up too!	又输了一次……{PARA}不用怀疑，你真的很强。{PARA}输了这么多次，反而觉得痛快！{PARA}来，这个给你。用了它，你会变得更强。这样我也会跟着变强！	

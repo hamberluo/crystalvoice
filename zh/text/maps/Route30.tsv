@@ -1,21 +1,21 @@
 key	en_hash	en	zh	note
-maps/Route30.asm:GenericTrainerYoungsterMikey#1	84c4aa29b2	Becoming a good{BR}trainer is really{CONT}tough.{PARA}I'm going to bat-{BR}tle other people{CONT}to get better.		
-maps/Route30.asm:GenericTrainerBug_catcherDon#1	3e281e19c5	I ran out of #{BR}Balls while I was{CONT}catching #mon.{PARA}I should've bought{BR}some more…		
-maps/Route30.asm:Text_UseTackle#1	ac549add9a	Go, Rattata!{PARA}Tackle!		
-maps/Route30.asm:Text_ThisIsABigBattle#1	1680c6a96b	What? This is a{BR}big battle!{CONT}Leave me alone!		
-maps/Route30.asm:YoungsterJoey1SeenText#1	1d1aba9627	I just lost, so{BR}I'm trying to find{CONT}more #mon.{PARA}Wait! You look{BR}weak! Come on,{CONT}let's battle!		
-maps/Route30.asm:YoungsterJoey1BeatenText#1	a993f10d33	Ack! I lost again!{BR}Doggone it!		
-maps/Route30.asm:YoungsterJoey1AfterText#1	71e3c689fd	Do I have to have{BR}more #mon in{PARA}order to battle{BR}better?{PARA}No! I'm sticking{BR}with this one no{CONT}matter what!		
-maps/Route30.asm:YoungsterMikeySeenText#1	b1774ba56e	You're a #mon{BR}trainer, right?{PARA}Then you have to{BR}battle!		
-maps/Route30.asm:YoungsterMikeyBeatenText#1	3b4a7bb12c	That's strange.{BR}I won before.		
-maps/Route30.asm:Bug_catcherDonSeenText#1	30e8ede86d	Instead of a bug{BR}#mon, I found{CONT}a trainer!		
-maps/Route30.asm:Bug_catcherDonBeatenText#1	b0cfdf061e	Argh! You're too{BR}strong!		
-maps/Route30.asm:Route30YoungsterText#1	2c80ac008d	These train tracks{BR}lead all the way{CONT}to Goldenrod City!{PARA}I'm having fun{BR}balancing on them.		
-maps/Route30.asm:Route30CooltrainerFText#1	58e2c4df8f	I'm not a trainer.{PARA}But if you look{BR}one in the eyes,{CONT}prepare to battle.		
-maps/Route30.asm:Route30SignText#1	bf8a17ebd2	Route 30{PARA}Cherrygrove City -{BR}Violet City		
-maps/Route30.asm:MrPokemonsHouseDirectionsSignText#1	7d0a085f95	Mr.#mon's House{BR}Straight Ahead!		
-maps/Route30.asm:MrPokemonsHouseSignText#1	84d08e4ba3	Mr.#mon's House		
-maps/Route30.asm:BerryMastersHouseSignText#1	d8afd6073e	Berry Master's{BR}House		
-maps/Route30.asm:Route30TrainerTipsText#1	3040aaa244	Trainer Tips{PARA}No stealing other{BR}people's #mon!{PARA}# Balls are to{BR}be thrown only at{CONT}wild #mon!		
-maps/Route30.asm:Route30AdvancedTipsText#1	c897f8b661	Advanced Tips!{PARA}During a battle,{BR}press Select to{CONT}switch #mon!{PARA}Press Start to{BR}reuse an item!{PARA}Or press B to{BR}run away or{CONT}forfeit!{PARA}When you're choos-{BR}ing a move to use,{PARA}press Select to{BR}swap it with an-{CONT}other one, or{PARA}press Start to see{BR}its description!		
-maps/Route30.asm:YoungsterJoeyText_GiveHPUpAfterBattle#1	ba087d0100	I lost again…{BR}Gee, you're tough!{PARA}Oh yeah, I almost{BR}forgot that I had{CONT}to give you this.{PARA}Use it to get even{BR}tougher, OK?{PARA}I'm going to get{BR}tougher too.		
+maps/Route30.asm:GenericTrainerYoungsterMikey#1	84c4aa29b2	Becoming a good{BR}trainer is really{CONT}tough.{PARA}I'm going to bat-{BR}tle other people{CONT}to get better.	要当一名好训练家，真不容易。{PARA}我要继续跟别人对战，变得更强。	
+maps/Route30.asm:GenericTrainerBug_catcherDon#1	3e281e19c5	I ran out of #{BR}Balls while I was{CONT}catching #mon.{PARA}I should've bought{BR}some more…	我捉宝可梦的时候，精灵球用完了。{PARA}早知道就多买几个了……	
+maps/Route30.asm:Text_UseTackle#1	ac549add9a	Go, Rattata!{PARA}Tackle!	上啊，小拉达！{PARA}撞击！	
+maps/Route30.asm:Text_ThisIsABigBattle#1	1680c6a96b	What? This is a{BR}big battle!{CONT}Leave me alone!	干什么？我们正打得激烈呢！别来烦我！	
+maps/Route30.asm:YoungsterJoey1SeenText#1	1d1aba9627	I just lost, so{BR}I'm trying to find{CONT}more #mon.{PARA}Wait! You look{BR}weak! Come on,{CONT}let's battle!	我刚输了一场，正想找更多宝可梦。{PARA}等等！你看起来很弱！来，跟我对战！	
+maps/Route30.asm:YoungsterJoey1BeatenText#1	a993f10d33	Ack! I lost again!{BR}Doggone it!	啊！又输了！真可恶！	
+maps/Route30.asm:YoungsterJoey1AfterText#1	71e3c689fd	Do I have to have{BR}more #mon in{PARA}order to battle{BR}better?{PARA}No! I'm sticking{BR}with this one no{CONT}matter what!	想打得更好，就得有更多宝可梦吗？{PARA}不！不管怎样，我都只认定这一只！	
+maps/Route30.asm:YoungsterMikeySeenText#1	b1774ba56e	You're a #mon{BR}trainer, right?{PARA}Then you have to{BR}battle!	你是宝可梦训练家吧？{PARA}那就非对战不可！	
+maps/Route30.asm:YoungsterMikeyBeatenText#1	3b4a7bb12c	That's strange.{BR}I won before.	奇怪了。我之前明明赢过啊。	
+maps/Route30.asm:Bug_catcherDonSeenText#1	30e8ede86d	Instead of a bug{BR}#mon, I found{CONT}a trainer!	没找到虫宝可梦，倒是找到了一个训练家！	
+maps/Route30.asm:Bug_catcherDonBeatenText#1	b0cfdf061e	Argh! You're too{BR}strong!	呃啊！你太强了！	
+maps/Route30.asm:Route30YoungsterText#1	2c80ac008d	These train tracks{BR}lead all the way{CONT}to Goldenrod City!{PARA}I'm having fun{BR}balancing on them.	这条铁轨一直通到满金市呢！{PARA}在上面走，保持平衡，真好玩。	
+maps/Route30.asm:Route30CooltrainerFText#1	58e2c4df8f	I'm not a trainer.{PARA}But if you look{BR}one in the eyes,{CONT}prepare to battle.	我不是训练家。{PARA}不过，要是跟训练家对上了眼，就准备对战吧。	
+maps/Route30.asm:Route30SignText#1	bf8a17ebd2	Route 30{PARA}Cherrygrove City -{BR}Violet City	30号道路{PARA}吉花市～桔梗市	
+maps/Route30.asm:MrPokemonsHouseDirectionsSignText#1	7d0a085f95	Mr.#mon's House{BR}Straight Ahead!	宝可梦爷爷的家{BR}往前直走！	break: sign, two lines
+maps/Route30.asm:MrPokemonsHouseSignText#1	84d08e4ba3	Mr.#mon's House	宝可梦爷爷的家	
+maps/Route30.asm:BerryMastersHouseSignText#1	d8afd6073e	Berry Master's{BR}House	树果大师的家	
+maps/Route30.asm:Route30TrainerTipsText#1	3040aaa244	Trainer Tips{PARA}No stealing other{BR}people's #mon!{PARA}# Balls are to{BR}be thrown only at{CONT}wild #mon!	训练家小知识{PARA}不可以偷别人的宝可梦！{PARA}精灵球只能扔向野生宝可梦！	
+maps/Route30.asm:Route30AdvancedTipsText#1	c897f8b661	Advanced Tips!{PARA}During a battle,{BR}press Select to{CONT}switch #mon!{PARA}Press Start to{BR}reuse an item!{PARA}Or press B to{BR}run away or{CONT}forfeit!{PARA}When you're choos-{BR}ing a move to use,{PARA}press Select to{BR}swap it with an-{CONT}other one, or{PARA}press Start to see{BR}its description!	进阶小知识！{PARA}对战时按Select键，可以替换宝可梦！{PARA}按Start键，可以再次使用上一个道具！{PARA}按B键，可以逃走或认输！{PARA}选择招式时，按Select键可以跟别的招式调换位置，{PARA}按Start键可以查看招式说明！	
+maps/Route30.asm:YoungsterJoeyText_GiveHPUpAfterBattle#1	ba087d0100	I lost again…{BR}Gee, you're tough!{PARA}Oh yeah, I almost{BR}forgot that I had{CONT}to give you this.{PARA}Use it to get even{BR}tougher, OK?{PARA}I'm going to get{BR}tougher too.	又输了……哇，你可真强！{PARA}啊，对了，差点忘了要给你这个。{PARA}用了它，你会变得更强哦！{PARA}我也会变得更强的。	

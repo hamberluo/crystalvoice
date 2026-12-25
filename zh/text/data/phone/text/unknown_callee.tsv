@@ -1,3 +1,3 @@
 key	en_hash	en	zh	note
-data/phone/text/unknown_callee.asm:UnknownGenericText#1	c08757bfd3	How are your{BR}#mon doing?{PARA}My #mon are a{BR}bit too energetic.{PARA}{RAM:wStringBuffer4},{BR}especially.{PARA}Every time it{BR}spots a trainer,{CONT}it has to battle.{PARA}It gets to be a{BR}bit much for me!		
-data/phone/text/unknown_callee.asm:UnknownTougherThanEverText#1	07bc50d239	My {RAM:wStringBuffer4}'s{BR}looking tougher{CONT}than ever.{PARA}It looks even{BR}tougher than me!		
+data/phone/text/unknown_callee.asm:UnknownGenericText#1	c08757bfd3	How are your{BR}#mon doing?{PARA}My #mon are a{BR}bit too energetic.{PARA}{RAM:wStringBuffer4},{BR}especially.{PARA}Every time it{BR}spots a trainer,{CONT}it has to battle.{PARA}It gets to be a{BR}bit much for me!	你的宝可梦怎么样？{PARA}我的宝可梦精神好得过头了。{PARA}尤其是{RAM:wStringBuffer4}。{PARA}只要看到训练家，它就非要对战不可。{PARA}我都有点吃不消了！	
+data/phone/text/unknown_callee.asm:UnknownTougherThanEverText#1	07bc50d239	My {RAM:wStringBuffer4}'s{BR}looking tougher{CONT}than ever.{PARA}It looks even{BR}tougher than me!	我的{RAM:wStringBuffer4}看起来比以前更强了。{PARA}看起来比我还要强呢！	

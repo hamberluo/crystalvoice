@@ -1,17 +1,17 @@
 key	en_hash	en	zh	note
-maps/VioletCity.asm:VioletCityEarlScript#1	a744f20a9e	Ooh, la la!{BR}Very indeed nice!		
-maps/VioletCity.asm:Text_EarlAsksIfYouBeatFalkner#1	ef15540b68	Hello!{BR}You are trainer?{PARA}Battle Gym Leader,{BR}win you did?		
-maps/VioletCity.asm:Text_FollowEarl#1	52d5d4c4ed	Is that so? Then{BR}study shall you!{CONT}Follow me!		
-maps/VioletCity.asm:Text_HereTeacherIAm#1	28a547689c	Here, teacher I{BR}am. Good it is{CONT}you study here!{PARA}Take this and{BR}learn you will!		
-maps/VioletCity.asm:Text_EarlsTypeChart#1	853e37a96e	In battle, type{BR}advantages you{CONT}must know!{PARA}At any time, con-{BR}sult this chart{CONT}you may!		
-maps/VioletCity.asm:VioletCityLassText#1	f5292f7183	Ghosts are rumored{BR}to appear in{CONT}Sprout Tower.{PARA}They said Normal-{BR}type #mon moves{PARA}had no effect on{BR}ghosts.		
-maps/VioletCity.asm:VioletCityCooltrainerM1Text#1	70568447db	Hey, you're a{BR}#mon trainer?{PARA}If you beat the{BR}Gym Leader here,{PARA}you'll be ready{BR}for prime time!		
-maps/VioletCity.asm:VioletCityCooltrainerFText#1	d811fae92c	Bellsprout is a{BR}popular #mon{CONT}in this town.{PARA}It doesn't do well{BR}against our Gym{CONT}Leader, though…		
-maps/VioletCity.asm:VioletCityGrampsText#1	e762dbf300	Falkner, from the{BR}Violet #mon{PARA}Gym, is a fine{BR}trainer!{PARA}He inherited his{BR}father's gym and{PARA}has done a great{BR}job with it.		
-maps/VioletCity.asm:VioletCityYoungsterText#1	4359f241ca	I saw a wiggly{BR}tree up ahead!{PARA}If you touch it,{BR}it squirms and{CONT}dances! Cool!		
-maps/VioletCity.asm:VioletCityFisherText#1	d1cbada13a	How does such a{BR}wobbly building{PARA}survive an earth-{BR}quake? I must be{CONT}missing something.		
-maps/VioletCity.asm:VioletCityCooltrainerM2Text#1	e02398579e	We care about the{BR}traditional build-{CONT}ings around here.{PARA}Even the # Mart{BR}and #mon Center{PARA}are painted som-{BR}berly to blend in.		
-maps/VioletCity.asm:VioletCitySignText#1	e6322c51b1	Violet City{PARA}The City of{BR}Nostalgic Scents		
-maps/VioletCity.asm:VioletGymSignText#1	872aa3f820	Violet City{BR}#mon Gym{CONT}Leader: Falkner{PARA}The Elegant Master{BR}of Flying #mon		
-maps/VioletCity.asm:SproutTowerSignText#1	2a120c6c38	Sprout Tower{PARA}Experience the{BR}Way of #mon		
-maps/VioletCity.asm:EarlsPokemonAcademySignText#1	9f33982ba3	Earl's #mon{BR}Academy		
+maps/VioletCity.asm:VioletCityEarlScript#1	a744f20a9e	Ooh, la la!{BR}Very indeed nice!	哦啦啦！非常，非常好！	
+maps/VioletCity.asm:Text_EarlAsksIfYouBeatFalkner#1	ef15540b68	Hello!{BR}You are trainer?{PARA}Battle Gym Leader,{BR}win you did?	你好！你，训练家？{PARA}道馆馆主，对战，赢了吗？	
+maps/VioletCity.asm:Text_FollowEarl#1	52d5d4c4ed	Is that so? Then{BR}study shall you!{CONT}Follow me!	是吗？那么，学习，你需要！来，跟我来！	
+maps/VioletCity.asm:Text_HereTeacherIAm#1	28a547689c	Here, teacher I{BR}am. Good it is{CONT}you study here!{PARA}Take this and{BR}learn you will!	这里，老师，就是我。在这里学习，很好！{PARA}这个，拿去！学会很多，你一定！	
+maps/VioletCity.asm:Text_EarlsTypeChart#1	853e37a96e	In battle, type{BR}advantages you{CONT}must know!{PARA}At any time, con-{BR}sult this chart{CONT}you may!	对战的时候，属性相克，要知道！{PARA}随时随地，这张表，可以看！	
+maps/VioletCity.asm:VioletCityLassText#1	f5292f7183	Ghosts are rumored{BR}to appear in{CONT}Sprout Tower.{PARA}They said Normal-{BR}type #mon moves{PARA}had no effect on{BR}ghosts.	听说喇叭芽之塔里会出现幽灵。{PARA}还听说，宝可梦的一般属性招式对幽灵没有效果。	
+maps/VioletCity.asm:VioletCityCooltrainerM1Text#1	70568447db	Hey, you're a{BR}#mon trainer?{PARA}If you beat the{BR}Gym Leader here,{PARA}you'll be ready{BR}for prime time!	嘿，你是宝可梦训练家吧？{PARA}能打败这里的道馆馆主，你就可以独当一面了！	
+maps/VioletCity.asm:VioletCityCooltrainerFText#1	d811fae92c	Bellsprout is a{BR}popular #mon{CONT}in this town.{PARA}It doesn't do well{BR}against our Gym{CONT}Leader, though…	喇叭芽是这座城市里很受欢迎的宝可梦。{PARA}不过，对上我们的道馆馆主就不太行了……	
+maps/VioletCity.asm:VioletCityGrampsText#1	e762dbf300	Falkner, from the{BR}Violet #mon{PARA}Gym, is a fine{BR}trainer!{PARA}He inherited his{BR}father's gym and{PARA}has done a great{BR}job with it.	桔梗道馆的阿速，是个很出色的训练家！{PARA}他继承了父亲的道馆，管理得非常好。	
+maps/VioletCity.asm:VioletCityYoungsterText#1	4359f241ca	I saw a wiggly{BR}tree up ahead!{PARA}If you touch it,{BR}it squirms and{CONT}dances! Cool!	我看到前面有一棵扭来扭去的树！{PARA}一碰它，它就会扭动着跳起舞来！真有意思！	
+maps/VioletCity.asm:VioletCityFisherText#1	d1cbada13a	How does such a{BR}wobbly building{PARA}survive an earth-{BR}quake? I must be{CONT}missing something.	那么摇摇晃晃的塔，地震的时候怎么不会倒呢？真搞不懂。	
+maps/VioletCity.asm:VioletCityCooltrainerM2Text#1	e02398579e	We care about the{BR}traditional build-{CONT}ings around here.{PARA}Even the # Mart{BR}and #mon Center{PARA}are painted som-{BR}berly to blend in.	我们很珍惜这里的传统建筑。{PARA}就连友好商店和宝可梦中心，也刷成了朴素的颜色，好融入周围。	
+maps/VioletCity.asm:VioletCitySignText#1	e6322c51b1	Violet City{PARA}The City of{BR}Nostalgic Scents	桔梗市{PARA}飘着怀旧香气的城市	
+maps/VioletCity.asm:VioletGymSignText#1	872aa3f820	Violet City{BR}#mon Gym{CONT}Leader: Falkner{PARA}The Elegant Master{BR}of Flying #mon	桔梗市宝可梦道馆{BR}馆主：阿速{PARA}优雅的飞行宝可梦高手	break: sign, two lines
+maps/VioletCity.asm:SproutTowerSignText#1	2a120c6c38	Sprout Tower{PARA}Experience the{BR}Way of #mon	喇叭芽之塔{PARA}体会宝可梦之道	
+maps/VioletCity.asm:EarlsPokemonAcademySignText#1	9f33982ba3	Earl's #mon{BR}Academy	初始先生的宝可梦学校	

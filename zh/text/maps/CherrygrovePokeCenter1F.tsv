@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
-maps/CherrygrovePokeCenter1F.asm:PokemonJournalRedScript#1	09f6ba5133	#mon Journal{PARA}Special Feature:{BR}{PK}{MN} Trainer Red!{PARA}Red is said to{BR}have defeated his{PARA}rival Blue for the{BR}title of #mon{PARA}League Champion in{BR}record time.		
-maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FTeacherScript#1	869d5d64dc	The Communication{BR}Center upstairs{CONT}was just built.{PARA}But they're still{BR}finishing it up.		
-maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FTeacherScript.Text2#1	1d3ee52514	The Communication{BR}Center upstairs{CONT}was just built.{PARA}I traded #mon{BR}there already!		
-maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FFisherText#1	13383ac46b	It's great. I can{BR}store any number{PARA}of #mon, and{BR}it's all free.		
-maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FGentlemanText#1	43b9b5a19e	That PC is free{BR}for any trainer{CONT}to use.		
-maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FLadyText#1	337c2638f2	#mon Journal{BR}has such fascin-{CONT}ating stories!{PARA}I come to #mon{BR}Centers for the{PARA}latest issues, but{BR}they're not the{PARA}only place with{BR}a subscription.		
+maps/CherrygrovePokeCenter1F.asm:PokemonJournalRedScript#1	09f6ba5133	#mon Journal{PARA}Special Feature:{BR}{PK}{MN} Trainer Red!{PARA}Red is said to{BR}have defeated his{PARA}rival Blue for the{BR}title of #mon{PARA}League Champion in{BR}record time.	宝可梦日志{PARA}本期专题：宝可梦训练家赤红！{PARA}据说赤红打败了劲敌青绿，{PARA}以最快的纪录登上了宝可梦联盟冠军的宝座。	
+maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FTeacherScript#1	869d5d64dc	The Communication{BR}Center upstairs{CONT}was just built.{PARA}But they're still{BR}finishing it up.	楼上的通信中心刚刚建好。{PARA}不过里面还在收尾。	
+maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FTeacherScript.Text2#1	1d3ee52514	The Communication{BR}Center upstairs{CONT}was just built.{PARA}I traded #mon{BR}there already!	楼上的通信中心刚刚建好。{PARA}我已经在那里交换过宝可梦了！	
+maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FFisherText#1	13383ac46b	It's great. I can{BR}store any number{PARA}of #mon, and{BR}it's all free.	真是太棒了。不管多少只宝可梦都能寄放，还全都免费。	
+maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FGentlemanText#1	43b9b5a19e	That PC is free{BR}for any trainer{CONT}to use.	训练家都可以免费使用那台电脑。	
+maps/CherrygrovePokeCenter1F.asm:CherrygrovePokeCenter1FLadyText#1	337c2638f2	#mon Journal{BR}has such fascin-{CONT}ating stories!{PARA}I come to #mon{BR}Centers for the{PARA}latest issues, but{BR}they're not the{PARA}only place with{BR}a subscription.	宝可梦日志里的故事都好吸引人！{PARA}我来宝可梦中心就是为了看最新一期，{PARA}不过，订了这本杂志的可不只这里哦。	

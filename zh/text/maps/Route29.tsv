@@ -1,18 +1,18 @@
 key	en_hash	en	zh	note
-maps/Route29.asm:Route29CooltrainerMScript#1	45d6ba9fb0	I'm waiting for{BR}#mon that{PARA}appear only in{BR}the evening or{CONT}at night.		
-maps/Route29.asm:TuscanyScript.MetTuscany#1	11db266890	Tuscany: Wouldn't{BR}you agree that it{CONT}is most elegant?{PARA}It strengthens{BR}Normal-type moves.{PARA}I am certain it{BR}will be of use.		
-maps/Route29.asm:TuscanyNotTuesdayScript#1	cfbf4d72c8	Tuscany: Today is{BR}not Tuesday. That{CONT}is unfortunate…		
-maps/Route29.asm:CatchingTutorialIntroText#1	dac895e64a	Lyra: {PLAYER}!{PARA}You can catch wild{BR}#mon with #{PARA}Balls. Follow me{BR}and I'll show you!		
-maps/Route29.asm:CatchingTutorialDebriefText#1	8679b58bd3	Lyra: See? Just{BR}like that!{PARA}If you weaken them{BR}first, #mon are{CONT}easier to catch.{PARA}I'll give you{BR}these. Good luck!		
-maps/Route29.asm:CatchingTutorialRefusedText#1	94ee8d5b8c	Aww… I wanted to{BR}show off my cap-{CONT}turing skills a{CONT}little…{PARA}Anyway, I'll give{BR}you these.{CONT}Good luck!		
-maps/Route29.asm:CatchingTutorialGoodbyeText#1	4f8ff9c85c	Lyra: See you!		
-maps/Route29.asm:Route29YoungsterText#1	0cee3dbd35	Yo. How are your{BR}#mon?{PARA}If they're weak{BR}and not ready for{PARA}battle, keep out{BR}of the grass.		
-maps/Route29.asm:Route29TeacherText#1	a44000ca79	See those ledges?{BR}It's scary to jump{CONT}off them.{PARA}But you can go to{BR}New Bark without{PARA}walking through{BR}the grass.		
-maps/Route29.asm:Route29FisherText#1	03ff3ec503	I wanted to take a{BR}break, so I saved{PARA}to record my{BR}progress.		
-maps/Route29.asm:Text_WaitingForMorning#1	d514a9ac6a	I'm waiting for{BR}#mon that{PARA}appear only in the{BR}morning.		
-maps/Route29.asm:MeetTuscanyText#1	0a946806f3	Tuscany: I do be-{BR}lieve that this is{PARA}the first time{BR}we've met?{PARA}Please allow me to{BR}introduce myself.{PARA}I am Tuscany of{BR}Tuesday.		
-maps/Route29.asm:TuscanyGivesGiftText#1	a9c15aec72	By way of intro-{BR}duction, please{PARA}accept this gift,{BR}a Silk Scarf.		
-maps/Route29.asm:TuscanyTuesdayText#1	7d9283aefc	Tuscany: Have you{BR}met Monica, my{CONT}older sister?{PARA}Or my younger{BR}brother, Wesley?{PARA}I am the second of{BR}seven children.		
-maps/Route29.asm:Route29Sign1Text#1	566c19e549	Route 29{PARA}New Bark Town -{BR}Cherrygrove City		
-maps/Route29.asm:Route29Sign2Text#1	23188d0f2d	Route 29{PARA}Cherrygrove City -{BR}New Bark Town		
-maps/Route29.asm:Route29AdvancedTipsSignText#1	6fb727ff3c	Advanced Tips!{PARA}Press Down+B at{BR}the title screen{PARA}to reset the{BR}clock!{PARA}Press Left+B to{BR}reset the initial{CONT}game options!		
+maps/Route29.asm:Route29CooltrainerMScript#1	45d6ba9fb0	I'm waiting for{BR}#mon that{PARA}appear only in{BR}the evening or{CONT}at night.	我在等只有傍晚或晚上才会出现的宝可梦。	
+maps/Route29.asm:TuscanyScript.MetTuscany#1	11db266890	Tuscany: Wouldn't{BR}you agree that it{CONT}is most elegant?{PARA}It strengthens{BR}Normal-type moves.{PARA}I am certain it{BR}will be of use.	星琪儿：你不觉得它优雅极了吗？{PARA}它能提升一般属性招式的威力。{PARA}相信一定会对你有所帮助。	
+maps/Route29.asm:TuscanyNotTuesdayScript#1	cfbf4d72c8	Tuscany: Today is{BR}not Tuesday. That{CONT}is unfortunate…	星琪儿：今天不是星期二。真是遗憾……	
+maps/Route29.asm:CatchingTutorialIntroText#1	dac895e64a	Lyra: {PLAYER}!{PARA}You can catch wild{BR}#mon with #{PARA}Balls. Follow me{BR}and I'll show you!	琴音：{PLAYER}！{PARA}用精灵球就能捉到野生宝可梦。跟我来，我示范给你看！	
+maps/Route29.asm:CatchingTutorialDebriefText#1	8679b58bd3	Lyra: See? Just{BR}like that!{PARA}If you weaken them{BR}first, #mon are{CONT}easier to catch.{PARA}I'll give you{BR}these. Good luck!	琴音：看到了吗？就像这样！{PARA}先削弱宝可梦的体力，会更容易捉到哦。{PARA}这些给你。加油！	
+maps/Route29.asm:CatchingTutorialRefusedText#1	94ee8d5b8c	Aww… I wanted to{BR}show off my cap-{CONT}turing skills a{CONT}little…{PARA}Anyway, I'll give{BR}you these.{CONT}Good luck!	啊……我还想露一手捉宝可梦的本领呢……{PARA}算了，这些给你。加油！	
+maps/Route29.asm:CatchingTutorialGoodbyeText#1	4f8ff9c85c	Lyra: See you!	琴音：回头见！	
+maps/Route29.asm:Route29YoungsterText#1	0cee3dbd35	Yo. How are your{BR}#mon?{PARA}If they're weak{BR}and not ready for{PARA}battle, keep out{BR}of the grass.	哟，你的宝可梦怎么样？{PARA}要是它们还很弱，没法对战，就别走进草丛。	
+maps/Route29.asm:Route29TeacherText#1	a44000ca79	See those ledges?{BR}It's scary to jump{CONT}off them.{PARA}But you can go to{BR}New Bark without{PARA}walking through{BR}the grass.	看到那些台阶了吗？跳下去好可怕呀。{PARA}不过从那边走，不用穿过草丛就能回若叶镇。	
+maps/Route29.asm:Route29FisherText#1	03ff3ec503	I wanted to take a{BR}break, so I saved{PARA}to record my{BR}progress.	我想休息一下，就先把进度记录下来了。	
+maps/Route29.asm:Text_WaitingForMorning#1	d514a9ac6a	I'm waiting for{BR}#mon that{PARA}appear only in the{BR}morning.	我在等只有早上才会出现的宝可梦。	
+maps/Route29.asm:MeetTuscanyText#1	0a946806f3	Tuscany: I do be-{BR}lieve that this is{PARA}the first time{BR}we've met?{PARA}Please allow me to{BR}introduce myself.{PARA}I am Tuscany of{BR}Tuesday.	星琪儿：我想，我们是初次见面吧？{PARA}请容我自我介绍。{PARA}我是星期二的星琪儿。	
+maps/Route29.asm:TuscanyGivesGiftText#1	a9c15aec72	By way of intro-{BR}duction, please{PARA}accept this gift,{BR}a Silk Scarf.	作为见面礼，请收下这条丝绸围巾。	
+maps/Route29.asm:TuscanyTuesdayText#1	7d9283aefc	Tuscany: Have you{BR}met Monica, my{CONT}older sister?{PARA}Or my younger{BR}brother, Wesley?{PARA}I am the second of{BR}seven children.	星琪儿：你见过我的姐姐星琪怡吗？{PARA}还有我的弟弟星琪山呢？{PARA}我是七个兄弟姐妹中的老二。	
+maps/Route29.asm:Route29Sign1Text#1	566c19e549	Route 29{PARA}New Bark Town -{BR}Cherrygrove City	29号道路{PARA}若叶镇～吉花市	
+maps/Route29.asm:Route29Sign2Text#1	23188d0f2d	Route 29{PARA}Cherrygrove City -{BR}New Bark Town	29号道路{PARA}吉花市～若叶镇	
+maps/Route29.asm:Route29AdvancedTipsSignText#1	6fb727ff3c	Advanced Tips!{PARA}Press Down+B at{BR}the title screen{PARA}to reset the{BR}clock!{PARA}Press Left+B to{BR}reset the initial{CONT}game options!	进阶小知识！{PARA}在标题画面同时按住方向键的下和B键，可以重设时钟！{PARA}同时按住方向键的左和B键，可以重设开头的游戏选项！	

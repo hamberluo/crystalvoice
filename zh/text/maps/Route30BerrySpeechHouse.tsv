@@ -1,3 +1,3 @@
 key	en_hash	en	zh	note
-maps/Route30BerrySpeechHouse.asm:Route30BerryHousePokefanMScript.GotMulch#1	ae8048a335	I buy top-quality{BR}Mulch in Goldenrod{CONT}City.		
-maps/Route30BerrySpeechHouse.asm:Route30BerrySpeechHouseMonEatBerriesText#1	3650b5e19f	You know, #mon{BR}eat Berries.{PARA}They take time to{BR}grow back when{CONT}they're picked,{PARA}but using Mulch{BR}on the soil really{CONT}speeds that up!{PARA}Here. I'll share{BR}some with you!		
+maps/Route30BerrySpeechHouse.asm:Route30BerryHousePokefanMScript.GotMulch#1	ae8048a335	I buy top-quality{BR}Mulch in Goldenrod{CONT}City.	我在满金市买最好的肥料。	
+maps/Route30BerrySpeechHouse.asm:Route30BerrySpeechHouseMonEatBerriesText#1	3650b5e19f	You know, #mon{BR}eat Berries.{PARA}They take time to{BR}grow back when{CONT}they're picked,{PARA}but using Mulch{BR}on the soil really{CONT}speeds that up!{PARA}Here. I'll share{BR}some with you!	你知道吗？宝可梦会吃树果。{PARA}树果摘下来以后，要过一阵子才会再长出来，{PARA}不过在土里加上肥料，就会长得快多了！{PARA}来，我分你一些！	

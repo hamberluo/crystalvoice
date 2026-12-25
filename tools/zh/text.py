@@ -3,13 +3,14 @@
 
 usage: text.py extract|check [--scope FILE] [--root DIR]
 
-The scope file lists source files, or file:label for single texts ("*" matches; # starts a comment). `extract` adds
+The scope file lists source files, or file:label for single texts ("*" matches, a ! in
+front leaves out; # starts a comment). `extract` adds
 their texts to zh/text/<file>.tsv and keeps what is translated; a text whose English changed is marked stale and not
 used until someone looks at it and copies the hash `check` prints. `check` lists every problem and exits with 1.
 
 A text is a run of text macros up to its end or up to something else, such as text_asm. In the tables:
 {BR} next line, {CONT} scroll, {PARA} new page, {NEXT} and {NEXT1} two rows and one row down, {RAM:symbol},
-{NUM:symbol,bytes,digits}, {SOUND:sfx}, {WAIT}, {PAUSE}, {DAY}, {PLURAL}, and {PLAYER} for <PLAYER> and so on.
+{NUM:symbol,bytes,digits}, {CALC:a sum for the assembler}, {SOUND:sfx}, {WAIT}, {PAUSE}, {DAY}, {PLURAL}, and {PLAYER} for <PLAYER> and so on.
 A translation only needs {PARA}: lines are filled and broken between words by themselves. A {BR} forces a break;
 where the next word would still have fitted, `check` asks for a note that starts with "break".
 """
@@ -40,7 +41,7 @@ COMMANDS = {"text_ram": ("RAM", 1), "text_decimal": ("NUM", 3), "text_sound": ("
 ENDS = {"done": 0x52, "text_end": 0x53, "prompt": 0x54}
 BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x55}
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
-COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10}
+COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10, "CALC": 3}
 NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『("
 PARTICLES = set("的地得了着过们吗呢吧啊呀啦嘛哦")
 LAYOUT = {*BREAK_BYTES, "PLURAL"}
@@ -75,18 +76,37 @@ def split_comment(rest):
 
 def literal(args):
     """What the string arguments spell, or None if they are not all plain strings."""
+    args = re.sub(r'STRFMT\("([^"%]*)%d([^"%]*)",\s*([^",]+)\)', r'"\1{CALC:\3}\2"', args)
     if STRING.sub("", args).replace(",", "").strip():
         return None
-    return re.sub(r"<(\w+)>", r"{\1}", "".join(STRING.findall(args)))
+    value = re.sub(r"\{d:(\w+)\}", r"{CALC:\1}", "".join(STRING.findall(args)))
+    return re.sub(r"<(\w+)>", r"{\1}", value)
+
+
+def built(condition):
+    """Whether the Chinese build has what depends on DEF(X). It is made without FAITHFUL, DEBUG and the like."""
+    found = re.fullmatch(r"(!?)DEF\((\w+)\)", condition.strip())
+    return bool(found and found[1]) if found else None
 
 
 def parse(path, source):
     """The texts of one source file, in order."""
     texts, current, label, local, count = [], None, "", "", Counter()
+    fresh = False  # right after a label, where even a `line` starts a text
+    branch = None  # inside `if DEF(X)` within a text: whether this part is built
     for i, line in enumerate(source.split("\n")):
+        word, _, condition = split_comment(line).partition(" ")
+        if current and word == "if" and built(condition) is not None:
+            branch = built(condition)
+            continue
+        if branch is not None and word in ("else", "endc"):
+            branch = not branch if word == "else" else None
+            continue
+        if branch is False:
+            continue
         name = LABEL.match(line)
         if name:
-            current = None
+            current, fresh = None, True
             label, local = (name[1], "") if name[1] else (label, name[2])
             continue
         if not line.split(";")[0].strip():
@@ -94,6 +114,9 @@ def parse(path, source):
         found = MACRO.match(line)
         macro, rest = found.groups() if found else ("", "")
         args = split_comment(rest)
+        if macro == "assert" and (current or fresh):
+            continue
+        starts, fresh = fresh, False
         if macro == "text" or macro in BREAKS or macro in COMMANDS or (current and macro in ENDS):
             if macro in COMMANDS:
                 marker, n = COMMANDS[macro]
@@ -110,7 +133,7 @@ def parse(path, source):
                 if macro in BREAKS:
                     piece = "{" + BREAKS[macro] + "}" + piece
             if current is None:
-                if macro in BREAKS:
+                if macro in BREAKS and not starts:
                     continue  # the rest of a text that could not be read
                 count[label + local] += 1
                 current = Text(f"{path}:{label}{local}#{count[label + local]}", i)
@@ -159,9 +182,15 @@ def in_scope(root, scope):
     """[(source file, its texts in the scope)]"""
     result = []
     for path, patterns in read_scope(root, scope).items():
-        texts = [t for t in parse(path, (root / path).read_text(encoding="utf-8"))
-                 if any(fnmatch.fnmatchcase(t.key.split(":")[1].split("#")[0], p) for p in patterns)]
-        if patterns != ["*"] and not texts:
+        wanted = [p for p in patterns if p[0] != "!"] or ["*"]
+        unwanted = [p[1:] for p in patterns if p[0] == "!"]
+        texts = []
+        for t in parse(path, (root / path).read_text(encoding="utf-8")):
+            name = t.key.split(":")[1].split("#")[0]
+            if any(fnmatch.fnmatchcase(name, p) for p in wanted) and \
+                    not any(fnmatch.fnmatchcase(name, p) for p in unwanted):
+                texts.append(t)
+        if wanted != ["*"] and not texts:
             sys.exit(f"{path}: no text matches {' '.join(patterns)}")
         result.append((path, texts))
     return result
@@ -177,7 +206,7 @@ def extract(root, scope):
             if row["en"] != t.en or row["en_hash"] not in (t.hash, ""):
                 row.update(en=t.en, en_hash="" if row["zh"] else t.hash, note="stale" if row["zh"] else row["note"])
             rows.append(row)
-        rows += old.values()  # out of the scope, or gone from the source: `check` says so
+        rows += [r for r in old.values() if r["zh"]]  # out of the scope, or gone from the source: `check` says so
         if rows:
             write_table(file, rows)
 
@@ -272,9 +301,10 @@ def problems(text, row, terms, words, has_glyph):
         return
     if row["en_hash"] != text.hash:
         yield f"stale, the English is now {text.en!r} ({text.hash})"
-    if markers(zh) != markers(text.en):
-        yield f"markers differ: {sorted((markers(text.en) - markers(zh)).elements())} missing, " \
-              f"{sorted((markers(zh) - markers(text.en)).elements())} added"
+    missing, added = markers(text.en) - markers(zh), markers(zh) - markers(text.en)
+    del missing["PK"], missing["MN"]  # written out in Chinese
+    if missing or added:
+        yield f"markers differ: {sorted(missing.elements())} missing, {sorted(added.elements())} added"
     box = in_box(text.en)
     for page in zh.split("{PARA}"):
         used = 1
@@ -297,8 +327,11 @@ def problems(text, row, terms, words, has_glyph):
     if missing:
         yield f"the font has no {' '.join(missing)}"
     plain = re.sub(r"\{[^}]*\}", " ", text.en)
-    for en, names in terms:
-        if re.search(rf"(?<![A-Za-z]){re.escape(en)}(?![a-z])", plain) and not any(n in zh for n in names):
+    for en, names in sorted(terms, key=lambda t: -len(t[0])):
+        if not re.search("[A-Za-z]", en):
+            continue
+        plain, found = re.subn(rf"(?<![A-Za-z]){re.escape(en)}(?![a-z0-9]|'t)", " ", plain)
+        if found and not any(n in zh for n in names):
             yield f"{en} is {'/'.join(names)} in the glossary"
 
 
@@ -329,8 +362,7 @@ def names():
 
 def assemble(zh, end, glyphs):
     """(assembly lines, size) of one translated text."""
-    game = {c: int(v, 16) for c, v in
-            re.findall(r'^\s*charmap "(.)",\s*\$(..)', (ROOT / "constants/charmap.asm").read_text(encoding="utf-8"), re.M)}
+    game = GAME_CHARS
     special = names()
     lines, data, size = [], [], 0
 
@@ -347,6 +379,10 @@ def assemble(zh, end, glyphs):
             size += len(code)
         elif name == "PLURAL":
             continue
+        elif name == "CALC":
+            flush()
+            lines.append(f'\tdb STRFMT("%d", {args})')
+            size += 3
         elif name in BREAK_BYTES or name in special and name not in ("RAM", "NUM", "SOUND", "PAUSE", "WAIT", "DAY"):
             data.append(BREAK_BYTES.get(name) or special[name])
             size += 1
@@ -364,9 +400,10 @@ def assemble(zh, end, glyphs):
             elif name == "SOUND":
                 lines.append(f"\tdb {args}")
                 size += 1
-    data.append(ENDS[end or "text_end"])
+    ends = [ENDS[end]] if end else [ENDS["text_end"]] * 2  # the string's own, then the text's
+    data += ends
     flush()
-    return lines, size + 1
+    return lines, size + len(ends)
 
 
 def inject(root, glyphs):

@@ -1,25 +1,25 @@
 key	en_hash	en	zh	note
-maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.GreatTreeText#1	c7b124fca3	It's the Great{BR}Tree of Cherry-{CONT}grove!		
-maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.LikeToUseItemText#1	fb3c061dfe	Would you like to{BR}use a Lure on{CONT}the Great Tree?		
-maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.WhichLureText#1	c04e4b9888	Which Lure would{BR}you like to use?		
-maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.YouSprayedTheLureText#1	e3f0323e74	You sprayed the{BR}Lure on the tree.		
-maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.NothingHappensText#1	a1b3e7ff3d	Nothing happened…		
-maps/CherrygroveBay.asm:CherrygroveBayTutorEarthPowerScript.TutorRefused#1	a2843afb84	Oh well.		
-maps/CherrygroveBay.asm:CherrygroveBayTutorEarthPowerScript.NoSilverLeaf#1	d3920ea796	You don't have any{BR}Silver Leaves…		
-maps/CherrygroveBay.asm:CherrygroveBayTutorEarthPowerScript.TeachMove#1	84ae4046a2	Now your #mon{BR}knows how to use{CONT}Earth Power.		
-maps/CherrygroveBay.asm:GenericTrainerSwimmermThomas#1	d90a93c310	My #mon knows{BR}how to Surf, but{CONT}I prefer swimming.		
-maps/CherrygroveBay.asm:GenericTrainerSwimmermThomas.SeenText#1	47314eb260	Do you know how to{BR}swim? I can teach{CONT}you, if you want.		
-maps/CherrygroveBay.asm:GenericTrainerSwimmermThomas.BeatenText#1	e9bb70ce78	Glub, glub, glub…		
-maps/CherrygroveBay.asm:GenericTrainerSwimmerfSally#1	ad0d1c248d	I like drifting on{BR}the waves along-{CONT}side my #mon!		
-maps/CherrygroveBay.asm:GenericTrainerSwimmerfSally.SeenText#1	4879eaec12	I like this bay.{BR}Its waters are so{PARA}much calmer than{BR}the open ocean.		
-maps/CherrygroveBay.asm:GenericTrainerSwimmerfSally.BeatenText#1	78278bb081	I don't like{BR}losing, however…		
-maps/CherrygroveBay.asm:TrainerSwimmerfTara.Script#1	019b9caaa8	North of here is{BR}the Great Tree of{CONT}Cherrygrove.{PARA}Some say rare bird{BR}#mon come from{PARA}far away to nest{BR}there.		
-maps/CherrygroveBay.asm:TrainerSwimmerfTara.SeenText#1	e22c898211	Ah, swimming amid{BR}cherry blossoms is{CONT}so relaxing!		
-maps/CherrygroveBay.asm:TrainerSwimmerfTara.BeatenText#1	f30b650ad7	I don't even mind{BR}losing…		
-maps/CherrygroveBay.asm:GenericTrainerHikerTony#1	29908c92db	After a long hike,{BR}I saw what looked{PARA}like a big bird{BR}flying this way!{PARA}Where was it head-{BR}ing to and why?		
-maps/CherrygroveBay.asm:GenericTrainerHikerTony.SeenText#1	f7187dcfa3	I hiked through{BR}miles of woods{PARA}just to see the{BR}legendary bird{CONT}#mon!		
-maps/CherrygroveBay.asm:GenericTrainerHikerTony.BeatenText#1	196d268f1e	I'm exhausted…		
-maps/CherrygroveBay.asm:CherrygroveBayFisherText#1	ad6ff21d88	I can watch{BR}Cherrygrove City{PARA}from afar while{BR}I fish.{PARA}Oh! And I also saw{BR}some really big{PARA}birds the other{BR}day.{PARA}I think they were{BR}headed to that big{CONT}ol' tree nearby?		
-maps/CherrygroveBay.asm:CherrygroveBayHikerText#1	cd857651f3	I don't believe in{BR}legendary #mon{CONT}creation myths.{PARA}Johto was formed{BR}over millions of{PARA}years by the power{BR}of the earth!		
-maps/CherrygroveBay.asm:Text_CherrygroveBayTutorEarthPower#1	c2c681b9d0	I can teach your{BR}#mon how to{PARA}use Earth Power{BR}for a Silver Leaf.		
-maps/CherrygroveBay.asm:Text_CherrygroveBayTutorQuestion#1	7c20c4db45	Should I teach{BR}your #mon{CONT}Earth Power?		
+maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.GreatTreeText#1	c7b124fca3	It's the Great{BR}Tree of Cherry-{CONT}grove!	是吉花市的大树！	
+maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.LikeToUseItemText#1	fb3c061dfe	Would you like to{BR}use a Lure on{CONT}the Great Tree?	要对大树使用诱饵吗？	
+maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.WhichLureText#1	c04e4b9888	Which Lure would{BR}you like to use?	要使用哪种诱饵？	
+maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.YouSprayedTheLureText#1	e3f0323e74	You sprayed the{BR}Lure on the tree.	把诱饵喷在了树上。	
+maps/CherrygroveBay.asm:CherrygroveBayGalarianBirdsScript.NothingHappensText#1	a1b3e7ff3d	Nothing happened…	什么也没有发生……	
+maps/CherrygroveBay.asm:CherrygroveBayTutorEarthPowerScript.TutorRefused#1	a2843afb84	Oh well.	那算了。	
+maps/CherrygroveBay.asm:CherrygroveBayTutorEarthPowerScript.NoSilverLeaf#1	d3920ea796	You don't have any{BR}Silver Leaves…	你没有银色叶子……	
+maps/CherrygroveBay.asm:CherrygroveBayTutorEarthPowerScript.TeachMove#1	84ae4046a2	Now your #mon{BR}knows how to use{CONT}Earth Power.	这下你的宝可梦学会大地之力了。	
+maps/CherrygroveBay.asm:GenericTrainerSwimmermThomas#1	d90a93c310	My #mon knows{BR}how to Surf, but{CONT}I prefer swimming.	我的宝可梦会冲浪，不过我还是喜欢自己游。	
+maps/CherrygroveBay.asm:GenericTrainerSwimmermThomas.SeenText#1	47314eb260	Do you know how to{BR}swim? I can teach{CONT}you, if you want.	你会游泳吗？想学的话，我可以教你。	
+maps/CherrygroveBay.asm:GenericTrainerSwimmermThomas.BeatenText#1	e9bb70ce78	Glub, glub, glub…	咕噜，咕噜，咕噜……	
+maps/CherrygroveBay.asm:GenericTrainerSwimmerfSally#1	ad0d1c248d	I like drifting on{BR}the waves along-{CONT}side my #mon!	我喜欢跟宝可梦一起，随着波浪漂呀漂！	
+maps/CherrygroveBay.asm:GenericTrainerSwimmerfSally.SeenText#1	4879eaec12	I like this bay.{BR}Its waters are so{PARA}much calmer than{BR}the open ocean.	我喜欢这个海湾。这里的海水比外海平静多了。	
+maps/CherrygroveBay.asm:GenericTrainerSwimmerfSally.BeatenText#1	78278bb081	I don't like{BR}losing, however…	不过，我可不喜欢输……	
+maps/CherrygroveBay.asm:TrainerSwimmerfTara.Script#1	019b9caaa8	North of here is{BR}the Great Tree of{CONT}Cherrygrove.{PARA}Some say rare bird{BR}#mon come from{PARA}far away to nest{BR}there.	从这里往北，就是吉花市的大树。{PARA}听说稀有的鸟宝可梦会从远方飞来，在那里筑巢。	
+maps/CherrygroveBay.asm:TrainerSwimmerfTara.SeenText#1	e22c898211	Ah, swimming amid{BR}cherry blossoms is{CONT}so relaxing!	啊，在樱花的环绕下游泳，真是太惬意了！	
+maps/CherrygroveBay.asm:TrainerSwimmerfTara.BeatenText#1	f30b650ad7	I don't even mind{BR}losing…	输了我也不在意……	
+maps/CherrygroveBay.asm:GenericTrainerHikerTony#1	29908c92db	After a long hike,{BR}I saw what looked{PARA}like a big bird{BR}flying this way!{PARA}Where was it head-{BR}ing to and why?	我走了好久的山路，看到一只像是大鸟的东西往这边飞！{PARA}它要去哪里，又是为了什么呢？	
+maps/CherrygroveBay.asm:GenericTrainerHikerTony.SeenText#1	f7187dcfa3	I hiked through{BR}miles of woods{PARA}just to see the{BR}legendary bird{CONT}#mon!	我穿过了好大一片树林，就是为了看一眼传说中的鸟宝可梦！	
+maps/CherrygroveBay.asm:GenericTrainerHikerTony.BeatenText#1	196d268f1e	I'm exhausted…	我累坏了……	
+maps/CherrygroveBay.asm:CherrygroveBayFisherText#1	ad6ff21d88	I can watch{BR}Cherrygrove City{PARA}from afar while{BR}I fish.{PARA}Oh! And I also saw{BR}some really big{PARA}birds the other{BR}day.{PARA}I think they were{BR}headed to that big{CONT}ol' tree nearby?	在这里钓鱼，可以远远地望见吉花市。{PARA}哦，对了！前几天我还看到几只好大的鸟。{PARA}它们好像是往附近那棵大树飞去了。	
+maps/CherrygroveBay.asm:CherrygroveBayHikerText#1	cd857651f3	I don't believe in{BR}legendary #mon{CONT}creation myths.{PARA}Johto was formed{BR}over millions of{PARA}years by the power{BR}of the earth!	传说中的宝可梦创造了大地？我才不信呢。{PARA}城都是靠大地的力量，花了几百万年才形成的！	
+maps/CherrygroveBay.asm:Text_CherrygroveBayTutorEarthPower#1	c2c681b9d0	I can teach your{BR}#mon how to{PARA}use Earth Power{BR}for a Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学会大地之力。	
+maps/CherrygroveBay.asm:Text_CherrygroveBayTutorQuestion#1	7c20c4db45	Should I teach{BR}your #mon{CONT}Earth Power?	要让你的宝可梦学习大地之力吗？	
