@@ -1,0 +1,31 @@
+key	en_hash	en	zh	note
+data/characteristics.asm:Characteristics.Chara_HP0#1	c3e29a5d98	Loves to{NEXT1}eat	非常喜欢吃东西	
+data/characteristics.asm:Characteristics.Chara_HP1#1	52c5245f81	Takes{NEXT1}plenty of{NEXT1}siestas	经常睡午觉	
+data/characteristics.asm:Characteristics.Chara_HP2#1	ac3ada0061	Nods off{NEXT1}a lot	常常打瞌睡	
+data/characteristics.asm:Characteristics.Chara_HP3#1	35f8e0fec3	Scatters{NEXT1}things{NEXT1}often	经常乱扔东西	
+data/characteristics.asm:Characteristics.Chara_HP4#1	0770f9f9b0	Likes to{NEXT1}relax	喜欢悠然自在	
+data/characteristics.asm:Characteristics.Chara_Atk0#1	4bb159bf6f	Proud of{NEXT1}its power	以力气大为傲	
+data/characteristics.asm:Characteristics.Chara_Atk1#1	fcc2483255	Likes to{NEXT1}thrash{NEXT1}about	喜欢胡闹	
+data/characteristics.asm:Characteristics.Chara_Atk2#1	a68e3438bb	A little{NEXT1}quick{NEXT1}tempered	有点容易生气	
+data/characteristics.asm:Characteristics.Chara_Atk3#1	6628e17871	Likes to{NEXT1}fight	喜欢打架	
+data/characteristics.asm:Characteristics.Chara_Atk4#1	d4b59af525	Quick{NEXT1}tempered	血气方刚	
+data/characteristics.asm:Characteristics.Chara_Def0#1	ce52a0fe19	Sturdy{NEXT1}body	身体强壮	
+data/characteristics.asm:Characteristics.Chara_Def1#1	7e1e111ec0	Capable of{NEXT1}taking{NEXT1}hits	抗打能力强	
+data/characteristics.asm:Characteristics.Chara_Def2#1	d21de25061	Highly{NEXT1}persistent	顽强不屈	
+data/characteristics.asm:Characteristics.Chara_Def3#1	9cc9e27d5b	Good{NEXT1}endurance	能吃苦耐劳	
+data/characteristics.asm:Characteristics.Chara_Def4#1	1a3c0c289c	Good{NEXT1}persever-{NEXT1}ance	善于忍耐	
+data/characteristics.asm:Characteristics.Chara_SAt0#1	837dc1a778	Highly{NEXT1}curious	好奇心强	
+data/characteristics.asm:Characteristics.Chara_SAt1#1	f72eb87113	Mischiev-{NEXT1}ous	喜欢恶作剧	
+data/characteristics.asm:Characteristics.Chara_SAt2#1	d50496ea60	Thoroughly{NEXT1}cunning	做事万无一失	
+data/characteristics.asm:Characteristics.Chara_SAt3#1	be217f8b2e	Often lost{NEXT1}in thought	经常思考	
+data/characteristics.asm:Characteristics.Chara_SAt4#1	8486d45899	Very{NEXT1}finicky	一丝不苟	
+data/characteristics.asm:Characteristics.Chara_SDf0#1	40b9eed471	Strong{NEXT1}willed	性格强势	
+data/characteristics.asm:Characteristics.Chara_SDf1#1	903d656acb	Somewhat{NEXT1}vain	有一点点爱慕虚荣	
+data/characteristics.asm:Characteristics.Chara_SDf2#1	0df750ddb9	Strongly{NEXT1}defiant	争强好胜	
+data/characteristics.asm:Characteristics.Chara_SDf3#1	a181eed7b7	Hates to{NEXT1}lose	不服输	
+data/characteristics.asm:Characteristics.Chara_SDf4#1	6d1be0e72e	Somewhat{NEXT1}stubborn	有一点点固执	
+data/characteristics.asm:Characteristics.Chara_Spe0#1	1b4eb55e73	Likes to{NEXT1}run	喜欢比谁跑得快	
+data/characteristics.asm:Characteristics.Chara_Spe1#1	20e88df1b6	Alert to{NEXT1}sounds	对声音敏感	
+data/characteristics.asm:Characteristics.Chara_Spe2#1	1d58c481ef	Impetuous{NEXT1}and silly	冒冒失失	
+data/characteristics.asm:Characteristics.Chara_Spe3#1	a8e6f0e39b	Somewhat{NEXT1}of a clown	有点容易得意忘形	
+data/characteristics.asm:Characteristics.Chara_Spe4#1	4413909be8	Quick to{NEXT1}flee	逃得快	

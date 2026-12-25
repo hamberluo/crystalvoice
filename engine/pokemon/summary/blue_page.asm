@@ -14,13 +14,29 @@ SummaryScreen_BluePage:
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
 	ld de, .HPString
 	rst PlaceString
+if DEF(ZH)
+	call ZhSummary_Stats
+else
 	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
 	ld bc, 8
 	farcall PrintTempMonStats
+endc
 	ld a, [wTextboxFlags]
 	res USE_BG_MAP_WIDTH_F, a
 	res NO_LINE_SPACING_F, a
 	ld [wTextboxFlags], a
+
+if DEF(ZH)
+	ld hl, wTempMonPersonality
+	ld a, [wTempMonSpecies]
+	ld c, a
+	call GetAbility
+	push bc
+	call ZhSummary_StartDescription
+	pop bc
+	farcall PrintAbilityDescription
+	call ZhSummary_EndDescription
+endc
 
 	ld a, [wInitialOptions]
 	and ABILITIES_OPTMASK
@@ -34,7 +50,11 @@ SummaryScreen_BluePage:
 	ld hl, .AbilityTiles
 	add hl, de
 	ld a, [hl]
+if DEF(ZH)
+	hlcoord 18, 14
+else
 	hlcoord 18, 13
+endc
 	ld [hl], a
 .no_ability
 
@@ -43,6 +63,11 @@ SummaryScreen_BluePage:
 	ld c, a
 	call GetAbility
 
+if DEF(ZH)
+	hlcoord 1, 14
+	farcall PrintAbility
+	call ZhSummary_HyperTraining
+else
 	push bc
 	hlcoord 1, 13
 	farcall PrintAbility
@@ -67,6 +92,7 @@ SummaryScreen_BluePage:
 	rlca
 	swap a
 	call .CheckHyper ; Spe
+endc
 
 	call SummaryScreen_ColorNatures
 
@@ -99,6 +125,7 @@ SummaryScreen_BluePage:
 
 	ret
 
+if !DEF(ZH)
 .CheckHyper:
 	rlca
 	jr nc, .no_hyper_training
@@ -106,6 +133,7 @@ SummaryScreen_BluePage:
 .no_hyper_training
 	add hl, de
 	ret
+endc
 
 .BluePalettes:
 INCLUDE "gfx/stats/blue_page.pal"
@@ -121,19 +149,39 @@ INCLUDE "gfx/stats/blue_hp_bars.pal"
 
 SummaryScreen_ColorNatures:
 	ld c, STAT_ATK
+if DEF(ZH)
+	hlbgcoord 16 + 0, 4, wSummaryScreenWindowBuffer
+else
 	hlbgcoord 16 + 8, 2, wSummaryScreenWindowBuffer
+endc
 	call .ColorNature
 	ld c, STAT_DEF
+if DEF(ZH)
+	hlbgcoord 16 + 4, 4, wSummaryScreenWindowBuffer
+else
 	hlbgcoord 16 + 8, 3, wSummaryScreenWindowBuffer
+endc
 	call .ColorNature
 	ld c, STAT_SATK
+if DEF(ZH)
+	hlbgcoord 16 + 0, 7, wSummaryScreenWindowBuffer
+else
 	hlbgcoord 16 + 8, 4, wSummaryScreenWindowBuffer
+endc
 	call .ColorNature
 	ld c, STAT_SDEF
+if DEF(ZH)
+	hlbgcoord 16 + 4, 7, wSummaryScreenWindowBuffer
+else
 	hlbgcoord 16 + 8, 5, wSummaryScreenWindowBuffer
+endc
 	call .ColorNature
 	ld c, STAT_SPE
+if DEF(ZH)
+	hlbgcoord 16 + 8, 4, wSummaryScreenWindowBuffer
+else
 	hlbgcoord 16 + 8, 6, wSummaryScreenWindowBuffer
+endc
 	; fallthrough
 ; c = stat
 ; hl = output attr coords

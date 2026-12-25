@@ -1,3 +1,13 @@
+if DEF(ZH)
+DEF EGG_NAME EQU 2
+DEF EGG_OT EQU 5
+DEF EGG_STATUS EQU 14
+else
+DEF EGG_NAME EQU 1
+DEF EGG_OT EQU 4
+DEF EGG_STATUS EQU 13
+endc
+
 SummaryScreen_Egg:
 	ld a, SUMMARY_TILE_OAM_EGG_TITLE
 	call SummaryScreen_UpdateTabTitle
@@ -18,18 +28,27 @@ SummaryScreen_Egg:
 	ld hl, wSummaryScreenOAMSprite03YCoord
 	ld [hl], a
 
+if DEF(ZH)
+	ld hl, wTextboxFlags
+	set USE_BG_MAP_WIDTH_F, [hl]
+endc
 	ld de, .NoString
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ld de, .EggString
-	hlbgcoord 0, 1, wSummaryScreenWindowBuffer
+	hlbgcoord 0, EGG_NAME, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ld de, .OTString
-	hlbgcoord 0, 4, wSummaryScreenWindowBuffer
+	hlbgcoord 0, EGG_OT, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ld de, .IDString
-	hlbgcoord 2, 5, wSummaryScreenWindowBuffer
+	hlbgcoord 2, EGG_OT + 1, wSummaryScreenWindowBuffer
 	rst PlaceString
+
+if DEF(ZH)
+	ld hl, wTextboxFlags
+	res USE_BG_MAP_WIDTH_F, [hl]
+endc
 
 	ld a, [wTempMonHappiness] ; egg status
 	ld de, .SoonString
@@ -43,7 +62,7 @@ SummaryScreen_Egg:
 	jr c, .picked
 	ld de, .ALotMoreTimeString
 .picked
-	hlcoord 1, 13
+	hlcoord 1, EGG_STATUS
 	rst PlaceString
 
 	ld hl, .EggPalettes
@@ -80,6 +99,13 @@ INCLUDE "gfx/stats/egg_page.pal"
 	text "№.???"
 	done
 
+if DEF(ZH)
+.EggString:
+	db "Egg@"
+
+.OTString:
+	db "OT/", "?????@"
+else
 .EggString:
 	text "Egg"
 	done
@@ -87,11 +113,25 @@ INCLUDE "gfx/stats/egg_page.pal"
 .OTString:
 	text "OT/?????"
 	done
+endc
 
 .IDString:
 	text "<ID>№.?????"
 	done
 
+if DEF(ZH)
+.SoonString:
+	db "It's making sounds.", "<NEXT>", "It's going to hatch soon!@"
+
+.CloseString:
+	db "It moves around sometimes.", "<NEXT>", "It's close to hatching.@"
+
+.MoreTimeString:
+	db "Wonder what's inside?", "<NEXT>", "It needs more time, though.@"
+
+.ALotMoreTimeString:
+	db "This Egg needs", "<NEXT>", "a lot more time to hatch.@"
+else
 .SoonString:
 	text "It's making sounds"
 	next "inside. It's going"
@@ -115,6 +155,7 @@ INCLUDE "gfx/stats/egg_page.pal"
 	next "lot more time to"
 	next "hatch."
 	done
+endc
 
 .AnimateEgg:
 	call SummaryScreen_GetAnimationParam

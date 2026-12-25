@@ -40,6 +40,9 @@ SummaryScreenInit:
 	call UpdateSprites
 	call LoadFontsBattleExtra
 	call SummaryScreen_InitTiles
+if DEF(ZH)
+	call ZhSummary_Init
+endc
 
 	ldh a, [rWBK]
 	push af
@@ -108,6 +111,11 @@ SummaryScreenInit:
 	call ClearSprites
 	call ClearBGPalettes
 	call ClearTileMap
+if DEF(ZH)
+	xor a
+	ld [wZhSummary], a
+	farcall ZhBringPoolBack
+endc
 
 	; restore old values
 	pop bc
@@ -544,6 +552,9 @@ SummaryScreen_LoadPage:
 	rst ByteFill
 	dec e
 	jr nz, .loop
+if DEF(ZH)
+	call ZhSummary_BlankPage
+endc
 
 	ld c, 32 * OBJ_SIZE
 	xor a
@@ -562,7 +573,11 @@ SummaryScreen_LoadPage:
 	call nz, SummaryScreen_PlaceFrontpic
 .frontpic_done
 	call SummaryScreen_SwitchPage
+if DEF(ZH)
+	call ZhSummary_Send
+else
 	farcall HDMATransferTileMapToWRAMBank3
+endc
 	ld a, 7 + 64
 	ldh [hWX], a
 	ld a, 16
@@ -634,6 +649,9 @@ INCLUDE "engine/pokemon/summary/blue_page.asm"
 INCLUDE "engine/pokemon/summary/green_page.asm"
 INCLUDE "engine/pokemon/summary/orange_page.asm"
 INCLUDE "engine/pokemon/summary/egg_page.asm"
+if DEF(ZH)
+INCLUDE "zh/summary.asm"
+endc
 
 ; The semi-precisely timed routine responsible for updating the graphics during a page transition.
 ; Utilizes hblank over 2 frames to mostly seemlessly copy data before/after scanlines.
@@ -807,6 +825,44 @@ endr
 	jr .mode0
 
 .InterruptTable:
+if DEF(ZH)
+	dw .ZhPinkInterrupts
+	dw .ZhBlueInterrupts
+	dw .GreenInterrupts
+	dw .ZhOrangeInterrupts
+
+.ZhPinkInterrupts:
+	db 22,  SUMMARY_LCD_SHOW_WINDOW
+	db 55,  SUMMARY_LCD_HIDE_WINDOW
+	db 57,  SUMMARY_LCD_SHOW_WINDOW
+	db 65,  SUMMARY_LCD_HIDE_WINDOW
+	db 67,  SUMMARY_LCD_SHOW_WINDOW
+	db 91,  SUMMARY_LCD_HIDE_WINDOW
+	db 103, SUMMARY_LCD_SCROLL_BACKGROUND
+	db -1
+.ZhBlueInterrupts:
+	db 22,  SUMMARY_LCD_SHOW_WINDOW
+	db 31,  SUMMARY_LCD_HIDE_WINDOW
+	db 35,  SUMMARY_LCD_SHOW_WINDOW
+	db 59,  SUMMARY_LCD_HIDE_WINDOW
+	db 63,  SUMMARY_LCD_SHOW_WINDOW
+	db 87,  SUMMARY_LCD_HIDE_WINDOW
+	db 119, SUMMARY_LCD_SCROLL_BACKGROUND
+	db 131, SUMMARY_LCD_SCROLL_BACKGROUND
+	db -1
+.ZhOrangeInterrupts:
+	db 22,  SUMMARY_LCD_SHOW_WINDOW
+	db 47,  SUMMARY_LCD_HIDE_WINDOW
+	db 53,  SUMMARY_LCD_SHOW_WINDOW
+	db 85,  SUMMARY_LCD_HIDE_WINDOW
+	db -1
+.EggInterrupts:
+	db 22,  SUMMARY_LCD_SHOW_WINDOW
+	db 55,  SUMMARY_LCD_HIDE_WINDOW
+	db 67,  SUMMARY_LCD_SHOW_WINDOW
+	db 91,  SUMMARY_LCD_HIDE_WINDOW
+	db -1
+else
 	dw .PinkInterrupts
 	dw .BlueInterrupts
 	dw .GreenInterrupts
@@ -842,6 +898,7 @@ endr
 	db 91,  SUMMARY_LCD_HIDE_WINDOW
 	db 127, SUMMARY_LCD_SCROLL_BACKGROUND
 	db -1
+endc
 .GreenInterrupts:
 	db 22,  SUMMARY_LCD_SHOW_WINDOW
 	db 31,  SUMMARY_LCD_HIDE_WINDOW
@@ -851,6 +908,11 @@ endr
 	db 71,  SUMMARY_LCD_HIDE_WINDOW
 	db 75,  SUMMARY_LCD_SHOW_WINDOW
 	db 91,  SUMMARY_LCD_HIDE_WINDOW
+if DEF(ZH)
+	db 119, SUMMARY_LCD_SCROLL_BACKGROUND
+	db 131, SUMMARY_LCD_SCROLL_BACKGROUND
+	db -1
+else
 	db 127, SUMMARY_LCD_SCROLL_BACKGROUND
 	db -1
 .OrangeInterrupts:
@@ -884,6 +946,7 @@ endr
 	db 111, SUMMARY_LCD_SCROLL_BACKGROUND
 	db 123, SUMMARY_LCD_SCROLL_BACKGROUND
 	db -1
+endc
 
 ; Animated PokePic
 
@@ -920,6 +983,20 @@ SummaryScreen_PlaceFrontpic:
 	call SummaryScreen_LoadTextboxSpaceGFX
 	ld de, vTiles2 tile $00
 	farcall PrepareAnimatedFrontpic
+if DEF(ZH)
+	ld hl, wZhSummary
+	ld a, [hl]
+	ld [hl], 1
+	dec a
+	jr z, .has_room
+	ld a, [wCurPartySpecies]
+	ld c, a
+	ld a, [wCurForm]
+	ld b, a
+	call PlayMonCry2
+	jr .DontAnimate
+.has_room
+endc
 	hlcoord 0, 1
 	lb de, $0, $2
 	farcall LoadFrontpicAnim

@@ -1,3 +1,15 @@
+if DEF(ZH)
+DEF ORANGE_NATURE EQU 1
+DEF ORANGE_CHARACTER EQU 5
+DEF ORANGE_LINE EQU 2
+DEF ORANGE_PLACE EQU 16
+else
+DEF ORANGE_NATURE EQU 0
+DEF ORANGE_CHARACTER EQU 2
+DEF ORANGE_LINE EQU 1
+DEF ORANGE_PLACE EQU 17
+endc
+
 SummaryScreen_OrangePage:
 	ld a, SUMMARY_TILE_OAM_MET_TITLE
 	call SummaryScreen_UpdateTabTitle
@@ -16,18 +28,21 @@ SummaryScreen_OrangePage:
 	ld a, [wTempMonSpecies]
 	ld c, a
 	call GetAbility
+if DEF(ZH)
+	ret ; the rest was done above, with the window's width
+endc
 
 .PlaceNatureInfo:
 	ld de, .NatureString
-	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
+	hlbgcoord 0, ORANGE_NATURE, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ld de, .CharacterString
-	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
+	hlbgcoord 0, ORANGE_CHARACTER, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ld a, [wTempMonNature]
 	ld b, a
 	call GetNature
-	hlbgcoord 1, 1, wSummaryScreenWindowBuffer
+	hlbgcoord 1, ORANGE_NATURE + ORANGE_LINE, wSummaryScreenWindowBuffer
 	farcall PrintNature
 
 	ld hl, .OrangePalettes
@@ -68,7 +83,7 @@ INCLUDE "gfx/stats/orange_page.pal"
 	farcall GetLandmarkName
 	ld de, wStringBuffer1
 .print
-	hlcoord 1, 17
+	hlcoord 1, ORANGE_PLACE
 	rst PlaceString
 	ret
 
@@ -97,7 +112,14 @@ INCLUDE "gfx/stats/orange_page.pal"
 ;	hlcoord = 15, 9
 	ld de, wSummaryCaughtLevel
 	lb bc, PRINTNUM_LEFTALIGN | 1, 3
+if DEF(ZH)
+	call PrintNum
+	ld de, .str_after_level
+	rst PlaceString
+	ret
+else
 	jmp PrintNum
+endc
 .hatched
 	ld de, .str_hatched
 	rst PlaceString
@@ -109,6 +131,11 @@ INCLUDE "gfx/stats/orange_page.pal"
 
 .str_level
 	db "at <LV>@"
+
+if DEF(ZH)
+.str_after_level
+	db "met@"
+endc
 
 .str_hatched
 	db "from Egg@"
@@ -198,11 +225,19 @@ INCLUDE "gfx/stats/orange_page.pal"
 	ld bc, Characteristics
 	add hl, hl
 	add hl, bc
+if DEF(ZH)
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	bcbgcoord 0, ORANGE_CHARACTER + ORANGE_LINE, wSummaryScreenWindowBuffer
+	jmp PlaceWholeStringInBoxAtOnce
+else
 	ld a, [hli]
 	ld d, [hl]
 	ld e, a
 	hlbgcoord 1, 3, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ret
+endc
 
 INCLUDE "data/characteristics.asm"

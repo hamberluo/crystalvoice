@@ -1,0 +1,70 @@
+key	en_hash	en	zh	note
+data/abilities/descriptions.asm:DrizzleDescription#1	67ad88e817	Summons rain when{NEXT}switched in.	出场时，会将天气变为下雨。	
+data/abilities/descriptions.asm:SturdyDescription#1	442b9404de	Cannot be knocked{NEXT}out with one hit.	不会被对手的招式一击打倒。	
+data/abilities/descriptions.asm:DampDescription#1	c8c3d81f03	Prevents self-{NEXT}destructing moves.	使谁都无法使用自爆类的招式。	
+data/abilities/descriptions.asm:SandVeilDescription#1	d402166aa3	Boosts evasion in{NEXT}a sandstorm.	在沙暴中，闪避率会提高。	
+data/abilities/descriptions.asm:StaticDescription#1	484fc4e622	Contact may cause{NEXT}paralysis.	碰到它的对手有时会麻痹。	
+data/abilities/descriptions.asm:WaterAbsorbDescription#1	7f84843703	Restores HP if hit{NEXT}by Water moves.	受到水属性的招式攻击时，会回复HP。	
+data/abilities/descriptions.asm:CompoundEyesDescription#1	afc5b3ee29	Boosts the Poké-{NEXT}mon's accuracy.	自己招式的命中率会提高。	
+data/abilities/descriptions.asm:VitalSpiritDescription#1	5d1ded26b8	Prevents it from{NEXT}falling asleep.	不会陷入睡眠状态。	
+data/abilities/descriptions.asm:FlashFireDescription#1	0fd9abbb99	Boosts Fire moves{NEXT}if hit by one.	被火属性招式击中后，自己的火属性招式会变强。	
+data/abilities/descriptions.asm:ShieldDustDescription#1	e62504ed83	Blocks additional{NEXT}attack effects.	不会受到招式追加效果的影响。	
+data/abilities/descriptions.asm:IntimidateDescription#1	61bfe15c8c	Lowers the foe's{NEXT}Attack stat.	出场时威吓对手，降低对手的攻击。	
+data/abilities/descriptions.asm:ShadowTagDescription#1	cfbd2805f5	Prevents the foe{NEXT}from escaping.	使对手无法逃走或替换。	
+data/abilities/descriptions.asm:LevitateDescription#1	1edb593a90	Gives immunity to{NEXT}Ground-type moves.	不会受到地面属性招式的攻击。	
+data/abilities/descriptions.asm:WhiteSmokeDescription#1	d56afb3308	Prevents foes from{NEXT}lowering stats.	能力不会被对手降低。	
+data/abilities/descriptions.asm:NaturalCureDescription#1	42b1825898	Switch-outs heal{NEXT}status problems.	换下场后，异常状态会治愈。	
+data/abilities/descriptions.asm:LightningRodDescription#1	a9aa5375d4	Electric moves{NEXT}boost Sp.Atk.	受到电属性招式攻击时，特攻会提高。	
+data/abilities/descriptions.asm:SereneGraceDescription#1	ce46eeae47	Boosts the rate of{NEXT}added effects.	招式更容易出现追加效果。	
+data/abilities/descriptions.asm:SwiftSwimDescription#1	b714a9b67e	Boosts its Speed{NEXT}in rain.	下雨时，速度会提高。	
+data/abilities/descriptions.asm:ChlorophyllDescription#1	4a3cf2f611	Boosts its Speed{NEXT}in sunshine.	晴天时，速度会提高。	
+data/abilities/descriptions.asm:InnerFocusDescription#1	7dddb481d9	Protects it from{NEXT}flinching.	不会因为对手的攻击而畏缩。	
+data/abilities/descriptions.asm:WaterVeilDescription#1	d1b8d4032c	Prevents it from{NEXT}getting a burn.	不会陷入灼伤状态。	
+data/abilities/descriptions.asm:SoundproofDescription#1	69f2f14934	Gives immunity to{NEXT}sound-based moves.	不会受到声音类招式的影响。	
+data/abilities/descriptions.asm:RainDishDescription#1	b22c076dce	Gradually regains{NEXT}HP in rain.	下雨时，会慢慢回复HP。	
+data/abilities/descriptions.asm:SandStreamDescription#1	b31c26f51e	Summons sandstorm{NEXT}when switched in.	出场时，会刮起沙暴。	
+data/abilities/descriptions.asm:EarlyBirdDescription#1	8548d67583	Awakens quickly{NEXT}from sleep.	即使睡着了，也能很快醒来。	
+data/abilities/descriptions.asm:FlameBodyDescription#1	808db702b2	Contact may burn{NEXT}the foe.	碰到它的对手有时会灼伤。	
+data/abilities/descriptions.asm:RunAwayDescription#1	c41f80d7b5	Sure getaway from{NEXT}wild #mon.	一定能从野生宝可梦那里逃走。	
+data/abilities/descriptions.asm:KeenEyeDescription#1	29d1f45235	Prevents foes from{NEXT}lowering accuracy.	命中率不会被对手降低。	
+data/abilities/descriptions.asm:PickupDescription#1	01e9d2cac0	The #mon may{NEXT}pick up items.	宝可梦有时会捡来道具。	
+data/abilities/descriptions.asm:HustleDescription#1	7931ca2ef3	Boosts Attack, but{NEXT}lowers accuracy.	攻击会提高，但命中率会降低。	
+data/abilities/descriptions.asm:CuteCharmDescription#1	23ab492d02	Contact may cause{NEXT}infatuation.	碰到它的对手有时会着迷。	
+data/abilities/descriptions.asm:ShedSkinDescription#1	f4fb1fb764	May heal its own{NEXT}status problems.	有时会治愈自己的异常状态。	
+data/abilities/descriptions.asm:GutsDescription#1	c84dee12c0	Boosts Attack on{NEXT}status problems.	陷入异常状态时，攻击会提高。	
+data/abilities/descriptions.asm:LiquidOozeDescription#1	c93cd1f7d1	Damages foes using{NEXT}draining moves.	吸取它HP的对手反而会受到伤害。	
+data/abilities/descriptions.asm:OvergrowDescription#1	7ebbc1e24b	Boosts Grass moves{NEXT}in a pinch.	陷入危机时，草属性招式的威力会提高。	
+data/abilities/descriptions.asm:BlazeDescription#1	92404e6843	Boosts Fire moves{NEXT}in a pinch.	陷入危机时，火属性招式的威力会提高。	
+data/abilities/descriptions.asm:TorrentDescription#1	83a5236ea6	Boosts Water moves{NEXT}in a pinch.	陷入危机时，水属性招式的威力会提高。	
+data/abilities/descriptions.asm:SwarmDescription#1	f69c63c7ed	Boosts Bug moves{NEXT}in a pinch.	陷入危机时，虫属性招式的威力会提高。	
+data/abilities/descriptions.asm:RockHeadDescription#1	866ecf6c05	Protects it from{NEXT}recoil damage.	使用有反作用力的招式时，HP也不会减少。	
+data/abilities/descriptions.asm:TangledFeetDescription#1	b5cdda60e9	Boosts evasion if{NEXT}it is confused.	陷入混乱时，闪避率会提高。	
+data/abilities/descriptions.asm:MotorDriveDescription#1	874d83af0f	Electric moves{NEXT}boost Speed.	受到电属性招式攻击时，速度会提高。	
+data/abilities/descriptions.asm:GluttonyDescription#1	a824427d4c	Encourages early{NEXT}Berry use.	会比平时更早地吃掉树果。	
+data/abilities/descriptions.asm:IronFistDescription#1	b574b1e2af	Boosts power of{NEXT}punching moves.	拳类招式的威力会提高。	
+data/abilities/descriptions.asm:AdaptabilityDescription#1	0e2aebb2f6	Powers up same-{NEXT}type moves.	与自身属性相同的招式威力会提高。	
+data/abilities/descriptions.asm:QuickFeetDescription#1	fa674d40ad	Boosts Speed with{NEXT}status problems.	陷入异常状态时，速度会提高。	
+data/abilities/descriptions.asm:SniperDescription#1	ce8b70460b	Powers up critical{NEXT}hits.	击中要害时，威力会变得更强。	
+data/abilities/descriptions.asm:NoGuardDescription#1	715469af36	Ensures attacks by{NEXT}or against it hit.	双方的招式都必定会命中。	
+data/abilities/descriptions.asm:LeafGuardDescription#1	db4e9774af	Prevents status{NEXT}problems in sun.	晴天时，不会陷入异常状态。	
+data/abilities/descriptions.asm:MoldBreakerDescription#1	3e5b5ee8e7	Moves disregard{NEXT}the foe's ability.	使用招式时，不受对手特性的妨碍。	
+data/abilities/descriptions.asm:SuperLuckDescription#1	184e9479a1	Boosts the rate{NEXT}of critical hits.	招式更容易击中要害。	
+data/abilities/descriptions.asm:AnticipationDescription#1	b64f274187	Senses the foe's{NEXT}dangerous moves.	能察觉到对手拥有的危险招式。	
+data/abilities/descriptions.asm:UnawareDescription#1	09188b57a5	Ignores the foe's{NEXT}stat changes.	会无视对手能力的变化。	
+data/abilities/descriptions.asm:TintedLensDescription#1	40937dd5d7	Powers up not very{NEXT}effective moves.	效果不好的招式威力会提高。	
+data/abilities/descriptions.asm:HoneyGatherDescription#1	387122649a	The #mon may{NEXT}find Sweet Honey.	宝可梦有时会找来甜甜蜜。	
+data/abilities/descriptions.asm:FriskDescription#1	703e87ec83	Checks the foe's{NEXT}held item.	出场时，能看穿对手携带的道具。	
+data/abilities/descriptions.asm:SheerForceDescription#1	fcdfd56453	Removes effects to{NEXT}increase damage.	失去追加效果，换来更强的招式威力。	
+data/abilities/descriptions.asm:UnnerveDescription#1	be33851ba3	Prevents foes from{NEXT}eating Berries.	使对手紧张得无法吃下树果。	
+data/abilities/descriptions.asm:CursedBodyDescription#1	841b5353e7	May disable a move{NEXT}used on it.	受到攻击时，有时会封住对手的招式。	
+data/abilities/descriptions.asm:WeakArmorDescription#1	9d68df4568	Physical attacks{NEXT}trade Def for Spe.	受到物理攻击时，防御降低，速度提高。	
+data/abilities/descriptions.asm:BigPecksDescription#1	df1924af6e	Prevents foes from{NEXT}lowering Defense.	防御不会被对手降低。	
+data/abilities/descriptions.asm:InfiltratorDescription#1	87adbd312d	Attacks bypass the{NEXT}foe's barriers.	能穿过对手的屏障进行攻击。	
+data/abilities/descriptions.asm:MoxieDescription#1	4ec5589d13	Boosts Attack when{NEXT}knocking out foes.	打倒对手后，攻击会提高。	
+data/abilities/descriptions.asm:RattledDescription#1	ff4ebeafb0	Dark, Ghost or Bug{NEXT}moves boost Speed.	被恶、幽灵、虫属性招式击中时，速度会提高。	
+data/abilities/descriptions.asm:SandForceDescription#1	355f400837	Ups Rock, Ground,{NEXT}and Steel in sand.	沙暴中，岩石、地面、钢属性招式会变强。	
+data/abilities/descriptions.asm:BulletproofDescription#1	b31d0c770f	Protects from ball{NEXT}and bomb moves.	不会受到球和弹类招式的攻击。	
+data/abilities/descriptions.asm:CompetitiveDescription#1	f56c3edbea	Boosts Sp.Atk on{NEXT}stat reduction.	能力被降低时，特攻会提高。	
+data/abilities/descriptions.asm:FluffyDescription#1	46516eaefc	Resists contact,{NEXT}but weak to Fire.	不容易被接触类招式所伤，但怕火。	
+data/abilities/descriptions.asm:WindRiderDescription#1	1437210be3	Gives immunity to{NEXT}wind-based moves.	不会受到风类招式的攻击。	
+data/abilities/descriptions.asm:MegaSolDescription#1	cb06a38437	Uses moves as if{NEXT}harsh sun is up.	使用招式时，效果如同大晴天。	

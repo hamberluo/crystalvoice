@@ -23,6 +23,10 @@ wZhLowEnd:: db
 wZhHighStart:: db ; the first from $80 on
 wZhWindows:: dw ; wWindowStackPointer when it began
 
+; See zh/summary.asm.
+wZhSummary:: db ; 1 on the summary screen, 2 when the picture's animation needs the text's tiles
+wZhSummaryRow:: ds SCREEN_WIDTH ; the row below the screen, which SCY brings into view
+
 
 SECTION "Zh Marks", WRAM0, ALIGN[8]
 
@@ -42,7 +46,7 @@ wZhPool1:: ds $100
 wZhPool2:: ds $100
 wZhPool3:: ds $100
 
-wZhScreenPool:: ds 4 * $100 ; the same for bank 1
+wZhScreenPool:: ds 4 * $100 ; the same for bank 1. See also ZhSetPoolAside
 wZhScreenMark:: ds $100
 
 wZhTile:: ds TILE_1BPP_SIZE

@@ -42,11 +42,17 @@ PrintAbilityDescription:
 	add hl, hl
 	add hl, bc
 	ld a, [hli]
+if DEF(ZH)
+	ld h, [hl]
+	ld l, a
+	jmp PrintTextboxText
+else
 	ld d, [hl]
 	ld e, a
 	hlcoord 1, 15
 	rst PlaceString
 	ret
+endc
 
 INCLUDE "data/abilities/names.asm"
 

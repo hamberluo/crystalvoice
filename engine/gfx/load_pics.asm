@@ -144,6 +144,18 @@ GetAnimatedFrontpic:
 	sub 128 - 7 * 7
 	jr c, .no_overflow
 	; Otherwise, we load the first part...
+if DEF(ZH)
+	; ... unless the rest would go where the summary screen has its text
+	ld b, a
+	ld a, [wZhSummary]
+	and a
+	ld a, b
+	jr z, .has_room
+	ld a, 2
+	ld [wZhSummary], a
+	ret
+.has_room
+endc
 	inc a
 	ld [wMonAnimationSize], a
 	ld c, 127 - 7 * 7

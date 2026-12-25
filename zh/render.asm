@@ -324,7 +324,7 @@ ZhCollect:
 ; Free the pool tiles that neither the screen nor anything it will be restored from shows.
 	ld a, [wZhBank1]
 	and a
-	jr nz, .bank_1
+	jmp nz, .bank_1
 	ld hl, wZhMark
 	ld bc, $80
 	xor a
@@ -333,6 +333,10 @@ ZhCollect:
 	ld hl, wTilemap
 	ld bc, SCREEN_AREA
 	call .MarkBank0
+
+	ld a, [wZhSummary]
+	and a
+	jmp nz, .summary
 
 	; Windows covered by others, from the pointer (which moves down) to the bottom. See _PushWindow: going up, each is
 	; the pointer before it, the attributes, as many tiles, and 16 bytes of header.
@@ -397,6 +401,7 @@ ZhCollect:
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
 
+.swept_bank_0
 	ld de, wZhPool0 + $80
 	ld hl, wZhMark
 	; fallthrough
@@ -474,6 +479,11 @@ ZhCollect:
 .swept_windows
 	ld de, wZhScreenPool
 	ld hl, wZhScreenMark
+	ld a, [wZhSummary]
+	and a
+	jr z, .sweep
+	ld e, $80 ; the lower half has what ZhSetPoolAside put there
+	ld l, e
 	jr .sweep
 
 .MarkBank0:
@@ -520,6 +530,29 @@ ZhCollect:
 	dec b
 	jr nz, .loop
 	ret
+
+.summary
+	ld de, wSummaryScreenWindowBuffer + TILEMAP_WIDTH / 2
+	ld hl, wSummaryScreenWindowBuffer
+	ld a, 10
+.summary_row
+	push af
+	ld bc, TILEMAP_WIDTH / 2
+	call .MarkBank0
+	ld bc, TILEMAP_WIDTH / 2
+	add hl, bc
+	ld d, h
+	ld e, l
+	ld a, e
+	add c
+	ld e, a
+	adc d
+	sub e
+	ld d, a
+	pop af
+	dec a
+	jr nz, .summary_row
+	jmp .swept_bank_0
 
 ZhEnterBank1::
 ; From here on boxes and text use bank 1's tiles, for screens with more text than the usual tiles can show.
@@ -618,6 +651,55 @@ endr
 	jr nz, .loop
 	pop af
 	ldh [rWBK], a
+	ret
+
+ZhSetPoolAside::
+; Note what bank 0's tiles show, for ZhBringPoolBack, and take them all as free.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+	ld hl, wZhPool0 + $80
+	ld de, wZhScreenPool
+	call ZhCopyPool
+	ld hl, wZhPool0
+	ld bc, $100
+	xor a
+	rst ByteFill
+	pop af
+	ldh [rWBK], a
+	ret
+
+ZhBringPoolBack::
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+	ld hl, wZhScreenPool
+	ld de, wZhPool0 + $80
+	call ZhCopyPool
+	pop af
+	ldh [rWBK], a
+	jmp ZhRedrawPool
+
+ZhCopyPool:
+	ld a, 4
+.plane
+	push af
+	ld bc, $80
+	rst CopyBytes
+	; on to the same half of the next plane
+	ld bc, $80
+	add hl, bc
+	ld a, e
+	add c
+	ld e, a
+	adc d
+	sub e
+	ld d, a
+	pop af
+	dec a
+	jr nz, .plane
 	ret
 
 ZhDraw:

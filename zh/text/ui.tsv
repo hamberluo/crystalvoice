@@ -306,3 +306,28 @@ engine/pokemon/mon_menu.asm	Take@	取下@
 engine/pokemon/mon_menu.asm	Swap@	调换@	
 engine/pokemon/mon_menu.asm	Read@	阅读@	
 engine/pokemon/mon_menu.asm	Quit@	退出@	
+engine/pokemon/summary/pink_page.asm	OT/@	初训家@	
+engine/pokemon/summary/pink_page.asm	Rental #mon@	租借宝可梦@	
+engine/pokemon/summary/pink_page.asm	Exp.Points@	经验值@	
+engine/pokemon/summary/pink_page.asm	Level Up@	升级还需@	
+engine/pokemon/summary/green_page.asm	No held item@	没有携带道具@	
+engine/pokemon/summary/orange_page.asm	Nature/@	性格／@	
+engine/pokemon/summary/orange_page.asm	Character/@	个性／@	
+engine/pokemon/summary/orange_page.asm	Battle Factory@	对战工厂@	
+engine/pokemon/summary/orange_page.asm	Event #mon@	活动宝可梦@	
+engine/pokemon/summary/orange_page.asm	at <LV>@	在<LV>@	
+engine/pokemon/summary/orange_page.asm	met@	时相遇@	
+engine/pokemon/summary/orange_page.asm	from Egg@	从蛋中孵化@	
+engine/pokemon/summary/orange_page.asm	by trade@	通过交换获得@	
+engine/pokemon/summary/egg_page.asm	Egg@	蛋@	
+engine/pokemon/summary/egg_page.asm	OT/	初训家	
+engine/pokemon/summary/egg_page.asm	It's making sounds.	里面传来了声音！	
+engine/pokemon/summary/egg_page.asm	It's going to hatch soon!@	看来马上就要孵化了！@	
+engine/pokemon/summary/egg_page.asm	It moves around sometimes.	有时会动一动。	
+engine/pokemon/summary/egg_page.asm	It's close to hatching.@	看来快要孵化了。@	
+engine/pokemon/summary/egg_page.asm	Wonder what's inside?	里面会是什么呢？	
+engine/pokemon/summary/egg_page.asm	It needs more time, though.@	看来还需要一些时间。@	
+engine/pokemon/summary/egg_page.asm	This Egg needs	看来离孵化	
+engine/pokemon/summary/egg_page.asm	a lot more time to hatch.@	还要很久很久。@	
+zh/summary.asm	Atk Def Spe@	攻击 防御 速度@	
+zh/summary.asm	SpA SpD@	特攻 特防@	

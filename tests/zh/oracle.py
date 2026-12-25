@@ -77,3 +77,16 @@ def assert_text(r, x, y, text, cols=18, white=False):
             sheet.resize((cols * 32, 136)).save(path)
             r.shot(path.with_name("screen.png"))
             raise AssertionError(f"line {i + 1} of {text!r} looks different: {path}")
+
+
+def line_at(r, x, top, text, cols):
+    """Whether the 12 pixel rows from `top` on say `text`, for screens whose lines are not two tiles apart."""
+    ink = r.image().crop((x * 8, top, (x + cols) * 8, top + 12)).convert("L").point(lambda v: 255 * (v < 100), "1")
+    return ImageChops.logical_xor(ink, render(text, cols).crop((0, GLYPH_Y, cols * 8, 16))).getbbox() is None
+
+
+def assert_line(r, x, top, text, cols):
+    if not line_at(r, x, top, text, cols):
+        path = Path(tempfile.mkdtemp(prefix="zh-line-")) / "screen.png"
+        r.shot(path)
+        raise AssertionError(f"no {text!r} at column {x}, line {top}: {path}")

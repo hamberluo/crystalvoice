@@ -1,3 +1,24 @@
+; Rows in the window, except for PINK_EXP and PINK_TYPES_Y (a sprite's y)
+if DEF(ZH)
+DEF PINK_NAME EQU 2
+DEF PINK_SPECIES EQU 4
+DEF PINK_TYPES EQU 5
+DEF PINK_TYPES_Y EQU 74
+DEF PINK_OT EQU 7
+DEF PINK_OT_NAME EQU 5
+DEF PINK_ID EQU 8
+DEF PINK_EXP EQU 14
+else
+DEF PINK_NAME EQU 1
+DEF PINK_SPECIES EQU 2
+DEF PINK_TYPES EQU 3
+DEF PINK_TYPES_Y EQU 76
+DEF PINK_OT EQU 4
+DEF PINK_OT_NAME EQU 4
+DEF PINK_ID EQU 5
+DEF PINK_EXP EQU 13
+endc
+
 SummaryScreen_PinkPage:
 	ld a, SUMMARY_TILE_OAM_EXP_TITLE
 	call SummaryScreen_UpdateTabTitle
@@ -11,9 +32,9 @@ SummaryScreen_PinkPage:
 	assert SUMMARY_TILE_POKERUS + 1 == SUMMARY_TILE_POKERUS_CURED
 	inc e
 .placePokerus
-	hlbgcoord 0, 5, wSummaryScreenWindowBuffer
+	hlbgcoord 0, PINK_ID, wSummaryScreenWindowBuffer
 	ld [hl], e
-	hlbgcoord 16, 5, wSummaryScreenWindowBuffer
+	hlbgcoord 16, PINK_ID, wSummaryScreenWindowBuffer
 	ld [hl], SUMMARY_PAL_SHINY_POKERUS
 .pokerusDone
 	; Place shiny
@@ -42,7 +63,18 @@ SummaryScreen_PinkPage:
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
 	ld a, '№'
 	ld [hli], a
+if DEF(ZH)
+	push bc
+	push de
 	ld a, '.'
+	push hl
+	farcall ZhLetterTile
+	pop hl
+	pop de
+	pop bc
+else
+	ld a, '.'
+endc
 	ld [hli], a
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 3
 	call PrintNumFromReg ; sets de
@@ -50,9 +82,9 @@ SummaryScreen_PinkPage:
 	; Place name
 	ld hl, wTempMonNickname
 	call CopyNickname
-	hlbgcoord 0, 1, wSummaryScreenWindowBuffer
+	hlbgcoord 0, PINK_NAME, wSummaryScreenWindowBuffer
 	rst PlaceString
-	hlbgcoord 1, 2, wSummaryScreenWindowBuffer
+	hlbgcoord 1, PINK_SPECIES, wSummaryScreenWindowBuffer
 	ld a, '/'
 	ld [hli], a
 	push hl
@@ -61,7 +93,7 @@ SummaryScreen_PinkPage:
 	rst PlaceString
 
 	; Place ball
-	hlbgcoord 8, 3, wSummaryScreenWindowBuffer
+	hlbgcoord 8, PINK_TYPES, wSummaryScreenWindowBuffer
 	ld a, SUMMARY_TILE_BALL_SIDE_BORDER
 	ld [hli], a
 	ld a, SUMMARY_TILE_BALL
@@ -69,11 +101,11 @@ SummaryScreen_PinkPage:
 	ld a, SUMMARY_TILE_BALL_SIDE_BORDER
 	ld [hli], a
 
-	hlbgcoord 25, 3, wSummaryScreenWindowBuffer
+	hlbgcoord 25, PINK_TYPES, wSummaryScreenWindowBuffer
 	ld a, SUMMARY_PAL_POKEBALL
 	ld [hli], a
 
-	hlbgcoord 26, 3, wSummaryScreenWindowBuffer
+	hlbgcoord 26, PINK_TYPES, wSummaryScreenWindowBuffer
 	ld [hl], OAM_XFLIP | SUMMARY_PAL_SIDE_WINDOW
 
 	ld hl, .BallSprites
@@ -91,10 +123,10 @@ SummaryScreen_PinkPage:
 
 	ld d, 0 | 8
 	ld a, [wBaseType1]
-	lb bc, 72, 76
+	lb bc, 72, PINK_TYPES_Y
 	ld hl, wSummaryScreenOAMSprite04
 	call SummaryScreen_PlaceTypeOBJ
-	debgcoord 0, 3, wSummaryScreenWindowBuffer
+	debgcoord 0, PINK_TYPES, wSummaryScreenWindowBuffer
 	call SummaryScreen_PlaceTypeBG
 
 	; Place types
@@ -104,10 +136,10 @@ SummaryScreen_PinkPage:
 	cp e
 	jr z, .doneTypes
 	ld d, 1 | 8
-	lb bc, 104, 76
+	lb bc, 104, PINK_TYPES_Y
 	ld hl, wSummaryScreenOAMSprite08
 	call SummaryScreen_PlaceTypeOBJ
-	debgcoord 4, 3, wSummaryScreenWindowBuffer
+	debgcoord 4, PINK_TYPES, wSummaryScreenWindowBuffer
 	call SummaryScreen_PlaceTypeBG
 
 .doneTypes
@@ -120,23 +152,25 @@ SummaryScreen_PinkPage:
 	ld b, 10
 
 	ld de, .ExpPointStr
-	hlcoord 1, 13
+	hlcoord 1, PINK_EXP
 	rst PlaceString
-	hlcoord 12, 13
+	hlcoord 12, PINK_EXP
 	lb bc, 3, 7
 	ld de, wTempMonExp
 	call PrintNum
 	call .CalcExpToNextLevel
-	hlcoord 12, 15
+	hlcoord 12, PINK_EXP + 2
 	lb bc, 3, 7
 	ld de, wExpToNextLevel
 	call PrintNum
 	ld de, .LevelUpStr
-	hlcoord 1, 15
+	hlcoord 1, PINK_EXP + 2
 	rst PlaceString
+if !DEF(ZH)
 	ld de, .ToStr
 	hlcoord 13, 17
 	rst PlaceString
+endc
 	hlcoord 16, 17
 	call .PrintNextLevel
 	hlcoord 3, 17
@@ -215,7 +249,7 @@ SummaryScreen_PinkPage:
 .PlaceOTInfo:
 	; for rental mons, replace the whole thing with "Rental #mon"
 	farcall BT_InRentalMode
-	hlbgcoord 0, 4, wSummaryScreenWindowBuffer
+	hlbgcoord 0, PINK_OT, wSummaryScreenWindowBuffer
 	jr nz, .not_rental_mon
 	ld de, .Rental_OT
 	rst PlaceString
@@ -225,15 +259,15 @@ SummaryScreen_PinkPage:
 	ld de, .OTStr
 	rst PlaceString
 	ld de, .IDStr
-	hlbgcoord 2, 5, wSummaryScreenWindowBuffer
+	hlbgcoord 2, PINK_ID, wSummaryScreenWindowBuffer
 	rst PlaceString
-	hlbgcoord 5, 5, wSummaryScreenWindowBuffer
+	hlbgcoord 5, PINK_ID, wSummaryScreenWindowBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
 	ld de, wTempMonID
 	call PrintNum
 	ld hl, wTempMonOT
 	call CopyNickname
-	hlbgcoord 4, 4, wSummaryScreenWindowBuffer
+	hlbgcoord PINK_OT_NAME, PINK_OT, wSummaryScreenWindowBuffer
 	rst PlaceString
 	ret
 
@@ -241,25 +275,33 @@ SummaryScreen_PinkPage:
 INCLUDE "gfx/stats/pink_page.pal"
 
 .BallSprites:
-	db 68, 144, SUMMARY_TILE_OAM_BALL_TOP_BORDER, OAM_YFLIP
-	db 84, 144, SUMMARY_TILE_OAM_BALL_TOP_BORDER, 0
+	db PINK_TYPES_Y - 8, 144, SUMMARY_TILE_OAM_BALL_TOP_BORDER, OAM_YFLIP
+	db PINK_TYPES_Y + 8, 144, SUMMARY_TILE_OAM_BALL_TOP_BORDER, 0
 
 .StatusSprites:
 	db 31, 120, SUMMARY_TILE_OAM_STATUS + 0, 5
 	db 31, 128, SUMMARY_TILE_OAM_STATUS + 1, 5
 
 .OTStr:
+if DEF(ZH)
+	db "OT/@"
+else
 	text "OT/"
 	done
+endc
 
 .IDStr
 	text "<ID>№."
 	done
 
 .Rental_OT:
+if DEF(ZH)
+	db "Rental #mon@"
+else
 	text  "Rental"
 	next1 "  #mon"
 	done
+endc
 
 .ExpPointStr:
 	db "Exp.Points@"

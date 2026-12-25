@@ -1,3 +1,10 @@
+; The row of a move's category, power and accuracy
+if DEF(ZH)
+DEF GREEN_MOVE EQU 14
+else
+DEF GREEN_MOVE EQU 13
+endc
+
 SummaryScreen_GreenPage:
 	ld a, SUMMARY_TILE_OAM_ITEM_TITLE
 	call SummaryScreen_UpdateTabTitle
@@ -60,15 +67,26 @@ SummaryScreen_GreenPage:
 	ret
 
 .PlaceItemText:
+if DEF(ZH)
+	call ZhSummary_BlankBottom
+	call .PrintItemDescription
+else
 	hlcoord 0, 13
 	lb bc, 5, 20
 	call ClearBox
+endc
 	ld a, [wTempMonItem]
 	ld [wCurItem], a
 	call .GetItemName
+if DEF(ZH)
+	hlcoord 1, 14
+	rst PlaceString
+	ret
+else
 	hlcoord 1, 13
 	rst PlaceString
 	call .PrintItemDescription
+endc
 
 .GetItemName:
 	ld de, .NoHeldItemString
@@ -82,8 +100,15 @@ SummaryScreen_GreenPage:
 	ld a, [wTempMonItem]
 	and a
 	ret z
+if DEF(ZH)
+	ld [wCurSpecies], a
+	call ZhSummary_StartDescription
+	farcall PrintItemDescription
+	jmp ZhSummary_EndDescription
+else
 	decoord 1, 15
 	farjp PrintItemDescription
+endc
 
 .GreenPalettes:
 INCLUDE "gfx/stats/green_page.pal"
@@ -112,6 +137,9 @@ INCLUDE "gfx/stats/green_page.pal"
 	ld de, wListMoves_MoveIndicesBuffer
 	ld bc, NUM_MOVES
 	rst CopyBytes
+if DEF(ZH)
+	call ZhSummary_Moves
+else
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
 	ld a, TILEMAP_WIDTH * 2
 	ld [wListMovesLineSpacing], a
@@ -120,6 +148,7 @@ INCLUDE "gfx/stats/green_page.pal"
 	ld a, TILEMAP_WIDTH * 2
 	ld [wListMovesLineSpacing], a
 	farcall ListMovePP
+endc
 
 for n, NUM_MOVES
 	ld a, [wTempMonMoves + n]
@@ -127,10 +156,18 @@ for n, NUM_MOVES
 	ret z
 	ld a, [wSummaryScreenTypes + 2 + n]
 	ld d, (2 + n) | 8
+if DEF(ZH)
+	lb bc, 136, 33 + n * 20
+else
 	lb bc, 72, 41 + n * 20
+endc
 	ld hl, wSummaryScreenOAMSprite04 + n * 4 * OBJ_SIZE
 	call SummaryScreen_PlaceTypeOBJ
+if DEF(ZH)
+	debgcoord 8, n * 2, wSummaryScreenWindowBuffer
+else
 	debgcoord 0, 1 + n * 2, wSummaryScreenWindowBuffer
+endc
 	call SummaryScreen_PlaceTypeBG
 endr
 	ret
@@ -165,9 +202,13 @@ endr
 	ld c, a
 	ld b, 58
 	call SummaryScreen_PlaceArrow
+if DEF(ZH)
+	call ZhSummary_BlankBottom
+else
 	hlcoord 0, 13
 	lb bc, 5, 20
 	call ClearBox
+endc
 	pop af
 	ld b, 0
 	ld c, a
@@ -175,7 +216,12 @@ endr
 	add hl, bc
 	ld a, [hl]
 	ld [wCurMove], a
-	hlcoord 4, 13
+if DEF(ZH)
+	call ZhSummary_StartDescription
+	farcall PrintMoveDesc
+	call ZhSummary_EndDescription
+endc
+	hlcoord 4, GREEN_MOVE
 	ld de, .String_PowAcc
 	rst PlaceString
 
@@ -203,14 +249,14 @@ endr
 
 	pop af ; get category back
 	add SUMMARY_TILE_CATEGORY_START
-	hlcoord 1, 13
+	hlcoord 1, GREEN_MOVE
 	ld [hli], a
 	inc a
 	ld [hl], a
 
 	ld hl, Moves + MOVE_POWER
 	call GetCurMoveProperty
-	hlcoord 3, 13
+	hlcoord 3, GREEN_MOVE
 	cp 2
 	jr c, .no_power
 	ld [wTextDecimalByte], a
@@ -225,7 +271,7 @@ endr
 .place_accuracy
 	ld hl, Moves + MOVE_ACC
 	call GetCurMoveProperty
-	hlcoord 8, 13
+	hlcoord 8, GREEN_MOVE
 	cp 255
 	jr z, .no_acc
 	ld [wTextDecimalByte], a
@@ -238,8 +284,12 @@ endr
 	rst PlaceString
 
 .description
+if DEF(ZH)
+	ret
+else
 	hlcoord 1, 15
 	farjp PrintMoveDesc
+endc
 
 .String_na:
 	db "---@"
@@ -431,4 +481,8 @@ SummaryScreen_UpdateGFX:
 	ld de, wShadowOAM
 	ld bc, wShadowOAMEnd - wShadowOAM
 	rst CopyBytes
+if DEF(ZH)
+	jmp ZhSummary_Send
+else
 	farjp HDMATransferTileMapToWRAMBank3
+endc
