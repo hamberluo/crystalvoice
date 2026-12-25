@@ -14,8 +14,18 @@ _LoadStandardMaybeOpaqueFont:
 	call LoadStandardFontPointer
 	ld d, h
 	ld e, l
+if DEF(ZH)
+	; the letters' tiles belong to the pool
+	ld hl, ('<ID>' - 'A') * TILE_1BPP_SIZE
+	add hl, de
+	ld d, h
+	ld e, l
+	ld hl, vTiles0 tile '<ID>'
+	lb bc, BANK(FontTiles), 114 - ('<ID>' - 'A')
+else
 	ld hl, vTiles0 tile 'A'
 	lb bc, BANK(FontTiles), 114
+endc
 	pop af
 	ldh [hRequestOpaque1bpp], a
 	push af
@@ -25,7 +35,12 @@ _LoadStandardMaybeOpaqueFont:
 	lb bc, BANK(FontCommon), 6
 	pop af
 	ldh [hRequestOpaque1bpp], a
+if DEF(ZH)
+	call GetMaybeOpaque1bpp
+	farjp ZhRedrawPool
+else
 	jmp GetMaybeOpaque1bpp
+endc
 
 LoadStandardFontPointer::
 	ld hl, .FontPointers

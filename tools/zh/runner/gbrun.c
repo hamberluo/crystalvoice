@@ -72,7 +72,7 @@ int main(int argc, char **argv) {
 	struct GB *gb = core->board;
 	reply(NULL, 0);
 
-	char line[256];
+	char line[16384];
 	while (fgets(line, sizeof line, stdin)) {
 		line[strcspn(line, "\n")] = 0;
 		char *arg[4] = { line, "", "", "" };
@@ -96,6 +96,10 @@ int main(int argc, char **argv) {
 				run(20);
 			}
 			reply(NULL, 0);
+		} else if (!strcmp(cmd, "hold")) {   // until the next press or hold
+			int id = button(arg[1]);
+			keys = id < 0 ? 0 : 1 << id;
+			reply(NULL, 0);
 		} else if (!strcmp(cmd, "shot")) {
 			reply(screen, sizeof screen);
 		} else if (!strcmp(cmd, "vram")) {
@@ -108,6 +112,14 @@ int main(int argc, char **argv) {
 			if (n < 1 || n > (int)sizeof buf) { fprintf(stderr, "bad length %d\n", n); return 1; }
 			for (int i = 0; i < n; i++) buf[i] = core->rawRead8(core, addr + i, bank);
 			reply(buf, n);
+		} else if (!strcmp(cmd, "write")) {   // ROM too
+			int bank = atoi(arg[1]), addr = atoi(arg[2]);
+			for (const char *p = arg[3]; p[0] && p[1]; p += 2) {
+				unsigned v;
+				sscanf(p, "%2x", &v);
+				core->rawWrite8(core, addr++, bank, v);
+			}
+			reply(NULL, 0);
 		} else if (!strcmp(cmd, "rombyte")) {   // through the cartridge's bank register, as the game does it
 			int old = gb->memory.currentBank;
 			core->busWrite8(core, 0x2000, atoi(arg[1]));

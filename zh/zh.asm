@@ -6,7 +6,9 @@ INCLUDE "zh/zh_charmap.inc"
 
 DEF ZH_FIRST_BANK EQU $80
 DEF ZH_GLYPH_BYTES EQU 24
-DEF ZH_BANK_GLYPHS EQU 5 * 128
+DEF ZH_BANK_PAGES EQU 5
+DEF ZH_BANK_GLYPHS EQU ZH_BANK_PAGES * 128
+DEF ZH_FIRST_CODE EQU $0a
 
 ; ZhFont: a glyph is 12 rows of 2 bytes, its pixels in the high 12 bits
 FOR n, (ZH_GLYPHS + ZH_BANK_GLYPHS - 1) / ZH_BANK_GLYPHS
@@ -21,6 +23,8 @@ ZhFont::
 	ENDC
 	INCBIN "zh/zh_font.bin", first * ZH_GLYPH_BYTES, count * ZH_GLYPH_BYTES
 ENDR
+
+INCLUDE "zh/render.asm"
 
 SECTION "Zh Probe High", ROMX
 	db $a5

@@ -1,0 +1,42 @@
+if DEF(ZH)
+
+SECTION "Zh State", WRAM0
+
+; Where the last character ended when it stopped in the middle of a tile, so the next one can go on from there.
+wZhNextCoord:: dw
+wZhHalfChar:: dw ; first byte 0: nothing to go on from
+wZhHalfTile:: db ; the tile it left at wZhNextCoord - 1
+wZhFreshTop:: db ; the half-empty tiles, if nothing else shows them; 0: must not be changed
+wZhFreshBottom:: db
+
+wZhKey:: ds 4
+wZhReuse:: db ; the tile to draw over instead of taking a new one, or 0
+wZhFresh:: db ; the tile ZhGetTile drew, or 0 if it was there already
+wZhOpaque:: db ; as hRequestOpaque1bpp when the font was loaded
+wZhPoolFail:: db ; how often the pool had no tile left
+
+
+SECTION "Zh Pool", WRAMX, BANK[2], ALIGN[8]
+
+; What each tile shows, indexed by tile id. The first byte is 0 for a free tile.
+; column 0 of a character: b | row, c,       0,  0      row: bit 7 set for the lower tile
+; column 2:                b | row, c & $7f, 0,  0
+; two sharing a tile:      b | row, c,       b2, c2
+; the same, half empty:    b | row, c,       $ff, 0
+; a letter:                1,       char,    0,  0
+wZhPool0:: ds $100
+wZhPool1:: ds $100
+wZhPool2:: ds $100
+wZhPool3:: ds $100
+wZhMark:: ds $100 ; tiles in use, for ZhCollect
+
+wZhTile:: ds TILE_1BPP_SIZE
+wZhGlyphs:: ; the two characters read last
+	ds 2 ; code
+	ds 24
+	ds 2
+	ds 24
+wZhGlyphSlot:: db ; which of them was used last
+wZhPoolNext:: db
+
+endc

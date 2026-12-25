@@ -1,6 +1,12 @@
 ClearSpeechBox::
+if DEF(ZH)
+	; the first line's characters start a row higher
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
+else
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
+endc
 ClearBox::
 ; Fill a c*b box at hl with blank tiles.
 	ld a, ' '
@@ -175,9 +181,30 @@ _PlaceString::
 	push hl
 	jr PlaceNextChar
 
+if DEF(ZH)
+ZhPlaceChar:
+	ld b, a
+	inc de
+	ld a, [de]
+	ld c, a
+	push de
+	farcall _ZhPlaceChar
+	pop de
+	call PrintLetterDelay
+	jr NextChar
+endc
+
 SpaceChar::
 	ld a, ' '
 _PlaceLiteralChar:
+if DEF(ZH)
+	cp 'A'
+	jr c, .got_tile
+	cp '<ID>'
+	jr nc, .got_tile
+	farcall ZhLetterTile
+.got_tile
+endc
 	ld [hli], a
 	call PrintLetterDelay
 NextChar::
@@ -191,6 +218,10 @@ PlaceNextChar::
 	jr nc, _PlaceSpecialChar
 	cp NGRAMS_START
 	jr nc, _PlaceNgramChar
+if DEF(ZH)
+	cp NUM_TEXT_COMMANDS
+	jr nc, ZhPlaceChar
+endc
 	dec de
 	jmp FinishString
 
@@ -429,6 +460,9 @@ PlaceCommandCharacter::
 	jmp NextChar
 
 TextCommand_PLURAL:
+if DEF(ZH)
+	ret
+else
 ; Pluralize the last word. Might perform edits on it (Candy -> Candies).
 	; If wItemQuantityChangeBuffer is 1, do nothing.
 	ld a, [wItemQuantityChangeBuffer]
@@ -491,6 +525,7 @@ TextCommand_PLURAL:
 	jr .check_match_loop
 
 INCLUDE "data/text/plural_table.asm"
+endc
 
 TextScroll::
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY

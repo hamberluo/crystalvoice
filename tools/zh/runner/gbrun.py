@@ -56,6 +56,10 @@ class Runner:
     def press(self, button, times=1):
         self._do("press", button, times)
 
+    def hold(self, button=""):
+        """Keeps a button down until the next press or hold; no button lets go."""
+        self._do("hold", button)
+
     def image(self):
         raw = self._do("shot")
         rgb = bytearray()
@@ -78,6 +82,13 @@ class Runner:
 
     def read(self, symbol, n=1):
         return self.read_at(*self.symbols[symbol], n)
+
+    def write_at(self, bank, addr, data):
+        """Changes RAM or this run's copy of the ROM."""
+        self._do("write", bank, addr, bytes(data).hex())
+
+    def write(self, symbol, data):
+        self.write_at(*self.symbols[symbol], data)
 
     def rom_byte(self, bank, addr):
         return self._do("rombyte", bank, addr)[0]
