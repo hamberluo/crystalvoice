@@ -86,17 +86,19 @@
 
 ## 训练家卡
 
-和图鉴一样独占主池（`ZH_SCREEN_CARD`）。STATUS、BADGES 标题和 IDNo. 是图片：任务 11。
+和图鉴一样独占主池（`ZH_SCREEN_CARD`）。STATUS、BADGES 标题和 IDNo. 是图片：保留英文。
 
 ## 仍是英文
 
-- 图鉴的属性图标、底部菜单（Info、Bio、Stats、Area）、SEL/START 提示、分布图上的地区名和 Area Unknown 是图片：任务 11。
+图片里的文字全部保留英文（2026-12-25 决定）：属性图标、异常状态、背包口袋名、能力页标签、图鉴底栏和按键提示、地区名、训练家卡标题、盒子、调台。这些位置只有一行 8px 高，放不下 12px 字；试做过 8px 中文，看不清。
 
-- 能力页面的标签（Exp.、Ability、Item、Move、Met、Egg）和 A INFO 是图片：任务 11。
+- 图鉴的属性图标、底部菜单（Info、Bio、Stats、Area）、SEL/START 提示、分布图上的地区名和 Area Unknown 是图片：保留英文。
+
+- 能力页面的标签（Exp.、Ability、Item、Move、Met、Egg）和 A INFO 是图片：保留英文。
 
 - 战斗中的捕虫大赛、狩猎区菜单（Ball、Bait、Rock）和联机对战结果：阶段 2。
 
-- 背包口袋标签、盒子里的 Party 和 SEL MENU 是图片：任务 11。
+- 背包口袋标签、盒子里的 Party 和 SEL MENU 是图片：保留英文。
 - 盒子默认名 `Box 1`：标题栏只有一行 8px 高，放不下 12px 汉字；存档里也存的是字母。
 - 起名键盘下方的 Shift、Del、End：同样只有一行高。
 - 邮件的书写画面：键盘和 Shift、Del、End 同起名画面。十种信纸已与英文版逐一对照，一致。
