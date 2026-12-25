@@ -10,17 +10,22 @@ used until someone looks at it and copies the hash `check` prints. `check` lists
 A text is a run of text macros up to its end or up to something else, such as text_asm. In the tables:
 {BR} next line, {CONT} scroll, {PARA} new page, {NEXT} and {NEXT1} two rows and one row down, {RAM:symbol},
 {NUM:symbol,bytes,digits}, {SOUND:sfx}, {WAIT}, {PAUSE}, {DAY}, {PLURAL}, and {PLAYER} for <PLAYER> and so on.
+A translation only needs {PARA}: lines are filled and broken between words by themselves. A {BR} forces a break;
+where the next word would still have fitted, `check` asks for a note that starts with "break".
 """
 import argparse
 import csv
 import fnmatch
+import functools
 import hashlib
+import logging
 import re
 import sys
 from collections import Counter
 from pathlib import Path
 
 import font
+import jieba
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPE = "zh/text/scope-stage1.txt"
@@ -35,6 +40,8 @@ ENDS = {"done": 0x52, "text_end": 0x53, "prompt": 0x54}
 BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x55}
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
 COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10}
+NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『("
+PARTICLES = set("的地得了着过们吗呢吧啊呀啦嘛哦")
 LAYOUT = {*BREAK_BYTES, "PLURAL"}
 
 LABEL = re.compile(r"^([A-Za-z_]\w*)::?|^(\.\w+):?")
@@ -190,11 +197,65 @@ def width(line):
 GAME_CHARS = font.game_chars()
 
 
+def pieces(line, words):
+    """What may not be broken: words, markers, and the particles and punctuation that have to stay with them."""
+    found = []
+    for part in re.split(r"(\{[^}]*\})", line):
+        if part.startswith("{"):
+            found.append(part)
+        elif part:
+            found += tokenizer(tuple(words)).cut(part, HMM=False)
+    result = []
+    for piece in found:
+        if result and (piece[0] in NOT_FIRST or piece in PARTICLES or result[-1][-1] in NOT_LAST):
+            result[-1] += piece
+        else:
+            result.append(piece)
+    return result
+
+
+@functools.cache
+def tokenizer(words):
+    jieba.setLogLevel(logging.WARNING)
+    t = jieba.Tokenizer()
+    for word in words:
+        t.add_word(word, 10 ** 7)
+    return t
+
+
+def layout(zh, words):
+    """The translation with every line filled. `words` (names, terms) are kept whole."""
+    pages = []
+    for page in zh.split("{PARA}"):
+        lines = []
+        for forced in re.split(r"\{(?:BR|CONT)\}", page):
+            line = ""
+            for piece in pieces(forced, words):
+                if line and width(line + piece) > ROW:
+                    lines.append(line)
+                    line = ""
+                line += piece
+            lines.append(line)
+        pages.append("".join(line + ("" if i == len(lines) - 1 else "{BR}" if i == 0 else "{CONT}")
+                             for i, line in enumerate(lines)))
+    return "{PARA}".join(pages)
+
+
+def in_box(en):
+    """Whether a text is for the speech box, not a layout of its own."""
+    return "{NEXT}" not in en and "{NEXT1}" not in en
+
+
+def glossary_words(root):
+    path = root / "zh/glossary.tsv"
+    return tuple(n for r in read_table(path) for n in r["zh"].split("/")) if path.exists() else ()
+
+
 def markers(value):
     return Counter(m for m, _ in TOKEN.findall(value) if m and m not in LAYOUT)
 
 
-def problems(text, row, terms, has_glyph):
+def problems(text, row, terms, words, has_glyph):
     zh = row["zh"]
     if not zh:
         yield "not translated"
@@ -204,7 +265,7 @@ def problems(text, row, terms, has_glyph):
     if markers(zh) != markers(text.en):
         yield f"markers differ: {sorted((markers(text.en) - markers(zh)).elements())} missing, " \
               f"{sorted((markers(zh) - markers(text.en)).elements())} added"
-    box = "{NEXT}" not in text.en and "{NEXT1}" not in text.en
+    box = in_box(text.en)
     for page in zh.split("{PARA}"):
         used = 1
         for mark in re.findall(r"\{(BR|CONT)\}", page):
@@ -214,7 +275,12 @@ def problems(text, row, terms, has_glyph):
                 yield "lines: {CONT} before the second line is used"
         if box and used > PAGE_LINES:
             yield f"lines: {used} on a page"
-    for line in re.split(r"\{(?:BR|CONT|PARA|NEXT|NEXT1)\}", zh):
+        forced = re.split(r"\{(?:BR|CONT)\}", page)
+        for line, rest in zip(forced, forced[1:]):
+            last = re.split(r"\{(?:BR|CONT)\}", layout(line, words))[-1]
+            if box and rest and not row["note"].startswith("break") and width(last + pieces(rest, words)[0]) <= ROW:
+                yield f"breaks early, there is room after: {last}"
+    for line in re.split(r"\{(?:BR|CONT|PARA|NEXT|NEXT1)\}", layout(zh, words) if box else zh):
         if width(line) > ROW:
             yield f"too wide: {width(line)} px of {ROW}: {line}"
     missing = sorted({c for m, c in TOKEN.findall(zh) if c and c not in GAME_CHARS and not has_glyph(c)})
@@ -229,12 +295,12 @@ def problems(text, row, terms, has_glyph):
 def check(root, scope):
     glossary = root / "zh/glossary.tsv"
     terms = [(r["en"], r["zh"].split("/")) for r in read_table(glossary)] if glossary.exists() else []
-    has_glyph, bad = font.glyph_test(), 0
+    words, has_glyph, bad = glossary_words(root), font.glyph_test(), 0
     for path, texts in in_scope(root, scope):
         file = table_path(root, path)
         rows = {r["key"]: r for r in read_table(file)} if file.exists() else {}
         for t in texts:
-            for problem in problems(t, rows.pop(t.key, {"zh": ""}), terms, has_glyph):
+            for problem in problems(t, rows.pop(t.key, {"zh": ""}), terms, words, has_glyph):
                 print(f"{t.key}: {problem}")
                 bad += 1
     return 1 if bad else 0
@@ -297,7 +363,7 @@ def inject(root, glyphs):
     Texts that are not translated, or whose English changed, stay English.
     """
     changed, asm, bank, room = {}, [], FIRST_BANK - 1, 0
-    base = root / "zh/text"
+    base, words = root / "zh/text", glossary_words(root)
     for file in sorted(base.rglob("*/*.tsv")):
         path = file.relative_to(base).with_suffix(".asm").as_posix()
         rows = {r["key"]: r for r in read_table(file)}
@@ -307,7 +373,8 @@ def inject(root, glyphs):
             row = rows.get(t.key)
             if not row or not row["zh"] or row["en_hash"] != t.hash:
                 continue
-            body, size = assemble(row["zh"], t.end, glyphs)
+            zh = layout(row["zh"], words) if in_box(t.en) else row["zh"]
+            body, size = assemble(zh, t.end, glyphs)
             if size > room:
                 bank, room = bank + 1, BANK_SIZE
                 asm.append(f'\nSECTION "Zh Text {bank:02x}", ROMX[$4000], BANK[${bank:02x}]\n')

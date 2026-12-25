@@ -33,7 +33,7 @@ Item:
 	done
 '''
 KEYS = ["maps/A.asm:Greeting#1", "maps/A.asm:Greeting.Local#1", "maps/A.asm:Item#1", "maps/A.asm:Item#2"]
-GOOD = ["你好，{PLAYER}！{BR}我是阿速。{PARA}你有{BR}¥{NUM:wMoney,3,7}！", "得到了", "{RAM:wStringBuffer1}。", "完了。"]
+GOOD = ["你好，{PLAYER}！我是阿速。{PARA}你有¥{NUM:wMoney,3,7}！", "得到了", "{RAM:wStringBuffer1}。", "完了。"]
 
 
 @pytest.fixture
@@ -84,13 +84,12 @@ def test_all_good(tree):
 
 @pytest.mark.parametrize("row, zh, problem", [
     (3, "", "not translated"),
-    (3, "一二三四五六七八九十甲乙丙", "wide"),
-    (0, "{PLAYER}{PLAYER}你好啊{BR}我是阿速。{PARA}你有¥{NUM:wMoney,3,7}！", "wide"),
-    (3, "完{BR}了{BR}。", "lines"),
+    (3, "ABCDEFGHIJKLMNOPQRS", "wide"),
+    (3, "完{BR}了{BR}吧", "lines"),
     (3, "完{CONT}了", "lines"),
     (3, "完\U0002A6D6", "font"),
-    (0, "你好！{BR}我是阿速。{PARA}你有{BR}¥{NUM:wMoney,3,7}！", "markers"),
-    (0, "你好，{PLAYER}！{BR}我是阿素。{PARA}你有{BR}¥{NUM:wMoney,3,7}！", "Falkner"),
+    (0, "你好！我是阿速。{PARA}你有¥{NUM:wMoney,3,7}！", "markers"),
+    (0, "你好，{PLAYER}！我是阿素。{PARA}你有¥{NUM:wMoney,3,7}！", "Falkner"),
     (3, "完{BROKEN}", "markers"),
 ])
 def test_each_mistake_is_found(tree, row, zh, problem):
@@ -102,6 +101,34 @@ def test_each_mistake_is_found(tree, row, zh, problem):
     lines = result.stdout.splitlines()
     assert lines and all(line.startswith(KEYS[row] + ":") for line in lines)
     assert any(problem in line for line in lines)
+
+
+@pytest.mark.parametrize("zh, lines", [
+    ("听说有人觉得，只要放电，就能击落飞行属性宝可梦的翅膀……",
+     "听说有人觉得，只要放电，{BR}就能击落飞行属性宝可梦的{CONT}翅膀……"),
+    ("一二三四五六七八九十甲，乙", None),  # the comma may not start a line
+    ("你应该去那些地方试试自己的身手。", "你应该去那些地方试试{BR}自己的身手。"),  # nor may a particle
+    ("你好。{PARA}你好。", "你好。{PARA}你好。"),
+    ("你好。{BR}你好。", "你好。{BR}你好。"),
+    ("{PLAYER}得到了{RAM:wStringBuffer1}！", "{PLAYER}得到了{BR}{RAM:wStringBuffer1}！"),
+])
+def test_layout(zh, lines):
+    got = text.layout(zh, ["宝可梦", "飞行属性"])
+    if lines:
+        assert got == lines
+    parts = got.replace("{CONT}", "{BR}").replace("{PARA}", "{BR}").split("{BR}")
+    assert all(text.width(part) <= text.ROW and part[0] not in "，。！？…" for part in parts)
+    assert "".join(parts) == zh.replace("{BR}", "").replace("{PARA}", "")
+
+
+def test_break_with_room_left_is_found(tree):
+    translate(tree, *GOOD[:3], "好了，{BR}完了。")
+    result = run(tree, "check")
+    assert result.returncode != 0 and f"{KEYS[3]}: breaks early" in result.stdout
+    rows = text.read_table(table(tree))
+    rows[3]["note"] = "break: a sign"
+    text.write_table(table(tree), rows)
+    assert run(tree, "check").returncode == 0
 
 
 def test_changed_source_is_stale(tree):
@@ -144,7 +171,7 @@ def test_game_shows_the_translation(rom_zh):
 
     rows = {r["key"].split(":")[1]: r for r in text.read_table(ROOT / "zh/text/maps/VioletGym.tsv")}
     zh = rows["FalknerIntroText#1"]["zh"]
-    first = zh.split("{")[0]
+    first = text.layout(zh, text.glossary_words(ROOT)).split("{")[0]
     far = at("FalknerIntroText", 4)
     assert far[0] == 8 and far[1] & 0x80
     bank, addr = far[3], (far[1] & 0x7F) << 8 | far[2]
