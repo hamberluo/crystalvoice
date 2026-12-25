@@ -1,5 +1,6 @@
 import hashlib
 import subprocess
+import sys
 from pathlib import Path
 
 from conftest import ROOT
@@ -17,7 +18,9 @@ def test_header(rom_zh):
 def test_high_banks(rom_zh):
     with Runner(rom_zh) as r:
         assert r.info() == {"rom_size": 0x400000, "mbc_type": 0x103}
-        assert [r.rom_byte(b, 0x4000) for b in (0x80, 0xFF)] == [0x5A, 0xA5]
+        glyph = (ROOT / "build/zh/zh/zh_font.bin").read_bytes()[:24]
+        assert bytes(r.rom_byte(0x80, 0x4000 + i) for i in range(24)) == glyph
+        assert r.rom_byte(0xFF, 0x4000) == 0xA5
 
 
 def test_english_rom_unchanged(rom_en):
@@ -37,7 +40,7 @@ def test_sram_layout_same(rom_en, rom_zh):
 
 def test_overlay(tmp_path):
     def overlay(check=True):
-        return subprocess.run(["python3", ROOT / "tools/zh/overlay.py", "--out", tmp_path / "o"], check=check,
+        return subprocess.run([sys.executable, ROOT / "tools/zh/overlay.py", "--out", tmp_path / "o"], check=check,
                               capture_output=True, text=True)
 
     overlay()

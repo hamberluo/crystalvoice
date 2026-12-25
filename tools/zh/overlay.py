@@ -4,7 +4,7 @@
 usage: overlay.py --out DIR
 Unchanged files keep their mtime (make rebuilds only what moved); build products in DIR are left alone. It never
 deletes: a file copied earlier that is gone from the source stops it, so a stale include cannot go unnoticed.
-DIR/.overlay lists what was copied.
+DIR/.overlay lists what was copied. The font is generated into DIR/zh from the characters the tables use.
 """
 import argparse
 import filecmp
@@ -13,6 +13,8 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+import font
 
 ROOT = Path(__file__).resolve().parents[2]
 SKIP = ("docs/", "tests/", "screenshots/", ".github/")
@@ -46,6 +48,10 @@ def main():
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(lambda name: mirror(ROOT / name, out / name), sorted(files)))
     manifest.write_text("".join(f"{name}\n" for name in sorted(files)))
+    try:
+        font.build(font.collect(ROOT / "zh/text"), out / "zh")
+    except font.MissingGlyph as error:
+        sys.exit(str(error))
 
 
 if __name__ == "__main__":

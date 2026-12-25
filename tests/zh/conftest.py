@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "tools/zh/runner"))
+sys.path[:0] = [str(ROOT / "tools/zh/runner"), str(ROOT / "tools/zh")]
 
 DATA = Path(__file__).with_name("data")
 BEDROOM = (24, 5)  # PLAYERS_HOUSE_2F

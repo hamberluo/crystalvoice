@@ -2,8 +2,25 @@
 
 if DEF(ZH)
 
-SECTION "Zh Probe Low", ROMX
-	db $5a
+INCLUDE "zh/zh_charmap.inc"
+
+DEF ZH_FIRST_BANK EQU $80
+DEF ZH_GLYPH_BYTES EQU 24
+DEF ZH_BANK_GLYPHS EQU 5 * 128
+
+; ZhFont: a glyph is 12 rows of 2 bytes, its pixels in the high 12 bits
+FOR n, (ZH_GLYPHS + ZH_BANK_GLYPHS - 1) / ZH_BANK_GLYPHS
+	SECTION "Zh Font {d:n}", ROMX[$4000], BANK[ZH_FIRST_BANK + n]
+	IF n == 0
+ZhFont::
+	ENDC
+	DEF first = n * ZH_BANK_GLYPHS
+	DEF count = ZH_GLYPHS - first
+	IF count > ZH_BANK_GLYPHS
+		DEF count = ZH_BANK_GLYPHS
+	ENDC
+	INCBIN "zh/zh_font.bin", first * ZH_GLYPH_BYTES, count * ZH_GLYPH_BYTES
+ENDR
 
 SECTION "Zh Probe High", ROMX
 	db $a5

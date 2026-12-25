@@ -126,9 +126,9 @@ pocket: crystal
 vc: $$(ROM_NAME).patch
 zh-rom: crystal
 
-# The Chinese version builds in its own copy of the tree.
+# The Chinese version builds in its own copy of the tree. Once: python3 -m venv .venv && .venv/bin/pip install -r tools/zh/requirements.txt
 zh:
-	python3 tools/zh/overlay.py --out build/zh
+	.venv/bin/python tools/zh/overlay.py --out build/zh
 	$(MAKE) -C build/zh zh-rom YEAR=$(YEAR)
 	cp $(foreach ext,gbc sym map,build/zh/$(NAME)-zh-$(VERSION).$(ext)) .
 
