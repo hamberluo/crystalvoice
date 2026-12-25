@@ -1,0 +1,1387 @@
+kind	en	zh	source	note
+mon	?000?	?000?	-	
+mon	?256?	?256?	-	
+mon	Bulbasaur	妙蛙种子	PokéAPI	
+mon	Ivysaur	妙蛙草	PokéAPI	
+mon	Venusaur	妙蛙花	PokéAPI	
+mon	Charmander	小火龙	PokéAPI	
+mon	Charmeleon	火恐龙	PokéAPI	
+mon	Charizard	喷火龙	PokéAPI	
+mon	Squirtle	杰尼龟	PokéAPI	
+mon	Wartortle	卡咪龟	PokéAPI	
+mon	Blastoise	水箭龟	PokéAPI	
+mon	Caterpie	绿毛虫	PokéAPI	
+mon	Metapod	铁甲蛹	PokéAPI	
+mon	Butterfree	巴大蝶	PokéAPI	
+mon	Weedle	独角虫	PokéAPI	
+mon	Kakuna	铁壳蛹	PokéAPI	
+mon	Beedrill	大针蜂	PokéAPI	
+mon	Pidgey	波波	PokéAPI	
+mon	Pidgeotto	比比鸟	PokéAPI	
+mon	Pidgeot	大比鸟	PokéAPI	
+mon	Rattata	小拉达	PokéAPI	
+mon	Raticate	拉达	PokéAPI	
+mon	Spearow	烈雀	PokéAPI	
+mon	Fearow	大嘴雀	PokéAPI	
+mon	Ekans	阿柏蛇	PokéAPI	
+mon	Arbok	阿柏怪	PokéAPI	
+mon	Pikachu	皮卡丘	PokéAPI	
+mon	Raichu	雷丘	PokéAPI	
+mon	Sandshrew	穿山鼠	PokéAPI	
+mon	Sandslash	穿山王	PokéAPI	
+mon	Nidoran♀	尼多兰	PokéAPI	
+mon	Nidorina	尼多娜	PokéAPI	
+mon	Nidoqueen	尼多后	PokéAPI	
+mon	Nidoran♂	尼多朗	PokéAPI	
+mon	Nidorino	尼多力诺	PokéAPI	
+mon	Nidoking	尼多王	PokéAPI	
+mon	Clefairy	皮皮	PokéAPI	
+mon	Clefable	皮可西	PokéAPI	
+mon	Vulpix	六尾	PokéAPI	
+mon	Ninetales	九尾	PokéAPI	
+mon	Jigglypuff	胖丁	PokéAPI	
+mon	Wigglytuff	胖可丁	PokéAPI	
+mon	Zubat	超音蝠	PokéAPI	
+mon	Golbat	大嘴蝠	PokéAPI	
+mon	Oddish	走路草	PokéAPI	
+mon	Gloom	臭臭花	PokéAPI	
+mon	Vileplume	霸王花	PokéAPI	
+mon	Paras	派拉斯	PokéAPI	
+mon	Parasect	派拉斯特	PokéAPI	
+mon	Venonat	毛球	PokéAPI	
+mon	Venomoth	摩鲁蛾	PokéAPI	
+mon	Diglett	地鼠	PokéAPI	
+mon	Dugtrio	三地鼠	PokéAPI	
+mon	Meowth	喵喵	PokéAPI	
+mon	Persian	猫老大	PokéAPI	
+mon	Psyduck	可达鸭	PokéAPI	
+mon	Golduck	哥达鸭	PokéAPI	
+mon	Mankey	猴怪	PokéAPI	
+mon	Primeape	火暴猴	PokéAPI	
+mon	Growlithe	卡蒂狗	PokéAPI	
+mon	Arcanine	风速狗	PokéAPI	
+mon	Poliwag	蚊香蝌蚪	PokéAPI	
+mon	Poliwhirl	蚊香君	PokéAPI	
+mon	Poliwrath	蚊香泳士	PokéAPI	
+mon	Abra	凯西	PokéAPI	
+mon	Kadabra	勇基拉	PokéAPI	
+mon	Alakazam	胡地	PokéAPI	
+mon	Machop	腕力	PokéAPI	
+mon	Machoke	豪力	PokéAPI	
+mon	Machamp	怪力	PokéAPI	
+mon	Bellsprout	喇叭芽	PokéAPI	
+mon	Weepinbell	口呆花	PokéAPI	
+mon	Victreebel	大食花	PokéAPI	
+mon	Tentacool	玛瑙水母	PokéAPI	
+mon	Tentacruel	毒刺水母	PokéAPI	
+mon	Geodude	小拳石	PokéAPI	
+mon	Graveler	隆隆石	PokéAPI	
+mon	Golem	隆隆岩	PokéAPI	
+mon	Ponyta	小火马	PokéAPI	
+mon	Rapidash	烈焰马	PokéAPI	
+mon	Slowpoke	呆呆兽	PokéAPI	
+mon	Slowbro	呆壳兽	PokéAPI	
+mon	Magnemite	小磁怪	PokéAPI	
+mon	Magneton	三合一磁怪	PokéAPI	
+mon	Farfetch'd	大葱鸭	PokéAPI	
+mon	Doduo	嘟嘟	PokéAPI	
+mon	Dodrio	嘟嘟利	PokéAPI	
+mon	Seel	小海狮	PokéAPI	
+mon	Dewgong	白海狮	PokéAPI	
+mon	Grimer	臭泥	PokéAPI	
+mon	Muk	臭臭泥	PokéAPI	
+mon	Shellder	大舌贝	PokéAPI	
+mon	Cloyster	刺甲贝	PokéAPI	
+mon	Gastly	鬼斯	PokéAPI	
+mon	Haunter	鬼斯通	PokéAPI	
+mon	Gengar	耿鬼	PokéAPI	
+mon	Onix	大岩蛇	PokéAPI	
+mon	Drowzee	催眠貘	PokéAPI	
+mon	Hypno	引梦貘人	PokéAPI	
+mon	Krabby	大钳蟹	PokéAPI	
+mon	Kingler	巨钳蟹	PokéAPI	
+mon	Voltorb	霹雳电球	PokéAPI	
+mon	Electrode	顽皮雷弹	PokéAPI	
+mon	Exeggcute	蛋蛋	PokéAPI	
+mon	Exeggutor	椰蛋树	PokéAPI	
+mon	Cubone	卡拉卡拉	PokéAPI	
+mon	Marowak	嘎啦嘎啦	PokéAPI	
+mon	Hitmonlee	飞腿郎	PokéAPI	
+mon	Hitmonchan	快拳郎	PokéAPI	
+mon	Lickitung	大舌头	PokéAPI	
+mon	Koffing	瓦斯弹	PokéAPI	
+mon	Weezing	双弹瓦斯	PokéAPI	
+mon	Rhyhorn	独角犀牛	PokéAPI	
+mon	Rhydon	钻角犀兽	PokéAPI	
+mon	Chansey	吉利蛋	PokéAPI	
+mon	Tangela	蔓藤怪	PokéAPI	
+mon	Kangaskhan	袋兽	PokéAPI	
+mon	Horsea	墨海马	PokéAPI	
+mon	Seadra	海刺龙	PokéAPI	
+mon	Goldeen	角金鱼	PokéAPI	
+mon	Seaking	金鱼王	PokéAPI	
+mon	Staryu	海星星	PokéAPI	
+mon	Starmie	宝石海星	PokéAPI	
+mon	Mr.Mime	魔墙人偶	PokéAPI	
+mon	Scyther	飞天螳螂	PokéAPI	
+mon	Jynx	迷唇姐	PokéAPI	
+mon	Electabuzz	电击兽	PokéAPI	
+mon	Magmar	鸭嘴火兽	PokéAPI	
+mon	Pinsir	凯罗斯	PokéAPI	
+mon	Tauros	肯泰罗	PokéAPI	
+mon	Magikarp	鲤鱼王	PokéAPI	
+mon	Gyarados	暴鲤龙	PokéAPI	
+mon	Lapras	拉普拉斯	PokéAPI	
+mon	Ditto	百变怪	PokéAPI	
+mon	Eevee	伊布	PokéAPI	
+mon	Vaporeon	水伊布	PokéAPI	
+mon	Jolteon	雷伊布	PokéAPI	
+mon	Flareon	火伊布	PokéAPI	
+mon	Porygon	多边兽	PokéAPI	
+mon	Omanyte	菊石兽	PokéAPI	
+mon	Omastar	多刺菊石兽	PokéAPI	
+mon	Kabuto	化石盔	PokéAPI	
+mon	Kabutops	镰刀盔	PokéAPI	
+mon	Aerodactyl	化石翼龙	PokéAPI	
+mon	Snorlax	卡比兽	PokéAPI	
+mon	Articuno	急冻鸟	PokéAPI	
+mon	Zapdos	闪电鸟	PokéAPI	
+mon	Moltres	火焰鸟	PokéAPI	
+mon	Dratini	迷你龙	PokéAPI	
+mon	Dragonair	哈克龙	PokéAPI	
+mon	Dragonite	快龙	PokéAPI	
+mon	Mewtwo	超梦	PokéAPI	
+mon	Mew	梦幻	PokéAPI	
+mon	Chikorita	菊草叶	PokéAPI	
+mon	Bayleef	月桂叶	PokéAPI	
+mon	Meganium	大竺葵	PokéAPI	
+mon	Cyndaquil	火球鼠	PokéAPI	
+mon	Quilava	火岩鼠	PokéAPI	
+mon	Typhlosion	火暴兽	PokéAPI	
+mon	Totodile	小锯鳄	PokéAPI	
+mon	Croconaw	蓝鳄	PokéAPI	
+mon	Feraligatr	大力鳄	PokéAPI	
+mon	Sentret	尾立	PokéAPI	
+mon	Furret	大尾立	PokéAPI	
+mon	Hoothoot	咕咕	PokéAPI	
+mon	Noctowl	猫头夜鹰	PokéAPI	
+mon	Ledyba	芭瓢虫	PokéAPI	
+mon	Ledian	安瓢虫	PokéAPI	
+mon	Spinarak	圆丝蛛	PokéAPI	
+mon	Ariados	阿利多斯	PokéAPI	
+mon	Crobat	叉字蝠	PokéAPI	
+mon	Chinchou	灯笼鱼	PokéAPI	
+mon	Lanturn	电灯怪	PokéAPI	
+mon	Pichu	皮丘	PokéAPI	
+mon	Cleffa	皮宝宝	PokéAPI	
+mon	Igglybuff	宝宝丁	PokéAPI	
+mon	Togepi	波克比	PokéAPI	
+mon	Togetic	波克基古	PokéAPI	
+mon	Natu	天然雀	PokéAPI	
+mon	Xatu	天然鸟	PokéAPI	
+mon	Mareep	咩利羊	PokéAPI	
+mon	Flaaffy	茸茸羊	PokéAPI	
+mon	Ampharos	电龙	PokéAPI	
+mon	Bellossom	美丽花	PokéAPI	
+mon	Marill	玛力露	PokéAPI	
+mon	Azumarill	玛力露丽	PokéAPI	
+mon	Sudowoodo	树才怪	PokéAPI	
+mon	Politoed	蚊香蛙皇	PokéAPI	
+mon	Hoppip	毽子草	PokéAPI	
+mon	Skiploom	毽子花	PokéAPI	
+mon	Jumpluff	毽子棉	PokéAPI	
+mon	Aipom	长尾怪手	PokéAPI	
+mon	Sunkern	向日种子	PokéAPI	
+mon	Sunflora	向日花怪	PokéAPI	
+mon	Yanma	蜻蜻蜓	PokéAPI	
+mon	Wooper	乌波	PokéAPI	
+mon	Quagsire	沼王	PokéAPI	
+mon	Espeon	太阳伊布	PokéAPI	
+mon	Umbreon	月亮伊布	PokéAPI	
+mon	Murkrow	黑暗鸦	PokéAPI	
+mon	Slowking	呆呆王	PokéAPI	
+mon	Misdreavus	梦妖	PokéAPI	
+mon	Unown	未知图腾	PokéAPI	
+mon	Wobbuffet	果然翁	PokéAPI	
+mon	Girafarig	麒麟奇	PokéAPI	
+mon	Pineco	榛果球	PokéAPI	
+mon	Forretress	佛烈托斯	PokéAPI	
+mon	Dunsparce	土龙弟弟	PokéAPI	
+mon	Gligar	天蝎	PokéAPI	
+mon	Steelix	大钢蛇	PokéAPI	
+mon	Snubbull	布鲁	PokéAPI	
+mon	Granbull	布鲁皇	PokéAPI	
+mon	Qwilfish	千针鱼	PokéAPI	
+mon	Scizor	巨钳螳螂	PokéAPI	
+mon	Shuckle	壶壶	PokéAPI	
+mon	Heracross	赫拉克罗斯	PokéAPI	
+mon	Sneasel	狃拉	PokéAPI	
+mon	Teddiursa	熊宝宝	PokéAPI	
+mon	Ursaring	圈圈熊	PokéAPI	
+mon	Slugma	熔岩虫	PokéAPI	
+mon	Magcargo	熔岩蜗牛	PokéAPI	
+mon	Swinub	小山猪	PokéAPI	
+mon	Piloswine	长毛猪	PokéAPI	
+mon	Corsola	太阳珊瑚	PokéAPI	
+mon	Remoraid	铁炮鱼	PokéAPI	
+mon	Octillery	章鱼桶	PokéAPI	
+mon	Delibird	信使鸟	PokéAPI	
+mon	Mantine	巨翅飞鱼	PokéAPI	
+mon	Skarmory	盔甲鸟	PokéAPI	
+mon	Houndour	戴鲁比	PokéAPI	
+mon	Houndoom	黑鲁加	PokéAPI	
+mon	Kingdra	刺龙王	PokéAPI	
+mon	Phanpy	小小象	PokéAPI	
+mon	Donphan	顿甲	PokéAPI	
+mon	Porygon2	多边兽2型	PokéAPI	
+mon	Stantler	惊角鹿	PokéAPI	
+mon	Smeargle	图图犬	PokéAPI	
+mon	Tyrogue	无畏小子	PokéAPI	
+mon	Hitmontop	战舞郎	PokéAPI	
+mon	Smoochum	迷唇娃	PokéAPI	
+mon	Elekid	电击怪	PokéAPI	
+mon	Magby	鸭嘴宝宝	PokéAPI	
+mon	Miltank	大奶罐	PokéAPI	
+mon	Blissey	幸福蛋	PokéAPI	
+mon	Raikou	雷公	PokéAPI	
+mon	Entei	炎帝	PokéAPI	
+mon	Suicune	水君	PokéAPI	
+mon	Larvitar	幼基拉斯	PokéAPI	
+mon	Pupitar	沙基拉斯	PokéAPI	
+mon	Tyranitar	班基拉斯	PokéAPI	
+mon	Lugia	洛奇亚	PokéAPI	
+mon	Ho-Oh	凤王	PokéAPI	
+mon	Celebi	时拉比	PokéAPI	
+mon	Azurill	露力丽	PokéAPI	
+mon	Wynaut	小果然	PokéAPI	
+mon	Ambipom	双尾怪手	PokéAPI	
+mon	Mismagius	梦妖魔	PokéAPI	
+mon	Honchkrow	乌鸦头头	PokéAPI	
+mon	Bonsly	盆才怪	PokéAPI	
+mon	Mime Jr.	魔尼尼	PokéAPI	
+mon	Happiny	小福蛋	PokéAPI	
+mon	Munchlax	小卡比兽	PokéAPI	
+mon	Mantyke	小球飞鱼	PokéAPI	
+mon	Weavile	玛狃拉	PokéAPI	
+mon	Magnezone	自爆磁怪	PokéAPI	
+mon	Lickilicky	大舌舔	PokéAPI	
+mon	Rhyperior	超甲狂犀	PokéAPI	
+mon	Tangrowth	巨蔓藤	PokéAPI	
+mon	Electivire	电击魔兽	PokéAPI	
+mon	Magmortar	鸭嘴炎兽	PokéAPI	
+mon	Togekiss	波克基斯	PokéAPI	
+mon	Yanmega	远古巨蜓	PokéAPI	
+mon	Leafeon	叶伊布	PokéAPI	
+mon	Glaceon	冰伊布	PokéAPI	
+mon	Gliscor	天蝎王	PokéAPI	
+mon	Mamoswine	象牙猪	PokéAPI	
+mon	Porygon-Z	多边兽乙型	PokéAPI	
+mon	Sylveon	仙子伊布	PokéAPI	
+mon	Perrserker	喵头目	PokéAPI	
+mon	Cursola	魔灵珊瑚	PokéAPI	
+mon	Sirfetch'd	葱游兵	PokéAPI	
+mon	Mr.Rime	踏冰人偶	PokéAPI	
+mon	Wyrdeer	诡角鹿	PokéAPI	
+mon	Kleavor	劈斧螳螂	PokéAPI	
+mon	Ursaluna	月月熊	PokéAPI	
+mon	Sneasler	大狃拉	PokéAPI	
+mon	Overqwil	万针鱼	PokéAPI	
+mon	Farigiraf	奇麒麟	PokéAPI	
+mon	Clodsire	土王	PokéAPI	
+mon	Annihilape	弃世猴	PokéAPI	
+mon	Egg	蛋	待核	
+mon	Dudunsparc	土龙节节	PokéAPI	
+move	Acrobatics	杂技	PokéAPI	
+move	Karate Chop	空手劈	PokéAPI	
+move	DoubleSlap	连环巴掌	PokéAPI	
+move	Aerial Ace	燕返	PokéAPI	
+move	Dragon Claw	龙爪	PokéAPI	
+move	Pay Day	聚宝功	PokéAPI	
+move	Fire Punch	火焰拳	PokéAPI	
+move	Ice Punch	冰冻拳	PokéAPI	
+move	ThunderPunch	雷电拳	PokéAPI	
+move	Scratch	抓	PokéAPI	
+move	X-Scissor	十字剪	PokéAPI	
+move	Night Slash	暗袭要害	PokéAPI	
+move	Air Slash	空气之刃	PokéAPI	
+move	Swords Dance	剑舞	PokéAPI	
+move	Cut	居合劈	PokéAPI	
+move	Gust	起风	PokéAPI	
+move	Wing Attack	翅膀攻击	PokéAPI	
+move	Sucker Punch	突袭	PokéAPI	
+move	Fly	飞翔	PokéAPI	
+move	DazzlinGleam	魔法闪耀	PokéAPI	
+move	Volt Switch	伏特替换	PokéAPI	
+move	Vine Whip	藤鞭	PokéAPI	
+move	Stomp	踩踏	PokéAPI	
+move	Double Kick	二连踢	PokéAPI	
+move	Flare Blitz	闪焰冲锋	PokéAPI	
+move	Stone Edge	尖石攻击	PokéAPI	
+move	Focus Blast	真气弹	PokéAPI	
+move	Toxic Spikes	毒菱	PokéAPI	
+move	Headbutt	头锤	PokéAPI	
+move	Horn Attack	角撞	PokéAPI	
+move	Trick	戏法	PokéAPI	
+move	Hex	祸不单行	PokéAPI	
+move	Tackle	撞击	PokéAPI	
+move	Body Slam	泰山压顶	PokéAPI	
+move	Wrap	紧束	PokéAPI	
+move	Take Down	猛撞	PokéAPI	
+move	Thrash	大闹一番	PokéAPI	
+move	Double-Edge	舍身冲撞	PokéAPI	
+move	Hail	冰雹	PokéAPI	
+move	Poison Sting	毒针	PokéAPI	
+move	U-turn	急速折返	PokéAPI	
+move	Pin Missile	飞弹针	PokéAPI	
+move	Leer	瞪眼	PokéAPI	
+move	Bite	咬住	PokéAPI	
+move	Growl	叫声	PokéAPI	
+move	Roar	吼叫	PokéAPI	
+move	Sing	唱歌	PokéAPI	
+move	Supersonic	超音波	PokéAPI	
+move	Sonic Boom	音爆	PokéAPI	
+move	Disable	定身法	PokéAPI	
+move	Acid	溶解液	PokéAPI	
+move	Ember	火花	PokéAPI	
+move	Flamethrower	喷射火焰	PokéAPI	
+move	Calm Mind	冥想	PokéAPI	
+move	Water Gun	水枪	PokéAPI	
+move	Hydro Pump	水炮	PokéAPI	
+move	Surf	冲浪	PokéAPI	
+move	Ice Beam	冰冻光束	PokéAPI	
+move	Blizzard	暴风雪	PokéAPI	
+move	Psybeam	幻象光线	PokéAPI	
+move	Bubble Beam	泡沫光线	PokéAPI	
+move	Aurora Beam	极光束	PokéAPI	
+move	Hyper Beam	破坏光线	PokéAPI	
+move	Peck	啄	PokéAPI	
+move	Drill Peck	啄钻	PokéAPI	
+move	Close Combat	近身战	PokéAPI	
+move	Low Kick	踢倒	PokéAPI	
+move	Counter	双倍奉还	PokéAPI	
+move	Seismic Toss	地球上投	PokéAPI	
+move	Strength	怪力	PokéAPI	
+move	Absorb	吸取	PokéAPI	
+move	Mega Drain	超级吸取	PokéAPI	
+move	Leech Seed	寄生种子	PokéAPI	
+move	Growth	生长	PokéAPI	
+move	Razor Leaf	飞叶快刀	PokéAPI	
+move	Solar Beam	日光束	PokéAPI	
+move	PoisonPowder	毒粉	PokéAPI	
+move	Stun Spore	麻痹粉	PokéAPI	
+move	Sleep Powder	催眠粉	PokéAPI	
+move	Petal Dance	花瓣舞	PokéAPI	
+move	String Shot	吐丝	PokéAPI	
+move	Dragon Rage	龙之怒	PokéAPI	
+move	Fire Spin	火焰旋涡	PokéAPI	
+move	ThunderShock	电击	PokéAPI	
+move	Thunderbolt	十万伏特	PokéAPI	
+move	Thunder Wave	电磁波	PokéAPI	
+move	Thunder	打雷	PokéAPI	
+move	Rock Throw	落石	PokéAPI	
+move	Earthquake	地震	PokéAPI	
+move	Avalanche	雪崩	PokéAPI	
+move	Dig	挖洞	PokéAPI	
+move	Toxic	剧毒	PokéAPI	
+move	Confusion	念力	PokéAPI	
+move	Psychic	精神强念	PokéAPI	
+move	Hypnosis	催眠术	PokéAPI	
+move	Hone Claws	磨爪	PokéAPI	
+move	Agility	高速移动	PokéAPI	
+move	Quick Attack	电光一闪	PokéAPI	
+move	Rage	愤怒	PokéAPI	
+move	Teleport	瞬间移动	PokéAPI	
+move	Night Shade	黑夜魔影	PokéAPI	
+move	Dragon Pulse	龙之波动	PokéAPI	
+move	Screech	刺耳声	PokéAPI	
+move	Double Team	影子分身	PokéAPI	
+move	Recover	自我再生	PokéAPI	
+move	Rock Blast	岩石爆击	PokéAPI	
+move	Minimize	变小	PokéAPI	
+move	Smokescreen	烟幕	PokéAPI	
+move	Confuse Ray	奇异之光	PokéAPI	
+move	Aqua Tail	水流尾	PokéAPI	
+move	Defense Curl	变圆	PokéAPI	
+move	Barrier	屏障	PokéAPI	
+move	Light Screen	光墙	PokéAPI	
+move	Haze	黑雾	PokéAPI	
+move	Reflect	反射壁	PokéAPI	
+move	Focus Energy	聚气	PokéAPI	
+move	Flash Cannon	加农光炮	PokéAPI	
+move	Metronome	挥指	PokéAPI	
+move	Scald	热水	PokéAPI	
+move	Trick Room	戏法空间	PokéAPI	
+move	Skill Swap	特性互换	PokéAPI	
+move	Lick	舌舔	PokéAPI	
+move	Gunk Shot	垃圾射击	PokéAPI	
+move	Venoshock	毒液冲击	PokéAPI	
+move	Earth Power	大地之力	PokéAPI	
+move	Fire Blast	大字爆炎	PokéAPI	
+move	Waterfall	攀瀑	PokéAPI	
+move	Icicle Crash	冰柱坠击	PokéAPI	
+move	Swift	高速星星	PokéAPI	
+move	Iron Head	铁头	PokéAPI	
+move	Icicle Spear	冰锥	PokéAPI	
+move	Bulldoze	重踏	PokéAPI	
+move	Amnesia	瞬间失忆	PokéAPI	
+move	Roost	羽栖	PokéAPI	
+move	Fresh Snack	新鲜点心	自译	
+move	Hi Jump Kick	飞膝踢	PokéAPI	
+move	Glare	大蛇瞪眼	PokéAPI	
+move	Dream Eater	食梦	PokéAPI	
+move	Poison Jab	毒击	PokéAPI	
+move	Bullet Punch	子弹拳	PokéAPI	
+move	Leech Life	汲取	PokéAPI	
+move	DrainingKiss	吸取之吻	PokéAPI	
+move	Brave Bird	勇鸟猛攻	PokéAPI	
+move	Transform	变身	PokéAPI	
+move	Water Pulse	水之波动	PokéAPI	
+move	Dizzy Punch	迷昏拳	PokéAPI	
+move	Spore	蘑菇孢子	PokéAPI	
+move	Flash	闪光	PokéAPI	
+move	Extrasensory	神通力	PokéAPI	
+move	Splash	跃起	PokéAPI	
+move	Dragon Dance	龙之舞	PokéAPI	
+move	Crabhammer	蟹钳锤	PokéAPI	
+move	Explosion	大爆炸	PokéAPI	
+move	Fury Strikes	连续乱击	自译	
+move	Bonemerang	骨头回力镖	PokéAPI	
+move	Rest	睡觉	PokéAPI	
+move	Rock Slide	岩崩	PokéAPI	
+move	Hyper Fang	终结门牙	PokéAPI	
+move	Bulk Up	健美	PokéAPI	
+move	Conversion	纹理	PokéAPI	
+move	Tri Attack	三重攻击	PokéAPI	
+move	Super Fang	愤怒门牙	PokéAPI	
+move	Slash	劈开	PokéAPI	
+move	Substitute	替身	PokéAPI	
+move	Giga Impact	终极冲击	PokéAPI	
+move	Sketch	写生	PokéAPI	
+move	Drain Punch	吸取拳	PokéAPI	
+move	Thief	小偷	PokéAPI	
+move	Will-O-Wisp	磷火	PokéAPI	
+move	Zen Headbutt	意念头锤	PokéAPI	
+move	Facade	硬撑	PokéAPI	
+move	Flame Charge	蓄能焰袭	PokéAPI	
+move	Hyper Voice	巨声	PokéAPI	
+move	Curse	咒术	PokéAPI	
+move	Gyro Ball	陀螺球	PokéAPI	
+move	Energy Ball	能量球	PokéAPI	
+move	Aeroblast	气旋攻击	PokéAPI	
+move	Seed Bomb	种子炸弹	PokéAPI	
+move	Reversal	绝处逢生	PokéAPI	
+move	Astonish	惊吓	PokéAPI	
+move	Ice Shard	冰砾	PokéAPI	
+move	Protect	守住	PokéAPI	
+move	Mach Punch	音速拳	PokéAPI	
+move	Scary Face	可怕面孔	PokéAPI	
+move	Feint Attack	出奇一击	PokéAPI	
+move	Sweet Kiss	天使之吻	PokéAPI	
+move	Belly Drum	腹鼓	PokéAPI	
+move	Sludge Bomb	污泥炸弹	PokéAPI	
+move	Mud-Slap	掷泥	PokéAPI	
+move	Octazooka	章鱼桶炮	PokéAPI	
+move	Spikes	撒菱	PokéAPI	
+move	Zap Cannon	电磁炮	PokéAPI	
+move	Foresight	识破	PokéAPI	
+move	Destiny Bond	同命	PokéAPI	
+move	Perish Song	终焉之歌	PokéAPI	
+move	Icy Wind	冰冻之风	PokéAPI	
+move	Power Gem	力量宝石	PokéAPI	
+move	Wild Charge	疯狂伏特	PokéAPI	
+move	Power Whip	强力鞭打	PokéAPI	
+move	Outrage	逆鳞	PokéAPI	
+move	Sandstorm	沙暴	PokéAPI	
+move	Giga Drain	终极吸取	PokéAPI	
+move	Endure	挺住	PokéAPI	
+move	Charm	撒娇	PokéAPI	
+move	Rollout	滚动	PokéAPI	
+move	False Swipe	点到为止	PokéAPI	
+move	Swagger	虚张声势	PokéAPI	
+move	Shell Smash	破壳	PokéAPI	
+move	Spark	电光	PokéAPI	
+move	Bug Bite	虫咬	PokéAPI	
+move	Steel Wing	钢翼	PokéAPI	
+move	Mean Look	黑色目光	PokéAPI	
+move	Attract	迷人	PokéAPI	
+move	Sleep Talk	梦话	PokéAPI	
+move	Heal Bell	治愈铃声	PokéAPI	
+move	Return	报恩	PokéAPI	
+move	Psystrike	精神击破	PokéAPI	
+move	Bug Buzz	虫鸣	PokéAPI	
+move	Safeguard	神秘守护	PokéAPI	
+move	Pain Split	分担痛楚	PokéAPI	
+move	Sacred Fire	神圣之火	PokéAPI	
+move	Magnitude	震级	PokéAPI	
+move	DynamicPunch	爆裂拳	PokéAPI	
+move	Megahorn	超级角击	PokéAPI	
+move	DragonBreath	龙息	PokéAPI	
+move	Baton Pass	接棒	PokéAPI	
+move	Encore	再来一次	PokéAPI	
+move	Pursuit	追打	PokéAPI	
+move	Rapid Spin	高速旋转	PokéAPI	
+move	Shadow Claw	暗影爪	PokéAPI	
+move	Iron Tail	铁尾	PokéAPI	
+move	Metal Claw	金属爪	PokéAPI	
+move	Aura Sphere	波导弹	PokéAPI	
+move	HealingLight	治愈之光	自译	
+move	Hurricane	暴风	PokéAPI	
+move	Knock Off	拍落	PokéAPI	
+move	Hidden Power	觉醒力量	PokéAPI	
+move	Cross Chop	十字劈	PokéAPI	
+move	Aqua Jet	水流喷射	PokéAPI	
+move	Rain Dance	求雨	PokéAPI	
+move	Sunny Day	大晴天	PokéAPI	
+move	Crunch	咬碎	PokéAPI	
+move	Mirror Coat	镜面反射	PokéAPI	
+move	Nasty Plot	诡计	PokéAPI	
+move	ExtremeSpeed	神速	PokéAPI	
+move	AncientPower	原始之力	PokéAPI	
+move	Shadow Ball	暗影球	PokéAPI	
+move	Future Sight	预知未来	PokéAPI	
+move	Rock Smash	碎岩	PokéAPI	
+move	Brick Break	劈瓦	PokéAPI	
+move	Whirlpool	潮旋	PokéAPI	
+move	Dark Pulse	恶之波动	PokéAPI	
+move	Moonblast	月亮之力	PokéAPI	
+move	Play Rough	嬉闹	PokéAPI	
+move	Disarm Voice	魅惑之声	PokéAPI	
+move	Struggle	挣扎	PokéAPI	
+item	Park Ball	公园球	PokéAPI	
+item	Poké Ball	精灵球	PokéAPI	
+item	Great Ball	超级球	PokéAPI	
+item	Ultra Ball	高级球	PokéAPI	
+item	Master Ball	大师球	PokéAPI	
+item	Safari Ball	狩猎球	PokéAPI	
+item	Level Ball	等级球	PokéAPI	
+item	Lure Ball	诱饵球	PokéAPI	
+item	Moon Ball	月亮球	PokéAPI	
+item	Friend Ball	友友球	PokéAPI	
+item	Fast Ball	速度球	PokéAPI	
+item	Heavy Ball	沉重球	PokéAPI	
+item	Love Ball	甜蜜球	PokéAPI	
+item	Repeat Ball	重复球	PokéAPI	
+item	Timer Ball	计时球	PokéAPI	
+item	Nest Ball	巢穴球	PokéAPI	
+item	Net Ball	捕网球	PokéAPI	
+item	Dive Ball	潜水球	PokéAPI	
+item	Luxury Ball	豪华球	PokéAPI	
+item	Heal Ball	治愈球	PokéAPI	
+item	Quick Ball	先机球	PokéAPI	
+item	Dusk Ball	黑暗球	PokéAPI	
+item	Dream Ball	梦境球	PokéAPI	
+item	Premier Ball	纪念球	PokéAPI	
+item	Cherish Ball	贵重球	PokéAPI	
+item	Potion	伤药	PokéAPI	
+item	Super Potion	好伤药	PokéAPI	
+item	Hyper Potion	厉害伤药	PokéAPI	
+item	Max Potion	全满药	PokéAPI	
+item	Antidote	解毒药	PokéAPI	
+item	Burn Heal	灼伤药	PokéAPI	
+item	ParalyzeHeal	解麻药	PokéAPI	
+item	Awakening	解眠药	PokéAPI	
+item	Ice Heal	解冻药	PokéAPI	
+item	Full Heal	万灵药	PokéAPI	
+item	Full Restore	全复药	PokéAPI	
+item	Revive	活力碎片	PokéAPI	
+item	Max Revive	活力块	PokéAPI	
+item	Ether	PP单项小补剂	PokéAPI	
+item	Max Ether	PP单项全补剂	PokéAPI	
+item	Elixir	PP多项小补剂	PokéAPI	
+item	Max Elixir	PP多项全补剂	PokéAPI	
+item	HP Up	HP增强剂	PokéAPI	
+item	Protein	攻击增强剂	PokéAPI	
+item	Iron	防御增强剂	PokéAPI	
+item	Carbos	速度增强剂	PokéAPI	
+item	Calcium	特攻增强剂	PokéAPI	
+item	Zinc	特防增强剂	PokéAPI	
+item	Rare Candy	神奇糖果	PokéAPI	
+item	PP Up	PP提升剂	PokéAPI	
+item	PP Max	PP极限提升剂	PokéAPI	
+item	Fresh Water	美味之水	PokéAPI	
+item	Soda Pop	劲爽汽水	PokéAPI	
+item	Lemonade	果汁牛奶	PokéAPI	
+item	Moomoo Milk	哞哞鲜奶	PokéAPI	
+item	RageCandyBar	愤怒馒头	PokéAPI	
+item	Cake of Rage	愤怒馒头	PokéAPI	
+item	PewterCrunch	深灰米果	PokéAPI	
+item	EnergyPowder	元气粉	PokéAPI	
+item	Energy Root	元气根	PokéAPI	
+item	Heal Powder	万能粉	PokéAPI	
+item	Revival Herb	复活草	PokéAPI	
+item	Sacred Ash	圣灰	PokéAPI	
+item	Cheri Berry	樱子果	PokéAPI	
+item	Chesto Berry	零余果	PokéAPI	
+item	Pecha Berry	桃桃果	PokéAPI	
+item	Rawst Berry	莓莓果	PokéAPI	
+item	Aspear Berry	利木果	PokéAPI	
+item	Leppa Berry	苹野果	PokéAPI	
+item	Oran Berry	橙橙果	PokéAPI	
+item	Persim Berry	柿仔果	PokéAPI	
+item	Lum Berry	木子果	PokéAPI	
+item	Sitrus Berry	文柚果	PokéAPI	
+item	Figy Berry	勿花果	PokéAPI	
+item	Pomeg Berry	榴石果	PokéAPI	
+item	Kelpsy Berry	藻根果	PokéAPI	
+item	Qualot Berry	比巴果	PokéAPI	
+item	Hondew Berry	哈密果	PokéAPI	
+item	Grepa Berry	萄葡果	PokéAPI	
+item	Tamato Berry	茄番果	PokéAPI	
+item	Liechi Berry	枝荔果	PokéAPI	
+item	Ganlon Berry	龙睛果	PokéAPI	
+item	Salac Berry	沙鳞果	PokéAPI	
+item	Petaya Berry	龙火果	PokéAPI	
+item	Apicot Berry	杏仔果	PokéAPI	
+item	Lansat Berry	兰萨果	PokéAPI	
+item	Starf Berry	星桃果	PokéAPI	
+item	Enigma Berry	谜芝果	PokéAPI	
+item	Custap Berry	释陀果	PokéAPI	
+item	Jaboca Berry	嘉珍果	PokéAPI	
+item	Rowap Berry	雾莲果	PokéAPI	
+item	Kee Berry	亚开果	PokéAPI	
+item	MarangaBerry	香罗果	PokéAPI	
+item	Berry Juice	树果汁	PokéAPI	
+item	Repel	除虫喷雾	PokéAPI	
+item	Super Repel	白银喷雾	PokéAPI	
+item	Max Repel	黄金喷雾	PokéAPI	
+item	Escape Rope	离洞绳	PokéAPI	
+item	Poké Doll	皮皮玩偶	PokéAPI	
+item	Mulch	肥料	自译	
+item	Honey	甜甜蜜	PokéAPI	
+item	Sweet Honey	甜甜蜜	PokéAPI	
+item	X Attack	力量强化	PokéAPI	
+item	X Defend	防御强化	PokéAPI	
+item	X Speed	速度强化	PokéAPI	
+item	X Sp.Atk	特攻强化	PokéAPI	
+item	X Sp.Def	特防强化	PokéAPI	
+item	X Accuracy	命中强化	PokéAPI	
+item	Dire Hit	要害攻击	PokéAPI	
+item	Guard Spec.	能力防守	PokéAPI	
+item	Guard Stats	能力防守	PokéAPI	
+item	Ability Cap	特性胶囊	PokéAPI	
+item	AbilityPatch	特性膏药	PokéAPI	
+item	Leaf Stone	叶之石	PokéAPI	
+item	Fire Stone	火之石	PokéAPI	
+item	Water Stone	水之石	PokéAPI	
+item	ThunderStone	雷之石	PokéAPI	
+item	Ice Stone	冰之石	PokéAPI	
+item	Moon Stone	月之石	PokéAPI	
+item	Sun Stone	日之石	PokéAPI	
+item	Dusk Stone	暗之石	PokéAPI	
+item	Shiny Stone	光之石	PokéAPI	
+item	Everstone	不变之石	PokéAPI	
+item	Exp.Share	学习装置	PokéAPI	
+item	Silk Scarf	丝绸围巾	PokéAPI	
+item	Black Belt	黑带	PokéAPI	
+item	Sharp Beak	锐利鸟嘴	PokéAPI	
+item	Poison Barb	毒针	PokéAPI	
+item	Soft Sand	柔软沙子	PokéAPI	
+item	Hard Stone	硬石头	PokéAPI	
+item	SilverPowder	银粉	PokéAPI	
+item	Spell Tag	咒术之符	PokéAPI	
+item	Metal Coat	金属膜	PokéAPI	
+item	Charcoal	木炭	PokéAPI	
+item	Mystic Water	神秘水滴	PokéAPI	
+item	Miracle Seed	奇迹种子	PokéAPI	
+item	Magnet	磁铁	PokéAPI	
+item	TwistedSpoon	弯曲的汤匙	PokéAPI	
+item	NeverMeltIce	不融冰	PokéAPI	
+item	Dragon Fang	龙之牙	PokéAPI	
+item	BlackGlasses	黑色眼镜	PokéAPI	
+item	FairyFeather	妖精之羽	PokéAPI	
+item	Berserk Gene	破坏基因	待核	
+item	BrightPowder	光粉	PokéAPI	
+item	Quick Claw	先制之爪	PokéAPI	
+item	King's Rock	王者之证	PokéAPI	
+item	Amulet Coin	护符金币	PokéAPI	
+item	Cleanse Tag	洁净之符	PokéAPI	
+item	Smoke Ball	烟雾球	PokéAPI	
+item	Focus Band	气势头带	PokéAPI	
+item	Lucky Egg	幸运蛋	PokéAPI	
+item	Leftovers	吃剩的东西	PokéAPI	
+item	Soothe Bell	安抚之铃	PokéAPI	
+item	Shell Bell	贝壳之铃	PokéAPI	
+item	Muscle Band	力量头带	PokéAPI	
+item	Wise Glasses	博识眼镜	PokéAPI	
+item	Expert Belt	达人带	PokéAPI	
+item	Light Clay	光之黏土	PokéAPI	
+item	Life Orb	生命宝珠	PokéAPI	
+item	Focus Sash	气势披带	PokéAPI	
+item	Metronome	节拍器	PokéAPI	
+item	Iron Ball	黑色铁球	PokéAPI	
+item	Lagging Tail	后攻之尾	PokéAPI	
+item	Destiny Knot	红线	PokéAPI	
+item	Grip Claw	紧缠钩爪	PokéAPI	
+item	Shed Shell	美丽空壳	PokéAPI	
+item	Big Root	大根茎	PokéAPI	
+item	Eviolite	进化奇石	PokéAPI	
+item	Rocky Helmet	凸凸头盔	PokéAPI	
+item	Air Balloon	气球	PokéAPI	
+item	Red Card	红牌	PokéAPI	
+item	Binding Band	紧绑束带	PokéAPI	
+item	Eject Button	逃脱按键	PokéAPI	
+item	Weak Policy	弱点保险	PokéAPI	
+item	Assault Vest	突击背心	PokéAPI	
+item	Safe Goggles	防尘护目镜	PokéAPI	
+item	Protect Pads	部位护具	PokéAPI	
+item	Throat Spray	爽喉喷雾	PokéAPI	
+item	Eject Pack	避难背包	PokéAPI	
+item	Heavy Boots	厚底靴	PokéAPI	
+item	BlundrPolicy	打空保险	PokéAPI	
+item	Room Service	客房服务	PokéAPI	
+item	Clear Amulet	清净坠饰	PokéAPI	
+item	Mirror Herb	模仿香草	PokéAPI	
+item	PunchinGlove	拳击手套	PokéAPI	
+item	Covert Cloak	密探斗篷	PokéAPI	
+item	Loaded Dice	机变骰子	PokéAPI	
+item	Light Ball	电气球	PokéAPI	
+item	Leek	大葱	PokéAPI	
+item	Thick Club	粗骨头	PokéAPI	
+item	Lucky Punch	吉利拳	PokéAPI	
+item	Metal Powder	金属粉	PokéAPI	
+item	Quick Powder	速度粉	PokéAPI	
+item	Armor Suit	铠甲	自译	
+item	Scope Lens	焦点镜	PokéAPI	
+item	Wide Lens	广角镜	PokéAPI	
+item	Zoom Lens	对焦镜	PokéAPI	
+item	Mental Herb	心灵香草	PokéAPI	
+item	Power Herb	强力香草	PokéAPI	
+item	White Herb	白色香草	PokéAPI	
+item	Damp Rock	潮湿岩石	PokéAPI	
+item	Heat Rock	炽热岩石	PokéAPI	
+item	Smooth Rock	沙沙岩石	PokéAPI	
+item	Icy Rock	冰冷岩石	PokéAPI	
+item	Choice Band	讲究头带	PokéAPI	
+item	Choice Scarf	讲究围巾	PokéAPI	
+item	Choice Specs	讲究眼镜	PokéAPI	
+item	Flame Orb	火焰宝珠	PokéAPI	
+item	Toxic Orb	剧毒宝珠	PokéAPI	
+item	Black Sludge	黑色污泥	PokéAPI	
+item	Macho Brace	强制锻炼器	PokéAPI	
+item	Power Weight	力量负重	PokéAPI	
+item	Power Bracer	力量护腕	PokéAPI	
+item	Power Belt	力量腰带	PokéAPI	
+item	Power Lens	力量镜	PokéAPI	
+item	Power Band	力量束带	PokéAPI	
+item	Power Anklet	力量护踝	PokéAPI	
+item	Dragon Scale	龙之鳞片	PokéAPI	
+item	Upgrade	升级数据	PokéAPI	
+item	Dubious Disc	可疑补丁	PokéAPI	
+item	Protector	护具	PokéAPI	
+item	Electirizer	电力增幅器	PokéAPI	
+item	Magmarizer	熔岩增幅器	PokéAPI	
+item	Razor Fang	锐利之牙	PokéAPI	
+item	Razor Claw	锐利之爪	PokéAPI	
+item	Oval Stone	浑圆之石	PokéAPI	
+item	Odd Souvenir	神秘摆设	PokéAPI	
+item	Linking Cord	联系绳	PokéAPI	
+item	Silver Leaf	银色叶子	PokéAPI	
+item	Gold Leaf	金色叶子	PokéAPI	
+item	Mint Leaf	薄荷叶	自译	
+item	Bottle Cap	银色王冠	PokéAPI	
+item	Nugget	金珠	PokéAPI	
+item	Big Nugget	巨大金珠	PokéAPI	
+item	TinyMushroom	小蘑菇	PokéAPI	
+item	Big Mushroom	大蘑菇	PokéAPI	
+item	BalmMushroom	芳香蘑菇	PokéAPI	
+item	Pearl	珍珠	PokéAPI	
+item	Big Pearl	大珍珠	PokéAPI	
+item	Pearl String	丸子珍珠	PokéAPI	
+item	Stardust	星星沙子	PokéAPI	
+item	Star Piece	星星碎片	PokéAPI	
+item	Brick Piece	砖块碎片	自译	
+item	Rare Bone	贵重骨头	PokéAPI	
+item	SlowpokeTail	美味尾巴	PokéAPI	
+item	Helix Fossil	贝壳化石	PokéAPI	
+item	Dome Fossil	甲壳化石	PokéAPI	
+item	Old Amber	秘密琥珀	PokéAPI	
+item	Flower Mail	花朵邮件	自译	
+item	Surf Mail	冲浪邮件	自译	
+item	LiteBlueMail	浅蓝邮件	自译	
+item	PortraitMail	肖像邮件	自译	
+item	Lovely Mail	爱心邮件	自译	
+item	Eon Mail	伊布邮件	自译	
+item	Morph Mail	变身邮件	自译	
+item	BlueSky Mail	蓝天邮件	自译	
+item	Music Mail	音乐邮件	自译	
+item	Mirage Mail	幻影邮件	自译	
+item	Cancel	取消	自译	
+item	Bicycle	自行车	待核	
+item	Old Rod	破旧钓竿	PokéAPI	
+item	Good Rod	好钓竿	PokéAPI	
+item	Super Rod	厉害钓竿	PokéAPI	
+item	Itemfinder	探宝器	PokéAPI	
+item	Coin Case	代币盒	PokéAPI	
+item	Apricorn Box	球果盒	PokéAPI	
+item	Wing Case	羽毛盒	自译	
+item	Candy Jar	糖果罐	PokéAPI	
+item	Type Chart	属性相克表	自译	
+item	GBC Sounds	GBC播放器	自译	
+item	Blue Card	蓝卡	PokéAPI	
+item	SquirtBottle	杰尼龟喷壶	PokéAPI	
+item	SilphScope2	西尔佛检视镜	PokéAPI	
+item	Mystery Egg	神奇蛋	PokéAPI	
+item	SecretPotion	秘传之药	PokéAPI	
+item	Go-Goggles	GOGO护目镜	PokéAPI	
+item	Red Scale	红色鳞片	PokéAPI	
+item	Card Key	钥匙卡	PokéAPI	
+item	Basement Key	地下钥匙	PokéAPI	
+item	Lost Item	遗失物	PokéAPI	
+item	Machine Part	机械零件	PokéAPI	
+item	Rainbow Wing	虹色之羽	PokéAPI	
+item	Silver Wing	银色之羽	PokéAPI	
+item	Clear Bell	透明铃铛	PokéAPI	
+item	GS Ball	GS球	待核	
+item	S.S.Ticket	船票	PokéAPI	
+item	Pass	磁浮自由票	自译	官方“磁浮列车自由票”放不下
+item	OrangeTicket	橘子船票	自译	
+item	MysticTicket	神秘船票	待核	
+item	Old Sea Map	古航海图	待核	
+item	Lift Key	电梯钥匙	PokéAPI	
+item	Harsh Lure	苦味诱饵	自译	
+item	Potent Lure	强力诱饵	自译	
+item	Malign Lure	恶意诱饵	自译	
+item	Shiny Charm	闪耀护符	PokéAPI	
+item	Oval Charm	圆形护符	PokéAPI	
+item	Catch Charm	捕获护符	自译	
+item	#dex	宝可梦图鉴	待核	
+item	Map Card	地图卡	待核	
+item	Radio Card	收音机卡	待核	
+item	Expn.Card	扩充卡	待核	
+item	#gear	宝可装置	待核	
+item	Red Apricorn	红球果	PokéAPI	
+item	Blu Apricorn	蓝球果	PokéAPI	
+item	Ylw Apricorn	黄球果	PokéAPI	
+item	Grn Apricorn	绿球果	PokéAPI	
+item	Wht Apricorn	白球果	PokéAPI	
+item	Blk Apricorn	黑球果	PokéAPI	
+item	Pnk Apricorn	粉球果	PokéAPI	
+item	Health Wing	体力之羽	待核	
+item	Muscle Wing	肌力之羽	待核	
+item	Resist Wing	抵抗之羽	待核	
+item	Swift Wing	瞬发之羽	待核	
+item	Genius Wing	智力之羽	待核	
+item	Clever Wing	精神之羽	待核	
+item	Exp.Candy XS	经验糖果XS	PokéAPI	
+item	Exp.Candy S	经验糖果S	PokéAPI	
+item	Exp.Candy M	经验糖果M	PokéAPI	
+item	Exp.Candy L	经验糖果L	PokéAPI	
+item	Exp.Candy XL	经验糖果XL	PokéAPI	
+ability	---	---	-	
+ability	Stench	恶臭	PokéAPI	
+ability	Drizzle	降雨	PokéAPI	
+ability	Speed Boost	加速	PokéAPI	
+ability	Battle Armor	战斗盔甲	PokéAPI	
+ability	Sturdy	结实	PokéAPI	
+ability	Damp	湿气	PokéAPI	
+ability	Limber	柔软	PokéAPI	
+ability	Sand Veil	沙隐	PokéAPI	
+ability	Static	静电	PokéAPI	
+ability	Volt Absorb	蓄电	PokéAPI	
+ability	Water Absorb	储水	PokéAPI	
+ability	Oblivious	迟钝	PokéAPI	
+ability	Cloud Nine	无关天气	PokéAPI	
+ability	Compound Eyes	复眼	PokéAPI	
+ability	Insomnia	不眠	PokéAPI	
+ability	Immunity	免疫	PokéAPI	
+ability	Flash Fire	引火	PokéAPI	
+ability	Shield Dust	鳞粉	PokéAPI	
+ability	Own Tempo	我行我素	PokéAPI	
+ability	Suction Cups	吸盘	PokéAPI	
+ability	Intimidate	威吓	PokéAPI	
+ability	Shadow Tag	踩影	PokéAPI	
+ability	Levitate	飘浮	PokéAPI	
+ability	Effect Spore	孢子	PokéAPI	
+ability	Synchronize	同步	PokéAPI	
+ability	Clear Body	恒净之躯	PokéAPI	
+ability	Natural Cure	自然回复	PokéAPI	
+ability	Lightning Rod	避雷针	PokéAPI	
+ability	Serene Grace	天恩	PokéAPI	
+ability	Swift Swim	悠游自如	PokéAPI	
+ability	Chlorophyll	叶绿素	PokéAPI	
+ability	Illuminate	发光	PokéAPI	
+ability	Trace	复制	PokéAPI	
+ability	Huge Power	大力士	PokéAPI	
+ability	Poison Point	毒刺	PokéAPI	
+ability	Inner Focus	精神力	PokéAPI	
+ability	Magma Armor	熔岩铠甲	PokéAPI	
+ability	Water Veil	水幕	PokéAPI	
+ability	Magnet Pull	磁力	PokéAPI	
+ability	Soundproof	隔音	PokéAPI	
+ability	Rain Dish	雨盘	PokéAPI	
+ability	Sand Stream	扬沙	PokéAPI	
+ability	Pressure	压迫感	PokéAPI	
+ability	Thick Fat	厚脂肪	PokéAPI	
+ability	Early Bird	早起	PokéAPI	
+ability	Flame Body	火焰之躯	PokéAPI	
+ability	Run Away	逃跑	PokéAPI	
+ability	Keen Eye	锐利目光	PokéAPI	
+ability	Hyper Cutter	怪力钳	PokéAPI	
+ability	Pickup	捡拾	PokéAPI	
+ability	Hustle	活力	PokéAPI	
+ability	Cute Charm	迷人之躯	PokéAPI	
+ability	Sticky Hold	黏着	PokéAPI	
+ability	Shed Skin	蜕皮	PokéAPI	
+ability	Guts	毅力	PokéAPI	
+ability	Marvel Scale	神奇鳞片	PokéAPI	
+ability	Liquid Ooze	污泥浆	PokéAPI	
+ability	Overgrow	茂盛	PokéAPI	
+ability	Blaze	猛火	PokéAPI	
+ability	Torrent	激流	PokéAPI	
+ability	Swarm	虫之预感	PokéAPI	
+ability	Rock Head	坚硬脑袋	PokéAPI	
+ability	Drought	日照	PokéAPI	
+ability	Arena Trap	沙穴	PokéAPI	
+ability	Vital Spirit	干劲	PokéAPI	
+ability	White Smoke	白色烟雾	PokéAPI	
+ability	Shell Armor	硬壳盔甲	PokéAPI	
+ability	Tangled Feet	蹒跚	PokéAPI	
+ability	Motor Drive	电气引擎	PokéAPI	
+ability	Rivalry	斗争心	PokéAPI	
+ability	Steadfast	不屈之心	PokéAPI	
+ability	Snow Cloak	雪隐	PokéAPI	
+ability	Gluttony	贪吃鬼	PokéAPI	
+ability	Anger Point	愤怒穴位	PokéAPI	
+ability	Unburden	轻装	PokéAPI	
+ability	Dry Skin	干燥皮肤	PokéAPI	
+ability	Download	下载	PokéAPI	
+ability	Iron Fist	铁拳	PokéAPI	
+ability	Poison Heal	毒疗	PokéAPI	
+ability	Adaptability	适应力	PokéAPI	
+ability	Skill Link	连续攻击	PokéAPI	
+ability	Hydration	湿润之躯	PokéAPI	
+ability	Solar Power	太阳之力	PokéAPI	
+ability	Quick Feet	飞毛腿	PokéAPI	
+ability	Sniper	狙击手	PokéAPI	
+ability	Magic Guard	魔法防守	PokéAPI	
+ability	No Guard	无防守	PokéAPI	
+ability	Technician	技术高手	PokéAPI	
+ability	Leaf Guard	叶子防守	PokéAPI	
+ability	Mold Breaker	破格	PokéAPI	
+ability	Super Luck	超幸运	PokéAPI	
+ability	Aftermath	诱爆	PokéAPI	
+ability	Anticipation	危险预知	PokéAPI	
+ability	Forewarn	预知梦	PokéAPI	
+ability	Unaware	纯朴	PokéAPI	
+ability	Tinted Lens	有色眼镜	PokéAPI	
+ability	Filter	过滤	PokéAPI	
+ability	Scrappy	胆量	PokéAPI	
+ability	Ice Body	冰冻之躯	PokéAPI	
+ability	Solid Rock	坚硬岩石	PokéAPI	
+ability	Snow Warning	降雪	PokéAPI	
+ability	Honey Gather	采蜜	PokéAPI	
+ability	Frisk	察觉	PokéAPI	
+ability	Reckless	舍身	PokéAPI	
+ability	Bad Dreams	梦魇	PokéAPI	
+ability	Pickpocket	顺手牵羊	PokéAPI	
+ability	Sheer Force	强行	PokéAPI	
+ability	Contrary	唱反调	PokéAPI	
+ability	Unnerve	紧张感	PokéAPI	
+ability	Defiant	不服输	PokéAPI	
+ability	Cursed Body	咒术之躯	PokéAPI	
+ability	Weak Armor	碎裂铠甲	PokéAPI	
+ability	Light Metal	轻金属	PokéAPI	
+ability	Multiscale	多重鳞片	PokéAPI	
+ability	Harvest	收获	PokéAPI	
+ability	Moody	心情不定	PokéAPI	
+ability	Overcoat	防尘	PokéAPI	
+ability	Poison Touch	毒手	PokéAPI	
+ability	Regenerator	再生力	PokéAPI	
+ability	Big Pecks	健壮胸肌	PokéAPI	
+ability	Sand Rush	拨沙	PokéAPI	
+ability	Wonder Skin	奇迹皮肤	PokéAPI	
+ability	Analytic	分析	PokéAPI	
+ability	Imposter	变身者	PokéAPI	
+ability	Infiltrator	穿透	PokéAPI	
+ability	Moxie	自信过度	PokéAPI	
+ability	Justified	正义之心	PokéAPI	
+ability	Rattled	胆怯	PokéAPI	
+ability	Magic Bounce	魔法镜	PokéAPI	
+ability	Sap Sipper	食草	PokéAPI	
+ability	Prankster	恶作剧之心	PokéAPI	
+ability	Sand Force	沙之力	PokéAPI	
+ability	Iron Barbs	铁刺	PokéAPI	
+ability	Fur Coat	毛皮大衣	PokéAPI	
+ability	Bulletproof	防弹	PokéAPI	
+ability	Competitive	好胜	PokéAPI	
+ability	Mega Launcher	超级发射器	PokéAPI	
+ability	Tough Claws	硬爪	PokéAPI	
+ability	Pixilate	妖精皮肤	PokéAPI	
+ability	Parental Bond	亲子爱	PokéAPI	
+ability	Berserk	怒火冲天	PokéAPI	
+ability	Slush Rush	拨雪	PokéAPI	
+ability	Galvanize	电气皮肤	PokéAPI	
+ability	Corrosion	腐蚀	PokéAPI	
+ability	Fluffy	毛茸茸	PokéAPI	
+ability	Tangling Hair	卷发	PokéAPI	
+ability	Screen Cleaner	除障	PokéAPI	
+ability	Steely Spirit	钢之意志	PokéAPI	
+ability	Perish Body	灭亡之躯	PokéAPI	
+ability	Gorilla Tactics	一猩一意	PokéAPI	
+ability	Neutralizing Gas	化学变化气体	PokéAPI	
+ability	Pastel Veil	粉彩护幕	PokéAPI	
+ability	Quick Draw	速击	PokéAPI	
+ability	Wind Rider	乘风	PokéAPI	
+ability	Cud Chew	反刍	PokéAPI	
+ability	Sharpness	锋锐	PokéAPI	
+ability	Armor Tail	尾甲	PokéAPI	
+ability	Mind's Eye	心眼	PokéAPI	
+ability	Mega Sol	超级日光	PokéAPI	
+nature	Hardy	勤奋	PokéAPI	
+nature	Lonely	怕寂寞	PokéAPI	
+nature	Brave	勇敢	PokéAPI	
+nature	Adamant	固执	PokéAPI	
+nature	Naughty	顽皮	PokéAPI	
+nature	Bold	大胆	PokéAPI	
+nature	Docile	坦率	PokéAPI	
+nature	Relaxed	悠闲	PokéAPI	
+nature	Impish	淘气	PokéAPI	
+nature	Lax	乐天	PokéAPI	
+nature	Timid	胆小	PokéAPI	
+nature	Hasty	急躁	PokéAPI	
+nature	Serious	认真	PokéAPI	
+nature	Jolly	爽朗	PokéAPI	
+nature	Naive	天真	PokéAPI	
+nature	Modest	内敛	PokéAPI	
+nature	Mild	慢吞吞	PokéAPI	
+nature	Quiet	冷静	PokéAPI	
+nature	Bashful	害羞	PokéAPI	
+nature	Rash	马虎	PokéAPI	
+nature	Calm	温和	PokéAPI	
+nature	Gentle	温顺	PokéAPI	
+nature	Sassy	自大	PokéAPI	
+nature	Careful	慎重	PokéAPI	
+nature	Quirky	浮躁	PokéAPI	
+nature	---	---	-	
+type	Normal	一般	PokéAPI	
+type	Fighting	格斗	PokéAPI	
+type	Flying	飞行	PokéAPI	
+type	Poison	毒	PokéAPI	
+type	Ground	地面	PokéAPI	
+type	Rock	岩石	PokéAPI	
+type	Bug	虫	PokéAPI	
+type	Ghost	幽灵	PokéAPI	
+type	Steel	钢	PokéAPI	
+type	Fire	火	PokéAPI	
+type	Water	水	PokéAPI	
+type	Grass	草	PokéAPI	
+type	Electric	电	PokéAPI	
+type	Psychic	超能力	PokéAPI	
+type	Ice	冰	PokéAPI	
+type	Dragon	龙	PokéAPI	
+type	Dark	恶	PokéAPI	
+type	Fairy	妖精	PokéAPI	
+type	???	???	PokéAPI	
+type	Monster	怪兽	待核	
+type	Field	陆上	待核	
+type	Human-Like	人型	待核	
+type	Mineral	矿物	待核	
+type	Amorphous	不定形	待核	
+type	Ditto	百变怪	待核	
+type	Undiscovered	未发现	待核	
+type	Amphibian	两栖	待核	
+type	Fish	鱼类	待核	
+type	Invertebrate	无脊椎	待核	
+type	Water 1	水中1	待核	
+type	Water 2	水中2	待核	
+type	Water 3	水中3	待核	
+badge	Zephyr	飞翼	待核	
+badge	Hive	昆虫	待核	
+badge	Plain	普通	待核	
+badge	Fog	幽灵	待核	
+badge	Mineral	钢铁	待核	
+badge	Storm	冲击	待核	
+badge	Glacier	冰冻	待核	
+badge	Rising	升龙	待核	
+badge	Boulder	灰色	待核	
+badge	Cascade	蓝色	待核	
+badge	Thunder	橙色	待核	
+badge	Rainbow	彩虹	待核	
+badge	Soul	粉红	待核	
+badge	Marsh	金色	待核	
+badge	Volcano	深红	待核	
+badge	Earth	绿色	待核	
+class	<PK><MN> Trainer	宝可梦训练家	待核	
+class	Leader	道馆馆主	待核	
+class	Elite Four	四天王	待核	
+class	Champion	冠军	待核	
+class	Strange	奇怪的	自译	
+class	Rival	劲敌	待核	
+class	Youngster	短裤小子	待核	
+class	Bug Catcher	捕虫少年	待核	
+class	Camper	露营少年	待核	
+class	Picnicker	野餐女孩	待核	
+class	Twins	双胞胎	待核	
+class	Fisherman	钓鱼人	待核	
+class	Bird Keeper	养鸟人	待核	
+class	Hiker	登山男	待核	
+class	Rocket	火箭队	待核	
+class	#fan	发烧友	待核	
+class	Officer	警察	待核	
+class	Nurse	护士	待核	
+class	#Maniac	怪兽狂	待核	
+class	Cosplayer	角色扮演者	自译	
+class	Super Nerd	理科男	待核	
+class	Lass	迷你裙	待核	
+class	Beauty	大姐姐	待核	
+class	Bug Maniac	昆虫狂	待核	
+class	Ruin Maniac	遗迹狂	待核	
+class	Firebreather	吹火人	待核	
+class	Juggler	杂耍师	待核	
+class	Schoolboy	补习班学生	自译	
+class	Schoolgirl	补习班学生	自译	
+class	Psychic	超能力者	待核	
+class	Hex Maniac	灵异迷	待核	
+class	Sage	修行僧	待核	
+class	Medium	祈祷师	待核	
+class	Kimono Girl	舞妓	待核	
+class	Elder	长老	待核	
+class	Sr.& Jr.	前辈后辈	自译	
+class	Couple	情侣	待核	
+class	Gentleman	绅士	待核	
+class	Rich Boy	富家少爷	待核	
+class	Lady	大小姐	待核	
+class	Breeder	培育家	待核	
+class	Baker	面包师	自译	
+class	Cowgirl	牛仔女孩	自译	
+class	Sailor	水手	待核	
+class	Swimmer	泳者	待核	
+class	Burglar	小偷	待核	
+class	Agent	侦探	自译	
+class	Scientist	研究员	待核	
+class	Boarder	单板滑雪手	待核	
+class	Skier	滑雪手	待核	
+class	Black Belt	空手道王	待核	
+class	Battle Girl	对战少女	待核	
+class	Dragon Tamer	驯龙师	待核	
+class	Engineer	工程师	待核	
+class	Teacher	老师	待核	
+class	Guitarist	吉他手	待核	
+class	Biker	飞车党	待核	
+class	Roughneck	光头男	待核	
+class	Tamer	驯兽师	待核	
+class	Artist	艺术家	待核	
+class	Aroma Lady	芳香姐姐	待核	
+class	Soldier	军人	自译	
+class	Waiter	服务员	待核	
+class	Waitress	服务员	待核	
+class	Sightseer	观光客	自译	
+class	Sightseers	观光客	自译	
+class	Ace Trainer	精英训练家	待核	
+class	Ace Duo	精英搭档	自译	
+class	Veteran	资深训练家	待核	
+class	Executive	火箭队干部	待核	
+class	Boss	火箭队老大	自译	
+class	#mon Prof.	宝可梦博士	待核	
+class	Mystery Man	神秘男子	自译	
+class	Karate King	空手道大王	自译	
+class	TowerTycoon	塔大亨	自译	
+class	FactryHead	工厂厂长	自译	
+class	Jessie	武藏	待核	
+class	Ex-Elite	前四天王	自译	
+class	Rock Hound	石头迷	自译	
+class	Researcher	研究者	自译	
+class	Valet	执事	自译	
+class	Trainer	训练家	自译	
+class	Fighter	格斗家	自译	
+class	Designer	设计师	自译	
+class	Vocalist	主唱	自译	
+class	Businessman	上班族	自译	
+class	Surfer	冲浪手	自译	
+class	Ex-Leader	前馆主	自译	
+class	Student	学生	自译	
+class	Collector	收藏家	自译	
+class	Shrine	神社的	自译	
+place	New Bark Town	若叶镇	待核	
+place	Cherrygrove City	吉花市	待核	
+place	Violet City	桔梗市	待核	
+place	Azalea Town	桧皮镇	待核	
+place	Goldenrod City	满金市	待核	
+place	Ecruteak City	圆朱市	待核	
+place	Olivine City	浅葱市	待核	
+place	Cianwood City	湛蓝市	待核	
+place	Mahogany Town	卡吉镇	待核	
+place	Blackthorn City	烟墨市	待核	
+place	Lake of Rage	愤怒之湖	待核	
+place	Silver Cave	白银山	待核	
+place	Sprout Tower	喇叭芽之塔	待核	
+place	Violet Outskirts	桔梗市郊	自译	
+place	Ruins of Alph	阿露福遗迹	待核	
+place	Union Cave	互连洞穴	待核	
+place	Slowpoke Well	呆呆兽之井	待核	
+place	Radio Tower	广播塔	待核	
+place	Power Plant	发电厂	待核	
+place	National Park	自然公园	待核	
+place	Bellchime Trail	铃铛小道	待核	
+place	Bell Tower	铃铛塔	待核	
+place	Lighthouse	灯塔	待核	
+place	Whirl Islands	漩涡岛	待核	
+place	Mt.Mortar	擂钵山	待核	
+place	Dragon's Den	龙穴	待核	
+place	Ice Path	冰雪小径	待核	
+place	Pallet Town	真新镇	待核	
+place	Viridian City	常青市	待核	
+place	Pewter City	深灰市	待核	
+place	Cerulean City	华蓝市	待核	
+place	Lavender Town	紫苑镇	待核	
+place	Vermilion City	枯叶市	待核	
+place	Celadon City	玉虹市	待核	
+place	Saffron City	金黄市	待核	
+place	Fuchsia City	浅红市	待核	
+place	Cinnabar Island	红莲岛	待核	
+place	Pokémon League Gate	联盟大门	自译	
+place	Victory Road	冠军之路	待核	
+place	Indigo Plateau	石英高原	待核	
+place	Mt.Moon	月见山	待核	
+place	Rock Tunnel	岩山隧道	待核	
+place	Lav.Radio Tower	紫苑广播塔	自译	
+place	House of Souls	灵魂之家	自译	
+place	Celadon University	玉虹大学	自译	
+place	Safari Zone	狩猎地带	待核	
+place	Seafoam Islands	双子岛	待核	
+place	Pokémon Mansion	宝可梦宅邸	待核	
+place	Cinnabar Volcano	红莲火山	自译	
+place	Cerulean Cave	华蓝洞窟	待核	
+place	Cerulean Cape	华蓝岬	待核	
+place	Lucky Island	幸运岛	自译	
+place	Route 1	1号道路	待核	
+place	Route 2	2号道路	待核	
+place	Route 3	3号道路	待核	
+place	Route 4	4号道路	待核	
+place	Route 5	5号道路	待核	
+place	Route 6	6号道路	待核	
+place	Route 7	7号道路	待核	
+place	Route 8	8号道路	待核	
+place	Route 9	9号道路	待核	
+place	Route 10	10号道路	待核	
+place	Route 11	11号道路	待核	
+place	Route 12	12号道路	待核	
+place	Route 13	13号道路	待核	
+place	Route 14	14号道路	待核	
+place	Route 15	15号道路	待核	
+place	Route 16	16号道路	待核	
+place	Route 17	17号道路	待核	
+place	Route 18	18号道路	待核	
+place	Route 19	19号水路	待核	
+place	Route 20	20号水路	待核	
+place	Route 21	21号水路	待核	
+place	Route 22	22号道路	待核	
+place	Route 23	23号道路	待核	
+place	Route 24	24号道路	待核	
+place	Route 25	25号道路	待核	
+place	Route 26	26号道路	待核	
+place	Route 27	27号道路	待核	
+place	Route 28	28号道路	待核	
+place	Route 29	29号道路	待核	
+place	Route 30	30号道路	待核	
+place	Route 31	31号道路	待核	
+place	Route 32	32号道路	待核	
+place	Route 33	33号道路	待核	
+place	Route 34	34号道路	待核	
+place	Route 35	35号道路	待核	
+place	Route 36	36号道路	待核	
+place	Route 37	37号道路	待核	
+place	Route 38	38号道路	待核	
+place	Route 39	39号道路	待核	
+place	Route 40	40号水路	待核	
+place	Route 41	41号水路	待核	
+place	Route 42	42号道路	待核	
+place	Route 43	43号道路	待核	
+place	Route 44	44号道路	待核	
+place	Route 45	45号道路	待核	
+place	Route 46	46号道路	待核	
+place	Route 47	47号道路	待核	
+place	Route 48	48号道路	待核	
+place	Dark Cave	黑暗洞窟	待核	
+place	Ilex Forest	桐树林	待核	
+place	Burned Tower	烧焦塔	待核	
+place	Fast Ship	高速船	待核	
+place	Viridian Forest	常青森林	待核	
+place	Diglett's Cave	地鼠洞穴	待核	
+place	Tohjo Falls	都城瀑布	待核	
+place	Underground Path	地下通道	待核	
+place	Battle Tower	对战塔	待核	
+place	Cliff Edge Gate	断崖关口	待核	
+place	Cliff Cave	断崖洞穴	待核	
+place	Yellow Forest	黄色森林	自译	
+place	Quiet Cave	寂静洞穴	自译	
+place	Cherrygrove Bay	吉花湾	自译	
+place	Goldenrod Harbor	满金港	自译	
+place	Magnet Tunnel	磁浮隧道	自译	
+place	Route 32 Coast	32号道路海岸	自译	
+place	Route 34 Coast	34号道路海岸	自译	
+place	Route 35 Coast	35号道路海岸	自译	
+place	Stormy Beach	风暴海滩	自译	
+place	Murky Swamp	幽暗沼泽	自译	
+place	Rugged Road	崎岖山路	自译	
+place	Snowtop Mountain	雪顶山	自译	
+place	Scary Cave	恐怖洞穴	自译	
+place	Dim Cave	昏暗洞穴	自译	
+place	Uraga Channel	浦贺水道	自译	
+place	Shamouti Island	亚西亚岛	待核	
+place	Beautiful Beach	美丽海滩	自译	
+place	Rocky Beach	岩石海滩	自译	
+place	Noisy Forest	喧闹森林	自译	
+place	Shrine Ruins	神社遗迹	自译	
+place	Shamouti Tunnel	亚西亚隧道	自译	
+place	Warm Beach	温暖海滩	自译	
+place	Shamouti Coast	亚西亚海岸	自译	
+place	Fire Island	火之岛	待核	
+place	Ice Island	冰之岛	待核	
+place	Lightning Island	雷之岛	待核	
+place	Route 49	49号道路	自译	
+place	Valencia Island	瓦伦西亚岛	待核	
+place	Navel Rock	肚脐岩	待核	
+place	Faraway Island	边境的小岛	待核	
+place	Sinjoh Ruins	神都遗迹	待核	
+place	Mystri Stage	三之舞台	待核	
+place	Pokémon Lab	宝可梦研究所	待核	
+place	?	?	-	
+person	Falkner	阿速	待核	
+person	Silver	小银	待核	
+person	Lyra	琴音	待核	
+person	Elm	空木	待核	
+person	Joey	吾郎	待核	
+person	Li	高僧	自译	
+person	Wade	小卫	自译	
+person	Erin	小绫	自译	
+person	Liz	小丽	自译	
+person	Ralph	阿海	自译	
+person	Petrie	培德	自译	
+person	Finch	芬奇	自译	
+person	Abe	阿部	自译	
+person	Rod	阿罗	自译	
+person	Don	小东	自译	
+person	Ted	泰德	自译	
+person	Bailey	贝利	自译	
+person	Tony	东尼	自译	
+person	Chow	周安	自译	
+person	Edmond	远念	自译	
+person	Jin	仁念	自译	
+person	Neal	宁念	自译	
+person	Nico	日念	自译	
+person	Troy	卓念	自译	
+person	Mikey	小麦	自译	
+person	Albert	小伯	自译	
+person	Gordon	小登	自译	
+person	Sally	莎莉	自译	
+person	Thomas	汤姆	自译	
+person	Tara	塔拉	自译	
+person	Molly	茉莉	自译	
+person	Bill	正辉	待核	
+player	Hibiki	阿响	待核	male
+player	Chris	克里斯	自译	male
+player	Gold	小金	自译	male
+player	Jie	小杰	自译	male
+player	Kris	克丽丝	待核	female
+player	Aoi	小葵	自译	female
+player	Yuki	小雪	自译	female
+player	Mizuki	美月	自译	female
+player	Crys	小晶	自译	enby
+player	Hikaru	小光	自译	enby
+player	Haiyang	小海	自译	enby
+player	Kaze	小风	自译	enby
+player	Krys	小星	自译	beta
+player	Chisato	千里	自译	beta
+player	Akino	小秋	自译	beta
+player	Lan	小岚	自译	beta

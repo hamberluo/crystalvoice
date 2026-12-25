@@ -4,7 +4,7 @@ import time
 from conftest import BEDROOM, DATA, continue_game, save_in_game, to_bedroom
 from gbrun import Runner
 
-NAME = bytes([0x80, 0xA0, 0x53])  # "Aa@", typed by to_bedroom
+NAME = bytes([0x80, 0xA0, 0x53])  # "Aa@", in the English save
 
 
 def place(r):
@@ -27,7 +27,7 @@ def test_english_save_loads(rom_zh, tmp_path):
 
 def test_save_round_trip_keeps_time(rom_zh, tmp_path):
     with Runner(rom_zh) as r:
-        to_bedroom(r)
+        name = to_bedroom(r)
         save_in_game(r)
         sav = r.save()
         hour = r.read("hHours")[0]
@@ -37,7 +37,7 @@ def test_save_round_trip_keeps_time(rom_zh, tmp_path):
         with Runner(rom_zh, path) as r:
             continue_game(r)
             assert place(r) == BEDROOM
-            assert r.read("wPlayerName", 3) == NAME
+            assert r.read("wPlayerName", len(name)) == name
             assert r.read("hHours")[0] == (hour + hours_away) % 24
 
 

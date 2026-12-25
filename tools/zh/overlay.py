@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import font
+import names
 import text
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -58,7 +59,9 @@ def main():
     except font.MissingGlyph as error:
         sys.exit(str(error))
     changed, translations = text.inject(root, glyphs)
+    changed.update(names.tables(root, glyphs))
     font.write(out / "zh/zh_text.asm", translations.encode())
+    font.write(out / "zh/zh_names.asm", names.drawn(root, glyphs).encode())
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(lambda name: mirror(root / name, out / name, changed.get(name)), sorted(files)))
     manifest.write_text("".join(f"{name}\n" for name in sorted(files)))

@@ -26,6 +26,7 @@ from pathlib import Path
 
 import font
 import jieba
+import names as name_tables
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPE = "zh/text/scope-stage1.txt"
@@ -303,6 +304,9 @@ def check(root, scope):
             for problem in problems(t, rows.pop(t.key, {"zh": ""}), terms, words, has_glyph):
                 print(f"{t.key}: {problem}")
                 bad += 1
+    for problem in name_tables.problems(root, has_glyph):
+        print(problem)
+        bad += 1
     return 1 if bad else 0
 
 

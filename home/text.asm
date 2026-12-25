@@ -179,7 +179,27 @@ _PlaceString::
 ; input: de = string, hl = coords
 ; output: de = advanced string, hl = starting coords advanced by "<NEXT>"/"<LNBRK>", bc = advanced coords
 	push hl
+if DEF(ZH)
+	ld a, d
+	cp HIGH(STARTOF(SRAM))
+	jr c, PlaceNextChar
+	farcall ZhFindName
+	jr nc, PlaceNextChar
+	push de
+	ld de, wZhName
+	rst PlaceString
+	pop de
+.find_end
+	ld a, [de]
+	inc de
+	cp '@'
+	jr nz, .find_end
+	dec de
+	pop hl
+	ret
+else
 	jr PlaceNextChar
+endc
 
 if DEF(ZH)
 ZhPlaceChar:

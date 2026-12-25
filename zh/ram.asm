@@ -13,6 +13,7 @@ wZhKey:: ds 4
 wZhReuse:: db ; the tile to draw over instead of taking a new one, or 0
 wZhFresh:: db ; the tile ZhGetTile drew, or 0 if it was there already
 wZhOpaque:: db ; as hRequestOpaque1bpp when the font was loaded
+wZhName:: ds 2 * 5 + 1 ; what ZhFindName found
 wZhPoolFail:: db ; how often the pool had no tile left
 
 
