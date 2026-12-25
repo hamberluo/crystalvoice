@@ -124,6 +124,29 @@ ZhLetterTile::
 	pop bc
 	ret
 
+ZhTileLetter::
+; in: a = tile
+; out: a = the letter it shows, or the tile again if it is a sign, whose tile is its character
+	ld l, a
+	ld e, a
+	ld a, [wZhBank1]
+	add HIGH(wZhPool0)
+	ld h, a
+	ldh a, [rWBK]
+	ld d, a
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+	ld a, [hl]
+	cp ZH_LETTER
+	jr nz, .sign
+	inc h
+	ld e, [hl]
+.sign
+	ld a, d
+	ldh [rWBK], a
+	ld a, e
+	ret
+
 ZhGetTile:
 ; in: bcde = what to show
 ; out: a = a tile that shows it, ' ' if there is nothing to show or no tile left
@@ -306,31 +329,57 @@ ZhCollect:
 	ld bc, $80
 	xor a
 	rst ByteFill
-	ld de, wTilemap
+	ld de, wAttrmap
+	ld hl, wTilemap
 	ld bc, SCREEN_AREA
-	call .Mark
+	call .MarkBank0
 
-	; Windows covered by others, from the pointer (which moves down) to the bottom. Their attributes and headers are
-	; read as tiles too: that can keep a tile too long, not free one too early.
+	; Windows covered by others, from the pointer (which moves down) to the bottom. See _PushWindow: going up, each is
+	; the pointer before it, the attributes, as many tiles, and 16 bytes of header.
 	ld hl, wWindowStackPointer
 	ld a, [hli]
-	ld e, a
-	ld d, [hl]
-	inc de
-	ld a, LOW(wWindowStackBottom)
-	sub e
-	ld c, a
-	ld a, HIGH(wWindowStackBottom)
-	sbc d
-	ld b, a
-	inc bc
-	cp HIGH(SIZEOF("Window Stack"))
-	jr nc, .no_windows ; not set up yet
-	or c
-	jr z, .no_windows
+	ld h, [hl]
+	ld l, a
 	ld a, BANK(wWindowStack)
 	ldh [rWBK], a
-	call .Mark
+.next_window
+	ld a, l
+	sub LOW(wWindowStackBottom)
+	ld a, h
+	sbc HIGH(wWindowStackBottom)
+	jr nc, .no_windows
+	ld a, h
+	cp HIGH(wWindowStack)
+	jr c, .no_windows ; not set up yet
+	inc hl
+	ld a, [hli]
+	ld e, a
+	ld a, [hli]
+	ld d, a
+	ld a, e
+	sub l
+	ld c, a
+	ld a, d
+	sbc h
+	ld b, a
+	jr c, .no_windows
+	ld a, c
+	sub 15
+	ld c, a
+	jr nc, .no_borrow
+	dec b
+.no_borrow
+	srl b
+	rr c
+	push de
+	ld d, h
+	ld e, l
+	add hl, bc
+	ld a, b
+	or c
+	call nz, .MarkBank0
+	pop hl
+	jr .next_window
 .no_windows
 
 	; Battles keep a copy of the screen. Elsewhere something else is there.
@@ -424,6 +473,31 @@ ZhCollect:
 	ld de, wZhScreenPool
 	ld hl, wZhScreenMark
 	jr .sweep
+
+.MarkBank0:
+; Mark the bc tiles from hl on whose attributes, from de on, say bank 0.
+	dec bc
+	inc b
+	inc c
+.bank_0_loop
+	ld a, [de]
+	inc de
+	and BG_BANK1
+	ld a, [hli]
+	jr nz, .next_bank_0
+	sub $80
+	jr c, .next_bank_0
+	push hl
+	ld h, HIGH(wZhMark)
+	ld l, a
+	ld [hl], h ; not 0
+	pop hl
+.next_bank_0
+	dec c
+	jr nz, .bank_0_loop
+	dec b
+	jr nz, .bank_0_loop
+	ret
 
 .Mark:
 ; Mark the bc tiles from de on.
@@ -796,12 +870,6 @@ ZhWriteTile:
 	ld l, a
 	ldh a, [rVBK]
 	push af
-	ld a, [wZhBank1]
-	and a
-	jr z, .got_bank
-	ld a, 1
-.got_bank
-	ldh [rVBK], a
 	ld a, [wZhOpaque]
 	and a
 	ld c, 0
@@ -811,7 +879,14 @@ ZhWriteTile:
 	ld de, wZhTile
 	ld b, TILE_1BPP_SIZE
 .loop
+	; VBlank copies the screen to whichever bank it finds, so it must not find this one
 	di
+	ld a, [wZhBank1]
+	and a
+	jr z, .got_bank
+	ld a, 1
+.got_bank
+	ldh [rVBK], a
 .wait
 	ldh a, [rSTAT]
 	and %10 ; modes 2 and 3; mode 2 starting now leaves time enough
@@ -821,10 +896,12 @@ ZhWriteTile:
 	ld [hli], a
 	ld a, [de]
 	ld [hli], a
+	pop af
+	ldh [rVBK], a
 	ei
+	push af
 	inc de
 	dec b
 	jr nz, .loop
 	pop af
-	ldh [rVBK], a
 	ret

@@ -124,7 +124,11 @@ PlaceMoneyBottomLeft:
 
 PlaceMoneyAtTopLeftOfTextbox:
 	ld hl, MoneyTopRightMenuHeader
+if DEF(ZH)
+	lb de, 0, 10
+else
 	lb de, 0, 11
+endc
 	call OffsetMenuDataHeader
 
 PlaceMoneyDataHeader:
@@ -150,9 +154,15 @@ MoneyBottomLeftMenuHeader:
 
 PlaceBlueCardPointsTopRight:
 	hlcoord 11, 0
+if DEF(ZH)
+	lb bc, 2, 7
+	call Textbox
+	hlcoord 12, 2
+else
 	lb bc, 1, 7
 	call Textbox
 	hlcoord 12, 1
+endc
 	ld de, wBlueCardBalance
 	lb bc, 1, 3
 	call PrintNum
@@ -179,6 +189,18 @@ PlaceBattlePointsTopRight:
 	db " BP@"
 
 Special_DisplayCoinCaseBalance:
+if DEF(ZH)
+	hlcoord 9, 0
+	lb bc, 2, 9
+	call Textbox
+	hlcoord 10, 2
+	ld de, CoinString
+	rst PlaceString
+	ld de, wCoins
+	lb bc, 2, 5
+	hlcoord 14, 2
+	jmp PrintNum
+else
 	; Place a text box of size 1x7 at 11, 0.
 	hlcoord 11, 0
 	lb bc, 1, 7
@@ -190,22 +212,33 @@ Special_DisplayCoinCaseBalance:
 	lb bc, 2, 5
 	hlcoord 13, 1
 	jmp PrintNum
+endc
+
+if DEF(ZH)
+DEF STATUS_LINE_Y EQU 1 ; every line a row lower, for its upper half
+else
+DEF STATUS_LINE_Y EQU 0
+endc
 
 Special_DisplayMoneyAndCoinBalance:
 	hlcoord 5, 0
+if DEF(ZH)
+	lb bc, 4, 13
+else
 	lb bc, 3, 13
+endc
 	call Textbox
-	hlcoord 6, 1
+	hlcoord 6, 1 + STATUS_LINE_Y
 	ld de, MoneyString
 	rst PlaceString
-	hlcoord 11, 1
+	hlcoord 11, 1 + STATUS_LINE_Y
 	ld de, wMoney
 	lb bc, PRINTNUM_MONEY | 3, 7
 	call PrintNum
-	hlcoord 6, 3
+	hlcoord 6, 3 + STATUS_LINE_Y
 	ld de, CoinString
 	rst PlaceString
-	hlcoord 14, 3
+	hlcoord 14, 3 + STATUS_LINE_Y
 	ld de, wCoins
 	lb bc, 2, 5
 	jmp PrintNum
@@ -217,7 +250,7 @@ CoinString:
 
 StartMenu_DrawBugContestStatusBox:
 	hlcoord 0, 0
-	lb bc, 5, 17
+	lb bc, 5 + STATUS_LINE_Y, 17
 	jmp Textbox
 
 StartMenu_PrintBugContestStatus:
@@ -226,14 +259,14 @@ StartMenu_PrintBugContestStatus:
 	push af
 	set NO_TEXT_SCROLL, [hl]
 	call StartMenu_DrawBugContestStatusBox
-	hlcoord 1, 5
+	hlcoord 1, 5 + STATUS_LINE_Y
 	ld de, .Balls
 	rst PlaceString
-	hlcoord 8, 5
+	hlcoord 8, 5 + STATUS_LINE_Y
 	ld de, wParkBallsRemaining
 	lb bc, PRINTNUM_LEFTALIGN | 1, 2
 	call PrintNum
-	hlcoord 1, 1
+	hlcoord 1, 1 + STATUS_LINE_Y
 	ld de, .Caught
 	rst PlaceString
 	ld a, [wContestMonSpecies]
@@ -246,12 +279,12 @@ StartMenu_PrintBugContestStatus:
 	call GetPokemonName
 
 .no_contest_mon
-	hlcoord 8, 1
+	hlcoord 8, 1 + STATUS_LINE_Y
 	rst PlaceString
 	ld a, [wContestMon]
 	and a
 	jr z, .skip_level
-	hlcoord 1, 3
+	hlcoord 1, 3 + STATUS_LINE_Y
 	ld de, .Level
 	rst PlaceString
 	ld a, [wContestMonLevel]

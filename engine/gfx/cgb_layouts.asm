@@ -573,6 +573,17 @@ _CGB_NamingScreen:
 	ld a, 3
 	ldcoord_a 1, 4, wAttrmap
 
+if DEF(ZH)
+	hlcoord 3, 1, wAttrmap
+	lb bc, 4, 16
+	farcall ZhBank1Area
+	hlcoord 1, 6, wAttrmap
+	lb bc, 9, 18
+	farcall ZhBank1Area
+	hlcoord 1, 16, wAttrmap
+	lb bc, 1, 18
+	farcall ZhBank1Area
+endc
 	jmp ApplyAttrMap
 
 _CGB_WriteMail:
@@ -780,8 +791,13 @@ endr
 
 	call WipeAttrMap
 
+if DEF(ZH)
+	hlcoord 5, 4, wAttrmap
+	lb bc, 8, 1
+else
 	hlcoord 6, 4, wAttrmap
 	lb bc, 7, 1
+endc
 	ld a, $2
 	call FillBoxWithByte
 
@@ -790,6 +806,17 @@ endr
 	ld a, $7
 	call FillBoxWithByte
 
+if DEF(ZH)
+	hlcoord 0, 0, wAttrmap
+	lb bc, 4, 5
+	farcall ZhBank1Area
+	hlcoord 5, 0, wAttrmap
+	lb bc, 12, 15
+	farcall ZhBank1Area
+	hlcoord 0, 12, wAttrmap
+	lb bc, 6, SCREEN_WIDTH
+	farcall ZhBank1Area
+endc
 	jmp _CGB_FinishLayout
 
 MartMenuPals:

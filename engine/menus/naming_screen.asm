@@ -34,6 +34,9 @@ NamingScreen:
 .loop
 	call NamingScreenJoypadLoop
 	jr nc, .loop
+if DEF(ZH)
+	call ClearBGPalettes ; leaves bank 1
+endc
 	pop af
 	ldh [hInMenu], a
 	pop af
@@ -48,6 +51,17 @@ NamingScreen:
 	call GetCGBLayout
 	call DisableLCD
 	call LoadNamingScreenGFX
+if DEF(ZH)
+	; the keyboard and the title need more tiles than the pool has, with the text on the map below them
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+	ld a, 1
+	ldh [rVBK], a
+	call LoadNamingScreenLines
+	xor a
+	ldh [rVBK], a
+endc
 	call NamingScreen_InitText
 	ld a, LCDC_DEFAULT
 	ldh [rLCDC], a
@@ -217,6 +231,9 @@ NamingScreen_ApplyTextInputMode:
 	ld c, 9
 .col
 	ld a, [de]
+if DEF(ZH)
+	call NamingScreen_LetterTile
+endc
 	ld [hli], a
 	inc hl
 	inc de
@@ -734,8 +751,32 @@ NamingScreen_GetLastCharacter:
 .done
 	add hl, de
 	ld a, [hl]
+if DEF(ZH)
+	farcall ZhTileLetter
+endc
 	ld [wNamingScreenLastCharacter], a
 	ret
+
+if DEF(ZH)
+LoadNamingScreenLines:
+	ld de, vTiles0 tile NAMINGSCREEN_MIDDLELINE
+	ld hl, NamingScreenGFX_Lines
+	ld bc, 2 tiles
+	ld a, BANK(NamingScreenGFX_Lines)
+	jmp FarCopyBytes
+
+NamingScreen_LetterTile:
+; in: a = character
+; out: a = its tile, from the pool for a letter
+	cp ':'
+	ret z
+	cp 'A'
+	ret c
+	cp '<ID>'
+	ret nc
+	farjp ZhLetterTile
+
+endc
 
 LoadNamingScreenGFX:
 	call ClearSprites
@@ -757,11 +798,15 @@ LoadNamingScreenGFX:
 	ld a, BANK(NamingScreenGFX_Cursor)
 	call FarCopyBytes
 
+if DEF(ZH)
+	call LoadNamingScreenLines
+else
 	ld de, vTiles0 tile NAMINGSCREEN_MIDDLELINE
 	ld hl, NamingScreenGFX_Lines
 	ld bc, 2 tiles
 	ld a, BANK(NamingScreenGFX_Lines)
 	call FarCopyBytes
+endc
 
 	ld a, $5
 	ld hl, wSpriteAnimDict + 9 * 2
@@ -882,6 +927,9 @@ INCBIN "gfx/naming_screen/mail.2bpp.lzp"
 	ld c, 10
 .col
 	ld a, [de]
+if DEF(ZH)
+	call NamingScreen_LetterTile
+endc
 	ld [hli], a
 	inc hl
 	inc de

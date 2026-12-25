@@ -22,6 +22,10 @@ _PlayerDecorationMenu:
 	ld a, [wMenuCursorY]
 	ld [wCurDecorationCategory], a
 	jr c, .exit_menu
+if DEF(ZH)
+	; the pool cannot hold this menu and the next; coming back draws it again
+	call ClearMenuBoxInterior
+endc
 	ld a, [wMenuSelection]
 	ld hl, .category_pointers
 	call MenuJumptable
@@ -443,6 +447,9 @@ DecorationMenuFunction:
 	ret
 
 DoDecorationAction2:
+if DEF(ZH)
+	call ClearMenuBoxInterior
+endc
 	ld a, [wMenuSelection]
 	call GetDecorationData
 	ld de, 2 ; function 2

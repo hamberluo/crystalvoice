@@ -56,22 +56,22 @@ def render(line, cols):
     return image
 
 
-def seen(r, x, y, cols):
-    """The ink on the screen where a line written at tile (x, y) belongs."""
+def seen(r, x, y, cols, white=False):
+    """The ink, dark or white, on the screen where a line written at tile (x, y) belongs."""
     box = (x * 8, y * 8 - 8, (x + cols) * 8, y * 8 + 8)
-    return r.image().crop(box).convert("L").point(lambda v: 255 * (v < 100), "1")
+    return r.image().crop(box).convert("L").point(lambda v: 255 * (v > 240 if white else v < 100), "1")
 
 
-def same(r, x, y, line, cols=18):
-    return ImageChops.logical_xor(seen(r, x, y, cols), render(line, cols)).getbbox() is None
+def same(r, x, y, line, cols=18, white=False):
+    return ImageChops.logical_xor(seen(r, x, y, cols, white), render(line, cols)).getbbox() is None
 
 
-def assert_text(r, x, y, text, cols=18):
+def assert_text(r, x, y, text, cols=18, white=False):
     """`text`'s lines, two tiles apart from (x, y) on, and nothing else in their rows."""
     for i, line in enumerate(text.split("\n")):
-        if not same(r, x, y + 2 * i, line, cols):
+        if not same(r, x, y + 2 * i, line, cols, white):
             sheet = Image.new("L", (cols * 8, 34), 128)
-            sheet.paste(seen(r, x, y + 2 * i, cols), (0, 0))
+            sheet.paste(seen(r, x, y + 2 * i, cols, white), (0, 0))
             sheet.paste(render(line, cols), (0, 18))
             path = Path(tempfile.mkdtemp(prefix="zh-text-")) / "seen-over-expected.png"
             sheet.resize((cols * 32, 136)).save(path)

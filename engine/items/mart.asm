@@ -512,10 +512,16 @@ BuyMenu_InitGFX:
 ;	hlcoord 5, 3
 ;	lb bc, 9, 15
 ;	call ClearBox
+if DEF(ZH)
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+else
 ; Place the text box for bag quantity
 	hlcoord 0, 0
 	lb bc, 1, 8
 	call Textbox
+endc
 ; Place the left column
 	hlcoord 0, 3
 	ld de, .BuyLeftColumnTilemapString
@@ -534,6 +540,11 @@ BuyMenu_InitGFX:
 	inc de
 	jr .loop
 .ok
+if DEF(ZH)
+	hlcoord 0, 0
+	lb bc, 2, 8
+	call Textbox
+endc
 ; Place the textbox for displaying the item description
 ;	hlcoord 0, SCREEN_HEIGHT - 4 - 2
 ;	lb bc, 4, SCREEN_WIDTH - 2
@@ -1154,7 +1165,11 @@ Text_AdventurerMart_CostsThisMuch:
 	text_farend _MartFinalPriceText
 MenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 5, 4, 19, 11
+else
 	menu_coords 6, 3, 19, 11
+endc
 	dw .menudata2
 	db 1 ; default option
 
@@ -1169,7 +1184,11 @@ MenuDataHeader_Buy:
 
 MenuDataHeader_ExpCandyBuy:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 5, 4, 19, 11
+else
 	menu_coords 6, 3, 19, 11
+endc
 	dw .menudata2
 	db 1 ; default option
 
@@ -1184,7 +1203,11 @@ MenuDataHeader_ExpCandyBuy:
 
 TMMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 5, 4, 19, 11
+else
 	menu_coords 6, 3, 19, 11
+endc
 	dw .menudata2
 	db 1 ; default option
 
@@ -1205,15 +1228,45 @@ MartMenu_PrintBCDPrices:
 	add hl, bc
 	add hl, bc
 	add hl, bc
+if DEF(ZH)
+	; on the name's line, without the blanks in front, which could cover it
+	push de
+	ld d, h
+	ld e, l
+	ld hl, wStringBuffer1
+	ld c, PRINTNUM_LEADINGZEROS | PRINTNUM_MONEY | 3
+	call PrintBCDNumber
+	pop hl
+	dec hl
+	dec hl
+	ld de, wStringBuffer1
+	ld c, 7
+.copy
+	ld a, [de]
+	inc de
+	cp ' '
+	jr z, .blank
+	ld [hl], a
+.blank
+	inc hl
+	dec c
+	jr nz, .copy
+	ret
+else
 	call SwapHLDE
 	ld bc, SCREEN_WIDTH - 4
 	add hl, bc
 	ld c, PRINTNUM_LEADINGZEROS | PRINTNUM_MONEY | 3
 	jmp PrintBCDNumber
+endc
 
 BlueCardMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 5, 4, 19, 11
+else
 	menu_coords 6, 3, 19, 11
+endc
 	dw .menudata2
 	db 1 ; default option
 
@@ -1228,8 +1281,10 @@ BlueCardMenuDataHeader_Buy:
 
 .PrintPointCosts:
 	call GetCursorItemPointCost
+if !DEF(ZH)
 	ld bc, SCREEN_WIDTH - 4
 	add hl, bc
+endc
 	lb bc, 1, 3
 	call PrintNum
 	ld de, .PointsString
@@ -1241,7 +1296,11 @@ BlueCardMenuDataHeader_Buy:
 
 BTMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 5, 4, 19, 11
+else
 	menu_coords 6, 3, 19, 11
+endc
 	dw .menudata2
 	db 1 ; default option
 
@@ -1256,8 +1315,10 @@ BTMenuDataHeader_Buy:
 
 .PrintPointCosts:
 	call GetCursorItemPointCost
+if !DEF(ZH)
 	ld bc, SCREEN_WIDTH - 3
 	add hl, bc
+endc
 	lb bc, 1, 3
 	call PrintNum
 	ld de, .PointsString

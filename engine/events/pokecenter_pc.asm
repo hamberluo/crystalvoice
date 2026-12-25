@@ -19,7 +19,20 @@ PokemonCenterPC:
 	ld a, [wMenuSelection]
 	ld hl, .JumpTable
 	call MenuJumptable
+if DEF(ZH)
+	jr c, .shutdown
+	ld a, [wOptions1]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions1], a
+	ld hl, PokeCenterPCText_AccessWhosePC
+	call PrintText
+	pop af
+	ld [wOptions1], a
+	jr .loop
+else
 	jr nc, .loop
+endc
 
 .shutdown
 	call PC_PlayShutdownSound
@@ -145,6 +158,11 @@ PC_PlayShutdownSound:
 	jmp WaitSFX
 
 PC_PlayChoosePCSound:
+if DEF(ZH)
+	; the pool cannot hold this menu and its question and the next; coming back draws them again
+	call ClearMenuBoxInterior
+	call ClearSpeechBox
+endc
 	ld de, SFX_CHOOSE_PC_OPTION
 	jr PC_WaitPlaySFX
 
@@ -185,6 +203,12 @@ PlayersPCTurnOnText:
 _PlayersPC:
 	ld a, b
 	ld [wWhichIndexSet], a
+if DEF(ZH)
+	; In the house the menu covers the text's upper half.
+	ld a, b
+	and a
+	jr nz, .PlayersPC
+endc
 	ld hl, PlayersPCAskWhatDoText
 	call PC_DisplayTextWaitMenu
 	call .PlayersPC
@@ -291,6 +315,11 @@ ClearPCItemScreen:
 	ld bc, SCREEN_AREA
 	ld a, ' '
 	rst ByteFill
+if DEF(ZH)
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+endc
 	hlcoord 0, 0
 	lb bc, 10, 18
 	call Textbox
@@ -369,6 +398,9 @@ PlayerTossItemMenu:
 	ret
 
 PlayerDecorationMenu:
+if DEF(ZH)
+	call ClearMenuBoxInterior
+endc
 	farcall _PlayerDecorationMenu
 	ld a, c
 	and a

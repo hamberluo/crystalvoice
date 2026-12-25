@@ -156,3 +156,101 @@ engine/text/weekday.asm	Fri@	星期五@
 engine/text/weekday.asm	Satur@	星期六@	
 engine/text/weekday.asm	day@	@	
 engine/menus/save.asm	This save does not match the version.<NEXT><NEXT>See how to upgrade it in the documentation.<NEXT><NEXT>Game:<NEXT>Save:<NEXT>A or B: back@	存档和这个版本的游戏<NEXT>对不上。旧存档请按说明<NEXT>文档升级后再用。<NEXT><NEXT><NEXT>游戏版本<NEXT>存档版本<NEXT>按A或B键返回标题@	
+engine/items/mart.asm	 BP@	BP@	
+engine/events/pokecenter_pc.asm	<PLAYER>'s PC@	<PLAYER>的电脑@	
+engine/events/pokecenter_pc.asm	Bill's PC@	正辉的电脑@	
+engine/events/pokecenter_pc.asm	Prof.Oak's PC@	大木博士的电脑@	
+engine/events/pokecenter_pc.asm	Hall of Fame@	名人堂@	
+engine/events/pokecenter_pc.asm	Turn Off@	关闭电源@	
+engine/events/pokecenter_pc.asm	Withdraw Item@	取出道具@	
+engine/events/pokecenter_pc.asm	Deposit Item@	存放道具@	
+engine/events/pokecenter_pc.asm	Toss Item@	扔掉道具@	
+engine/events/pokecenter_pc.asm	Mail Box@	信箱@	
+engine/events/pokecenter_pc.asm	Decoration@	布置房间@	
+engine/events/pokecenter_pc.asm	Log Off@	断开连接@	
+engine/events/mom.asm	Saved@	存款@	
+engine/events/mom.asm	Withdraw@	取出@	
+engine/events/mom.asm	Deposit@	存入@	
+engine/events/mom.asm	Held@	持有@	
+engine/events/mom.asm	Get@	取钱@	
+engine/events/mom.asm	Save@	存钱@	
+engine/events/mom.asm	Change@	更改@	
+engine/events/mom.asm	Cancel@	取消@	
+engine/overworld/decorations.asm	Bed@	床@	
+engine/overworld/decorations.asm	Carpet@	地毯@	
+engine/overworld/decorations.asm	Plant@	植物@	
+engine/overworld/decorations.asm	Poster@	海报@	
+engine/overworld/decorations.asm	Game Console@	游戏机@	
+engine/overworld/decorations.asm	Ornament@	摆设@	
+engine/overworld/decorations.asm	Big Doll@	大玩偶@	
+engine/overworld/decorations.asm	Exit@	退出@	
+engine/overworld/decorations.asm	Right side@	右侧@	
+engine/overworld/decorations.asm	Left side@	左侧@	
+engine/overworld/decorations.asm	Cancel@	取消@	
+data/decorations/names.asm	Cancel	取消	
+data/decorations/names.asm	Put it away	收起来	
+data/decorations/names.asm	Town Map	城镇地图	
+data/decorations/names.asm	 Bed	床	
+data/decorations/names.asm	 Carpet	地毯	
+data/decorations/names.asm	 Poster	海报	
+data/decorations/names.asm	 Doll	玩偶	
+data/decorations/names.asm	Big 	大	
+data/decorations/names.asm	Feathery	羽毛	
+data/decorations/names.asm	Pink	粉红	
+data/decorations/names.asm	PolkaDot	圆点	
+data/decorations/names.asm	Red	红色	
+data/decorations/names.asm	Blue	蓝色	
+data/decorations/names.asm	Yellow	黄色	
+data/decorations/names.asm	Green	绿色	
+engine/pokemon/mail.asm	Read Mail@	阅读邮件@	
+engine/pokemon/mail.asm	Put in Bag@	放进包包@	
+engine/pokemon/mail.asm	Attach Mail@	让宝可梦携带@	
+engine/pokemon/mail.asm	Cancel@	取消@	
+engine/pc/bills_pc_ui.asm	Cancel@	取消@	
+engine/pc/bills_pc_ui.asm	Withdraw@	取出@	
+engine/pc/bills_pc_ui.asm	Deposit@	寄放@	
+engine/pc/bills_pc_ui.asm	Summary@	查看能力@	
+engine/pc/bills_pc_ui.asm	Switch@	替换@	
+engine/pc/bills_pc_ui.asm	Item@	道具@	
+engine/pc/bills_pc_ui.asm	Release@	放生@	
+engine/pc/bills_pc_ui.asm	Change@	切换@	
+engine/pc/bills_pc_ui.asm	Rename@	改名@	
+engine/pc/bills_pc_ui.asm	Theme@	主题@	
+engine/pc/bills_pc_ui.asm	Take@	取下@	
+engine/pc/bills_pc_ui.asm	Read@	阅读@	
+engine/pc/bills_pc_ui.asm	Move@	移动@	
+engine/pc/bills_pc_ui.asm	Bag@	包包@	
+engine/pc/bills_pc_ui.asm	Give@	携带@	
+data/pc/theme_names.asm	Standard@	标准@	
+data/pc/theme_names.asm	Pro@	专业@	
+data/pc/theme_names.asm	Mobile@	移动@	
+data/pc/theme_names.asm	Classic@	经典@	
+data/pc/theme_names.asm	Bliss@	幸福@	
+data/pc/theme_names.asm	Contrast@	对比@	
+data/pc/theme_names.asm	Nature@	自然@	
+data/pc/theme_names.asm	Heart@	心@	
+data/pc/theme_names.asm	Soul@	魂@	
+data/pc/theme_names.asm	Truth@	真实@	
+data/pc/theme_names.asm	Ideals@	理想@	
+data/pc/theme_names.asm	Light@	光明@	
+data/pc/theme_names.asm	Darkness@	黑暗@	
+data/pc/theme_names.asm	Matte@	哑光@	
+data/pc/theme_names.asm	Matrix@	矩阵@	
+data/pc/theme_names.asm	Normal@	一般@	
+data/pc/theme_names.asm	Fighting@	格斗@	
+data/pc/theme_names.asm	Flying@	飞行@	
+data/pc/theme_names.asm	Poison@	毒@	
+data/pc/theme_names.asm	Ground@	地面@	
+data/pc/theme_names.asm	Rock@	岩石@	
+data/pc/theme_names.asm	Bug@	虫@	
+data/pc/theme_names.asm	Ghost@	幽灵@	
+data/pc/theme_names.asm	Steel@	钢@	
+data/pc/theme_names.asm	Fire@	火@	
+data/pc/theme_names.asm	Water@	水@	
+data/pc/theme_names.asm	Grass@	草@	
+data/pc/theme_names.asm	Electric@	电@	
+data/pc/theme_names.asm	Psychic@	超能力@	
+data/pc/theme_names.asm	Ice@	冰@	
+data/pc/theme_names.asm	Dragon@	龙@	
+data/pc/theme_names.asm	Dark@	恶@	
+data/pc/theme_names.asm	Fairy@	妖精@	

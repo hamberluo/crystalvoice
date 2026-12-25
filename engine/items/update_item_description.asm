@@ -1,16 +1,22 @@
+if DEF(ZH)
+DEF BAG_LINE_Y EQU 2
+else
+DEF BAG_LINE_Y EQU 1
+endc
+
 UpdateItemDescriptionAndBagQuantity:
 	hlcoord 1, 1
-	lb bc, 1, 8
+	lb bc, BAG_LINE_Y, 8
 	call ClearBox
 	ld a, [wMenuSelection]
 	cp -1
 	jr z, UpdateItemDescription
-	hlcoord 1, 1
+	hlcoord 1, BAG_LINE_Y
 	ld de, BagString
 	rst PlaceString
 	ld a, [wMenuSelection]
 	call GetQuantityInBag
-	hlcoord 5, 1
+	hlcoord 5, BAG_LINE_Y
 	push hl
 	ld de, wItemCountHi
 	lb bc, 2, 4
@@ -41,17 +47,17 @@ BagString:
 
 UpdateExpCandyDescriptionAndBagQuantity:
 	hlcoord 1, 1
-	lb bc, 1, 8
+	lb bc, BAG_LINE_Y, 8
 	call ClearBox
 	ld a, [wMenuSelection]
 	cp -1
 	jr z, UpdateExpCandyDescription
-	hlcoord 1, 1
+	hlcoord 1, BAG_LINE_Y
 	ld de, BagString
 	rst PlaceString
 	ld a, [wMenuSelection]
 	call GetExpCandyQuantity
-	hlcoord 5, 1
+	hlcoord 5, BAG_LINE_Y
 	push hl
 	ld de, wItemCountHi
 	lb bc, 2, 4
@@ -79,7 +85,7 @@ UpdateExpCandyDescription:
 
 UpdateTMHMDescriptionAndOwnership:
 	hlcoord 1, 1
-	lb bc, 1, 8
+	lb bc, BAG_LINE_Y, 8
 	call ClearBox
 	ld a, [wMenuSelection]
 	cp -1
@@ -90,7 +96,7 @@ UpdateTMHMDescriptionAndOwnership:
 	jr c, .GotString
 	ld de, UnownedTMString
 .GotString
-	hlcoord 1, 1
+	hlcoord 1, BAG_LINE_Y
 	rst PlaceString
 UpdateTMHMDescription:
 	ld a, [wMenuSelection]

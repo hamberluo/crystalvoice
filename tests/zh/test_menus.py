@@ -1,8 +1,13 @@
+import re
+
+import names
 import pytest
+import text
 
 from conftest import DATA, ROOT, continue_game
 from gbrun import Runner
 from oracle import assert_text, same
+from talk import CLOSETEXT, END, OPENTEXT, Talk, command
 
 DAYS = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"]
 
@@ -254,3 +259,226 @@ def test_bag(saved):
     r.press("b")
     r.wait(60)
     assert r.image().tobytes() == before.tobytes()
+
+
+@pytest.fixture
+def journal(rom_zh):
+    t = Talk(rom_zh)
+    with t.r:
+        yield t
+        assert t.r.read("wZhPoolFail")[0] == 0
+        assert t.r.read("hCrashCode")[0] == 0
+
+
+CYNDAQUIL = 155
+
+
+def constant(path, name):
+    names = [line.split()[1] for line in (ROOT / path).read_text().split("\n") if line.split()[:1] == ["const"]]
+    return names.index(name) - (names.index("MART_CHERRYGROVE") if name.startswith("MART_") else 0)
+
+
+def open_mart(t, kind, mart):
+    path = "constants/mart_constants.asm"
+    t.script(OPENTEXT, command("pokemart"), constant(path, kind), constant(path, mart), CLOSETEXT, END)
+    t.r.press("a")
+    t.r.wait(90)
+
+
+def test_mart(journal):
+    r = journal.r
+    before = r.image()
+    fill_bag(r)
+    r.write("wMoney", [0, 0x27, 0x10])
+    open_mart(journal, "MARTTYPE_STANDARD", "MART_VIOLET")
+    assert_text(r, 2, 2, "买\n卖\n离开", 5)
+    r.press("a")
+    r.wait(150)
+    assert_text(r, 1, 2, "包包 × 20", 8)
+    assert_text(r, 6, 5, "精灵球    ¥200\n重复球   ¥1000", 13)
+    r.press("down", 6)
+    r.wait(30)
+    assert_text(r, 6, 11, "解眠药    ¥100", 13)
+    r.press("a")
+    r.wait(40)
+    assert_text(r, 1, 14, "要多少？")
+    r.press("up", 2)
+    r.press("a")
+    r.wait(90)
+    assert_text(r, 1, 14, "3个解眠药，\n一共¥300。")
+    r.press("a")
+    r.wait(90)
+    r.press("a")
+    r.wait(60)
+    assert r.read("wMoney", 3) == bytes([0, 0x25, 0xE4])
+    r.press("b")
+    r.wait(200)
+    assert_text(r, 1, 14, "还需要别的吗？\n")
+    until(r, lambda: same(r, 2, 2, "买", 5))
+    r.wait(30)
+    r.press("down")
+    r.wait(10)
+    r.press("a")
+    r.wait(150)
+    assert_text(r, 7, 2, "除虫喷雾    ×12", 13)
+    r.press("a")
+    r.wait(40)
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    r.wait(90)
+    assert_text(r, 1, 14, "可以吗？\n")
+    until(r, lambda: same(r, 7, 2, "除虫喷雾    ×11", 13), "a", 8)
+    r.press("b")
+    r.wait(200)
+    r.press("b")
+    r.wait(60)
+    r.press("b")
+    r.wait(60)
+    assert r.image().tobytes() == before.tobytes()
+
+
+def test_prices_fit():
+    """In every shop a name ends before its price."""
+    stage_2 = {"PROTEIN", "IRON", "CARBOS", "CALCIUM", "ZINC", "ETHER", "ELIXIR", "PP_MAX"}  # later shops
+    zh = {r["en"]: r["zh"] for r in names.read(ROOT) if r["kind"] == "item"}
+    listed = re.findall(r'li "([^"]*)"', (ROOT / "data/items/names.asm").read_text())
+    prices = re.findall(r"^\s*item_attribute (\d+|\$[0-9A-F]+)", (ROOT / "data/items/attributes.asm").read_text(), re.M)
+    assert len(listed) >= len(prices) > 200
+    sold = set(re.findall(r"^\s*dbw? (\w+)", (ROOT / "data/items/marts.asm").read_text(), re.M)) - {"TM"}
+    number = {n: item(n) for n in sold - stage_2 if not n.isdigit() and not n.startswith("TM_")}
+    for name, i in number.items():  # the first price is item 1's
+        price = int(prices[i - 1].replace("$", ""), 16 if "$" in prices[i - 1] else 10)
+        width = (text.width(zh[listed[i]]) + 7) // 8
+        assert width + len(str(price)) + 1 <= 13, (name, zh[listed[i]], price)
+
+
+def test_players_pc(journal):
+    r = journal.r
+    fill_bag(r)
+    r.write("wNumPCItems", bytes([5]) + b"".join(bytes([item(n), 7]) for n in
+            ("POTION", "ETHER", "GREAT_BALL", "HYPER_POTION", "HARD_STONE")) + b"\xff")
+    journal.give(CYNDAQUIL)
+    journal.special("PokemonCenterPC")
+    r.wait(120)
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    assert_text(r, 2, 2, "正辉的电脑\nAa的电脑\n关闭电源", 12)
+    r.press("down")
+    r.press("a")
+    r.wait(60)
+    until(r, lambda: same(r, 2, 2, "取出道具", 12), "a")
+    assert_text(r, 2, 2, "取出道具\n存放道具\n扔掉道具\n信箱\n断开连接", 12)
+    r.wait(30)
+    before = r.image()
+    r.press("a")
+    r.wait(120)
+    assert_text(r, 5, 2, "伤药       × 7\nPP单项小补剂× 7\n超级球     × 7\n厉害伤药    × 7", 13)
+    r.press("down", 4)
+    r.wait(30)
+    assert_text(r, 1, 14, "提高岩石属性招式的威力。\n（携带）")
+    r.press("b")
+    r.wait(150)
+    assert r.image().tobytes() == before.tobytes()
+    r.press("b")
+    r.wait(100)
+    assert_text(r, 2, 2, "正辉的电脑\nAa的电脑\n关闭电源", 12)
+
+
+def test_every_pc_owner_fits(journal):
+    """All five owners with the longest player's name, and the longest texts over them."""
+    r = journal.r
+    journal.give(CYNDAQUIL)
+    r.write("wHallOfFameCount", [1, 1])
+    flags = r.read("wStatusFlags")[0]
+    r.write("wStatusFlags", [flags | 1])  # has the Pokédex
+    journal.special("PokemonCenterPC")
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    r.press("down", 2)
+    r.press("a")
+    for _ in range(12):
+        r.wait(60)
+        r.press("a")
+
+
+def test_box_menu_and_naming(journal):
+    r = journal.r
+    journal.give(CYNDAQUIL)
+    journal.special("PokemonCenterPC")
+    r.wait(150)
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    for wait in (100, 100, 150):
+        r.press("a")
+        r.wait(wait)
+    r.press("up")
+    r.wait(40)
+    r.press("a")
+    r.wait(60)
+    assert_text(r, 12, 8, "切换\n改名\n主题\n放生\n取消", 6)
+    r.press("down")
+    r.press("a")
+    r.wait(120)
+    keyboard = r.image().crop((8, 0, 152, 120))
+    for _ in range(4):  # typing turns the capitals into small letters, deleting back again
+        r.press("a")
+        r.wait(20)
+        r.press("b")
+        r.wait(20)
+    assert r.image().crop((8, 0, 152, 120)).tobytes() == keyboard.tobytes()
+    r.press("a")
+    r.press("right")
+    r.press("a")
+    r.wait(20)
+    r.press("start")
+    r.wait(10)
+    r.press("a")
+    r.wait(150)
+    bank, addr = r.symbols["wStringBuffer1"]
+    assert r.read("wStringBuffer1", 3) == bytes([0x80, 0xA1, 0x53])  # "Ab@"
+
+
+def test_box_with_a_pokemon(journal):
+    """The menu over a Pokémon that holds the item with the longest name."""
+    r = journal.r
+    journal.give(CYNDAQUIL)
+    r.write("wPartyMon1Item", [item("ETHER")])
+    journal.special("PokemonCenterPC")
+    r.wait(150)
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    for wait in (100, 100, 150):
+        r.press("a")
+        r.wait(wait)
+    r.press("down", 2)
+    for _ in range(2):  # past the empty slot beside it
+        r.press("left")
+        r.wait(60)
+    assert_text(r, 8, 1, "火球鼠", 12, white=True)
+    assert_text(r, 10, 3, "PP单项小补剂", 10, white=True)
+    r.press("a")
+    r.wait(60)
+    assert_text(r, 12, 6, "寄放\n查看能力\n替换\n道具\n放生\n取消", 7)
+    r.press("b")
+    r.wait(30)
+    for _ in range(3):
+        r.press("b")
+        r.wait(90)
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    assert_text(r, 1, 14, "要连接谁的电脑？")
+
+
+def test_moms_bank(journal):
+    r = journal.r
+    r.write("wMoney", [0, 0x0B, 0xB8])
+    r.write("wMomsMoney", [0, 0x01, 0xF4])
+    r.write("wMomSavingMoney", [0x80])
+    journal.special("Special_BankOfMom")
+    until(r, lambda: same(r, 2, 2, "取钱", 8), "a")
+    assert_text(r, 2, 2, "取钱\n存钱\n更改\n取消", 8)
+    r.wait(30)
+    r.press("down")
+    r.press("a")
+    r.wait(90)
+    assert_text(r, 1, 2, "存款", 6)
+    assert_text(r, 1, 4, "持有", 6)
+    assert_text(r, 1, 6, "存入", 6)
+    r.press("b")
+    r.wait(60)

@@ -218,6 +218,7 @@ UseBillsPC:
 	ld [hli], a
 	ld [hl], a
 
+if !DEF(ZH)
 	; Item name is in vbk1
 	hlcoord 10, 2, wAttrmap ; Cursor's item
 	ld bc, 10
@@ -227,6 +228,7 @@ UseBillsPC:
 	pop bc
 	hlcoord 10, 3, wAttrmap ; Mon's item
 	rst ByteFill
+endc
 
 	; Storage box
 	hlcoord 7, 4
@@ -963,11 +965,26 @@ _GetCursorMon:
 
 	; Clear nickname+species+icon. Leave 3rd row (held item) alone.
 	hlcoord 7, 0
+if DEF(ZH)
+	lb bc, 4, 13
+	call ClearBox
+	call BillsPC_IsHoldingItem
+	jr z, .no_cursor_item
+	; The item held by the cursor takes the place of the name.
+	ld a, [wBillsPC_CursorItem]
+	ld [wNamedObjectIndex], a
+	call GetItemName
+	hlcoord 10, 1
+	ld de, wStringBuffer1
+	rst PlaceString
+.no_cursor_item
+else
 	lb bc, 2, 13
 	call ClearBox
 	hlcoord 7, 3
 	lb bc, 1, 13
 	call ClearBox
+endc
 
 	; Clear pokepic + level/gender
 	hlcoord 0, 0
@@ -1056,7 +1073,9 @@ _GetCursorMon:
 	ld de, wStringBuffer1
 	call GetMonItemUnlessCursor
 	push af
+if !DEF(ZH)
 	call nz, PlaceVWFString
+endc
 	call DelayFrame
 
 	ld a, 1
@@ -1139,15 +1158,27 @@ _GetCursorMon:
 	call PlaceFrontpicAtHL
 
 	; Nickname
+if DEF(ZH)
+	; or the species for one without: there is one line for the name and one for the item
+	call BillsPC_IsHoldingItem
+	hlcoord 8, 1
+	ld de, wTempMonNickname
+	call z, PlaceString
+	hlcoord 10, 3
+	ld de, wStringBuffer2
+	rst PlaceString
+else
 	hlcoord 8, 0
 	ld de, wTempMonNickname
 	rst PlaceString
+endc
 
 	; If we're dealing with an egg, we're done now.
 	ld a, [wTempMonIsEgg]
 	bit MON_IS_EGG_F, a
 	ret nz
 
+if !DEF(ZH)
 	; Species name
 	ld a, [wTempMonSpecies]
 	ld [wNamedObjectIndex], a
@@ -1159,6 +1190,7 @@ _GetCursorMon:
 	call GetPokemonName
 	ld de, wStringBuffer1
 	rst PlaceString
+endc
 
 	; Level
 	hlcoord 0, 8
@@ -1196,6 +1228,7 @@ _GetCursorMon:
 	ld [hl], $40 ; infected
 .did_pokerus
 
+if !DEF(ZH)
 	; Item
 	ld c, 2
 	hlcoord 10, 3
@@ -1210,6 +1243,7 @@ _GetCursorMon:
 	hlcoord 10, 2
 	dec c
 	jr nz, .item_loop_begin
+endc
 .ret_nz
 	or 1
 	ret
@@ -2316,7 +2350,9 @@ BillsPC_MoveItem:
 	rst ByteFill
 	pop hl
 	ld de, wStringBuffer1
+if !DEF(ZH)
 	call PlaceVWFString
+endc
 	lb bc, 0, -1
 	jr .got_cursor_item
 
@@ -2357,7 +2393,11 @@ BillsPC_MoveItem:
 
 	; Load held item icon
 	ld hl, wShadowOAMSprite31
+if DEF(ZH)
+	ld a, 24
+else
 	ld a, 32
+endc
 	ld [hli], a
 	ld a, 72
 	ld [hli], a
