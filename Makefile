@@ -12,7 +12,11 @@ ROMVERSION := 0x33
 
 FILLER := 0xff
 
-COPYRIGHT = @$(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y') $(AUTHOR) v$(VERSION)
+YEAR ?= $(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y')
+COPYRIGHT = @$(YEAR) $(AUTHOR) v$(VERSION)
+
+LAYOUT := layout.link
+BANKS := 128
 
 ifneq ($(wildcard rgbds/.*),)
 RGBDS ?= rgbds/
@@ -66,6 +70,13 @@ EXTENSION := pocket
 RGBASMFLAGS += -DANALOGUE_POCKET -DNO_RTC
 RGBFIXFLAGS = -Weverything -csjv -t $(TITLE) -i $(MCODE) -n $(ROMVERSION) -p $(FILLER) -k 01 -l 0x33 -m MBC5+RAM+BATTERY -r 3 -L $(POCKET_LOGO)
 endif
+# Run by the zh target inside build/zh
+ifeq ($(filter zh-rom,$(MAKECMDGOALS)),zh-rom)
+MODIFIERS := $(MODIFIERS)-zh
+RGBASMFLAGS += -DZH
+LAYOUT := zh/layout.link
+BANKS := 256
+endif
 rom_obj := \
 	main.o \
 	home.o \
@@ -87,12 +98,15 @@ rom_obj := \
 	gfx/trainers.o \
 	gfx/items.o \
 	gfx/misc.o
+ifeq ($(filter zh-rom,$(MAKECMDGOALS)),zh-rom)
+rom_obj += zh/zh.o
+endif
 
 crystal_obj    := $(rom_obj:.o=.o)
 crystal_vc_obj := $(rom_obj:.o=_vc.o)
 
 .SUFFIXES:
-.PHONY: clean tidy crystal faithful pocket debug monochrome freespace tools bsp huffman vc
+.PHONY: clean tidy crystal faithful pocket debug monochrome freespace tools bsp huffman vc zh zh-rom
 .PRECIOUS: %.2bpp %.1bpp
 .SECONDARY:
 .DEFAULT_GOAL: crystal
@@ -105,6 +119,13 @@ hgss: crystal
 debug: crystal
 pocket: crystal
 vc: $$(ROM_NAME).patch
+zh-rom: crystal
+
+# The Chinese version builds in its own copy of the tree.
+zh:
+	python3 tools/zh/overlay.py --out build/zh
+	$(MAKE) -C build/zh zh-rom YEAR=$(YEAR)
+	cp $(foreach ext,gbc sym map,build/zh/$(NAME)-zh-$(VERSION).$(ext)) .
 
 tools:
 	$(MAKE) -C tools/
@@ -137,7 +158,7 @@ huffman: crystal
 rgbdscheck.o: rgbdscheck.asm
 	$Q$(RGBASM) -o $@ $<
 
-ifeq (,$(filter clean tidy tools,$(MAKECMDGOALS)))
+ifeq (,$(filter clean tidy tools zh,$(MAKECMDGOALS)))
 $(info $(shell $(MAKE) -C tools))
 endif
 
@@ -153,7 +174,7 @@ $1: $2 $$(shell tools/scan_includes $2) $(preinclude_deps) | rgbdscheck.o
 	$Q$$(RGBASM) $$(RGBASMVCFLAGS) -o $$@ $$<
 endef
 
-ifeq (,$(filter clean tidy tools,$(MAKECMDGOALS)))
+ifeq (,$(filter clean tidy tools zh,$(MAKECMDGOALS)))
 $(foreach obj, $(crystal_obj), $(eval $(call DEP,$(obj),$(obj:.o=.asm))))
 $(foreach obj, $(crystal_vc_obj), $(eval $(call VCDEP,$(obj),$(obj:_vc.o=.asm))))
 endif
@@ -162,10 +183,10 @@ $(ROM_NAME).patch: $(ROM_NAME)_vc.gbc $(ROM_NAME).$(EXTENSION) vc.patch.template
 	tools/make_patch $(ROM_NAME)_vc.sym $^ $@
 
 .$(EXTENSION): tools/bankends
-$(ROM_NAME).$(EXTENSION): $(crystal_obj) layout.link
-	$Q$(RGBLINK) $(RGBLINKFLAGS) -l layout.link -o $@ $(filter %.o,$^)
+$(ROM_NAME).$(EXTENSION): $(crystal_obj) layout.link $(LAYOUT)
+	$Q$(RGBLINK) $(RGBLINKFLAGS) -l $(LAYOUT) -o $@ $(filter %.o,$^)
 	$Q$(RGBFIX) $(RGBFIXFLAGS) $@
-	$Qtools/bankends -q $(ROM_NAME).map >&2
+	$Qtools/bankends -q $(ROM_NAME).map --banks $(BANKS) >&2
 
 $(ROM_NAME)_vc.gbc: $(crystal_vc_obj) layout.link
 	$Q$(RGBLINK) $(RGBLINKVCFLAGS) -l layout.link -o $@ $(filter %.o,$^)

@@ -21,6 +21,11 @@ def rom_en():
     return rom("polishedcrystal-3.3.0.gbc")
 
 
+@pytest.fixture(scope="session")
+def rom_zh():
+    return rom("polishedcrystal-zh-3.3.0.gbc")
+
+
 def to_bedroom(r):
     """New game with the default rules and a made-up name, until the player stands in the bedroom."""
     r.wait(600)

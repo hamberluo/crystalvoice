@@ -1,0 +1,7 @@
+INCLUDE "layout.link"
+
+ROMX $80
+	"Zh Probe Low"
+
+ROMX $ff
+	"Zh Probe High"
