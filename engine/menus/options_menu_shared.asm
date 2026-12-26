@@ -117,7 +117,11 @@ endc
 	ld a, b
 	ldh [hJoyPressed], a
 	call OptionsShared_DispatchCallRoutine
+if DEF(ZH)
+	call ApplyTilemap ; the map's halves meet in the middle of the fifth line's characters
+else
 	call ApplyTilemapInVBlank
+endc
 	pop af
 	ldh [hJoyPressed], a
 	xor a

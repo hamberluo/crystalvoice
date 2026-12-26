@@ -22,9 +22,18 @@ _InitScrollingMenuNoBGMapUpdate::
 	jmp Place2DMenuCursor
 
 _ScrollingMenu::
+if DEF(ZH)
+	farcall ZhFreeTiles
+endc
 	call ScrollingMenuJoyAction
 	jr c, .exit
+if DEF(ZH)
+	jr nz, _ScrollingMenu
+	call ScrollingMenu_InitDisplay
+	call ApplyTilemap ; both halves at once: they can meet in the middle of a line
+else
 	call z, ScrollingMenu_InitDisplay
+endc
 	jr _ScrollingMenu
 
 .exit

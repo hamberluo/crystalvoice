@@ -42,7 +42,7 @@ def say(t, data, wait=60):
 def test_a_page_speaks_and_the_next_one_stops_it(packed):
     t = Talk(packed("voice"))
     say(t, cue(LONG) + encode("你好\f再见"))
-    assert (t.r.gxa(VOICE_TRACK), t.r.gxa(VOICE_STATE), t.r.gxa(GAMEVOL)) == (LONG, PLAYING, 128)
+    assert (t.r.gxa(VOICE_TRACK), t.r.gxa(VOICE_STATE), t.r.gxa(GAMEVOL)) == (LONG, PLAYING, 96)
     t.r.press("a")
     t.r.wait(60)
     assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)

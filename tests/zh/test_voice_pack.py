@@ -1,4 +1,5 @@
 import array
+import wave
 
 import pytest
 import voice_pack
@@ -17,11 +18,21 @@ def test_a_page_with_other_words_takes_a_new_number():
         **old, ("a", "2", "new"): 1002, ("a", "3", "y"): 1003}
 
 
-def test_a_quiet_take_is_raised_without_clipping():
+def test_a_quiet_take_is_raised_without_clipping(tmp_path):
     quiet = array.array("h", [500, -500] * 24000)
-    spiky = array.array("h", [500, -500] * 24000 + [30000])
-    assert voice_pack.gain(quiet) == pytest.approx(voice_pack.LEVEL + 36.3, abs=0.2)
-    assert voice_pack.gain(spiky) < 0
+    spiky = array.array("h", [500, -500] * 12000 + [20000, -20000] * 20 + [500, -500] * 12000)
+    assert voice_pack.gain(quiet) == (pytest.approx(voice_pack.LEVEL + 36.3, abs=0.2), False)
+    db, peaks = voice_pack.gain(spiky)
+    assert peaks
+    with wave.open(str(tmp_path / "in.wav"), "wb") as w:
+        w.setparams((1, 2, voice_pack.record.RATE, 0, "NONE", None))
+        w.writeframes(spiky.tobytes())
+    voice_pack.limit(tmp_path / "in.wav", db, tmp_path / "out.wav")
+    with wave.open(str(tmp_path / "out.wav")) as w:
+        held = array.array("h", w.readframes(w.getnframes()))
+    assert len(held) == len(spiky)
+    assert 26000 < max(held) <= 28000
+    assert held[4000] == pytest.approx(500 * 10 ** (db / 20), rel=0.05)
 
 
 def test_every_page_of_the_script_has_a_number():

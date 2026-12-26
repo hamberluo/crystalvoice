@@ -147,6 +147,32 @@ def test_clock(new):
     assert_text(r, 1, 14, "哇！\n白天 10:00？")
 
 
+def test_the_rules_change_without_garbage(new):
+    """In every frame each cell of the list shows what it showed before, what it shows after, or one color."""
+    r = new
+    main_menu(r)
+    r.press("a")
+    r.wait(60)
+    until(r, lambda: same(r, 2, 1, "性格", 8), "a")
+    r.wait(120)
+    cells = [(x, y, x + 8, y + 16) for y in range(0, 96, 16) for x in range(16, 144, 8)]
+    steps = dict(d="down", u="up", l="left", r="right", a="a")
+    for n, step in enumerate("ddadrrrlddrull"):
+        frames = [r.image()]
+        r.hold(steps[step])
+        for i in range(60):
+            if i == 4:
+                r.hold()
+            r.wait(1)
+            frames.append(r.image())
+        shown = {f.tobytes(): f for f in frames}.values()
+        before, after = ([f.crop(c).tobytes() for c in cells] for f in (frames[0], frames[-1]))
+        for frame in shown:
+            for c, b, a in zip(cells, before, after):
+                cell = frame.crop(c)
+                assert cell.tobytes() in (b, a) or len(cell.getcolors()) == 1, (n, step, c)
+
+
 def test_wrong_version(rom_zh, tmp_path):
     """A or B leads back to the title."""
     sav = tmp_path / "old.sav"

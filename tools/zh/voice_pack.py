@@ -14,6 +14,7 @@ import subprocess
 import sys
 import tempfile
 import wave
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import record
@@ -22,8 +23,8 @@ import voice
 
 FIRST = 1000  # below: music, by its number in the game
 TITLE = (2, 187)  # MUSIC_TITLE, the opening's too, and, once in the Hall of Fame, MUSIC_TITLE_XY
-LEVEL = -20  # dBFS, of the loud half of a take
-PEAK = -1.5
+LEVEL = -14  # dBFS, of the loud half of a take: 8 dB or so above the music, which ZhVoice turns down
+PEAK = -1.5  # louder moments are held here
 TRACKS = voice.ROOT / "zh/voice/tracks.tsv"
 FIELDS = ("track", "key", "page", "line")
 GXA = voice.ROOT.parent / "gba-gxa/tools/gxa_pack.py"
@@ -52,13 +53,18 @@ def check():
 
 
 def gain(samples):
-    """dB that bring a take to LEVEL, less if it would clip."""
+    """dB that bring a take to LEVEL, and whether its peaks would then be too loud."""
     size = record.RATE // 20
     power = sorted(sum(x * x for x in samples[i:i + size:4]) / (size / 4) for i in range(0, len(samples) - size + 1, size))
     loud = power[len(power) // 2:]
-    level = 10 * math.log10(max(sum(loud) / len(loud), 1) / 32768 ** 2)
-    peak = 20 * math.log10(max(map(abs, samples)) / 32768)
-    return round(min(LEVEL - level, PEAK - peak), 1)
+    db = round(LEVEL - 10 * math.log10(max(sum(loud) / len(loud), 1) / 32768 ** 2), 1)
+    return db, db + 20 * math.log10(max(map(abs, samples)) / 32768) > PEAK
+
+
+def limit(clip, db, out):
+    """The clip db louder, with its peaks held at PEAK."""
+    held = f"volume={db}dB,alimiter=limit={10 ** (PEAK / 20)}:attack=5:release=50:level=disabled:latency=1"
+    subprocess.run(["ffmpeg", "-v", "error", "-i", clip, "-af", held, "-ar", str(record.RATE), out], check=True)
 
 
 def build(folder, title, rom, tracks, out):
@@ -83,7 +89,8 @@ def pack(rom, out):
     for r in voice.script(voice.ROOT):
         texts.setdefault((r["key"], r["speaker"]), []).append(r)
     tracks = {}
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(6) as pool:
+        jobs = []
         for (key, who), rows in texts.items():
             take = record.name(record.compose(rows)[0], ids[who])
             clips = [record.OUT / "takes" / f"{take}_{n}.wav" for n in range(len(rows))]
@@ -91,11 +98,18 @@ def pack(rom, out):
             for clip in clips:
                 with wave.open(str(clip)) as w:
                     whole.frombytes(w.readframes(w.getnframes()))
-            db = gain(whole)
+            db, peaks = gain(whole)
             for r, clip in zip(rows, clips):
                 n = track[text.spoken(r)]
-                (Path(tmp) / f"{n}.wav").symlink_to(clip)
-                tracks[str(n)] = {"file": f"{n}.wav", "gain": db}
+                file = Path(tmp) / f"{n}.wav"
+                if peaks:
+                    jobs.append(pool.submit(limit, clip, db, file))
+                    tracks[str(n)] = {"file": file.name}
+                else:
+                    file.symlink_to(clip)
+                    tracks[str(n)] = {"file": file.name, "gain": db}
+        for job in jobs:
+            job.result()
         build(tmp, "Polished Crystal 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), out)
 
 

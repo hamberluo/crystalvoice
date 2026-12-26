@@ -389,6 +389,17 @@ ZhForgetMessage:
 	scf
 	ret
 
+ZhFreeTiles::
+; Collect while the screen shows what wTilemap has. Later, the tiles of a line just cleared would still be on it.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+	call ZhCollect
+	pop af
+	ldh [rWBK], a
+	ret
+
 ZhCollect:
 ; Free the pool tiles that neither the screen nor anything it will be restored from shows.
 	ld a, [wZhBank1]
