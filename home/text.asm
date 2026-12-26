@@ -220,7 +220,7 @@ if DEF(ZH)
 	pop hl
 	ret
 else
-	jr PlaceNextChar
+	jr PlaceNextChar ; no-optimize Stub jump
 endc
 
 if DEF(ZH)

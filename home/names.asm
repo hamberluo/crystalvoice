@@ -28,10 +28,7 @@ GetNthString::
 	pop bc
 	ret
 
-if DEF(ZH)
-GetBasePokemonName::
-	jr GetPokemonName ; the two Nidoran have names of their own
-else
+if !DEF(ZH)
 GetBasePokemonName::
 ; Discards gender (Nidoran).
 	push hl
@@ -66,6 +63,9 @@ GetPartyPokemonName::
 	pop hl
 	; fallthrough
 
+if DEF(ZH)
+GetBasePokemonName:: ; the two Nidoran have names of their own
+endc
 GetPokemonName::
 ; Get Pokemon name wNamedObjectIndex.
 	push hl

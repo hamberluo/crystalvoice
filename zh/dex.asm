@@ -29,7 +29,6 @@ ZhDex_Init::
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, l
 	ld [wZhWindows], a
 	ld a, h
 	ld [wZhWindows + 1], a
@@ -198,10 +197,10 @@ ZhDex_BioFrame::
 	ld hl, wDexTilemap + 10 * TILEMAP_WIDTH + 20
 	call ZhDex_RightSide
 	hlcoord 9, 10
-	ld [hl], $7d ; male
-	inc hl
-	ld [hl], ':'
-	inc hl
+	ld a, $7d ; male
+	ld [hli], a
+	ld a, ':'
+	ld [hli], a
 	inc hl
 	ld [hl], $7e ; female
 	hlcoord 9, 10, wAttrmap

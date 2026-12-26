@@ -551,7 +551,6 @@ ZhEnterBank1::
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, l
 	ld [wZhWindows], a
 	ld a, h
 	ld [wZhWindows + 1], a
@@ -696,8 +695,8 @@ ZhDraw:
 	ld a, b
 	cp ZH_LETTER
 	jr z, .letter
-	ld d, [hl]
-	inc hl
+	ld a, [hli]
+	ld d, a
 	ld e, [hl]
 	call ZhGlyphRows ; hl = the character's rows for this tile, a = how many
 	ld b, a
@@ -934,7 +933,7 @@ ZhGlyphRows::
 	; one of the last two?
 	ld hl, wZhGlyphs
 	call .Is
-	ld a, 0
+	ld a, 0 ; no-optimize a = 0
 	jr z, .got_slot
 	ld hl, wZhGlyphs + 26
 	call .Is

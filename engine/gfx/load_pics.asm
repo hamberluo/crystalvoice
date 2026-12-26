@@ -153,12 +153,9 @@ if DEF(ZH)
 	ld b, a
 	inc a
 	cp ZH_BATTLE_FRAMES + 1
-	ld a, 0
-	jr c, .got_length
+	sbc a
 	inc a
-.got_length
 	ld [wZhLongAnim], a
-	and a
 	jr z, .not_long
 	ld a, [wZhHudShown]
 	and a

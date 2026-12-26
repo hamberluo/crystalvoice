@@ -116,7 +116,15 @@ def test_map_looks_the_same_after_text(talk, place):
     r.wait(40)
     r.press("b")
     r.wait(60)
-    after = r.image().tobytes()
-    still = [k for k in range(len(after)) if len({b[k] for b in before}) == 1]
-    assert len(still) > len(after) // 2
-    assert all(after[k] == before[0][k] for k in still)
+    still = [k for k in range(len(before[0])) if len({b[k] for b in before}) == 1]
+    assert len(still) > len(before[0]) // 2
+
+    def looks_the_same():
+        after = r.image().tobytes()
+        return all(after[k] == before[0][k] for k in still)
+
+    for _ in range(150):  # somebody may have turned, and turns back; a broken tile stays
+        if looks_the_same():
+            return
+        r.wait(8)
+    assert looks_the_same()

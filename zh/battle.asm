@@ -179,9 +179,9 @@ ZhRedrawHudNames::
 	ld c, SCREEN_WIDTH
 .save
 	ld a, [hli]
-	ld d, [hl]
-	inc hl
 	ld e, a
+	ld a, [hli]
+	ld d, a
 	push de
 	dec c
 	jr nz, .save

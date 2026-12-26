@@ -1,3 +1,4 @@
+import re
 import shutil
 
 import pytest
@@ -22,6 +23,14 @@ def talk(rom_zh):
 
 def test_table_is_complete():
     assert list(names.problems(ROOT, font.glyph_test())) == []
+
+
+def test_every_trainer_has_a_chinese_name():
+    parties = (ROOT / "data/trainers/parties.asm").read_text(encoding="utf-8")
+    tower = (ROOT / "data/battle_tower/classes.asm").read_text(encoding="utf-8")
+    trainers = {*re.findall(r'def_trainer \w+, "([^"]+)"', parties), *re.findall(r'rawchar "([^"@]+)', tower)}
+    assert len(trainers) > 700
+    assert trainers - {r["en"] for r in names.read(ROOT) if r["kind"] in names.DRAWN} == {"<RIVAL>"}
 
 
 @pytest.fixture

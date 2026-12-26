@@ -20,16 +20,14 @@ _ZhVoice::
 	ld a, TRUE
 	ld [wZhVoice], a
 .done
-	ei
-	ret
+	reti
 
 _ZhStopVoice::
 ; A short fade: cut off, it would click. ZhUpdateMusic sees it end.
 	di
 	gxa GXA_CHANNEL1 + GXA_FADE, 60
 	gxa GXA_CHANNEL1 + GXA_VOL, 0
-	ei
-	ret
+	reti
 
 _ZhResetSound::
 ; After a soft reset the emulator is still playing, and WRAM no longer says so.

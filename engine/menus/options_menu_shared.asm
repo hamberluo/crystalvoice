@@ -268,7 +268,7 @@ OptionsShared_SimpleAdvanceDescription:
 if DEF(ZH)
 	jmp OptionsShared_PlaceDescriptionTextInstantly
 else
-	jr OptionsShared_PlaceDescriptionTextInstantly
+	jr OptionsShared_PlaceDescriptionTextInstantly ; no-optimize Stub jump
 endc
 
 OptionsShared_SetSelectionFromCursor:
