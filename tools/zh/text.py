@@ -240,7 +240,7 @@ def width(line):
         if marker or len(ch.encode()) < 2 or ch in GAME_CHARS:
             name, _, args = marker.partition(":")
             columns = int(args.split(",")[2]) if name == "NUM" else COLUMNS.get(name, 0 if marker else 1)
-            x = (x + 7) // 8 * 8 + 8 * columns
+            x = ((x + 7) // 8 * 8 if ch in " ★▼▲◀▶▷" and ch else x) + 8 * columns
         else:
             x += 12
     return x

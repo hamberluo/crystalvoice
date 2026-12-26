@@ -10,30 +10,34 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
-FONT = ROOT / "gfx/font/normal.png"
+FONTS = [ROOT / f"gfx/font/{name}.png" for name in ("narrow", "normal")]  # the Chinese ROM's, the English one's
 LETTERS = {**{chr(65 + i): i for i in range(26)}, **{chr(97 + i): 32 + i for i in range(26)}}  # tile in the font
 KEPT = {"Shift", "Del", "End", "EXP", "OFF", "PSN", "BRN", "FRZ", "PAR", "SLP", "FNT", "TOX", "POKEMON"}  # docs/zh/style.md
 
 
-def ink(image, x, y, darkest):
-    cell = image.crop((x, y, x + 8, y + 8)).tobytes()
+@cache
+def shape(cell, darkest):
     pick = min(cell) if darkest else max(cell)
     return tuple(v == pick for v in cell)
 
 
+def ink(image, x, y, darkest):
+    return shape(image.crop((x, y, x + 8, y + 8)).tobytes(), darkest)
+
+
 @cache
 def letters():
-    font = Image.open(FONT).convert("L")
-    across = font.width // 8
-    return {ink(font, i % across * 8, i // across * 8, True): c for c, i in LETTERS.items()}
+    fonts = [Image.open(path).convert("L") for path in FONTS]
+    return {ink(f, i % (f.width // 8) * 8, i // (f.width // 8) * 8, True): c for f in fonts for c, i in LETTERS.items()}
 
 
 def words(image, kept=KEPT):
     """The English words on a screenshot, with the tile each starts at."""
     image, found = image.convert("L"), []
     for y in range(image.height // 8):
+        cells = [image.crop((x, y * 8, x + 8, y * 8 + 8)).tobytes() for x in range(0, image.width // 8 * 8, 8)]
         for darkest in (True, False):
-            row = "".join(letters().get(ink(image, x * 8, y * 8, darkest), " ") for x in range(image.width // 8))
+            row = "".join(letters().get(shape(cell, darkest), " ") for cell in cells)
             found += [(m[0], m.start(), y) for m in re.finditer(r"[A-Za-z]{3,}", row) if m[0] not in kept]
     return found
 

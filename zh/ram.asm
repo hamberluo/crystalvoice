@@ -49,6 +49,7 @@ SECTION "Zh Pool", WRAMX, BANK[2], ALIGN[8]
 ; two sharing a tile:      b | row, c,       b2, c2
 ; the same, half empty:    b | row, c,       $ff, 0
 ; a letter:                1,       char,    0,  0
+; one that began in a half column is like a character whose b is 1
 wZhPool0:: ds $100
 wZhPool1:: ds $100
 wZhPool2:: ds $100

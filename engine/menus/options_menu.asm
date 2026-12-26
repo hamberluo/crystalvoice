@@ -563,8 +563,13 @@ Options_Typeface:
 
 .Strings:
 	table_width 2
+if DEF(ZH)
+	dw .Narrow
+	dw .Normal
+else
 	dw .Normal
 	dw .Narrow
+endc
 	dw .Bold
 	dw .Italic
 	dw .Serif

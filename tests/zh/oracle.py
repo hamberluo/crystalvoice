@@ -38,7 +38,7 @@ def mask(rows, width):
 def render(line, cols):
     """One line of text, 16 px high."""
     image, x = Image.new("1", (cols * 8, 16)), 0
-    glyphs, latin = (BUILT / "zh/zh_font.bin").read_bytes(), (BUILT / "gfx/font/normal.1bpp").read_bytes()
+    glyphs, latin = (BUILT / "zh/zh_font.bin").read_bytes(), (BUILT / "gfx/font/narrow.1bpp").read_bytes()
     for ch in line:
         code = codes()[ch]
         if len(code) == 2:
@@ -47,7 +47,8 @@ def render(line, cols):
             image.paste(mask(rows, 12), (x, GLYPH_Y))
             x += 12
         else:
-            x = (x + 7) // 8 * 8
+            if ch in " ★▼▲◀▶▷":
+                x = (x + 7) // 8 * 8
             if ch != " ":
                 i = (code[0] - 0x80) * 8
                 image.paste(mask(latin[i:i + 8], 8), (x, 8))

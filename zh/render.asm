@@ -1,7 +1,8 @@
 ; Draws 12x12 characters and letters into a pool of background tiles.
 ;
 ; A character at tile (x, y) covers the lower 12 of the 16 pixel rows of tiles y - 1 and y, and a column and a half.
-; Two characters in a row share the middle one of three columns.
+; Two characters in a row share the middle one of three columns. A letter or sign that follows such a half column begins
+; in it too, and leaves the next one half empty.
 
 DEF ZH_POOL_START EQU 'A'
 DEF ZH_POOL_END EQU '<ID>'
@@ -12,30 +13,40 @@ DEF ZH_LOWER_F EQU 7
 
 SECTION "Zh Render", ROMX
 
+_ZhPlaceLetter::
+; in: a = letter or sign, hl = coords
+; out: hl = the next free column
+	ld b, ZH_LETTER
+	ld c, a
+	call ZhGoOn
+	jr z, .second
+	ld a, c
+	cp '<ID>'
+	jr nc, .got_tile
+	cp ':' ; menus write it without PlaceString
+	call nz, ZhLetterTile
+.got_tile
+	ld [hli], a
+	ret
+
+.second
+	push bc
+	call ZhPlaceShared
+	pop bc
+	jr ZhPlaceHalf
+
 _ZhPlaceChar::
 ; in: bc = character, hl = coords
 ; out: hl = the next free column
-	ld a, [wZhHalfChar]
-	and a
-	jr z, .first
-	ld a, [wZhNextCoord]
-	cp l
-	jr nz, .first
-	ld a, [wZhNextCoord + 1]
-	cp h
-	jr nz, .first
-	dec hl
-	ld a, [wZhHalfTile]
-	cp [hl]
+	call ZhGoOn
 	jr z, .second
-	inc hl
-
-.first
 	xor a
 	ld [wZhFreshTop], a
 	ld [wZhFreshBottom], a
 	ld de, 0
 	call ZhPlaceColumn
+	; fallthrough
+ZhPlaceHalf:
 	xor a
 	ld [wZhFreshTop], a
 	ld [wZhFreshBottom], a
@@ -54,15 +65,9 @@ _ZhPlaceChar::
 	ld [wZhHalfChar + 1], a
 	ret
 
-.second
+_ZhPlaceChar.second
 	push bc
-	ld d, b
-	ld e, c
-	ld a, [wZhHalfChar]
-	ld b, a
-	ld a, [wZhHalfChar + 1]
-	ld c, a
-	call ZhPlaceColumn
+	call ZhPlaceShared
 	pop bc
 	xor a
 	ld [wZhHalfChar], a
@@ -70,6 +75,36 @@ _ZhPlaceChar::
 	ld [wZhFreshBottom], a
 	res 7, c
 	ld de, 0
+	jr ZhPlaceColumn
+
+ZhGoOn:
+; out: z and hl a column back if the text at hl goes on from a half-empty one. Preserves bc.
+	ld a, [wZhHalfChar]
+	and a
+	jr z, .no
+	ld a, [wZhNextCoord]
+	cp l
+	ret nz
+	ld a, [wZhNextCoord + 1]
+	cp h
+	ret nz
+	dec hl
+	ld a, [wZhHalfTile]
+	cp [hl]
+	ret z
+	inc hl
+.no
+	or 1
+	ret
+
+ZhPlaceShared:
+; Fill the half-empty column at hl with bc's first third.
+	ld d, b
+	ld e, c
+	ld a, [wZhHalfChar]
+	ld b, a
+	ld a, [wZhHalfChar + 1]
+	ld c, a
 	; fallthrough
 
 ZhPlaceColumn:
@@ -271,6 +306,11 @@ ZhTakeTile:
 	call .Find
 	ret nc
 	call ZhCollect
+	call .Find
+	ret nc
+	call ZhForgetMessage
+	ret nz
+	call ZhCollect
 .Find:
 	ld a, [wZhPoolNext]
 	ld l, a
@@ -318,6 +358,35 @@ ZhTakeTile:
 	ld [wZhPoolNext], a
 	dec a ; clears no carry, and none is set here
 	and a
+	ret
+
+ZhForgetMessage:
+; The text on the screen can need the tiles of the message in the battle's copy of the screen.
+; out: nz and carry if there is no copy
+	ld a, [wZhBank1]
+	and a
+	jr nz, .none
+	ld a, BANK(wBattleMode)
+	ldh [rWBK], a
+	ld a, [wBattleMode]
+	and a
+	jr z, .no_battle
+	ld a, BANK(wTempTileMap)
+	ldh [rWBK], a
+	hlcoord 1, 13, wTempTileMap
+	lb bc, 4, SCREEN_WIDTH - 2
+	call ClearBox
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+	xor a
+	ret
+
+.no_battle
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+.none
+	or 1
+	scf
 	ret
 
 ZhCollect:
@@ -605,6 +674,9 @@ ZhRedrawPool::
 	push af
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
+	xor a
+	ld [wZhGlyphs], a ; the font may be another
+	ld [wZhGlyphs + 26], a
 	call ZhCollect
 	ld l, 0
 .loop
@@ -692,12 +764,15 @@ ZhDraw:
 	ld b, a
 	ld a, [hli]
 	ld c, a
-	ld a, b
-	cp ZH_LETTER
-	jr z, .letter
 	ld a, [hli]
 	ld d, a
 	ld e, [hl]
+	and a
+	jr nz, .character
+	ld a, b
+	cp ZH_LETTER
+	jr z, .letter
+.character
 	call ZhGlyphRows ; hl = the character's rows for this tile, a = how many
 	ld b, a
 	ld a, d
@@ -776,23 +851,8 @@ ZhDraw:
 	jr .finish
 
 .letter
-	push bc
-	farcall LoadStandardFontPointer
-	pop bc
-	ld a, c
-	sub 'A'
-	ld c, a
-	ld b, 0
-	; TILE_1BPP_SIZE = 8
-rept 3
-	sla c
-	rl b
-endr
-	add hl, bc
 	ld de, wZhTile
-	ld bc, TILE_1BPP_SIZE
-	ld a, BANK(FontTiles)
-	call FarCopyBytes
+	call ZhCopyLetter
 .finish
 	ld hl, wZhTile
 	xor a
@@ -957,6 +1017,8 @@ ZhGlyphRows::
 	ld e, l
 	; bank and page
 	ld a, b
+	cp ZH_LETTER
+	jr z, .letter
 	sub ZH_FIRST_CODE
 	ld b, ZH_FIRST_BANK
 .bank_loop
@@ -993,6 +1055,7 @@ ZhGlyphRows::
 	ld a, b
 	ld bc, ZH_GLYPH_BYTES
 	call FarCopyBytes
+.read
 	pop hl
 	dec hl
 	dec hl
@@ -1023,6 +1086,56 @@ ZhGlyphRows::
 .is_not
 	dec hl
 	ret
+
+.letter
+; Its 8 rows of 8 pixels, below 4 empty ones.
+	xor a
+	ld b, 4 * 2
+.blank
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .blank
+	push de
+	ld hl, TILE_1BPP_SIZE
+	add hl, de
+	push hl
+	ld d, h
+	ld e, l
+	call ZhCopyLetter
+	pop hl
+	pop de
+	ld b, TILE_1BPP_SIZE
+.widen
+	ld a, [hli]
+	ld [de], a
+	inc de
+	swap a
+	and $f0
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .widen
+	jr .read
+
+ZhCopyLetter:
+; Copy the tile of the letter c from the font to de.
+	push bc
+	farcall LoadStandardFontPointer
+	pop bc
+	ld a, c
+	sub 'A'
+	ld c, a
+	ld b, 0
+	; TILE_1BPP_SIZE = 8
+rept 3
+	sla c
+	rl b
+endr
+	add hl, bc
+	ld bc, TILE_1BPP_SIZE
+	ld a, BANK(FontTiles)
+	jmp FarCopyBytes
 
 ZhWriteTile:
 ; Copy wZhTile to tile a, between the lines the LCD is reading.

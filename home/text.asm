@@ -267,14 +267,18 @@ _PlaceLiteralChar:
 if DEF(ZH)
 	cp 'A'
 	jr c, .got_tile
-	cp '<ID>'
+	cp '★'
 	jr nc, .got_tile
-	cp ':' ; menus write it without PlaceString
-	jr z, .got_tile
-	farcall ZhLetterTile
+	push de
+	farcall _ZhPlaceLetter
+	pop de
+	jr .placed
 .got_tile
-endc
 	ld [hli], a
+.placed
+else
+	ld [hli], a
+endc
 	call PrintLetterDelay
 NextChar::
 	inc de
@@ -811,10 +815,24 @@ TextCommand_DECIMAL::
 	ld a, b
 	and $f0
 	swap a
+if DEF(ZH)
+	or PRINTNUM_LEFTALIGN
+	ld b, a
+	push hl
+	ld hl, wZhName
+	call PrintNum
+	ld [hl], '@'
+	pop hl
+	ld de, wZhName
+	rst PlaceString
+	pop hl
+	ret
+else
 	or PRINTNUM_DELAY | PRINTNUM_LEFTALIGN
 	ld b, a
 	call PrintNum
 	jmp FinishString
+endc
 
 TextCommand_PAUSE::
 ; wait for button press or 30 frames

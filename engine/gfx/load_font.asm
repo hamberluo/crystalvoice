@@ -87,8 +87,13 @@ LoadStandardFontPointer::
 
 .FontPointers:
 	table_width 2
+if DEF(ZH) ; the thin one goes with the characters
+	dw FontNarrow
+	dw FontNormal
+else
 	dw FontNormal
 	dw FontNarrow
+endc
 	dw FontBold
 	dw FontItalic
 	dw FontSerif
