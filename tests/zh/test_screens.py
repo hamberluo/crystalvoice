@@ -869,3 +869,22 @@ def test_credits(talk):
     call(talk, "Credits")
     until(talk.r, lambda: same(talk.r, 0, 8, "        总监", 20, white=True), tries=200)
     assert_text(talk.r, 0, 10, "   Satoshi Tajiri", 20, white=True)
+
+
+def test_choose_three_for_the_battle_tower(talk):
+    r = talk.r
+    give_six(talk)
+    call_and_stay(talk, "BT_PartySelect")
+    assert_text(r, 1, 16, "请选择3只出战的宝可梦", 18)
+    for i in range(3):
+        r.press("a")
+        r.wait(40)
+        assert_text(r, 12, 12, "参加", 3)  # the frame is beside it
+        assert_text(r, 12, 14, "查看能力\n取消", 7)
+        r.press("a")
+        r.wait(100)
+        r.press("down")
+        r.wait(20)
+    assert_text(r, 1, 16, "要参加对战吗？", 13)
+    assert_text(r, 16, 14, "是", 2)
+    assert_text(r, 16, 16, "否", 3)

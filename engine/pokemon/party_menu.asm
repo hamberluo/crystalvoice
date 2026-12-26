@@ -32,6 +32,9 @@ BT_SwapRentals:
 
 .loop
 	call InitPartyMenuLayout
+if DEF(ZH)
+	call ZhClearPartyMenuText
+endc
 	hlcoord 1, 16
 	ld de, .TradeWhichPKMN
 	rst PlaceString
@@ -45,6 +48,9 @@ BT_SwapRentals:
 	farcall FreezeMonIcons
 
 	call InitPartySwap
+if DEF(ZH)
+	call ZhClearPartyMenuText
+endc
 	hlcoord 1, 16
 	ld de, .TradeWhichPKMN
 	rst PlaceString
@@ -331,6 +337,9 @@ BT_ConfirmPartySelection:
 	call SetDefaultBGPAndOBP
 	call InitPartyMenuLayout
 	farcall FreezeMonIcons
+if DEF(ZH)
+	call ZhClearPartyMenuText
+endc
 	hlcoord 1, 16
 	ld de, BTText_EnterBattle
 	rst PlaceString
@@ -352,6 +361,13 @@ BT_ConfirmPartySelection:
 	db "Yes@"
 	db "No@"
 
+if DEF(ZH)
+ZhClearPartyMenuText:
+	hlcoord 1, 15
+	lb bc, 2, SCREEN_WIDTH - 2
+	jmp ClearBox
+endc
+
 BT_DisplayMenu:
 	call CopyMenuHeader
 	xor a
@@ -360,7 +376,11 @@ BT_DisplayMenu:
 	call MenuBox
 	call UpdateSprites
 	call PlaceVerticalMenuItems
+if DEF(ZH)
+	call ApplyAttrAndTilemapInVBlank ; the box is in bank 1, what it covers may not be
+else
 	call ApplyTilemapInVBlank
+endc
 	call CopyMenuData2
 	ld a, [wMenuDataFlags]
 	bit 7, a

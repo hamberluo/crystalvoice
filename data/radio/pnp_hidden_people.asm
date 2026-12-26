@@ -30,4 +30,10 @@ PnP_HiddenPeople_BeatKanto:
 	db RED
 	db LEAF
 	db INVER ; Is not located in the same bank as the others
+if DEF(ZH)
+; no trainers, so no names
+	db SOLDIER
+	db WAITER
+	db WAITRESS
+endc
 	db -1

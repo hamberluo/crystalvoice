@@ -33,6 +33,14 @@ def test_every_trainer_has_a_chinese_name():
     assert trainers - {r["en"] for r in names.read(ROOT) if r["kind"] in names.DRAWN} == {"<RIVAL>"}
 
 
+def test_radio_leaves_out_classes_without_trainers():
+    parties = (ROOT / "data/trainers/parties.asm").read_text(encoding="utf-8")
+    hidden = (ROOT / "data/radio/pnp_hidden_people.asm").read_text(encoding="utf-8")
+    for group in parties.split("def_trainer_class ")[1:]:
+        name = group.split(None, 1)[0]
+        assert "def_trainer " in group or name == "TRAINER_NONE" or f"db {name}\n" in hidden, name
+
+
 @pytest.fixture
 def tree(tmp_path):
     for path in [p for files, _ in names.KINDS.values() for p in files] + [names.SPECIES]:
