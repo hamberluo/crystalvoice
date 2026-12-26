@@ -1,0 +1,887 @@
+key	page	tag	say
+data/phone/text/bill.asm:BillPhoneGenericText#1	1	polite	
+data/phone/text/bill.asm:BillPhoneGenericText#1	2	recognising, friendly	是你吧？稍等一下……
+data/phone/text/bill.asm:BillPhoneNewlyFullText#1	1	friendly	
+data/phone/text/bill.asm:BillPhoneNewlyFullText#1	3	laughing, impressed	
+data/phone/text/bill.asm:BillPhoneSecondBadgeText#1	1	broadcasting cheerfully	
+data/phone/text/bill.asm:BillPhoneSecondBadgeText#1	3	sheepish	
+data/phone/text/bill.asm:BillPhoneSecondBadgeText#1	6	comic warning	
+data/phone/text/bill.asm:BillPhoneSecondBadgeText#1	8	cheerful	
+data/phone/text/bill.asm:BillWholePCFullText#1	1	astonished	
+data/phone/text/elm.asm:ElmPhoneCheckingEggText#1	1	curious	
+data/phone/text/elm.asm:ElmPhoneCheckingEggText#1	2	excited	
+data/phone/text/elm.asm:ElmPhoneDisasterText#1	1	panicked, stammering	喂、喂？是你吗？出大事了！
+data/phone/text/elm.asm:ElmPhoneDiscovery1Text#1	1	excited	
+data/phone/text/elm.asm:ElmPhoneDiscovery2Text#1	1	thoughtful	
+data/phone/text/elm.asm:ElmPhoneEggAssistantText#1	1	excited	
+data/phone/text/elm.asm:ElmPhoneEggHatchedText#1	1	curious	
+data/phone/text/elm.asm:ElmPhoneEggHatchedText#1	2	amazed, thrilled	
+data/phone/text/elm.asm:ElmPhoneEggHatchedText#1	3	eager	
+data/phone/text/elm.asm:ElmPhoneEggUnhatchedText#1	1	curious	
+data/phone/text/elm.asm:ElmPhoneEndText#1	1	warm	
+data/phone/text/elm.asm:ElmPhoneEvolutionQuestionText#1	1	eager	
+data/phone/text/elm.asm:ElmPhoneEvolutionRefusedText#1	1	slightly deflated	
+data/phone/text/elm.asm:ElmPhoneGiftText#1	1	cheerful, eager	
+data/phone/text/elm.asm:ElmPhonePokemonStolenText#1	1	distressed	是你吗？我现在很着急。
+data/phone/text/elm.asm:ElmPhonePokemonStolenText#1	3	upset, disbelieving	
+data/phone/text/elm.asm:ElmPhonePokerusText#1	1	puzzled	
+data/phone/text/elm.asm:ElmPhonePokerusText#1	3	explaining quickly	
+data/phone/text/elm.asm:ElmPhonePokerusText#1	6	reassuring	
+data/phone/text/elm.asm:ElmPhoneRocketText#1	1	worried	
+data/phone/text/elm.asm:ElmPhoneRocketText#1	5	uneasy, talking himself out of it	
+data/phone/text/elm.asm:ElmPhoneRocketText#1	6	apologetic	
+data/phone/text/elm.asm:ElmPhoneSawMrPokemonText#1	1	cheerful	
+data/phone/text/elm.asm:ElmPhoneStartText#1	1	warm	
+data/phone/text/lyra.asm:LyraPhoneEndText#1	1	warm	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Day#1	1	bright	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Eve#1	1	bright	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Morn#1	1	bright	
+data/phone/text/lyra.asm:LyraPhoneGreetingText_Nite#1	1	hushed, surprised	……晚上好！这么晚还没睡呀。
+data/phone/text/lyra.asm:LyraPhoneIslandsText#1	1	envious, dreamy	
+data/phone/text/lyra.asm:LyraPhoneKantoText#1	1	surprised	
+data/phone/text/lyra.asm:LyraPhoneLandmarkText#1	1	curious	你现在在哪里？
+data/phone/text/lyra.asm:LyraPhoneNextMoveQuestionText#1	1	playful	
+data/phone/text/lyra.asm:LyraPhoneNextMoveRefusedText#1	1	laughing	
+data/phone/text/lyra.asm:LyraPhoneNoEggMovesText#1	1	certain, then doubtful	
+data/phone/text/lyra.asm:LyraPhoneNoNextMoveText#1	1		光靠升级，已经学不会新招式了。
+data/phone/text/lyra.asm:LyraPhoneSpecialText_FirstBadge#1	1	excited	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_FirstBadge#1	2	proud	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_FirstBadge#1	4	warm	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_FirstBadge#1	5	delighted	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	1	cheerful	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	4	excited	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	5		我把宝可梦寄放在爷爷奶奶的培育屋里，结果他们发现了一颗蛋！
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	7	awkward, hesitant	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	9	sincere	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_LyrasEgg#1	10	cheerful	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	1	cheerful	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	3	worried	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	4	shuddering	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	6	admiring	
+data/phone/text/lyra.asm:LyraPhoneSpecialText_YellowForest#1	7	cheerful	
+data/phone/text/mom.asm:MomDeterminedText#1	1	sympathetic	
+data/phone/text/mom.asm:MomDeterminedText#1	2	encouraging	
+data/phone/text/mom.asm:MomOKIllSaveText#1	1	reassuring	
+data/phone/text/mom.asm:MomPhoneCherrygroveText#1	1		你离家很近呀？
+data/phone/text/mom.asm:MomPhoneGenericAreaText#1	1	impressed	真的呀？
+data/phone/text/mom.asm:MomPhoneGenericAreaText#1	2		我从来没去过呢。真让人羡慕。
+data/phone/text/mom.asm:MomPhoneHangUpText#1	1	loving, cheering	
+data/phone/text/mom.asm:MomPhoneLandmarkText#1	1	warm, curious	哦，你在那里呀……
+data/phone/text/mom.asm:MomPhoneLandmarkText#1	2		附近的好地方，你去看过了没有？
+data/phone/text/mom.asm:MomPhoneLectureText#1	1	worried	
+data/phone/text/mom.asm:MomPhoneLectureText#1	2		……是你吗？空木博士告诉我，你出远门去了。
+data/phone/text/mom.asm:MomPhoneLectureText#1	3	hurt	
+data/phone/text/mom.asm:MomPhoneLectureText#1	4	sighing, practical	
+data/phone/text/mom.asm:MomPhoneNewBarkText#1	1	surprised, delighted	什么？你就在附近？
+data/phone/text/mom.asm:MomPhoneNoPokedexText#1	1	proud, fussing	
+data/phone/text/mom.asm:MomPhoneNoPokemonText#1	1	surprised, scolding gently	
+data/phone/text/mom.asm:MomYoureNotSavingText#1	1	fussing	
+data/text/battle.asm:Archer1FinalPkmnText#1	1	tense, controlled	
+data/text/battle.asm:Archer2FinalPkmnText#1	1	intrigued	
+data/text/battle.asm:Ariana1FinalPkmnText#1	1	shaken, indignant	
+data/text/battle.asm:Ariana2FinalPkmnText#1	1	furious	
+data/text/battle.asm:BillFinalPkmnText#1	1	whooping	
+data/text/battle.asm:BlueFinalPkmnText#1	1	smug laugh	
+data/text/battle.asm:BlueFinalPkmnText#1	2	cocky	
+data/text/battle.asm:BrockFinalPkmnText#1	1	laughing	
+data/text/battle.asm:BugsyFinalPkmnText#1	1	determined	
+data/text/battle.asm:ChuckFinalPkmnText#1	1	roaring	
+data/text/battle.asm:ClairFinalPkmnText#1	1	fierce	
+data/text/battle.asm:ErikaFinalPkmnText#1	1	gently firm	
+data/text/battle.asm:FalknerFinalPkmnText#1	1	rallying	
+data/text/battle.asm:Giovanni1FinalPkmnText#1	1	cold certainty	
+data/text/battle.asm:Giovanni2FinalPkmnText#1	1	incredulous, controlled	
+data/text/battle.asm:JanineFinalPkmnText#1	1	impressed	
+data/text/battle.asm:JasmineFinalPkmnText#1	1	quietly firm	
+data/text/battle.asm:KarenFinalPkmnText#1	1	amused defiance	
+data/text/battle.asm:KogaFinalPkmnText#1	1	cackling	
+data/text/battle.asm:LtSurgeFinalPkmnText#1	1	fired up	
+data/text/battle.asm:Lyra1_1FinalPkmnText#1	1	friendly	
+data/text/battle.asm:Lyra1_1FinalPkmnText#1	3	cheering	
+data/text/battle.asm:Lyra1_2FinalPkmnText#1	1	impressed	
+data/text/battle.asm:Lyra1_3FinalPkmnText#1	1	excited	
+data/text/battle.asm:Lyra1_4FinalPkmnText#1	1	happy	
+data/text/battle.asm:Lyra2_1FinalPkmnText#1	1	breathless, impressed	
+data/text/battle.asm:MistyFinalPkmnText#1	1	grudging	
+data/text/battle.asm:MortyFinalPkmnText#1	1	quiet faith	
+data/text/battle.asm:Petrel1FinalPkmnText#1	1	panicked	
+data/text/battle.asm:Petrel2FinalPkmnText#1	1	oily, amused	
+data/text/battle.asm:ProfElmFinalPkmnText#1	1	tense	
+data/text/battle.asm:ProfOakFinalPkmnText#1	1	delighted	
+data/text/battle.asm:PryceFinalPkmnText#1	1	gruff respect	
+data/text/battle.asm:Rival1_1FinalPkmnText#1	1	scoffing	
+data/text/battle.asm:Rival1_3FinalPkmnText#1	1	sneering	
+data/text/battle.asm:Rival1_4FinalPkmnText#1	1	rattled	
+data/text/battle.asm:Rival1_5FinalPkmnText#1	1	grudging	
+data/text/battle.asm:Rival2_2FinalPkmnText#1	1	furious, disbelieving	
+data/text/battle.asm:WhitneyFinalPkmnText#1	1	panicking	
+data/text/battle.asm:WhitneyFinalPkmnText#1	2	pouting, defiant	
+data/text/battle.asm:WillFinalPkmnText#1	1	intense	
+data/text/common.asm:_ElmText1#1	1	warm, welcoming	
+data/text/common.asm:_ElmText2#1	1	warm, storytelling	
+data/text/common.asm:_ElmText4#1	1	warm, storytelling	
+data/text/common.asm:_ElmText5#1	1	eager, full of wonder	
+data/text/common.asm:_ElmText6#1	1	friendly	
+data/text/common.asm:_ElmText7#1	1	encouraging	
+data/text/common.asm:_ElmText7#1	4	rousing	
+data/text/common.asm:_ItemOakWarningText#1	1	stern, scolding	
+data/text/common.asm:_ItemsOakWarningText#1	1	stern, scolding	
+data/text/common.asm:_MomBoughtWithYourMoneyText#1	1	playful, apologetic	
+data/text/common.asm:_MomFoundADollText#1	1	charmed, chatty	
+data/text/common.asm:_MomFoundAnItemText#1	1	excited, chatty	
+data/text/common.asm:_MomIsThisAboutYourMoneyText#1	1	delighted	
+data/text/common.asm:_MomIsThisAboutYourMoneyText#1	3	teasing	
+data/text/common.asm:_MomJustDoWhatYouCanText#1	1	gentle	
+data/text/common.asm:_MomLeavingText1#1	1	charmed	
+data/text/common.asm:_MomLeavingText1#1	4	realising	
+data/text/common.asm:_MomLeavingText1#1	5	determined	
+data/text/common.asm:_MomLeavingText1#1	7	brightening	
+data/text/common.asm:_MomLeavingText2#1	1	reassuring	
+data/text/common.asm:_MomLeavingText3#1	1	tender	
+data/text/common.asm:_MomLeavingText3#1	3	bright, brave	
+data/text/common.asm:_MomStartSavingMoneyText#1	1	cheerful	
+data/text/common.asm:_MomTakenMoneyText#1	1	encouraging	
+data/text/common.asm:_OakRating03#1	1	encouraging	
+data/text/common.asm:_OakRating13#1	1	astonished	
+data/text/common.asm:_OakRating15#1	1	astonished	
+data/text/common.asm:_OakRating16#1	1	astonished	
+data/text/common.asm:_OakRating17#1	1	thrilled	
+data/text/common.asm:_OakRating18#1	1	thrilled	
+data/text/common.asm:_OakRating19#1	1	overjoyed, emotional	
+data/text/common.asm:_OakThisIsntTheTimeText#1	1	stern, scolding	
+data/text/common.asm:_OakTimeWokeUpText#1	1	snoring, waking up	
+data/text/common.asm:_OakTimeWokeUpText#1	2	startled, groggy	
+data/text/common.asm:_OakTimeWokeUpText#1	3	sheepish	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript#2	1	proud	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript.BeatenText#1	1	amazed	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript.BeatenText#1	2	humble	
+maps/AzaleaGym.asm:AzaleaGymBugsyScript.BeatenText#1	3	gracious	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.AfterText#1	1	low, hateful	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.AfterText#1	4	disgusted	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.AfterText#1	7	dismissive	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.LossText#1	1	contemptuous	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.SeenText#1	1	cold, demanding	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.SeenText#1	3	mocking	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.SeenText#1	4	threatening	
+maps/AzaleaTown.asm:AzaleaTownRivalBattleTrigger2.WinText#1	1	bitter	
+maps/BillsHouse.asm:BillsHouseBillScript.AfterText#1	1	exhilarated	
+maps/BillsHouse.asm:BillsHouseBillScript.BeatenText#1	1	whooping	
+maps/BillsHouse.asm:BillsHouseBillScript.IntroText#1	1	fascinated	
+maps/BillsHouse.asm:BillsHouseBillScript.IntroText#1	5	dreamy	
+maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	1	amazed	
+maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	3	curious	
+maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	4	eager	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.GoToDragonsDenText#1	1	stubborn	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.GoToDragonsDenText#1	3	struck by an idea	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.GoToDragonsDenText#1	6	stern	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.IntroText#1	1	haughty	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.IntroText#1	4	challenging	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.IntroText#1	6	fierce	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.TooMuchToExpectText#1	1	taunting	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.WinText#1	1	stunned	
+maps/BlackthornGym1F.asm:BlackthornGymClairScript.WinText#1	2	denying	
+maps/BlackthornGym1F.asm:ClairPokemonLeagueDirectionsText#1	1	impatient	
+maps/BlackthornGym1F.asm:ClairPokemonLeagueDirectionsText#1	6	sharp	
+maps/BlackthornGym1F.asm:ClairPokemonLeagueDirectionsText#1	7	gruffly supportive	
+maps/BrunosRoom.asm:BrunoScript.AfterText#1	1	grim	
+maps/BrunosRoom.asm:BrunoScript.AfterText#1	2	commanding	
+maps/BrunosRoom.asm:BrunoScript.BeatenText#1	1	grim	
+maps/BrunosRoom.asm:BrunoScript.SeenText#1	1	forceful	
+maps/BrunosRoom.asm:BrunoScript.SeenText#1	5	intrigued	
+maps/BrunosRoom.asm:BrunoScript.SeenText#1	7	roaring	
+maps/BurnedTower1F.asm:BurnedTower1FEusineIntroText#1	1	theatrical	
+maps/BurnedTower1F.asm:BurnedTower1FEusineIntroText#1	3	curious	
+maps/BurnedTower1F.asm:BurnedTower1FEusineIntroText#1	4	charmed	
+maps/BurnedTower1F.asm:BurnedTower1FEusineIntroText#1	6	puzzled	
+maps/BurnedTower1F.asm:BurnedTower1FMortyText#1	1	calm	
+maps/BurnedTower1F.asm:BurnedTowerRival_AfterText1#1	1	dismissive	
+maps/BurnedTower1F.asm:BurnedTowerRival_AfterText2#1	1	scoffing	
+maps/BurnedTower1F.asm:BurnedTowerRival_AfterText2#1	2	sarcastic	
+maps/BurnedTower1F.asm:BurnedTowerRival_BeforeText#1	1	flat	
+maps/BurnedTower1F.asm:BurnedTowerRival_BeforeText#1	3	annoyed	
+maps/BurnedTower1F.asm:BurnedTowerRival_BeforeText#1	5	outraged	
+maps/BurnedTower1F.asm:BurnedTowerRival_LossText#1	1	contemptuous	
+maps/BurnedTower1F.asm:BurnedTowerRival_WinText#1	1	contemptuous	
+maps/BurnedTowerB1F.asm:BurnedTowerB1FEusineText#1	1	theatrical	
+maps/BurnedTowerB1F.asm:BurnedTowerB1FEusineText#1	3	breathless, enraptured	
+maps/BurnedTowerB1F.asm:BurnedTowerB1FEusineText#1	6	ecstatic	
+maps/BurnedTowerB1F.asm:BurnedTowerB1FEusineText#1	9	solemn, theatrical	
+maps/BurnedTowerB1F.asm:BurnedTowerB1FEusineText#1	11	flourishing	
+maps/CeladonGym.asm:ErikaAfterBattleText#1	1	wistful	
+maps/CeladonGym.asm:ErikaAfterBattleText#1	2	softly determined	
+maps/CeladonGym.asm:ErikaBeatenText#1	1	surprised, gentle	
+maps/CeladonGym.asm:ErikaBeforeBattleText#1	1	drowsy	
+maps/CeladonGym.asm:ErikaBeforeBattleText#1	4	dreamy	
+maps/CeladonGym.asm:ErikaBeforeBattleText#1	5	startled, polite	
+maps/CeladonGym.asm:ErikaBeforeBattleText#1	6	softly confident	
+maps/CeruleanCape.asm:Route25MistyDateText#1	1	exasperated	
+maps/CeruleanCape.asm:Route25MistyDateText#1	3	scolding	
+maps/CeruleanCape.asm:Route25MistyDateText#1	5	surprised	
+maps/CeruleanCape.asm:Route25MistyDateText#1	7	challenging	
+maps/CeruleanGym.asm:CeruleanGymGruntBigMistakeText#1	1	thick foreign accent, halting	
+maps/CeruleanGym.asm:CeruleanGymGruntByeText#1	1	thick foreign accent, halting	
+maps/CeruleanGym.asm:CeruleanGymGruntIntroText#1	1	thick foreign accent, halting	
+maps/CeruleanGym.asm:MistyFightDoneText#1	1	curious	
+maps/CeruleanGym.asm:MistyFightDoneText#1	2	dreaming	
+maps/CeruleanGym.asm:MistyGiveTMText#1	1	brisk, friendly	
+maps/CeruleanGym.asm:MistyIntroText#1	1	teasing, sharp	
+maps/CeruleanGym.asm:MistyIntroText#1	3	confident	
+maps/CeruleanGym.asm:MistyWinLossText#1	1	grudging respect	
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter1#1	1	cold	
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter1#1	3	intense	
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter2#1	1	startled	
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter2#1	2	angry	
+maps/CherrygroveCity.asm:CherrygroveRivalTextAfter2#1	3	seething	
+maps/CherrygroveCity.asm:CherrygroveRivalText_Seen#1	1	cold	
+maps/CherrygroveCity.asm:CherrygroveRivalText_Seen#1	3	contemptuous	
+maps/CherrygroveCity.asm:CherrygroveRivalText_Seen#1	7	menacing	
+maps/CherrygroveCity.asm:RivalCherrygroveWinText#1	1	sulky	
+maps/CianwoodCity.asm:EusineAfterText#1	1	admiring	
+maps/CianwoodCity.asm:EusineAfterText#1	3	realising	
+maps/CianwoodCity.asm:EusineAfterText#1	5	flourishing	
+maps/CianwoodCity.asm:EusineBeatenText#1	1	theatrical anguish	
+maps/CianwoodCity.asm:EusineLossText#1	1	triumphant	
+maps/CianwoodCity.asm:EusineSuicuneText#1	1	breathless	
+maps/CianwoodCity.asm:EusineSuicuneText#1	4	enraptured	
+maps/CianwoodCity.asm:EusineSuicuneText#1	7	yearning	
+maps/CianwoodCity.asm:EusineSuicuneText#1	8	determined	
+maps/CianwoodCity.asm:EusineSuicuneText#1	10	challenging	
+maps/CianwoodGym.asm:ChuckAfterText#1	1	laughing loudly	
+maps/CianwoodGym.asm:ChuckAfterText#1	3	fired up	
+maps/CianwoodGym.asm:ChuckIntroText1#1	1	yelling	
+maps/CianwoodGym.asm:ChuckIntroText1#1	3	outraged	
+maps/CianwoodGym.asm:ChuckIntroText1#1	5	boastful, booming	
+maps/CianwoodGym.asm:ChuckIntroText2#1	1	straining	
+maps/CianwoodGym.asm:ChuckIntroText2#1	2	battle cry	
+maps/CianwoodGym.asm:ChuckIntroText3#1	1	triumphant	
+maps/CianwoodGym.asm:ChuckIntroText3#1	2	laughing it off	
+maps/CianwoodGym.asm:ChuckIntroText3#1	3	roaring	
+maps/CianwoodGym.asm:ChuckLossText#1	1	dumbfounded	
+maps/CianwoodGym.asm:ChuckLossText#1	2	hearty	
+maps/CinnabarIsland.asm:CinnabarIslandBlue.HeardIntro#1	1	lazy, smug	
+maps/CinnabarIsland.asm:CinnabarIslandBlueBattleText#1	1	keen	
+maps/CinnabarIsland.asm:CinnabarIslandBlueReadyText#1	1	cocky	
+maps/CinnabarIsland.asm:CinnabarIslandBlueText#1	1	bored	
+maps/CinnabarIsland.asm:CinnabarIslandBlueText#1	4	bitter pride	
+maps/CinnabarIsland.asm:CinnabarIslandBlueText#1	6	irritated	
+maps/CinnabarIsland.asm:CinnabarIslandBlueText#1	8	quiet, sombre	
+maps/CinnabarIsland.asm:CinnabarIslandBlueText#1	13	shrugging, regaining swagger	
+maps/CinnabarLab.asm:CinnabarLabGiovanniAfterText#1	1	disbelieving	
+maps/CinnabarLab.asm:CinnabarLabGiovanniAfterText#1	2	rising fury	
+maps/CinnabarLab.asm:CinnabarLabGiovanniAttackText#1	1	commanding	
+maps/CinnabarLab.asm:CinnabarLabGiovanniBeatenText#1	1	shocked	
+maps/CinnabarLab.asm:CinnabarLabGiovanniStopText#1	1	roaring command	
+maps/CinnabarLab.asm:CinnabarLabGiovanniWhoAreYouText#1	1	sharp	
+maps/CinnabarLab.asm:CinnabarLabGiovanniWhoAreYouText#1	3	coldly amused	
+maps/CinnabarLab.asm:CinnabarLabGiovanniWhoAreYouText#1	5	proud, ominous	
+maps/CliffCave.asm:GenericTrainerGruntM22#1	1	sulky	
+maps/CliffCave.asm:GruntM22BeatenText#1	1	groaning, defeated	
+maps/CliffEdgeGate.asm:GenericTrainerGruntM12#1	1	sulky	
+maps/CliffEdgeGate.asm:GruntM12BeatenText#1	1	groaning, defeated	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerAttackText#1	1	commanding	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerDarknessText#1	1	urgent	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerExplanationText#1	1	proud	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerExplanationText#1	3	serious	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerExplanationText#1	5	inviting challenge	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerProgressAnywayText#1	1	urgent, scolding	
+maps/DarkCaveVioletEntrance.asm:DarkCaveVioletEntranceFalknerReturnText#1	1	gentle, proud	
+maps/DayCare.asm:DayCareLyraEmbarassedText#1	1	embarrassed, scolding	
+maps/DayCare.asm:DayCareLyraForgotText#1	1	remembering suddenly	
+maps/DayCare.asm:DayCareLyraGoodbyeText#1	1	embarrassed	
+maps/DayCare.asm:DayCareLyraHasInfoText#1	1	friendly	
+maps/DayCare.asm:DayCareLyraHelloText#1	1	happy	
+maps/DayCare.asm:DayCareLyraHelloText#1	3		就是这位！
+maps/DayCare.asm:DayCareLyraProtestText#1	1	mortified	
+maps/DayCare.asm:DayCareLyraProtestText#1	2	flustered, protesting	
+maps/DayCare.asm:DayCareLyraProtestText#1	3		我们只是住得近……
+maps/DragonShrine.asm:DragonShrineClairThatCantBeText#1	1	outraged	
+maps/DragonShrine.asm:DragonShrineClairYouPassedText#1	1	smug	
+maps/DragonShrine.asm:DragonShrineClairYouPassedText#1	4	shocked	
+maps/DragonShrine.asm:DragonShrineClairYoureLyingText#1	1	outraged	
+maps/DragonsDenB1F.asm:DragonsDenB1FClairTrigger.DescribeDragonPulseText#1	1	defensive	
+maps/DragonsDenB1F.asm:DragonsDenB1FClairTrigger.GiveTMText#1	1	stiff, embarrassed	
+maps/DragonsDenB1F.asm:DragonsDenB1FClairTrigger.WaitText#1	1	calling out	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.DescribeEggText#1	1	gruff	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.GiveEggText#1	1	awkward, gruff	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training1Text#1	1	surprised	……什么？是你？
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training1Text#1	2	restrained	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training1Text#1	4	quiet, firm	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training2Text#1	1	exhausted	
+maps/DragonsDenB1F.asm:DragonsDenB1FRivalScript.Training2Text#1	3	gruff	
+maps/EcruteakGym.asm:MortyFightDoneText#1	1	thoughtful	
+maps/EcruteakGym.asm:MortyFightDoneText#1	4	wistful	
+maps/EcruteakGym.asm:MortyIntroText#1	1	soft, distant	
+maps/EcruteakGym.asm:MortyIntroText#1	5	intent	
+maps/EcruteakGym.asm:MortyIntroText#1	8	quiet challenge	
+maps/EcruteakGym.asm:MortyWinLossText#1	1	wistful	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	1	excited	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	4	cheerful	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.IntroText#1	1	friendly	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.IntroText#1	2		嗯，你来得正是时候。
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.IntroText#1	3	frazzled	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.NoText#1	1	stumped	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	1	explaining quickly	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	2	sheepish	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	3	hopeful	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.YesText#1	1	overjoyed	
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.YesText#1	4	warm	
+maps/ElmsLab.asm:ChoseStarterText#1	1	delighted	
+maps/ElmsLab.asm:DidntChooseStarterText#1	1	gentle	
+maps/ElmsLab.asm:ElmAfterTheftText1#1	1	distressed	
+maps/ElmsLab.asm:ElmAfterTheftText1#1	2	remembering, curious	
+maps/ElmsLab.asm:ElmAfterTheftText3#1	1	curious	
+maps/ElmsLab.asm:ElmAfterTheftText4#1	1	puzzled	
+maps/ElmsLab.asm:ElmAfterTheftText4#1	2	rising excitement	
+maps/ElmsLab.asm:ElmAfterTheftText5#1	1	shocked	
+maps/ElmsLab.asm:ElmAfterTheftText5#1	3	stammering, thrilled	
+maps/ElmsLab.asm:ElmAfterTheftText5#1	4	admiring	
+maps/ElmsLab.asm:ElmAfterTheftText5#1	7	encouraging	
+maps/ElmsLab.asm:ElmAfterTheftText6#1	1	earnest	……通往冠军的路，会很长很长。
+maps/ElmsLab.asm:ElmAfterTheftText6#1	2	gentle	
+maps/ElmsLab.asm:ElmAfterTheftText7#1	1	warm	
+maps/ElmsLab.asm:ElmAfterTheftText7#1	3	proud	
+maps/ElmsLab.asm:ElmAfterTicketText#1	1	reflective, warm	
+maps/ElmsLab.asm:ElmAfterTicketText#1	3	cheerful	
+maps/ElmsLab.asm:ElmAideHasEggText#1	1	puzzled	
+maps/ElmsLab.asm:ElmAskBattleScript.GotTeam#1	1	proud	
+maps/ElmsLab.asm:ElmAskBattleText#1	1	eager	
+maps/ElmsLab.asm:ElmBeforeBattleText#1	1	delighted	
+maps/ElmsLab.asm:ElmByTheWayText#1	1	sly, playful	
+maps/ElmsLab.asm:ElmCheckGotEggAgain#1	1	encouraging	
+maps/ElmsLab.asm:ElmDescribesMrPokemonText#1	1	amused	
+maps/ElmsLab.asm:ElmDescribesMrPokemonText#1	2	wry	
+maps/ElmsLab.asm:ElmDirectionsText1#1	1	helpful, brisk	
+maps/ElmsLab.asm:ElmDirectionsText3#1	1	grateful	
+maps/ElmsLab.asm:ElmEggHatchedScript#1	1	curious	
+maps/ElmsLab.asm:ElmGiveMasterBallText1#1	1	cheerful, grateful	
+maps/ElmsLab.asm:ElmGiveMasterBallText2#1	1	awed	
+maps/ElmsLab.asm:ElmGiveMasterBallText2#1	4	warm	
+maps/ElmsLab.asm:ElmGiveOddSouvenirText1#1	1	overjoyed	
+maps/ElmsLab.asm:ElmGiveOddSouvenirText2#1	1	amused	
+maps/ElmsLab.asm:ElmGiveTicketText1#1	1	delighted	
+maps/ElmsLab.asm:ElmGiveTicketText1#1	3	presenting proudly	
+maps/ElmsLab.asm:ElmGiveTicketText1#1	4	excited	
+maps/ElmsLab.asm:ElmGiveTicketText2#1	1	cheerful	
+maps/ElmsLab.asm:ElmGiveTicketText2#1	2		不过这个你早就知道了吧。
+maps/ElmsLab.asm:ElmGiveTicketText2#1	4	remembering, excited	
+maps/ElmsLab.asm:ElmLoseText#1	1	suspicious, amused	
+maps/ElmsLab.asm:ElmSeenText#1	1	excited	
+maps/ElmsLab.asm:ElmStudyingEggText#1	1	encouraging	
+maps/ElmsLab.asm:ElmText_Accepted#1	1	overjoyed	
+maps/ElmsLab.asm:ElmText_ChooseAPokemon#1	1	proud, warm	
+maps/ElmsLab.asm:ElmText_ChooseAPokemon#1	3	eager	
+maps/ElmsLab.asm:ElmText_GotAnEmail#1	1	surprised	
+maps/ElmsLab.asm:ElmText_GotAnEmail#1	2	reading, muttering	
+maps/ElmsLab.asm:ElmText_GotAnEmail#1	3	thoughtful	
+maps/ElmsLab.asm:ElmText_Intro#1	1	delighted	
+maps/ElmsLab.asm:ElmText_Intro#1	3	hurried	
+maps/ElmsLab.asm:ElmText_Intro#1	5	embarrassed	
+maps/ElmsLab.asm:ElmText_Intro#1	6	bursting with an idea	
+maps/ElmsLab.asm:ElmText_MissionFromMrPokemon#1	1	quickly	
+maps/ElmsLab.asm:ElmText_MissionFromMrPokemon#1	3	amused	
+maps/ElmsLab.asm:ElmText_MissionFromMrPokemon#1	5	flustered	
+maps/ElmsLab.asm:ElmText_MissionFromMrPokemon#1	6	suddenly excited	
+maps/ElmsLab.asm:ElmText_MissionFromMrPokemon#1	8	hopeful	
+maps/ElmsLab.asm:ElmText_Refused#1	1	pleading	
+maps/ElmsLab.asm:ElmText_ResearchAmbitions#1	1	ambitious	
+maps/ElmsLab.asm:ElmText_ResearchAmbitions#1	3	confident	
+maps/ElmsLab.asm:ElmWaitingEggHatchText#1	1	curious	
+maps/ElmsLab.asm:ElmWinText#1	1	astonished	
+maps/ElmsLab.asm:ElmsLabLyraChallengeText#1	1	eager	
+maps/ElmsLab.asm:ElmsLabLyraLossText#1	1	overjoyed	
+maps/ElmsLab.asm:ElmsLabLyraScript#1	1	charmed	
+maps/ElmsLab.asm:ElmsLabLyraSeeYouText#1	1	cheerful	
+maps/ElmsLab.asm:ElmsLabLyraText_YouLost#1	1	happy	
+maps/ElmsLab.asm:ElmsLabLyraThankYouText#1	1	polite, happy	
+maps/ElmsLab.asm:ElmsLabLyraTheftGoodbyeText#1	1	relieved	
+maps/ElmsLab.asm:ElmsLabLyraTheftGoodbyeText#1	2	hopeful	
+maps/ElmsLab.asm:ElmsLabLyraTheftGoodbyeText#1	3	warm	
+maps/ElmsLab.asm:ElmsLabLyraTheftInnocentText#1	1	urgent, indignant	等一下！这件事跟我的朋友没有关系！
+maps/ElmsLab.asm:ElmsLabLyraWhichPokemonText#1	1	curious	
+maps/ElmsLab.asm:ElmsLabLyraWinText#1	1	impressed	
+maps/ElmsLab.asm:LabWhereGoingText#1	1	alarmed, comic	
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	1	cheerful	
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	2	admiring	
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	4	determined	
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	7	apologetic	
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	8	resolute	
+maps/ElmsLab.asm:LyraAnnouncesGymChallengeText#1	9	bright	
+maps/ElmsLab.asm:LyraChoosesStarterText#1	1	decided, happy	
+maps/ElmsLab.asm:LyraNicknamedChikoritaText#1	1	delighted	
+maps/ElmsLab.asm:LyraNicknamedCyndaquilText#1	1	delighted	
+maps/ElmsLab.asm:LyraNicknamedTotodileText#1	1	delighted	
+maps/ElmsLab.asm:ShowElmTogepiText1#1	1	cheerful	
+maps/ElmsLab.asm:ShowElmTogepiText2#1	1	stunned	
+maps/ElmsLab.asm:ShowElmTogepiText3#1	1	amazed	
+maps/ElmsLab.asm:ShowElmTogepiText3#1	2	thinking aloud	
+maps/ElmsLab.asm:ShowElmTogepiText3#1	3	thrilled	
+maps/EusinesHouse.asm:CeladonEusine.OwnSuicune#1	1	pleading	
+maps/EusinesHouse.asm:EusineLeavesCeladonText#1	1	conspiratorial	
+maps/EusinesHouse.asm:EusineLeavesCeladonText#1	3	excited	
+maps/EusinesHouse.asm:EusineNoBeastsText#1	1	hopeful	
+maps/EusinesHouse.asm:EusineNoBeastsText#1	4	magnanimous	
+maps/EusinesHouse.asm:EusineShowsSuicuneText#1	1	reverent, enraptured	
+maps/FightingDojo.asm:BlaineText_WinLoss#1	1	wailing	
+maps/FightingDojo.asm:BlueText_Greeting#1	1	smug	
+maps/FightingDojo.asm:BlueText_WinLoss#1	1	grudging	
+maps/FightingDojo.asm:ChuckText_WinLoss#1	1	laughing loudly	
+maps/FightingDojo.asm:ClairText_WinLoss#1	1	grudging	
+maps/FightingDojo.asm:ClairText_WinLoss#1	2	sharp	
+maps/FightingDojo.asm:FalknerText_WinLoss#1	1	rueful	
+maps/FightingDojo.asm:JanineText_WinLoss#1	1	defiant, cheerful	
+maps/FightingDojo.asm:MistyText_WinLoss#1	1	impressed	
+maps/FightingDojo.asm:MortyText_WinLoss#1	1	quiet respect	
+maps/FightingDojo.asm:PryceText_WinLoss#1	1	impressed	
+maps/FightingDojo.asm:SurgeText_WinLoss#1	1	laughing, defiant	
+maps/FuchsiaGym.asm:JanineText_ApplyMyself#1	1	determined	
+maps/FuchsiaGym.asm:JanineText_DisappointYou#1	1	sly giggle	
+maps/FuchsiaGym.asm:JanineText_DisappointYou#1	3	gleeful	
+maps/FuchsiaGym.asm:JanineText_DisappointYou#1	4	proud	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniAfterText#1	1	stunned	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniAfterText#1	2	bitter	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniBeatenText#1	1	stunned	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniIMustGoText#1	1	solemn	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniIMustGoText#1	2	resolute	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniIMustGoText#1	4		哈！我的朋友早就阻止过你了！……
+maps/GiovannisCave.asm:GiovannisCaveGiovanniIMustGoText#1	8	angry	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniIntroText#1	1	quiet menace	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniMemoriesText#1	1	studying, cold	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniMemoriesText#1	2	recognising	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniMemoriesText#1	3	quiet hatred	
+maps/GiovannisCave.asm:GiovannisCaveGiovanniMemoriesText#1	6	menacing	
+maps/GiovannisCave.asm:GiovannisCaveLyraFeelsSorryText#1	1	pitying	
+maps/GiovannisCave.asm:GiovannisCaveLyraFeelsSorryText#1	3	proud	
+maps/GiovannisCave.asm:GiovannisCaveLyraQuestionsText#1	1	bewildered	
+maps/GiovannisCave.asm:GiovannisCaveLyraRecognizesGiovanniText#1	1	shocked	
+maps/GiovannisCave.asm:GiovannisCaveLyraWantsToLeaveText#1	1	exasperated	
+maps/GoldenrodGym.asm:GoldenrodGymWhitneyScript.FightDone#1	1	sobbing loudly	
+maps/GoldenrodGym.asm:GoldenrodGymWhitneyScript.FightDone#1	3	hiccuping, whining	
+maps/GoldenrodGym.asm:GoldenrodGymWhitneyScript.GotPlainBadge#1	1	sweet, smug	
+maps/GoldenrodGym.asm:WhitneyBeforeText#1	1	cheerful, playful	
+maps/GoldenrodGym.asm:WhitneyBeforeText#1	3	adoring	
+maps/GoldenrodGym.asm:WhitneyBeforeText#1	4	smug	
+maps/GoldenrodGym.asm:WhitneyGoodCryText#1	1	refreshed, happy	
+maps/GoldenrodGym.asm:WhitneyPlainBadgeText#1	1	cheering up	
+maps/GoldenrodGym.asm:WhitneyShouldntBeSoSeriousText#1	1	sobbing	
+maps/GoldenrodGym.asm:WhitneyShouldntBeSoSeriousText#1	2	crying loudly	
+maps/GoldenrodGym.asm:WhitneyShouldntBeSoSeriousText#1	3	whining	
+maps/GoldenrodGym.asm:WhitneyWhatDoYouWantText#1	1	sniffling	
+maps/GoldenrodGym.asm:WhitneyWhatDoYouWantText#1	3	remembering, casual	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntF3#1	1	sulky	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntM11#1	1	sulky	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntM13#1	1	sulky	
+maps/GoldenrodUndergroundSwitchRoom.asm:GenericTrainerGruntM25#1	1	sulky	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntF3BeatenText#1	1	groaning, defeated	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM11BeatenText#1	1	groaning, defeated	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM13BeatenText#1	1	groaning, defeated	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM25BeatenText#1	1	groaning, defeated	
+maps/GoldenrodUndergroundSwitchRoom.asm:GruntM25SeenText#1	1	cackling	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBattleScript2.FinishRivalBattle#1	1	shaken, quiet	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBattleScript2.FinishRivalBattle#1	4	struggling with the word	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBattleScript2.FinishRivalBattle#1	8	confused	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBattleScript2.FinishRivalBattle#1	9	hardening	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBattleScript2.FinishRivalBattle#1	12	fierce	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBeforeText#1	1	sharp	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBeforeText#1	4	suspicious	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalBeforeText#1	6	threatening	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalLossText#1	1	sneering	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalLossText#1	2	cold	
+maps/GoldenrodUndergroundSwitchRoom.asm:UndergroundRivalWinText#1	1	devastated, disbelieving	
+maps/GoldenrodUndergroundWarehouse.asm:GenericTrainerGruntM14#1	1	sulky	
+maps/GoldenrodUndergroundWarehouse.asm:GenericTrainerGruntM15#1	1	cackling	
+maps/GoldenrodUndergroundWarehouse.asm:GenericTrainerGruntM24#1	1	sulky	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM14BeatenText#1	1	groaning, defeated	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM15BeatenText#1	1	cackling	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM15SeenText#1	1	cackling	
+maps/GoldenrodUndergroundWarehouse.asm:GruntM24BeatenText#1	1	groaning, defeated	
+maps/HallOfFame.asm:HallOfFameEnterScene.LanceText2#1	1	solemn, ceremonious	
+maps/HallOfFame.asm:HallOfFameEnterScene.LanceText2#1	5	warm, resonant	
+maps/IlexForest.asm:Text_IlexForestLyraArmorSuit#1	1	baffled, amused	
+maps/IlexForest.asm:Text_IlexForestLyraGoodbye#1	1	tired, fond	
+maps/IlexForest.asm:Text_IlexForestLyraGoodbye#1	4	warm	
+maps/IlexForest.asm:Text_IlexForestLyraHello#1	1	cheerful	
+maps/IlexForest.asm:Text_IlexForestLyraHello#1	2	mysterious, teasing	
+maps/IlexForest.asm:Text_IlexForestLyraWhatWasThat#1	1	frightened whisper	
+maps/IlexForest.asm:Text_IlexForestLyraWorried#1	1	disbelieving, tearful	……真的是你？真的是你回来了？
+maps/IlexForest.asm:Text_IlexForestLyraWorried#1	2	relieved	
+maps/IlexForest.asm:Text_IlexForestLyraWorried#1	3	worried	
+maps/IlexForest.asm:Text_IlexForestLyraWorried#1	5	relieved	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraLoseText#1	1	stunned	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText1#1	1	excited	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText1#1	5	triumphant	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText1#1	7	serious, resolute	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText2#1	1	resolute	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText3#1	1	calm, warm	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText3#1	5	cheering	
+maps/IndigoPlateauPokecenter1F.asm:PlateauLyraWinText#1	1	rueful	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalLoseText#1	1	breathing out	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalLoseText#1	2	quietly proud	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText1#1	1	sharp	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText1#1	3	scoffing	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText1#1	5	fierce	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	1	frustrated	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	2	low, honest	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	3	gruff	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalWinText#1	1	quiet, beaten	
+maps/KarensRoom.asm:KarenScript.AfterText#1	1	serious	
+maps/KarensRoom.asm:KarenScript.AfterText#1	5	warm	
+maps/KarensRoom.asm:KarenScript.BeatenText#1	1	pleased	
+maps/KarensRoom.asm:KarenScript.SeenText#1	1	languid, amused	
+maps/KarensRoom.asm:KarenScript.SeenText#1	2		原来就是你？真有意思。
+maps/KarensRoom.asm:KarenScript.SeenText#1	4	savouring	
+maps/KarensRoom.asm:KarenScript.SeenText#1	6	teasing	
+maps/KogasRoom.asm:KogaScript.AfterText#1	1	respectful	
+maps/KogasRoom.asm:KogaScript.BeatenText#1	1	startled	
+maps/KogasRoom.asm:KogaScript.SeenRematchText#1	1	respectful	
+maps/KogasRoom.asm:KogaScript.SeenRematchText#1	2	sinister chuckle	
+maps/KogasRoom.asm:KogaScript.SeenText#1	1	sinister chuckle	
+maps/KogasRoom.asm:KogaScript.SeenText#1	4	hissing	
+maps/KogasRoom.asm:KogaScript.SeenText#1	6	relishing	
+maps/KogasRoom.asm:KogaScript.SeenText#1	7	sinister chuckle	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.IntroText#1	2		我是阿渡，和你一样是训练家。
+maps/LakeOfRage.asm:LakeOfRageLanceScript.OverheardText#1	1	thinking aloud, grave	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.Refused#1	1	slightly disappointed	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.YesText#1	1	pleased	
+maps/LakeOfRage.asm:LakeOfRageLanceScript.YesText#1	2	grave	
+maps/LancesRoom.asm:LanceScript.AfterText#1	1	warm, dignified	
+maps/LancesRoom.asm:LanceScript.BeatenText#1	1	breathing out, quiet	
+maps/LancesRoom.asm:LanceScript.BeatenText#1	2	wondering	
+maps/LancesRoom.asm:LanceScript.BeatenText#1	4	heartfelt	
+maps/LancesRoom.asm:LanceScript.LanceLeavingText#1	1	wry	
+maps/LancesRoom.asm:LanceScript.OakRematchSpeechText#1	1	hearty	
+maps/LancesRoom.asm:LanceScript.OakRematchSpeechText#1	3	earnest	
+maps/LancesRoom.asm:LanceScript.OakRematchSpeechText#1	5	mysterious	
+maps/LancesRoom.asm:LanceScript.OakSpeechText#1	1	hearty, out of breath	
+maps/LancesRoom.asm:LanceScript.OakSpeechText#1	3	admiring	
+maps/LancesRoom.asm:LanceScript.OakSpeechText#1	5	warm	
+maps/LancesRoom.asm:LanceScript.OakSpeechText#1	8	booming	
+maps/LancesRoom.asm:LanceScript.SeenRematchText#1	1	solemn	
+maps/LancesRoom.asm:LanceScript.SeenRematchText#1	3	grand, powerful	
+maps/LancesRoom.asm:LanceScript.SeenText#1	1	calm, solemn	
+maps/LancesRoom.asm:LanceScript.SeenText#1	6	grand, powerful	
+maps/LyrasHouse2F.asm:LyrasHouseLyraText#1	1	cheerful	
+maps/LyrasHouse2F.asm:LyrasHouseLyraText#1	2	worried, comic	
+maps/MahoganyGym.asm:PryceText_CherishYourPokemon#1	1	gentle	
+maps/MahoganyGym.asm:PryceText_Impressed#1	1	moved, grave	
+maps/MahoganyGym.asm:PryceText_Intro#1	1	weathered, reflective	
+maps/MahoganyGym.asm:PryceText_Intro#1	6	resolute	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceDragoniteHyperBeamText#1	1	commanding	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceRadioText#1	1	dry	
+maps/MahoganyMart1F.asm:MahoganyMart1FLanceRadioText#1	2	grave	
+maps/MountMoon1F.asm:MountMoonRivalTextAfter#1	1	respectful, low	
+maps/MountMoon1F.asm:MountMoonRivalTextAfter#1	4	resolved	
+maps/MountMoon1F.asm:MountMoonRivalTextAfter#1	6	quietly warm	
+maps/MountMoon1F.asm:MountMoonRivalTextAfter#1	8	determined	
+maps/MountMoon1F.asm:MountMoonRivalTextBefore#1	1	quiet, calmer	
+maps/MountMoon1F.asm:MountMoonRivalTextBefore#1	4	resolved	
+maps/MountMoon1F.asm:MountMoonRivalTextBefore#1	5	fiery	
+maps/MountMoon1F.asm:MountMoonRivalTextLoss#1	1	calm, satisfied	
+maps/MountMoon1F.asm:MountMoonRivalTextWin#1	1	quiet, shaken	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	1	hearty, delighted	哦哦！原来就是你啊！
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	5	excited, curious	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	8	realising	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	9	warm	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	12	decisive	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	14	proud	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	1	encouraging	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	2	flustered	
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	4	warm	
+maps/NewBarkTown.asm:NewBarkTownRivalText1#1	1	muttering	
+maps/NewBarkTown.asm:NewBarkTownRivalText2#1	1	hostile	
+maps/NewBarkTown.asm:Text_LyraGoodbye1#1	1	warm	
+maps/NewBarkTown.asm:Text_LyraGoodbye1#1	3	nostalgic	……你真了不起。
+maps/NewBarkTown.asm:Text_LyraGoodbye1#1	5	wistful	
+maps/NewBarkTown.asm:Text_LyraGoodbye1#1	7	earnest	
+maps/NewBarkTown.asm:Text_LyraGoodbye2#1	1	softly, sincere	
+maps/NewBarkTown.asm:Text_LyraGoodbye2#1	3	wistful	
+maps/NewBarkTown.asm:Text_LyraGoodbye2#1	4	heartfelt	
+maps/NewBarkTown.asm:Text_LyraGoodbyeLoss#1	1	suspicious, teasing	
+maps/NewBarkTown.asm:Text_LyraGoodbyeWin#1	1	admiring	
+maps/NewBarkTown.asm:Text_LyraIntro#1	1	bright	
+maps/NewBarkTown.asm:Text_LyraIntro#1	5	excited	
+maps/OaksLab.asm:EeveeDollScript#1	1	pleased	
+maps/OaksLab.asm:Oak.NoShinyCharm#1	1	warm	
+maps/OaksLab.asm:OakChallengeText#1	1	grave	
+maps/OaksLab.asm:OakChallengeText#1	4	spirited	
+maps/OaksLab.asm:OakLabCatchMoreText#1	1	grateful	
+maps/OaksLab.asm:OakLabCaughtAllText#1	1	moved	
+maps/OaksLab.asm:OakLabCaughtAllText#1	5	proud	
+maps/OaksLab.asm:OakLabDexCheckText#1	1	curious	
+maps/OaksLab.asm:OakLabGiveStarterText#1	1	pleased	
+maps/OaksLab.asm:OakMightBeReadyText#1	1	impressed	
+maps/OaksLab.asm:OakNoEliteFourRematchText#1	1	astonished	
+maps/OaksLab.asm:OakOpenMtSilverText#1	1	thrilled	
+maps/OaksLab.asm:OakOpenMtSilverText#1	4		不过你的话，可以破例。
+maps/OaksLab.asm:OakOpenMtSilverText#1	6	troubled, quiet	
+maps/OaksLab.asm:OakSeenText#1	1	booming, spirited	
+maps/OaksLab.asm:OakWelcomeKantoText#1	1	hearty	
+maps/OaksLab.asm:OakWinText#1	1	delighted	
+maps/OlivineCafe.asm:OlivineCafeLyraText1#1	1	mouth full, delighted	
+maps/OlivineCafe.asm:OlivineCafeLyraText1#1	3	sheepish	
+maps/OlivineCafe.asm:OlivineCafeLyraText1#1	4	remembering	
+maps/OlivineCafe.asm:OlivineCafeLyraText2#1	1	happy	
+maps/OlivineCity.asm:OlivineCityRivalGymText#1	1	bored	
+maps/OlivineCity.asm:OlivineCityRivalGymText#1	4	contemptuous	
+maps/OlivineCity.asm:OlivineCityRivalGymText#1	6	scornful	
+maps/OlivineCity.asm:OlivineCityRivalGymText#1	8	mocking	
+maps/OlivineCity.asm:OlivineCityRivalLighthouseText#1	1	bored	
+maps/OlivineCity.asm:OlivineCityRivalLighthouseText#1	4	contemptuous	
+maps/OlivineCity.asm:OlivineCityRivalLighthouseText#1	6	scornful	
+maps/OlivineCity.asm:OlivineCityRivalLighthouseText#1	8	mocking	
+maps/OlivineGym.asm:Jasmine_SteelTypeIntro#1	1	shy, grateful	
+maps/OlivineGym.asm:Jasmine_SteelTypeIntro#1	3	formal	
+maps/OlivineGym.asm:Jasmine_SteelTypeIntro#1	5	quietly passionate	
+maps/OlivineGym.asm:Jasmine_SteelTypeIntro#1	6	timid	
+maps/OlivineLighthouse6F.asm:JasmineAmphyHowAreYouFeelingText#1	1	tender, anxious	
+maps/OlivineLighthouse6F.asm:JasmineCianwoodPharmacyText#1	1	worried, near tears	
+maps/OlivineLighthouse6F.asm:JasmineCureAmphyText#1	1	anxious	
+maps/OlivineLighthouse6F.asm:JasmineISeeText#1	1	crestfallen	
+maps/OlivineLighthouse6F.asm:JasmineThankYouText#1	1	relieved, tearful	
+maps/OlivineLighthouse6F.asm:JasmineThankYouText#1	4	composing herself	
+maps/OlivineLighthouse6F.asm:OlivineLighthouseJasmine.ExplainedSickness#1	1	pleading	
+maps/OlivineLighthouse6F.asm:OlivineLighthouseJasmine.Refused#1	1	anguished	
+maps/PewterGym.asm:BrockBoulderBadgeText#1	1	sincere	
+maps/PewterGym.asm:BrockWinLossText#1	1	impressed	
+maps/PlayersHouse1F.asm:MomDSTText#1	1	wondering	
+maps/PlayersHouse1F.asm:MomDoItText#1	1	cheering	
+maps/PlayersHouse1F.asm:MomDoItText#1	2	loving	
+maps/PlayersHouse1F.asm:MomErrandText#1	1	curious	
+maps/PlayersHouse1F.asm:MomErrandText#1	3	concerned	
+maps/PlayersHouse1F.asm:MomErrandText#1	4	proud	
+maps/PlayersHouse1F.asm:MomInstructionsText#1	1	reading aloud	
+maps/PlayersHouse1F.asm:MomIntroText#1	1		-
+maps/PlayersHouse1F.asm:MomIntroText#2	1	bright	
+maps/PlayersHouse1F.asm:MomIntroText#2	4	remembering suddenly	
+maps/PlayersHouse1F.asm:MomIntroText#2	5	presenting	
+maps/PlayersHouse1F.asm:MomOutroText#1	1	impressed	
+maps/PlayersHouse1F.asm:MomPokegearText#1	1	proud	
+maps/PlayersHouse1F.asm:MomPokegearText#1	3	remembering	
+maps/PlayersHouse1F.asm:MomScript#1	1	urging, fond	
+maps/RadioTower1F.asm:GenericTrainerGruntM3#1	1	sulky	
+maps/RadioTower1F.asm:GruntM3BeatenText#1	1	groaning, defeated	
+maps/RadioTower1F.asm:RadioTower1FWhitney1Text#1	1	cheerful	
+maps/RadioTower1F.asm:RadioTower1FWhitney1Text#1	3	whining	
+maps/RadioTower1F.asm:RadioTower1FWhitney2Text#1	1	impressed	
+maps/RadioTower1F.asm:RadioTower1FWhitney2Text#1	3	startled	
+maps/RadioTower2F.asm:GenericTrainerGruntF2#1	1	sulky	
+maps/RadioTower2F.asm:GenericTrainerGruntM4#1	1	sulky	
+maps/RadioTower2F.asm:GenericTrainerGruntM5#1	1	sulky	
+maps/RadioTower2F.asm:GenericTrainerGruntM6#1	1	sulky	
+maps/RadioTower2F.asm:GruntF2BeatenText#1	1	groaning, defeated	
+maps/RadioTower2F.asm:GruntF2SeenText#1	1	cackling	
+maps/RadioTower2F.asm:GruntM4BeatenText#1	1	groaning, defeated	
+maps/RadioTower2F.asm:GruntM5BeatenText#1	1	groaning, defeated	
+maps/RadioTower2F.asm:GruntM6BeatenText#1	1	groaning, defeated	
+maps/RadioTower3F.asm:GenericTrainerGruntM7#1	1	sulky	
+maps/RadioTower3F.asm:GenericTrainerGruntM8#1	1	sulky	
+maps/RadioTower3F.asm:GenericTrainerGruntM9#1	1	sulky	
+maps/RadioTower3F.asm:GruntM7BeatenText#1	1	groaning, defeated	
+maps/RadioTower3F.asm:GruntM8BeatenText#1	1	groaning, defeated	
+maps/RadioTower3F.asm:GruntM9BeatenText#1	1	groaning, defeated	
+maps/RadioTower4F.asm:GenericTrainerGruntF4#1	1	sulky	
+maps/RadioTower4F.asm:GenericTrainerGruntM10#1	1	sulky	
+maps/RadioTower4F.asm:GenericTrainerProton1#1	1	cold, quiet	
+maps/RadioTower4F.asm:GruntF4BeatenText#1	1	groaning, defeated	
+maps/RadioTower4F.asm:GruntM10BeatenText#1	1	groaning, defeated	
+maps/RadioTower4F.asm:Proton1BeatenText#1	1	shocked	
+maps/RadioTower4F.asm:Proton1SeenText#1	1	vain, menacing	
+maps/RadioTower5F.asm:Ariana1BeatenText#1	1	disbelief	
+maps/RadioTower5F.asm:FakeDirectorTextAfter#1	1	sulky	
+maps/RadioTower5F.asm:FakeDirectorTextAfter#1	3	sneering	
+maps/RadioTower5F.asm:FakeDirectorTextBefore1#1	1	trembling old man, overacted	
+maps/RadioTower5F.asm:FakeDirectorTextBefore2#1	1	dropping the act	
+maps/RadioTower5F.asm:FakeDirectorTextBefore2#1	2	gleeful	
+maps/RadioTower5F.asm:FakeDirectorTextBefore3#1	1	boastful	
+maps/RadioTower5F.asm:FakeDirectorTextBefore3#1	3	taunting	
+maps/RadioTower5F.asm:FakeDirectorWinText#1	1	giving up, wheedling	
+maps/RadioTower5F.asm:GenericTrainerAriana1#1	1	haughty	原来就是你？
+maps/RadioTower5F.asm:GenericTrainerAriana1#1	3	grudging	
+maps/RadioTower5F.asm:RadioTower5FRocketBossAfterText#1	1	hollow	
+maps/RadioTower5F.asm:RadioTower5FRocketBossAfterText#1	4	dignified, bitter	
+maps/RadioTower5F.asm:RadioTower5FRocketBossAfterText#1	6	quiet	
+maps/RadioTower5F.asm:RadioTower5FRocketBossBeforeText#1	1	coolly surprised	
+maps/RadioTower5F.asm:RadioTower5FRocketBossBeforeText#1	3	proud	
+maps/RadioTower5F.asm:RadioTower5FRocketBossBeforeText#1	5	fervent, controlled	
+maps/RadioTower5F.asm:RadioTower5FRocketBossBeforeText#1	7	icy	
+maps/RadioTower5F.asm:RadioTower5FRocketBossWinText#1	1	composure cracking	
+maps/Route22Past.asm:Route22PastGiovanniGoodbyeText#1	1	quiet	
+maps/Route22Past.asm:Route22PastGiovanniRivalArgumentText#1	1	quiet, heavy	
+maps/Route22Past.asm:Route22PastGiovanniRivalArgumentText#1	4	iron resolve	
+maps/Route22Past.asm:Route22PastGiovanniRivalArgumentText#1	8	philosophical, cold	
+maps/Route22Past.asm:Route22PastGiovanniRivalArgumentText#1	10	regretful	
+maps/Route22Past.asm:Route22PastGiovanniRivalArgumentText#1	12	ominous	
+maps/Route22Past.asm:Route22PastLyraConclusionText#1	1	indignant	
+maps/Route22Past.asm:Route22PastLyraConclusionText#1	3	thoughtful	
+maps/Route22Past.asm:Route22PastLyraConclusionText#1	5	astonished	
+maps/Route22Past.asm:Route22PastLyraExplainsTimeTravelText#1	1	awed	
+maps/Route22Past.asm:Route22PastLyraExplainsTimeTravelText#1	2	excited	
+maps/Route22Past.asm:Route22PastLyraHearsSomeoneText#1	1	whispering	
+maps/Route22Past.asm:Route22PastLyraIlexForestDisappearedText#1	1	alarmed	
+maps/Route22Past.asm:Route22PastLyraIlexForestDisappearedText#1	2	uncertain	
+maps/Route22Past.asm:Route22PastLyraOhNoText#1	1	panicked	
+maps/Route22Past.asm:Route22PastLyraPokeGearText#1	1	shocked	
+maps/Route22Past.asm:Route22PastLyraWhereAreWeText#1	1	bewildered	
+maps/Route22Past.asm:Route22PastRivalInsultText#1	1	hostile, voice shaking	
+maps/Route22Past.asm:Route22PastRivalProtestsText#1	1	shouting, hurt	
+maps/Route22Past.asm:Route22PastRivalQuestionsGiovanniText#1	1	desperate, angry	
+maps/Route22Past.asm:Route22PastRivalRantText#1	1	shouting	
+maps/Route22Past.asm:Route22PastRivalRantText#1	4	choked, vowing	
+maps/Route24.asm:Route24RocketAfterBattleText#1	1	thick foreign accent, halting	
+maps/Route24.asm:Route24RocketBeatenText#1	1	thick foreign accent, halting	
+maps/Route24.asm:Route24RocketDisappearsText#1	1	thick foreign accent, halting	
+maps/Route24.asm:Route24RocketSeenText#1	1	thick foreign accent, halting	
+maps/Route29.asm:CatchingTutorialDebriefText#1	1	proud, helpful	
+maps/Route29.asm:CatchingTutorialGoodbyeText#1	1	bright	
+maps/Route29.asm:CatchingTutorialIntroText#1	1	cheerful, helpful	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.GreetingText#1	1	cheerful	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HatchedEggText#1	1	surprised	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HatchedEggText#1	2	thrilled	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HatchedEggText#1	3	eager	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HaveEggText#1	1	happy	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.HaveEggText#1	3	curious	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.NoEggText#1	1	earnest	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.NoEggText#1	2	curious	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesMainScript.QuestionText#1	1	hushed, alert	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesOutroScript.GrottoText#1	1	excited	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesOutroScript.GrottoText#1	5	regretful	
+maps/Route32.asm:Route32LyraIntroducesHiddenGrottoesOutroScript.GrottoText#1	6	cheerful	
+maps/Route34.asm:Route34LyraChallengeText#1	1	eager	
+maps/Route34.asm:Route34LyraFollowMeText#1	1	cheerful	
+maps/Route34.asm:Route34LyraGoodWorkText#1	1	affectionate	
+maps/Route34.asm:Route34LyraIntroductionText#1	1	proud	
+maps/Route34.asm:Route34LyraIntroductionText#1	2		很会培育宝可梦哦。
+maps/Route34.asm:Route34LyraIntroductionText#1	3	affectionate	
+maps/Route34.asm:Route34LyraLossText#1	1	encouraging	
+maps/Route34.asm:Route34LyraText_Grandpa#1	1	calling out, happy	
+maps/Route34.asm:Route34LyraWinText#1	1	amazed	
+maps/Route42.asm:Route42LyraGreetingText#1	1	pleasantly surprised	
+maps/Route42.asm:Route42LyraGreetingText#1	5	teasing	
+maps/Route42.asm:Route42LyraLossText#1	1	consoling	
+maps/Route42.asm:Route42LyraPresentText#1	1	impressed	
+maps/Route42.asm:Route42LyraWhirlpoolText#1	1	helpful	
+maps/Route42.asm:Route42LyraWhirlpoolText#1	3	warm	
+maps/Route42.asm:Route42LyraWinText#1	1	happy	
+maps/Route43Gate.asm:RocketText_TollFee#1	2		要从这里过，得交1000块过路费。
+maps/Route47.asm:GenericTrainerGruntF6#1	1	sulky	
+maps/Route47.asm:GenericTrainerGruntM23#1	1	sulky	
+maps/Route47.asm:GenericTrainerGruntM26#1	1	sulky	
+maps/Route47.asm:GruntF6BeatenText#1	1	groaning, defeated	
+maps/Route47.asm:GruntM23BeatenText#1	1	groaning, defeated	
+maps/Route47.asm:GruntM26BeatenText#1	1	groaning, defeated	
+maps/Route48.asm:Archer2AfterText#1	1	dismissive	
+maps/Route48.asm:Archer2AfterText#1	3	faintly amused	
+maps/Route48.asm:Archer2BeatenText#1	1	restrained frustration	
+maps/SaffronGym.asm:SabrinaFightDoneText#1	1	thoughtful	
+maps/SaffronGym.asm:SabrinaIntroText#1	1	calm, cool	
+maps/SaffronGym.asm:SabrinaIntroText#1	4	indifferent	
+maps/SaffronGym.asm:SabrinaIntroText#1	6	quietly commanding	
+maps/SaffronGym.asm:SabrinaWinLossText#1	1	quietly astonished	
+maps/SeafoamGym.asm:BlaineFightDoneText#1	1	fiery	
+maps/SeafoamGym.asm:BlaineIntroText#1	1	wailing	
+maps/SeafoamGym.asm:BlaineIntroText#1	4	wailing	
+maps/SeafoamGym.asm:BlaineIntroText#1	5	proud	
+maps/SeafoamGym.asm:BlaineIntroText#1	6	fiery	
+maps/SeafoamGym.asm:BlaineWinLossText#1	1	spent	
+maps/SlowpokeWellB1F.asm:GenericTrainerGruntF1#1	1	sulky	
+maps/SlowpokeWellB1F.asm:GenericTrainerGruntM2#1	1	sulky	
+maps/SlowpokeWellB1F.asm:GenericTrainerGruntM29#1	1	sulky	
+maps/SlowpokeWellB1F.asm:GruntF1BeatenText#1	1	groaning, defeated	
+maps/SlowpokeWellB1F.asm:GruntM29BeatenText#1	1	groaning, defeated	
+maps/SlowpokeWellB1F.asm:GruntM2BeatenText#1	1	groaning, defeated	
+maps/SlowpokeWellB1F.asm:Proton2BeatenText#1	1	seething	
+maps/SlowpokeWellB1F.asm:TrainerProton2WhenTalkText#1	1	sneering	
+maps/SproutTower3F.asm:SproutTowerRivalOnlyCareAboutStrongText#1	1	contemptuous	
+maps/TeamRocketBaseB1F.asm:CameraGrunt1BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB1F.asm:CameraGrunt2BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB1F.asm:GenericTrainerGruntM16#1	1	sulky	
+maps/TeamRocketBaseB1F.asm:GruntM16BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB2F.asm:GenericTrainerGruntM17#1	1	sulky	
+maps/TeamRocketBaseB2F.asm:GenericTrainerGruntM18#1	1	sulky	
+maps/TeamRocketBaseB2F.asm:GenericTrainerGruntM19#1	1	sulky	
+maps/TeamRocketBaseB2F.asm:GruntM17BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB2F.asm:GruntM18BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB2F.asm:GruntM19BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB2F.asm:LanceHealsText1#1	1	concerned	
+maps/TeamRocketBaseB2F.asm:LanceHealsText2#1	1	firm, rallying	
+maps/TeamRocketBaseB2F.asm:RockerBaseLanceElectrodeFaintText#1	1	grave	
+maps/TeamRocketBaseB2F.asm:RockerBaseLanceElectrodeFaintText#1	5	regretful	
+maps/TeamRocketBaseB2F.asm:RockerBaseLanceElectrodeFaintText#1	6	firm	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossDontMeddleText#1	1	startled, scornful	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossDontMeddleText#1	3	imperious	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossFThrashText#1	1	contemptuous	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossFThrashText#1	4	mock sweetness	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossRetreatText#1	1	defiant	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossRetreatText#1	4	ominous	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossRetreatText#1	6	mocking laugh	
+maps/TeamRocketBaseB2F.asm:RocketBaseBossWinText#1	1	grudging admiration	
+maps/TeamRocketBaseB2F.asm:RocketBaseExecutiveFHoldItText#1	1	commanding	
+maps/TeamRocketBaseB2F.asm:RocketBaseLanceElectrodeDoneText#1	1	relieved	
+maps/TeamRocketBaseB2F.asm:RocketBaseLanceElectrodeDoneText#1	3	hearty	
+maps/TeamRocketBaseB2F.asm:RocketBaseLanceMonMasterText#1	1	solemn	-
+maps/TeamRocketBaseB2F.asm:RocketBaseLanceMonMasterText#1	5	pleased	
+maps/TeamRocketBaseB2F.asm:RocketBaseLancePostBattleText#1	1	calm	
+maps/TeamRocketBaseB2F.asm:RocketBaseLancePostBattleText#1	2	troubled	
+maps/TeamRocketBaseB2F.asm:RocketBaseLancePowerOffText#1	1	apologetic	
+maps/TeamRocketBaseB2F.asm:RocketBaseLanceShareFunText#1	1	playful, confident	
+maps/TeamRocketBaseB3F.asm:ExecutiveM4AfterText#1	1	pulling himself together	
+maps/TeamRocketBaseB3F.asm:ExecutiveM4BeatenText#1	1	pitiful	
+maps/TeamRocketBaseB3F.asm:ExecutiveM4BeforeText#1	1	pompous, outraged	
+maps/TeamRocketBaseB3F.asm:ExecutiveM4BeforeText#1	3	fervent	
+maps/TeamRocketBaseB3F.asm:ExecutiveM4BeforeText#1	5	shouting	
+maps/TeamRocketBaseB3F.asm:GruntF5BeatenText#1	1	groaning, defeated	
+maps/TeamRocketBaseB3F.asm:GruntM28AfterBattleText#1	1	cackling	
+maps/TeamRocketBaseB3F.asm:GruntM28BeatenText#1	1	cackling	
+maps/TeamRocketBaseB3F.asm:GruntM28SeenText#1	1	cackling	
+maps/TeamRocketBaseB3F.asm:LanceGetPasswordText#1	1	low, businesslike	
+maps/TeamRocketBaseB3F.asm:LanceGetPasswordText#1	3	dry humour	
+maps/TeamRocketBaseB3F.asm:LanceGetPasswordText#1	4	firm	
+maps/TeamRocketBaseB3F.asm:RocketBaseRivalText#1	1	quiet anger	
+maps/TeamRocketBaseB3F.asm:RocketBaseRivalText#1	3	demanding	
+maps/TeamRocketBaseB3F.asm:RocketBaseRivalText#1	4	humiliated	
+maps/TeamRocketBaseB3F.asm:RocketBaseRivalText#1	6	troubled	
+maps/TeamRocketBaseB3F.asm:RocketBaseRivalText#1	8	bitter	
+maps/TeamRocketBaseB3F.asm:TeamRocketBaseB3FRocketText#1	1	groaning, defeated	
+maps/TinTower1F.asm:TinTowerEusineHoOhText#1	1	knowing	
+maps/TinTower1F.asm:TinTowerEusineHoOhText#1	4	boastful	
+maps/TinTower1F.asm:TinTowerEusineHoOhText#1	6	softer	
+maps/TinTower1F.asm:TinTowerEusineHoOhText#1	8	flourishing	
+maps/TinTower1F.asm:TinTowerEusineSuicuneText#1	1	ecstatic	
+maps/TinTower1F.asm:TinTowerEusineSuicuneText#1	4	reverent	水君很强，但是你比它更了不起。
+maps/TinTower1F.asm:TinTowerEusineSuicuneText#1	5	mysterious	
+maps/TinTower1F.asm:TinTowerEusineSuicuneText#1	8	flourishing	
+maps/VermilionGym.asm:LtSurgeIntroText#1	1	loud, brash	
+maps/VermilionGym.asm:LtSurgeIntroText#1	4	boastful	
+maps/VermilionGym.asm:LtSurgeIntroText#1	5	fierce	
+maps/VermilionGym.asm:LtSurgeWinLossText#1	1	impressed	
+maps/VictoryRoad2F.asm:VictoryRoadRivalAfterText#1	1	quiet, determined	
+maps/VictoryRoad2F.asm:VictoryRoadRivalAfterText#1	5	gruff	
+maps/VictoryRoad2F.asm:VictoryRoadRivalBeforeText#1	1	cold	
+maps/VictoryRoad2F.asm:VictoryRoadRivalBeforeText#1	3	mocking	
+maps/VictoryRoad2F.asm:VictoryRoadRivalBeforeText#1	5	confident	
+maps/VictoryRoad2F.asm:VictoryRoadRivalBeforeText#1	7	fierce	
+maps/VictoryRoad2F.asm:VictoryRoadRivalDefeatText#1	1	crushed, breathless	
+maps/VictoryRoad2F.asm:VictoryRoadRivalDefeatText#1	3	dawning	
+maps/VictoryRoad2F.asm:VictoryRoadRivalVictoryText#1	1	cold	
+maps/VioletGym.asm:FalknerFightDoneText#1	1	encouraging	
+maps/VioletGym.asm:FalknerFightDoneText#1	3	determined	
+maps/VioletGym.asm:FalknerIntroText#1	1	proud	
+maps/VioletGym.asm:FalknerIntroText#1	2	indignant	
+maps/VioletGym.asm:FalknerIntroText#1	5	fiery	
+maps/VioletGym.asm:FalknerWinLossText#1	1	pained	
+maps/VioletGym.asm:FalknerWinLossText#1	2	resigned	
+maps/ViridianGym.asm:LeaderBlueAfterText#1	1	grudging	
+maps/ViridianGym.asm:LeaderBlueBeforeText#1	1	lazy, smug	
+maps/ViridianGym.asm:LeaderBlueBeforeText#1	5	mocking	
+maps/ViridianGym.asm:LeaderBlueBeforeText#1	8	challenging	
+maps/ViridianGym.asm:LeaderBlueEpilogueText#1	1	cocky	
+maps/ViridianGym.asm:LeaderBlueWinText#1	1	shocked	
+maps/ViridianGym.asm:LeaderBlueWinText#1	4	grudging	
+maps/ViridianGym.asm:ViridianGymBlueScript.FightDone#1	1	smug	
+maps/ViridianGym.asm:ViridianGymBlueScript.FightDone#1	4	grudging, sincere	
+maps/ViridianGym.asm:ViridianGymBlueScript.FightDone#1	9	casual	
+maps/ViridianGym.asm:ViridianGymBlueScript.FightDone#1	12	cocky	
+maps/WillsRoom.asm:WillScript.AfterText#1	1	composed	
+maps/WillsRoom.asm:WillScript.AfterText#1	3	ominous	
+maps/WillsRoom.asm:WillScript.BeatenText#1	1	shaken	
+maps/WillsRoom.asm:WillScript.SeenText#1	1	courteous	
+maps/WillsRoom.asm:WillScript.SeenText#1	5	intense	
