@@ -69,3 +69,9 @@
 - 句子里有宝可梦名、道具名、地名或数目变量的那一页不念，或改写成不含变量的说法。空木电话里讲进化方法的 31 段整段不念。
 - 不念：日志、招牌、研究员、武勇队等路人、奶奶和爷爷、广播节目。
 - 女手下另用一条声线。华蓝道馆和24号道路的外国手下仍用男手下的声线，带外国口音。
+
+## 录音和打包
+
+- `tools/zh/record.py LIMIT [REGEX]`：录音，每段一版，按页切开存到 `build/voice/takes`（不进 git）。已录的不会重录；要重录的写进 `build/voice/redo.txt`。`LIMIT` 是所有运行加起来最多能发送的字符数。
+- `tools/zh/voice_pack.py number`：给新的页编号，写进 `tracks.tsv`。编号用过就不再给别的句子。
+- `tools/zh/voice_pack.py pack ROM OUT`：打语音包，按段统一响度。包只认这一个 ROM，重新构建 ROM 后要重打。
