@@ -618,3 +618,68 @@ data/radio/buenas_passwords.asm	Grass@	草@
 data/radio/buenas_passwords.asm	#mon Talk@	宝可梦讲座@	
 data/radio/buenas_passwords.asm	#mon Music@	宝可梦音乐@	
 data/radio/buenas_passwords.asm	Lucky Channel@	幸运频道@	
+zh/dex.asm	Morning@	早晨@	
+zh/dex.asm	Day@	白天@	
+zh/dex.asm	Night@	夜晚@	
+zh/dex.asm	Surfing@	冲浪@	
+zh/dex.asm	Old Rod@	破旧钓竿@	
+zh/dex.asm	Good Rod@	好钓竿@	
+zh/dex.asm	Super Rod@	厉害钓竿@	
+zh/dex.asm	Headbutt@	头锤@	
+zh/dex.asm	Rock Smash@	碎岩@	
+zh/dex.asm	Brick Break@	劈瓦@	
+zh/dex.asm	Bug Contest@	捕虫大赛@	
+zh/dex.asm	Roaming@	游走@	
+engine/printer/printer.asm	Press B to Cancel@	按B键取消。@	
+engine/printer/printer.asm	 Checking link…@	正在检查连接……@	
+engine/printer/printer.asm	  Transmitting…@	正在传送……@	
+engine/printer/printer.asm	    Printing…@	正在打印……@	
+engine/printer/printer.asm	 Printer Error 1	打印机错误1	
+engine/printer/printer.asm	The batteries have	电池没有电了，	
+engine/printer/printer.asm	lost their charge.	请更换电池。	
+engine/printer/printer.asm	 Printer Error 2	打印机错误2	
+engine/printer/printer.asm	The Game Link	通信电缆	
+engine/printer/printer.asm	Cable is not set.	没有接好。	
+engine/printer/printer.asm	 Printer Error 3	打印机错误3	
+engine/printer/printer.asm	The paper is	打印纸卡住了，	
+engine/printer/printer.asm	jammed or empty.	或者已经用完。	
+engine/printer/printer.asm	 Printer Error 4	打印机错误4	
+engine/printer/printer.asm	The temperature is	温度太高	
+engine/printer/printer.asm	too hot or cold.	或者太低。	
+data/credits_strings.asm	      #mon	        宝可梦	
+data/credits_strings.asm	  Crystal Version	        水晶版	
+data/credits_strings.asm	       Staff@	       制作人员@	
+data/credits_strings.asm	      Director@	        总监@	
+data/credits_strings.asm	    Co-Director@	        副总监@	
+data/credits_strings.asm	    Programmers@	        程序@	
+data/credits_strings.asm	 Graphics Director@	       美术总监@	
+data/credits_strings.asm	   Monster Design@	      宝可梦设计@	
+data/credits_strings.asm	  Graphics Design@	       美术设计@	
+data/credits_strings.asm	       Music@	        音乐@	
+data/credits_strings.asm	   Sound Effects@	        音效@	
+data/credits_strings.asm	    Game Design@	       游戏设计@	
+data/credits_strings.asm	   Game Scenario@	        剧本@	
+data/credits_strings.asm	  Tool Programming@	       工具程序@	
+data/credits_strings.asm	 Parametric Design@	       数值设计@	
+data/credits_strings.asm	   Script Design@	       脚本设计@	
+data/credits_strings.asm	  Map Data Design@	     地图数据设计@	
+data/credits_strings.asm	     Map Design@	       地图设计@	
+data/credits_strings.asm	  Product Testing@	       产品测试@	
+data/credits_strings.asm	   Special Thanks@	       特别鸣谢@	
+data/credits_strings.asm	     Producers@	        制作人@	
+data/credits_strings.asm	 Executive Producer@	       总制作人@	
+data/credits_strings.asm	 #mon Animation@	      宝可梦动画@	
+data/credits_strings.asm	    #dex Text@	       图鉴文本@	
+data/credits_strings.asm	 Mobile Prj. Leader@	     移动项目负责人@	
+data/credits_strings.asm	 Mobile System Ad.@	     移动系统顾问@	
+data/credits_strings.asm	Mobile Stadium Dir.@	     移动竞技场总监@	
+data/credits_strings.asm	    Coordination@	        协调@	
+data/credits_strings.asm	  US Version Staff@	     美版制作人员@	
+data/credits_strings.asm	  US Coordination@	       美版协调@	
+data/credits_strings.asm	  Text Translation@	       文本翻译@	
+data/credits_strings.asm	    PAAD Testing@	      PAAD测试@	
+data/credits_strings.asm	 Special Production	       特别制作	
+data/credits_strings.asm	      Planning	        企划	
+data/credits_strings.asm	 & Development Dept.@	        开发部@	
+data/credits_strings.asm	        End@	         完@	
+maps/VermilionCity.asm	◀ S.S.Aqua<LINE>▼ Seagallop Ferry<DONE>	◀ 水流号<LINE>▼ 海鸥号渡轮<DONE>	

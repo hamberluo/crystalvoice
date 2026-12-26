@@ -29,6 +29,32 @@ static int16_t on_input(unsigned port, unsigned dev, unsigned idx, unsigned id) 
 	return port == 0 && dev == RETRO_DEVICE_JOYPAD && id < 16 ? keys >> id & 1 : 0;
 }
 
+// A Game Boy Printer: answers every packet, and keeps the tiles it is sent.
+static struct GBSIODriver printer;
+static uint8_t printed[0x4000], packet[0x290];
+static size_t printed_size, packet_size;
+static uint8_t printer_out, printer_in;
+
+static void printer_write_sb(struct GBSIODriver *d, uint8_t v) { (void)d; printer_in = v; }
+static uint8_t printer_write_sc(struct GBSIODriver *d, uint8_t v) {
+	if ((v & 0x81) != 0x81) return v;
+	d->p->pendingSB = printer_out;
+	printer_out = 0;
+	if (packet_size < sizeof packet) packet[packet_size++] = printer_in;
+	if (packet[0] != 0x88 || (packet_size > 1 && packet[1] != 0x33)) packet_size = 0;
+	if (packet_size < 6) return v;
+	size_t n = packet[4] | packet[5] << 8;   // 88 33 command compression size(2) data checksum(2), then two bytes for the answer
+	if (packet_size == n + 8) printer_out = 0x81;
+	if (packet_size == n + 10) {
+		if (packet[2] == 4 && printed_size + n <= sizeof printed) {
+			memcpy(printed + printed_size, packet + 6, n);
+			printed_size += n;
+		}
+		packet_size = 0;
+	}
+	return v;
+}
+
 static void run(int frames) { while (frames-- > 0) retro_run(); }
 
 static void reply(const void *data, size_t n) {
@@ -138,6 +164,11 @@ int main(int argc, char **argv) {
 			reply(&v, 2);
 		} else if (!strcmp(cmd, "save")) {
 			reply(retro_get_memory_data(RETRO_MEMORY_SAVE_RAM), retro_get_memory_size(RETRO_MEMORY_SAVE_RAM));
+		} else if (!strcmp(cmd, "printer")) {   // connects one, and replies with what it has printed
+			printer.writeSB = printer_write_sb;
+			printer.writeSC = printer_write_sc;
+			if (gb->sio.driver != &printer) GBSIOSetDriver(&gb->sio, &printer);
+			reply(printed, printed_size);
 		} else if (!strcmp(cmd, "info")) {
 			uint32_t v[2] = { gb->memory.romSize, gb->memory.mbcType };
 			reply(v, sizeof v);

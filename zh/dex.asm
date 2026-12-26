@@ -319,7 +319,66 @@ ZhDex_Area::
 	ld de, wStringBuffer1
 	hlcoord 4, 2
 	rst PlaceString
+
+	; what the map shows, up to the number
+	ldh a, [hPokedexAreaMode]
+	bit DEXAREA_UNKNOWN_F, a
+	ret nz
+	and DEXAREA_TYPE_MASK
+	ld hl, .Types
+	call GetNthString
+	ld d, h
+	ld e, l
+	ld b, -1
+.length
+	inc b
+	ld a, [hli]
+	cp '@'
+	jr nz, .length
+	; two bytes are a column and a half
+	ld a, b
+	add b
+	add b
+	add 3
+	rrca
+	rrca
+	and $3f
+	cpl
+	add 17 + 1
+	ld c, a
+	ld b, 0
+	hlcoord 0, 2, wAttrmap
+	add hl, bc
+	push bc
+	push hl
+	ld a, 17
+	sub c
+	ld c, a
+	xor a
+	rst ByteFill
+	pop hl
+	ld bc, wTilemap - wAttrmap
+	add hl, bc
+	pop bc
+	rst PlaceString
 	ret
+
+.Types: ; as Pokedex_AreaTypeLists
+	db "Morning@"
+	db "Day@"
+	db "Night@"
+	db "Surfing@"
+	db "Old Rod@"
+	db "Good Rod@"
+	db "Super Rod@"
+	db "Headbutt@"
+if DEF(FAITHFUL)
+	db "Rock Smash@"
+else
+	db "Brick Break@"
+endc
+	db "Bug Contest@"
+	db "Roaming@"
 
 ZhDex_Mode::
 	call ZhDex_Strip

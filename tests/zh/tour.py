@@ -29,6 +29,8 @@ def map_ids():
 class Tour:
     def __init__(self, r):
         self.r, self.ids, self.english = r, map_ids(), {}
+        self.no = set()  # which of the next questions to answer with no, counted from 0
+        self.asked = 0
         self.names = {v: k for k, v in self.ids.items()}
         bank, addr = r.symbols["CollisionPermissionTable"]
         self.walls = [r.rom_byte(bank, addr + i) & 3 for i in range(256)]
@@ -51,6 +53,11 @@ class Tour:
 
     def naming(self):
         return any(word == "Shift" for word, _, _ in scan_latin.words(self.r.image(), ()))
+
+    def asking(self):
+        """Whether the box with yes and no is open, with the arrow at yes."""
+        r = self.r
+        return same(r, 16, 10, "否", 2) and r.read_at(0, r.symbols["wTilemap"][1] + 20 * 8 + 15)[0] == encode("▶")[0]
 
     def strong(self):
         """No battle is lost: one hit is enough."""
@@ -75,6 +82,11 @@ class Tour:
                     self.look()
                 if self.naming():
                     self.r.press("start")  # on to End
+                if self.asking():
+                    if self.asked in self.no:
+                        self.r.press("down")
+                        self.r.wait(6)
+                    self.asked += 1
                 self.r.press("a")
                 self.r.wait(12)
             else:
@@ -186,6 +198,23 @@ class Tour:
             self.r.press("a")
             self.r.wait(20)
             self.settle()
+
+    def at(self, number):
+        """Where the map's object of this number, from 1 on, is."""
+        r = self.r
+        for i in range(1, 13):
+            if r.read(f"wObject{i}Sprite")[0] and r.read(f"wObject{i}MapObjectIndex")[0] == number:
+                return r.read(f"wObject{i}MapX")[0] - 4, r.read(f"wObject{i}MapY")[0] - 4
+        return r.read(f"wMap{number}ObjectXCoord")[0] - 4, r.read(f"wMap{number}ObjectYCoord")[0] - 4
+
+    def visit(self, x, y, near=((0, 1), (0, -1), (-1, 0), (1, 0))):
+        """Walks up to somebody and talks."""
+        width, height, cell = self.grid()
+        sides = {(x + dx, y + dy): (dx, dy) for dx, dy in near if 0 <= x + dx < width and 0 <= y + dy < height}
+        self.go(*[s for s in sides if not self.walls[cell(*s)] and self.path({s}, {(x, y): 0}) is not None])
+        _, *at = self.where()
+        dx, dy = sides[tuple(at)]
+        self.talk({(0, 1): "up", (0, -1): "down", (-1, 0): "right", (1, 0): "left"}[dx, dy])
 
     def save(self):
         """Returns the cartridge's RAM, saved from the menu."""

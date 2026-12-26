@@ -10,7 +10,7 @@ maps/CeladonMansion3F.asm:GameFreakGameDesignerGiveDiplomaText#1	db7075151a	{PLA
 maps/CeladonMansion3F.asm:GameFreakGameDesignerDiplomaSentText#1	42c2a4fe0d	Diploma{BR}was sent home.	奖状送到家里了。	
 maps/CeladonMansion3F.asm:GameFreakDesignerGaveDiplomaText#1	0473eab042	Congratulations{BR}for completing{CONT}your #dex!{PARA}You should show{BR}off that Diploma!	恭喜你完成图鉴！{PARA}那张奖状，拿去好好炫耀一下吧！	
 maps/CeladonMansion3F.asm:GameFreakGraphicArtistText#1	e71d1ab3e1	I'm the Graphic{BR}Artist.{PARA}I drew you!	我是美术设计师。{PARA}你就是我画的！	
-maps/CeladonMansion3F.asm:GameFreakGraphicArtistPrintDiplomaText#1	3a2438dae8	I'm the Graphic{BR}Arist.{PARA}Oh, you completed{BR}your #dex?{PARA}Want me to print{BR}out your Diploma?	我是美术设计师。{PARA}哦，你完成图鉴了？{PARA}要我打印你的奖状吗？	
+maps/CeladonMansion3F.asm:GameFreakGraphicArtistPrintDiplomaText#1	3a2438dae8	I'm the Graphic{BR}Arist.{PARA}Oh, you completed{BR}your #dex?{PARA}Want me to print{BR}out your Diploma?	我是美术设计师。{PARA}哦，你完成图鉴了？{PARA}打印奖状吗？	
 maps/CeladonMansion3F.asm:GameFreakGraphicArtistRefusedText#1	f3eed10466	Give me a shout if{BR}you want your{CONT}Diploma printed.	想打印奖状的话，就跟我说一声。	
 maps/CeladonMansion3F.asm:GameFreakProgrammerText#1	cf0785bdbf	Who, me? I'm the{BR}Programmer.{PARA}Use the Wonder{BR}Trade Hub!	谁，我吗？我是程序员。{PARA}去用奇迹交换中心吧！	
 maps/CeladonMansion3F.asm:GameFreakCharacterDesignerText#1	93cd9194e1	Isn't Lyra{BR}adorable?{PARA}Jasmine's pretty{BR}too.{PARA}Oh, I love them!	琴音是不是很可爱？{PARA}阿蜜也很漂亮。{PARA}啊，我好喜欢她们！	

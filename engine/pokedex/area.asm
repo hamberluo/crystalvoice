@@ -1,3 +1,4 @@
+if !DEF(ZH)
 Pokedex_AreaTypeLists:
 	list_start
 	setcharmap no_ngrams
@@ -18,6 +19,7 @@ endc
 	li "Roaming"
 	setcharmap default
 	assert_list_length NUM_DEXAREAS
+endc
 
 Pokedex_Area:
 	ldh a, [rWBK]
@@ -442,6 +444,7 @@ Pokedex_GetAreaOAM:
 	; e (OAM slot) is kept from previous writing
 	lb hl, OAM_BANK1 | 3, $3f
 	call Pokedex_WriteOAMSingleTile
+if !DEF(ZH) ; ZhDex_Area has written it
 	; We want to print a VWF string. To do this, we must first clear the tiles.
 	xor a
 	ld hl, wDexAreaTypeTiles
@@ -475,6 +478,7 @@ Pokedex_GetAreaOAM:
 	lb de, 7, 27
 	lb hl, 0, $20
 	call Pokedex_WriteOAM
+endc
 
 	; Write (A) button
 	call Pokedex_GetAreaMode

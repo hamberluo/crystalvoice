@@ -93,6 +93,20 @@ Pokedex_RefreshScreen:
 	ld [wDexNoStrBall], a
 
 .dexno_ball_done
+if DEF(ZH)
+	; On the area page its place is needed for what the map shows.
+	ld a, [wPokedex_DisplayMode]
+	cp DEXDISP_AREA
+	ld a, '№'
+	jr nz, .got_no
+	ldh a, [hPokedexAreaMode]
+	bit DEXAREA_UNKNOWN_F, a
+	ld a, '№'
+	jr nz, .got_no
+	ld a, $7f
+.got_no
+	ld [wDexNoStrNo], a
+endc
 	call Pokedex_RefreshOAM
 
 	call SetDefaultBGPAndOBP

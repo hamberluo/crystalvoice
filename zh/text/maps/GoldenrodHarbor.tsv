@@ -16,7 +16,7 @@ maps/GoldenrodHarbor.asm:SwimmerfKatieSeenText#1	37ba25351a	Swimming in the{BR}d
 maps/GoldenrodHarbor.asm:SwimmerfKatieBeatenText#1	980e2e9c00	I lost…{BR}Now I feel blue…	我输了……连心情都变成忧郁的蓝色了……	
 maps/GoldenrodHarbor.asm:SwimmermJamesSeenText#1	e6ce2af543	I can swim, but{BR}I can also row!	我会游泳，也会划船哦！	
 maps/GoldenrodHarbor.asm:SwimmermJamesBeatenText#1	6853d701b5	Maybe I can't{BR}battle…	也许就是不会对战……	
-maps/GoldenrodHarbor.asm:GoldenrodHarborDollVendorText#1	1acc47ad5c	Welcome! I have{BR}adorable aquatic{CONT}dolls for sale.	欢迎！我这里有可爱的水生宝可梦玩偶。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborDollVendorText#1	1acc47ad5c	Welcome! I have{BR}adorable aquatic{CONT}dolls for sale.	欢迎！来看看水生宝可梦玩偶！	
 maps/GoldenrodHarbor.asm:GoldenrodHarborMagikarpDollText#1	b1983a7279	{PLAYER} bought{BR}Magikarp Doll.	{PLAYER}买下了鲤鱼王玩偶。	
 maps/GoldenrodHarbor.asm:GoldenrodHarborMagikarpDollSentText#1	4ed3ede054	Magikarp Doll{BR}was sent home.	鲤鱼王玩偶送到家里了。	
 maps/GoldenrodHarbor.asm:GoldenrodHarborMarillDollText#1	333d652957	{PLAYER} bought{BR}Marill Doll.	{PLAYER}买下了玛力露玩偶。	
@@ -25,7 +25,7 @@ maps/GoldenrodHarbor.asm:GoldenrodHarborOctilleryDollText#1	7e29ba121c	{PLAYER} 
 maps/GoldenrodHarbor.asm:GoldenrodHarborOctilleryDollSentText#1	bab5fd68d3	Octillery Doll{BR}was sent home.	章鱼桶玩偶送到家里了。	
 maps/GoldenrodHarbor.asm:GoldenrodHarborNoMoneyText#1	d63e899665	You can't afford{BR}that!	你买不起那个！	
 maps/GoldenrodHarbor.asm:GoldenrodHarborAlreadyBoughtText#1	802509092e	You already have{BR}that!	你已经有那个了！	
-maps/GoldenrodHarbor.asm:GoldenrodHarborPlantVendorText#1	2a9a516fba	Welcome! I have{BR}a selection of{PARA}exotic plants to{BR}adorn your home.	欢迎！我这里有各种异国植物，可以装点你的家。	
+maps/GoldenrodHarbor.asm:GoldenrodHarborPlantVendorText#1	2a9a516fba	Welcome! I have{BR}a selection of{PARA}exotic plants to{BR}adorn your home.	欢迎！来看看异国盆栽吧！	
 maps/GoldenrodHarbor.asm:GoldenrodHarborMagnaPlantText#1	e16a6dca02	{PLAYER} bought{BR}Magna Plant.	{PLAYER}买下了巨大盆栽。	
 maps/GoldenrodHarbor.asm:GoldenrodHarborMagnaPlantSentText#1	446dd92f4d	Magna Plant{BR}was sent home.	巨大盆栽送到家里了。	
 maps/GoldenrodHarbor.asm:GoldenrodHarborTropicPlantText#1	beb68b7825	{PLAYER} bought{BR}Tropic Plant.	{PLAYER}买下了热带盆栽。	

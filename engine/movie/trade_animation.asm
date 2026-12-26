@@ -510,6 +510,36 @@ TradeAnim_GetTrademonSFX:
 	jmp WaitPlaySFX
 
 TradeAnim_PlaceTrademonStatsOnTubeAnim:
+if DEF(ZH)
+	; Characters need a second row: the upper tag grows down, the lower one up.
+	hlbgcoord 8, 12
+	debgcoord 8, 13
+	call .CopyRow
+	hlbgcoord 8, 11
+	debgcoord 8, 12
+	call .CopyRow
+	hlbgcoord 8, 19
+	debgcoord 8, 18
+	call .CopyRow
+	hlbgcoord 8, 20
+	debgcoord 8, 19
+	call .CopyRow
+	ld hl, wTextboxFlags
+	set USE_BG_MAP_WIDTH_F, [hl]
+	hlbgcoord 10, 12
+	ld de, wLinkPlayer1Name
+	rst PlaceString
+	hlbgcoord 10, 20
+	ld de, wLinkPlayer2Name
+	rst PlaceString
+	ld hl, wTextboxFlags
+	res USE_BG_MAP_WIDTH_F, [hl]
+	ret
+
+.CopyRow:
+	ld bc, 10
+	jmp CopyBytes
+else
 	hlbgcoord 10, 11
 	ld de, wLinkPlayer1Name
 	rst PlaceString
@@ -517,6 +547,7 @@ TradeAnim_PlaceTrademonStatsOnTubeAnim:
 	ld de, wLinkPlayer2Name
 	rst PlaceString
 	ret
+endc
 
 TradeAnim_EnterLinkTube1:
 	call ClearTileMap

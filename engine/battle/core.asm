@@ -2840,6 +2840,12 @@ SlideBattlePicOut:
 	dec hl
 	dec c
 	jr nz, .forward
+if DEF(ZH)
+	; The column before the picture has the gender or the shiny mark, which stays.
+	inc hl
+	inc hl
+	ld [hl], ' '
+endc
 	ret
 
 .back

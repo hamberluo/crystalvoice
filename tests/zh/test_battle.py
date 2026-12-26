@@ -8,7 +8,7 @@ from test_pool import CHARS
 
 CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON = 155, 19, 16, 23, 214, 82
 TACKLE, LEER, SMOKESCREEN, EMBER = 33, 43, 108, 52
-YOUNGSTER, TUTORIAL = 33, 2
+FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
 LINE_1, LINE_2 = 14, 16  # of the box at the bottom
 OUR_NAME, FOE_NAME = (11, 8), (0, 1)  # three characters, right-aligned; left-aligned
@@ -252,3 +252,20 @@ def test_two_long_names_and_a_full_box(battle):
     until(r, lambda: same(r, 1, LINE_1, lines[0], 18) and same(r, 1, LINE_2, lines[1], 18), "a")
     assert_text(r, 8, 8, "赫拉克罗斯", 8)
     assert_text(r, *FOE_NAME, "三合一磁怪", 8)
+
+
+def test_words_before_the_last_pokemon(battle):
+    """Falkner speaks when it comes out: there are tiles for two full lines, and his Pokémon's gender stays where it is."""
+    r = battle.r
+    lead(battle, 40, TACKLE)
+    battle.trainer(FALKNER, 1)
+    lines = CHARS[:12], CHARS[12:24]
+    r.write_at(*r.symbols["FalknerFinalPkmnText"], encode("\n".join(lines)) + b"\x54")
+
+    def speaks():
+        if r.read("wBattleMode")[0] and any(r.read("wEnemyMonHP", 2)):
+            r.write("wEnemyMonHP", [0, 1])
+            r.write("wBattleMonHP", r.read("wBattleMonMaxHP", 2))
+        return same(r, 1, LINE_1, lines[0], 18) and same(r, 1, LINE_2, lines[1], 18)
+    until(r, speaks, "a", 200)
+    assert tile(r, 12, 0) == encode(" ")[0]

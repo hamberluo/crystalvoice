@@ -9,12 +9,12 @@ import text
 from conftest import ROOT
 from gbrun import load_symbols
 from oracle import assert_line, assert_text, encode, line_at, render, same
-from talk import END, WAITBUTTON, WARP, Talk, command
+from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WARP, WRITETEXT, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
 from test_menus import constant, fill_bag, item, until
 from tour import map_ids
 
-HERACROSS, MAGNETON, BULBASAUR, MOLTRES, WEEDLE = 214, 82, 1, 146, 13
+HERACROSS, MAGNETON, BULBASAUR, MOLTRES, WEEDLE, ABRA = 214, 82, 1, 146, 13, 63
 ADAMANT = 3
 
 
@@ -170,7 +170,7 @@ def test_summary(talk):
     open_summary(r)
     assert_line(r, 8, 28, "火球鼠", 12)
     assert_line(r, 8, 44, " /火球鼠", 12)
-    assert_line(r, 8, 72, "初训家", 5)
+    assert_line(r, 8, 72, "初训家Aa", 7)
     assert_line(r, 1, 104, "经验值", 6)
     assert_line(r, 1, 120, "升级还需", 6)
     next_page(r)
@@ -689,6 +689,19 @@ def test_incoming_call(talk, caller, name, job):
     assert_text(r, 10, 2, job, 9)
 
 
+def test_call_leaves_tiles_for_the_talk(talk):
+    r = talk.r
+    r.write("wCurCaller", [4])
+    talk.prepare("我的助手在桔梗市的宝可梦\n中心。你能去找他谈谈吗？", 3)
+    bank, address = r.symbols["RingTwice_StartCall"]
+    talk.script(command("reanchormap"), command("callasm"), bank, address & 0xFF, address >> 8,
+                WRITETEXT, "TEXT", WAITBUTTON, CLOSETEXT, END)
+    r.press("a")
+    until(r, lambda: same(r, 1, 16, "中心。你能去找他谈谈吗？", 18))
+    assert_text(r, 3, 2, "空木博士", 6)
+    assert_text(r, 10, 2, "", 9)
+
+
 def test_mail(talk):
     r = talk.r
     talk.give(CYNDAQUIL, 12)
@@ -769,6 +782,53 @@ def test_safari_menu(talk):
         assert_text(r, column, row, text, 3)
 
 
+def test_pokedex_area_labels(talk):
+    """What the map shows, up to the number."""
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r)
+    dex_press(r, "a", "left")
+    seen = set()
+    for _ in range(11):
+        r.write("wDexAreaRegionLocations", [0xFF] * 11)  # else only those where it lives
+        dex_press(r, "a")
+        kind = r.read("hPokedexAreaMode")[0] & 15
+        label = ("早晨", "白天", "夜晚", "冲浪", "破旧钓竿", "好钓竿", "厉害钓竿", "头锤", "劈瓦", "捕虫大赛", "游走")[kind]
+        cols = -(-len(label) * 3 // 2)
+        dex_line(r, 17 - cols, 2, label, cols)
+        seen.add(kind)
+    assert len(seen) == 11
+
+
+def test_trade_shows_whole_names(talk):
+    r = talk.r
+    talk.give(ABRA, 20)
+    talk.script(OPENTEXT, command("trade"), 0, WAITBUTTON, CLOSETEXT, END)
+    r.press("a")
+    until(r, lambda: r.read("hSCY")[0], "a")
+    until(r, lambda: r.read("hSCY")[0] == 0x70)
+    assert_line(r, 10, 20 * 8 - 4 - 0x70, "麦克", 5)
+
+
+def test_print_the_diploma(talk):
+    r = talk.r
+    r.printed()
+    talk.special("PrintDiploma")
+    until(r, lambda: r.printed().height == 288, tries=200)
+    paper = r.printed()
+    for x, y, line in ((2, 5, "玩家"), (2, 8, "你已经完成了"), (2, 10, "全国图鉴！"), (3, 33, "游戏时间")):
+        cols = -(-len(line) * 3 // 2)
+        ink = paper.crop((x * 8, y * 8 - 8, (x + cols) * 8, y * 8 + 8)).point(lambda v: 255 * (v < 100), "1")
+        assert ImageChops.logical_xor(ink, render(line, cols)).getbbox() is None, line
+
+
+def test_printer_error(talk):
+    talk.special("PrintDiploma")
+    talk.r.wait(500)
+    for y, line in ((7, "打印机错误2"), (11, "通信电缆"), (13, "没有接好。"), (15, "按B键取消。")):
+        assert_text(talk.r, 2 if y == 15 else 1, y, line, 12)
+
+
 def test_trade_list_is_in_letters(talk):
     """Six names in six rows: no room for characters."""
     give_six(talk)
@@ -800,6 +860,12 @@ def test_apricorn_box(talk):
     r.write("wApricorns", [1, 2, 3, 40, 5, 6, 99])
     call(talk, "ApricornBox")
     r.wait(100)
-    assert_text(r, 7, 4, "红\n黄\n白\n粉", 2)
-    assert_text(r, 13, 4, "蓝\n绿\n黑", 2)
+    assert_text(r, 7, 4, "红×\n黄×\n白×\n粉×", 3)
+    assert_text(r, 13, 4, "蓝×\n绿×\n黑×", 3)
     assert_text(r, 16, 6, "40", 2)
+
+
+def test_credits(talk):
+    call(talk, "Credits")
+    until(talk.r, lambda: same(talk.r, 0, 8, "        总监", 20, white=True), tries=200)
+    assert_text(talk.r, 0, 10, "   Satoshi Tajiri", 20, white=True)

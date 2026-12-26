@@ -41,6 +41,8 @@ def replace(root, changed, glyphs):
             new = re.sub(r'"[^"]*"', lambda m: strings.get(m[0], m[0]), text)
             if new != text and new.lstrip().startswith("li "):
                 new = new.replace("li ", "db ", 1).rstrip() + ', "@"\n\tredef list_index += 1'
+            if new != text:
+                new = re.sub(r"\btext (?=[\"$])", "db ", new)  # `text` takes strings only
             lines.append(new + comment)
         result[path] = "\n".join(lines)
     return result

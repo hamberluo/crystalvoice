@@ -352,6 +352,13 @@ WrongNumber:
 
 RingTwice_StartCall:
 	call .Ring
+if DEF(ZH)
+	; Two full lines and the name are all there are tiles for, so the class goes when the talk begins.
+	call .Ring
+	hlcoord 10, 1
+	lb bc, 2, 9
+	jmp ClearBox
+endc
 .Ring:
 	call Phone_StartRinging
 	call Phone_Wait20Frames

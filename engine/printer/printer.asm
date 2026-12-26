@@ -1,6 +1,22 @@
 DEF VBLANK_GBPRINTER EQU 8
 
 SendScreenToPrinter:
+if DEF(ZH)
+	; The box has bank 1's tiles: those of the page below it are still to be printed.
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+	hlcoord 0, 5
+	lb bc, 10, 18
+	call Textbox
+	call ApplyAttrAndTilemapInVBlank
+	call .loop
+	push af
+	farcall ZhLeaveBank1
+	pop af
+	ret
+endc
+
 .loop
 	call JoyTextDelay
 	call CheckCancelPrint

@@ -129,8 +129,13 @@ Credits_HandleBButton:
 .okay
 	ld hl, wCreditsTimer
 	ld a, [hl]
+if DEF(ZH)
+	cp 2 ; the last tick clears the page
+	ret c
+else
 	and a
 	ret z
+endc
 	dec [hl]
 	ret
 
@@ -233,11 +238,29 @@ ParseCredits:
 
 ; One tick has passed.
 	dec [hl]
+if DEF(ZH)
+	; The next page changes tiles that this one shows.
+	jmp nz, .done
+	ld hl, wCreditsPos
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ld de, CreditsScript
+	add hl, de
+	ld a, [hl]
+	cp CREDITS_END ; the last picture stays
+	jmp z, .done
+	call .ClearText
+	jmp .show
+endc
 	jmp .done
 
 .parse
 ; First, let's clear the current text display,
 ; starting from line 5.
+if DEF(ZH)
+	call .ClearText
+else
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
@@ -245,6 +268,7 @@ ParseCredits:
 	ld bc, 20 * 12
 	ld a, ' '
 	rst ByteFill
+endc
 
 ; Then read the script.
 
@@ -358,6 +382,7 @@ ParseCredits:
 	call .get
 	ld [wCreditsTimer], a
 
+.show
 	xor a
 	ldh [hBGMapHalf], a
 	ld a, TRANSFER_TILEMAP
@@ -377,6 +402,18 @@ ParseCredits:
 	xor a ; HIGH(MUSIC_POST_CREDITS)
 	ld [wMusicFadeIDHi], a
 	ret
+
+if DEF(ZH)
+.ClearText:
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	hlcoord 0, 5
+	ld bc, 20 * 12
+	ld a, ' '
+	rst ByteFill
+	ret
+endc
 
 .get
 ; Get byte wCreditsPos from CreditsScript

@@ -3,11 +3,17 @@ import shutil
 import struct
 import subprocess
 import tempfile
+from functools import cache
 from pathlib import Path
 
 from PIL import Image
 
 GBRUN = Path(__file__).with_name("gbrun")
+
+
+@cache
+def rgb(color):
+    return bytes(((color & 31) << 3, (color >> 5 & 31) << 3, (color >> 10 & 31) << 3))  # mGBA: red lowest
 
 
 def load_symbols(path):
@@ -61,11 +67,8 @@ class Runner:
         self._do("hold", button)
 
     def image(self):
-        raw = self._do("shot")
-        rgb = bytearray()
-        for (c,) in struct.iter_unpack("<H", raw):
-            rgb += bytes(((c & 31) << 3, (c >> 5 & 31) << 3, (c >> 10 & 31) << 3))  # mGBA: red lowest
-        return Image.frombytes("RGB", (160, 144), bytes(rgb))
+        pixels = struct.unpack("<23040H", self._do("shot"))
+        return Image.frombytes("RGB", (160, 144), b"".join(map(rgb, pixels)))
 
     def shot(self, path):
         Path(path).parent.mkdir(parents=True, exist_ok=True)
@@ -97,6 +100,17 @@ class Runner:
     def gxa(self, register):
         """A register of the external audio (../gba-gxa/SPEC.md)."""
         return int.from_bytes(self._do("gxa", register), "little")
+
+    def printed(self):
+        """Connects a printer; the paper so far."""
+        raw = self._do("printer")
+        paper = Image.new("L", (160, len(raw) // 40 or 1), 255)
+        for i in range(len(raw) // 16):
+            for y in range(8):
+                low, high = raw[i * 16 + y * 2:i * 16 + y * 2 + 2]
+                for x in range(8):
+                    paper.putpixel((i % 20 * 8 + x, i // 20 * 8 + y), 255 - 85 * ((low << x >> 7 & 1) + 2 * (high << x >> 7 & 1)))
+        return paper
 
     def save(self):
         return self._do("save")

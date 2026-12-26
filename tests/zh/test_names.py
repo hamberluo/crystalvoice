@@ -26,7 +26,7 @@ def test_table_is_complete():
 
 
 def test_every_trainer_has_a_chinese_name():
-    parties = (ROOT / "data/trainers/parties.asm").read_text(encoding="utf-8")
+    parties = "".join((ROOT / f"data/trainers/{n}.asm").read_text(encoding="utf-8") for n in ("parties", "psychic_inver"))
     tower = (ROOT / "data/battle_tower/classes.asm").read_text(encoding="utf-8")
     trainers = {*re.findall(r'def_trainer \w+, "([^"]+)"', parties), *re.findall(r'rawchar "([^"@]+)', tower)}
     assert len(trainers) > 700
