@@ -21,7 +21,7 @@ import text
 import voice
 
 FIRST = 1000  # below: music, by its number in the game
-TITLE = (2, 187)  # MUSIC_TITLE and, once in the Hall of Fame, MUSIC_TITLE_XY
+TITLE = (2, 187)  # MUSIC_TITLE, the opening's too, and, once in the Hall of Fame, MUSIC_TITLE_XY
 LEVEL = -20  # dBFS, of the loud half of a take
 PEAK = -1.5
 TRACKS = voice.ROOT / "zh/voice/tracks.tsv"
@@ -64,7 +64,7 @@ def gain(samples):
 def build(folder, title, rom, tracks, out):
     data = Path(rom).read_bytes()
     match = [{"sha1": hashlib.sha1(data).hexdigest()},
-             {"title": data[0x134:0x13F].rstrip(b"\0 ").decode(), "code": data[0x13F:0x143].decode()}]
+             {"title": data[0x134:0x13F].rstrip(b"\0 ").decode(), "code": data[0x13F:0x143].decode(), "version": [data[0x14C]] * 2}]
     manifest = {"spec": 1, "title": title, "version": "1.0", "match": match, "tracks": tracks}
     (Path(folder) / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
     subprocess.run([PYTHON, GXA, folder, out], check=True)

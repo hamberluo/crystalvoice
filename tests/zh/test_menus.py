@@ -338,19 +338,26 @@ def test_mart(journal):
     assert r.image().tobytes() == before.tobytes()
 
 
+def test_long_names_make_room_for_the_price(journal):
+    open_mart(journal, "MARTTYPE_STANDARD", "MART_GOLDENROD_HARBOR")
+    journal.r.press("a")
+    journal.r.wait(150)
+    assert_text(journal.r, 6, 5, "PP单项小补¥1200\nPP多项小补¥3000\n模仿香草  ¥4000", 13)
+
+
 def test_prices_fit():
     """In every shop a name ends before its price."""
-    stage_2 = {"PROTEIN", "IRON", "CARBOS", "CALCIUM", "ZINC", "ETHER", "ELIXIR", "PP_MAX"}  # later shops
     zh = {r["en"]: r["zh"] for r in names.read(ROOT) if r["kind"] == "item"}
     listed = re.findall(r'li "([^"]*)"', (ROOT / "data/items/names.asm").read_text())
     prices = re.findall(r"^\s*item_attribute (\d+|\$[0-9A-F]+)", (ROOT / "data/items/attributes.asm").read_text(), re.M)
     assert len(listed) >= len(prices) > 200
-    sold = set(re.findall(r"^\s*dbw? (\w+)", (ROOT / "data/items/marts.asm").read_text(), re.M)) - {"TM"}
-    number = {n: item(n) for n in sold - stage_2 if not n.isdigit() and not n.startswith("TM_")}
-    for name, i in number.items():  # the first price is item 1's
-        price = int(prices[i - 1].replace("$", ""), 16 if "$" in prices[i - 1] else 10)
-        width = (text.width(zh[listed[i]]) + 7) // 8
-        assert width + len(str(price)) + 1 <= 13, (name, zh[listed[i]], price)
+    for name, given in re.findall(r"^\s*dbw? ([A-Z]\w+)(?:,\s*(\d+))?$", (ROOT / "data/items/marts.asm").read_text(), re.M):
+        if name.startswith("TM_"):
+            continue
+        i = item(name)  # the first price is item 1's
+        price = given or str(int(prices[i - 1].replace("$", ""), 16 if "$" in prices[i - 1] else 10))
+        width = (text.width(zh[listed[i]].removesuffix("剂")) + 7) // 8
+        assert width + len(price) + (2 if given else 1) <= 13, (name, price)  # BP, or the sign of money
 
 
 def test_players_pc(journal):

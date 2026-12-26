@@ -149,7 +149,8 @@ endc
 	jr c, .no_overflow
 	; Otherwise, we load the first part...
 if DEF(ZH)
-	; ... unless the rest would go where the summary screen has its text, or a battle the names
+	; ... unless the rest would go where a battle has the names (see ZhAnimateLongPic), or the summary screen its
+	; descriptions, on the pages with some
 	ld b, a
 	inc a
 	cp ZH_BATTLE_FRAMES + 1
@@ -167,7 +168,13 @@ if DEF(ZH)
 	jr z, .has_room
 	ld a, 2
 	ld [wZhSummary], a
-	ret
+	ld a, [wSummaryScreenFlags]
+	and SUMMARY_FLAGS_PAGE_MASK
+	assert SUMMARY_BLUE_PAGE == 1 && SUMMARY_GREEN_PAGE == 2
+	dec a
+	cp 2
+	ret c
+	ld a, b
 .has_room
 endc
 	inc a

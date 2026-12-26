@@ -24,6 +24,12 @@ InitIntroGradient::
 INCBIN "gfx/new_game/intro_gradient.2bpp"
 
 _MainMenu:
+if DEF(ZH)
+	farcall ZhTitleSongOn
+	ld a, MUSIC_MAIN_MENU
+	ld [wMapMusic], a
+	jr z, .playing
+endc
 	ld e, MUSIC_NONE
 	call PlayMusic
 	call DelayFrame
@@ -31,6 +37,9 @@ _MainMenu:
 	ld a, e
 	ld [wMapMusic], a
 	call PlayMusic
+if DEF(ZH)
+.playing
+endc
 	farcall MainMenu
 	jmp StartTitleScreen
 
@@ -133,7 +142,11 @@ ResetWRAM:
 	rst ByteFill
 
 	ld hl, wMusicEnd
+if DEF(ZH)
+	ld bc, wZhVoice - wMusicEnd
+else
 	ld bc, wOptions3 - wMusicEnd
+endc
 	rst ByteFill
 
 	ld hl, wRAM1Start
@@ -1281,6 +1294,10 @@ TitleScreenEntrance:
 	call CloseSRAM
 
 ; Play the title screen music.
+if DEF(ZH)
+	farcall ZhTitleSongOn
+	jr z, .playing
+endc
 	ld e, MUSIC_TITLE
 	ld a, [wSaveFileExists]
 	and a
@@ -1291,6 +1308,7 @@ TitleScreenEntrance:
 	ld e, MUSIC_TITLE_XY
 .ok
 	call PlayMusic
+.playing
 
 	ld a, $88
 	ldh [hWY], a
@@ -1325,7 +1343,7 @@ if DEF(ZH)
 	ld a, [wZhMusicOn]
 	and a
 	jr z, .no_pack
-	ld de, 86 * 60
+	farcall ZhTitleSongLeft
 .no_pack
 endc
 	ld hl, wTitleScreenTimer

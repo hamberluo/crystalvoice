@@ -633,6 +633,9 @@ MailGFX_PlaceMessage:
 	ld [wTempMailAuthor], a
 	ld [de], a
 	ld de, wTempMailMessage
+if DEF(ZH)
+	call .ZhFindGiftMail
+endc
 	hlcoord 2, 7
 	rst PlaceString
 	ld de, wMonOrItemNameBuffer
@@ -651,6 +654,34 @@ MailGFX_PlaceMessage:
 .place_author
 	rst PlaceString
 	ret
+
+if DEF(ZH)
+.ZhFindGiftMail:
+; Randy's letter stays English in the save, where Route 31 looks for it; show it in Chinese.
+	ld hl, .GiftMail
+	push de
+.compare
+	ld a, [de]
+	inc de
+	cp [hl]
+	inc hl
+	jr nz, .other
+	cp '@'
+	jr nz, .compare
+	pop de
+	ld d, h
+	ld e, l
+	ret
+.other
+	pop de
+	ret
+
+.GiftMail:
+	setcharmap no_ngrams
+	db "Dark Cave leads<NEXT>to another road@"
+	setcharmap default
+	db "Dark Cave<NEXT>leads to a road@"
+endc
 
 MailGFX_GenerateMonochromeTilesColor2:
 .loop

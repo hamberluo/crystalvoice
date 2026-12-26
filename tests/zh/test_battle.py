@@ -269,3 +269,28 @@ def test_words_before_the_last_pokemon(battle):
         return same(r, 1, LINE_1, lines[0], 18) and same(r, 1, LINE_2, lines[1], 18)
     until(r, speaks, "a", 200)
     assert tile(r, 12, 0) == encode(" ")[0]
+
+
+@pytest.mark.parametrize("species, form", [(0x4B, 2), (0x0E, 0x21)])  # Alolan Graveler has the most tiles, then Magmortar
+def test_a_long_animation_borrows_the_names_tiles(battle, species, form):
+    """The trainer's second Pokémon comes out while our name is there."""
+    r = battle.r
+    lead(battle, 40, TACKLE)
+    battle.trainer(FALKNER, 1)
+    menu(r)
+    r.write("wOTPartyCount", [2])
+    r.write("wOTPartyMon2Species", [species])
+    r.write("wOTPartyMon2Form", [form])
+    r.write("wEnemyMonHP", [0, 1])
+    until(r, lambda: r.read("wEnemyMonSpecies")[0] == species, "a", 20)
+    r.wait(60)
+    seen, ours = set(), set()
+    for _ in range(300):
+        r.wait(1)
+        seen.add(r.image().crop((96, 0, 152, 56)).tobytes())
+        ours.add(r.image().crop((64, 57, 104, 71)).tobytes())
+    assert len(seen) > 8
+    menu(r)
+    names(r, foe="咕咕")
+    ours.discard(r.image().crop((64, 57, 104, 71)).tobytes())
+    assert len(ours) == 1  # without the name

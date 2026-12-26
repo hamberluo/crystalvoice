@@ -232,6 +232,11 @@ PokeAnim_StereoCry:
 	inc [hl]
 	ret
 
+if DEF(ZH)
+StopFrontpicAnim::
+	ld a, BANK(wPokeAnimStruct)
+	call StackCallInWRAMBankA
+endc
 PokeAnim_DeinitFrames:
 	call PokeAnim_PlaceGraphic
 	farcall HDMATransferTileMapToWRAMBank3

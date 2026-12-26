@@ -3048,7 +3048,9 @@ BattleAnimateFrontpic:
 if DEF(ZH)
 	ld a, [wZhLongAnim]
 	and a
-	jr nz, .cry_no_anim
+	jr z, .no_long_anim
+	farjp ZhAnimateLongPic
+.no_long_anim
 endc
 	hlcoord 12, 0
 	lb de, $0, ANIM_MON_SLOW

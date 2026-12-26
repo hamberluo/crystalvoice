@@ -63,8 +63,33 @@ ZhSummary_SendRowToBank:
 	ldh [rVBK], a
 	ret
 
+ZhSummary_HasDescription:
+; c if the page has one. Preserves hl.
+	ld a, [wSummaryScreenFlags]
+	and SUMMARY_FLAGS_PAGE_MASK
+	assert SUMMARY_BLUE_PAGE + 1 == SUMMARY_GREEN_PAGE
+	sub SUMMARY_BLUE_PAGE
+	cp 2
+	ret
+
+ZhSummary_EndLongAnim:
+; The text of the page to come needs the tiles of the animation.
+	ld hl, wZhSummary
+	ld a, [hl]
+	cp 2
+	ret nz
+	call ZhSummary_HasDescription
+	ret nc
+	ld [hl], 1
+	ld hl, wSummaryScreenFlags
+	bit SUMMARY_FLAGS_DO_ANIM_F, [hl]
+	ret z
+	res SUMMARY_FLAGS_DO_ANIM_F, [hl]
+	farjp StopFrontpicAnim
+
 ZhSummary_BlankPage:
 ; Take the old page off the screen before its tiles change.
+	call ZhSummary_EndLongAnim
 	ldh a, [rLCDC]
 	res B_LCDC_WINDOW, a
 	ldh [rLCDC], a
@@ -83,11 +108,7 @@ ZhSummary_BlankPage:
 	bit MON_IS_EGG_F, a
 	ld b, 0
 	jr nz, .got_bank
-	ld a, [wSummaryScreenFlags]
-	and SUMMARY_FLAGS_PAGE_MASK
-	assert SUMMARY_BLUE_PAGE + 1 == SUMMARY_GREEN_PAGE
-	sub SUMMARY_BLUE_PAGE
-	cp 2
+	call ZhSummary_HasDescription
 	jr nc, .got_bank
 	ld b, BG_BANK1
 .got_bank

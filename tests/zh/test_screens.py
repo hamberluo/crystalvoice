@@ -253,6 +253,37 @@ def test_summary_of_others(talk):
     assert_line(r, 1, 104, "经验值", 6)
 
 
+@pytest.mark.parametrize("wait", [30, 300])
+def test_summary_of_a_long_animation(talk, wait):
+    """Its tiles are those of the next page's description, also when the page is turned half-way."""
+    r = talk.r
+    talk.give(MOLTRES, 50)
+    open_party(r)
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    r.wait(40)
+    seen = set()
+    for _ in range(wait // 2):
+        r.wait(2)
+        seen.add(r.image().crop((0, 8, 56, 64)).tobytes())
+    assert len(seen) > (5 if wait > 60 else 1)
+    r.press("right")
+    after = []
+    for _ in range(120):
+        r.wait(1)
+        after.append(r.image().crop((0, 8, 56, 64)).tobytes())
+    still = after[-1]
+    assert set(after) == {still}
+    said = {"压迫感": "对手使用招式时，会消耗", "日照": "出场时，会将天气变为", "火焰之躯": "碰到它的对手有时会灼伤。"}
+    ability = next(a for a in said if line_at(r, 1, 108, a, 12))
+    assert_line(r, 1, 120, said[ability], 18)
+    r.press("left")
+    r.wait(120)
+    assert r.image().crop((0, 8, 56, 64)).tobytes() == still
+    assert_line(r, 1, 104, "经验值", 6)
+
+
 def test_summary_of_an_egg(talk):
     r = talk.r
     talk.give(CYNDAQUIL, 5)
@@ -715,6 +746,22 @@ def test_mail(talk):
     call(talk, "ReadPartyMonMail")
     r.wait(200)
     assert_line(r, 5, 13 * 8 + 4, "克里斯", 6)
+
+
+def test_the_gift_mail_is_shown_in_chinese(talk):
+    """In the save it stays English: Route 31 compares it."""
+    r = talk.r
+    talk.give(CYNDAQUIL, 12)
+    bank, routine = r.symbols["ReadPartyMonMail"]
+    _, data = r.symbols["OaksPkmnTalk1"]
+    gift, end = r.symbols["GiftSpearowMail"], r.symbols["GiftSpearowName"][1]
+    message = r.read_at(*gift, end - gift[1])[1:]
+    r.write_at(bank, data, message.ljust(33, b"\x53") + b"\x91\xa0\xad\xa3\xb8\x53\x53\x53" + bytes([0, 0, 0, 0, 21, item("FLOWER_MAIL")]))
+    skip = r.symbols["ReadAnyMail"][1] - routine - 5
+    r.write_at(bank, routine, bytes([0x11, data & 0xFF, data >> 8, 0x18, skip]))
+    call(talk, "ReadPartyMonMail")
+    r.wait(200)
+    assert_text(r, 2, 7, "黑暗穴通往\n另一条路", 14)
 
 
 def test_trainer_card(talk):

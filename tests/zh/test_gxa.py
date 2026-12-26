@@ -11,6 +11,8 @@ from oracle import DONE, encode
 from talk import END, Talk, command
 
 GAMEVOL, MUSIC_TRACK, MUSIC_STATE, VOICE_TRACK, VOICE_STATE = 0x0A, 0x10, 0x18, 0x20, 0x28
+POS = 0x1C  # low half
+MAIN_MENU = 3
 PLAYING, LONG, SHORT = 1, 16001, 16002  # tracks of voice.gxa: 6 s and 1 s
 
 
@@ -147,6 +149,67 @@ def test_the_title_waits_for_the_packs_song(packed, pack, seconds):
         assert abs((high * 256 + low + 60) / 59.73 - seconds) < 2
         r.wait(4600)  # the game's song has ended at 73 s, the pack's has not
         assert r.gxa(MUSIC_STATE) & PLAYING == (pack == "music")
+
+
+@pytest.mark.parametrize("skip", [False, True])
+def test_the_title_goes_on_with_the_openings_song(packed, skip):
+    with Runner(packed("music")) as r:
+        for _ in range(60):
+            r.wait(60)
+            if r.gxa(MUSIC_STATE) & PLAYING:
+                break
+        assert r.gxa(MUSIC_TRACK) == 2
+        r.wait(240)
+        if skip:
+            r.press("start")
+        before = r.gxa(POS)
+        for _ in range(600):
+            r.wait(10)
+            now, before = (r.gxa(POS), r.gxa(MUSIC_TRACK), r.gxa(MUSIC_STATE)), (before, 2, PLAYING)
+            assert now[1:] == before[1:] and now[0] > before[0]
+            before = now[0]
+            low, high = r.read("wTitleScreenTimer", 2)
+            if r.read("hWY")[0] == 0x88 and r.read("wJumptableIndex")[0] == 2:
+                break
+        assert abs((high * 256 + low) / 59.73 + now[0] / 1000 - 86) < 2
+
+
+def test_the_openings_song_goes_on_in_the_menu(packed):
+    """There, back in the title screen, and until a new game's own music."""
+    with Runner(packed("music")) as r:
+        for _ in range(60):
+            r.wait(60)
+            if r.gxa(MUSIC_STATE) & PLAYING:
+                break
+        before = r.gxa(POS)
+
+        def goes_on(frames):
+            nonlocal before
+            for _ in range(frames // 5):
+                r.wait(5)
+                now = r.gxa(POS)
+                assert (r.gxa(MUSIC_TRACK), r.gxa(MUSIC_STATE)) == (2, PLAYING) and now > before
+                before = now
+
+        for button in ("start", "start", "b", "start"):
+            r.press(button)
+            goes_on(200)
+        r.press("a")
+        goes_on(60)
+        r.press("a")
+        r.wait(90)
+        assert r.read("wChannel1MusicID")[0] == 0 and not r.gxa(MUSIC_STATE) & PLAYING  # the options: silent
+
+
+def test_without_the_song_the_music_is_as_before(packed):
+    with Runner(packed("voice")) as r:
+        r.wait(1900)
+        songs = [r.read("wChannel1MusicID")[0]]
+        for _ in range(3):  # to the title screen, to the menu, and back
+            r.press("start" if len(songs) < 3 else "b")
+            r.wait(200)
+            songs.append(r.read("wChannel1MusicID")[0])
+        assert songs == [1, 2, MAIN_MENU, 2] and not r.gxa(MUSIC_STATE) & PLAYING
 
 
 def play(t, kind, number):

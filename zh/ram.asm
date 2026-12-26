@@ -18,12 +18,6 @@ wZhHudShown:: db ; on the battle screen: 1 + the cells of the names that no box 
 wZhLongAnim:: db ; whether the last picture's animation needs the tiles of the names in battle
 wZhPoolFail:: db ; how often the pool had no tile left
 
-; See zh/voice.asm.
-wZhVoice:: db ; whether a voice is playing
-wZhMusic:: db ; the song ZhUpdateMusic saw last
-wZhMusicOn:: db ; whether a pack plays it, and the game must not
-wZhMusicVolume:: db ; as in wVolume
-
 ; See ZhEnterBank1.
 wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3
 wZhLowStart:: db ; the tiles below $80 that text may use, none if the end is 0
@@ -32,8 +26,18 @@ wZhHighStart:: db ; the first from $80 on
 wZhWindows:: dw ; wWindowStackPointer when it began
 
 ; See zh/summary.asm.
-wZhSummary:: db ; 1 on the summary screen, 2 when the picture's animation needs the text's tiles, or ZH_SCREEN_*
+wZhSummary:: db ; 1 on the summary screen, 2 when the picture's animation has the descriptions' tiles, or ZH_SCREEN_*
 wZhSummaryRow:: ds SCREEN_WIDTH ; the row below the screen, which SCY brings into view
+
+
+; See zh/voice.asm. Up to wOptions3, so that a new game does not clear it.
+SECTION "Zh Sound", WRAM0[$cff0 - 4]
+
+wZhVoice:: db ; whether a voice is playing
+wZhMusic:: db ; the song ZhUpdateMusic saw last
+wZhMusicOn:: db ; whether a pack plays it, and the game must not
+wZhMusicVolume:: db ; as in wVolume
+	assert @ == wOptions3
 
 
 SECTION "Zh Marks", WRAM0, ALIGN[8]

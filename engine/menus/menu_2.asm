@@ -51,6 +51,40 @@ PlaceMenuKeyItemName:
 	ld a, [wMenuSelection]
 	and a
 	jr _PlaceMenuItemName
+PlaceMartItemName:
+if DEF(ZH)
+; Without the last character of the medicines' long names, which the price would cover.
+	ld a, [wMenuSelection]
+	cp CANCEL
+	jr z, PlaceMenuItemName
+	push de
+	ld [wNamedObjectIndex], a
+	call GetItemName
+	ld h, d
+	ld l, e
+.find_end
+	ld a, [hli]
+	cp '@'
+	jr nz, .find_end
+	dec hl
+	dec hl
+	ld a, [.Last + 1]
+	cp [hl]
+	jr nz, .place
+	dec hl
+	ld a, [.Last]
+	cp [hl]
+	jr nz, .place
+	ld [hl], '@'
+.place
+	pop hl
+	rst PlaceString
+	ret
+
+.Last:
+	db "potion"
+endc
+
 PlaceMenuItemName:
 	push de
 	ld de, GetItemName

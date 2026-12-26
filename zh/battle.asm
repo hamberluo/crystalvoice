@@ -213,3 +213,71 @@ ZhRedrawHudNames::
 	call ZhBeginHudName
 	rst PlaceString
 	jmp ZhEndHudName
+
+MACRO zh_hud_cells
+; Call \1 for each row of the names' cells: hl = the first, c = how many. See ZhHudAttributes.
+	hlcoord 0, 0
+	ld c, 8
+	call \1
+	hlcoord 0, 1
+	ld c, 8
+	call \1
+	hlcoord 8, 7
+	ld c, 12
+	call \1
+	hlcoord 8, 8
+	ld c, 8
+	call \1
+ENDM
+
+DEF ZH_HUD_CELLS EQU 2 * 8 + 12 + 8
+
+ZhAnimateLongPic::
+; The foe's animation needs the tiles of the names: take them off the screen meanwhile.
+	ld a, [wZhHudShown]
+	and a
+	jr z, .Animate ; not there yet, and all of the animation is loaded
+	ld hl, sp - ZH_HUD_CELLS
+	ld sp, hl
+	push af
+	ld d, h
+	ld e, l
+	zh_hud_cells .Take
+	call ZhUploadHud
+	xor a
+	ld [wZhHudShown], a
+	ld de, vTiles2
+	farcall PrepareAnimatedFrontpic
+	call .Animate
+	call ZhRedrawHudNames
+	ld hl, sp + 2
+	ld d, h
+	ld e, l
+	zh_hud_cells .Give
+	pop af
+	ld [wZhHudShown], a
+	add sp, ZH_HUD_CELLS
+	jmp ZhUploadHud
+
+.Animate:
+	hlcoord 12, 0
+	lb de, $0, ANIM_MON_SLOW
+	farjp AnimateFrontpic
+
+.Take:
+	ld a, [hl]
+	ld [de], a
+	inc de
+	ld a, ' '
+	ld [hli], a
+	dec c
+	jr nz, .Take
+	ret
+
+.Give:
+	ld a, [de]
+	inc de
+	ld [hli], a
+	dec c
+	jr nz, .Give
+	ret

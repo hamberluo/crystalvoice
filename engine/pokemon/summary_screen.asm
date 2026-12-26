@@ -986,15 +986,19 @@ SummaryScreen_PlaceFrontpic:
 if DEF(ZH)
 	ld hl, wZhSummary
 	ld a, [hl]
-	ld [hl], 1
 	dec a
 	jr z, .has_room
+	call ZhSummary_HasDescription
+	jr nc, .over_descriptions
+	ld [hl], 1
 	ld a, [wCurPartySpecies]
 	ld c, a
 	ld a, [wCurForm]
 	ld b, a
 	call PlayMonCry2
 	jr .DontAnimate
+.over_descriptions
+	farcall ZhDex_ForgetBank1
 .has_room
 endc
 	hlcoord 0, 1

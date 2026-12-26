@@ -231,7 +231,7 @@ Houndoom	983c62bf08	The pungent- smelling flame that shoots from{PARA}its mouth 
 Kingdra	50e1fad168	It stores energy by sleeping at underwater depths{PARA}at which no other life forms can survive.	会在没有其他生物能生存的深海里睡觉，{PARA}储存能量。	Dragon	龙宝可梦	
 Phanpy	2f71c3fc05	During the desert- ed morning hours, it comes ashore{PARA}where it deftly uses its trunk to take a shower.	在没有人的清晨，它会来到水边。{PARA}用鼻子灵巧地给自己冲澡。	Long Nose	长鼻宝可梦	
 Donphan	9160f3871a	Because this #mon's skin is so tough, a normal{PARA}attack won't even leave a scratch on it.	皮肤非常坚硬。{PARA}普通的攻击，连一道伤痕都不会留下。	Armor	铠甲宝可梦	
-Porygon2	5fea848e38	This man-made #mon evolved from the latest{PARA}technology. It may have unprogrammed reactions.	借助最新科技进化而来的人造宝可梦。{PARA}可能会做出程序里没有的反应。	Virtual		category: no official source yet
+Porygon2	5fea848e38	This man-made #mon evolved from the latest{PARA}technology. It may have unprogrammed reactions.	借助最新科技进化而来的人造宝可梦。{PARA}可能会做出程序里没有的反应。	Virtual	虚拟宝可梦	category: 52poke
 Stantler	07c4b8a328	The round balls found on the fallen antlers can{PARA}be ground into a powder that aids in sleeping.	把脱落的角上的圆球磨成粉，{PARA}就能让人睡得更好。	Big Horn	大角宝可梦	
 Smeargle	07610ac9ec	The color of the mysterious fluid secreted from its{PARA}tail is predeter- mined for each Smeargle.	尾巴会分泌出神秘的液体。{PARA}每一只的颜色，都是生来就定好的。	Painter	画画宝可梦	
 Tyrogue	dbb8a9bf3d	To brush up on its fighting skills, it will challenge{PARA}anyone. It has a very strong com- petitive spirit.	为了磨炼格斗技巧，不管是谁都会挑战。{PARA}好胜心非常强。	Scuffle	打斗宝可梦	
@@ -309,26 +309,26 @@ PersianAlolan	a367454097	It has the classi- est coat. The rippling of its{PARA}f
 GeodudeAlolan	93e554c597	Its body is a mag- netic stone. Iron sand attaches to{PARA}the portions of its body that are the most magnetic.	身体是磁石做的。{PARA}磁力特别强的部位，会吸满铁砂。	Rock	岩石宝可梦	ok, the metal
 GravelerAlolan	36b6cfb983	Its entire body is tinged with elec- tricity due to the{PARA}stones it likes to eat. It's very quick-tempered.	因为爱吃的石头，全身都带着电。{PARA}脾气非常急躁。	Rock	岩石宝可梦	
 GolemAlolan	b1baa49945	It fires rocks charged with elec- tricity. Just{PARA}grazing an oppo- nent causes numb- ness and fainting.	会发射带电的岩石。{PARA}就算只是擦到对手，也会让对手发麻、昏倒。	Megaton	重量级宝可梦	
-PonytaGalarian	0cd901a55d	It will look into your eyes and read the contents of{PARA}your heart. If it finds evil there, it hides away.	会凝视对方的眼睛，读出内心的想法。{PARA}要是发现邪念，就会躲起来。	Unique Horn		category: no official source yet
-RapidashGalarian	e98c10586c	A psychic attack unleashed from Rapidash's horn can{PARA}punch a hole right through a thick metal sheet.	从角上放出的超能力攻击，{PARA}能一下子贯穿厚厚的金属板。	Unique Horn		category: no official source yet
+PonytaGalarian	0cd901a55d	It will look into your eyes and read the contents of{PARA}your heart. If it finds evil there, it hides away.	会凝视对方的眼睛，读出内心的想法。{PARA}要是发现邪念，就会躲起来。	Unique Horn	一角宝可梦	category: 52poke
+RapidashGalarian	e98c10586c	A psychic attack unleashed from Rapidash's horn can{PARA}punch a hole right through a thick metal sheet.	从角上放出的超能力攻击，{PARA}能一下子贯穿厚厚的金属板。	Unique Horn	一角宝可梦	category: 52poke
 SlowpokeGalarian	fb422e051a	Although normally zoned out, its ex- pression abruptly{PARA}sharpens on occa- sion. This may be due to its diet.	平时总是发呆，表情偶尔会突然变得锐利。{PARA}可能跟吃的东西有关。	Dopey	憨憨宝可梦	
 SlowbroGalarian	07c1ee1175	A Shellder bite set off a chemical reaction with{PARA}Slowbro's body, making Slowbro a Poison-type.	被大舌贝咬住后，体内发生了化学反应，{PARA}让呆壳兽变成了毒属性。	Squatter	寄居蟹宝可梦	
 FarfetchDGalarian	2bb374ceea	These unique Far- fetch'd are brave warriors, and they{PARA}wield thick, tough leeks in battle.	这种独特的大葱鸭是勇敢的战士。{PARA}会挥舞又粗又硬的葱来战斗。	Wild Duck	黄嘴鸭宝可梦	
 WeezingGalarian	d1c25ca91d	It consumes par- ticles that con- taminate the air.{PARA}Instead of leaving droppings, it expels clean air.	会吃掉污染空气的微粒。{PARA}排出来的不是粪便，而是干净的空气。	Poison Gas	毒气宝可梦	
-MrMimeGalarian	bc63b03bb5	It can radiate chilliness from the bottoms of its{PARA}feet. It will tap dance all day on a frozen floor.	脚底能散发出寒气。{PARA}会在冻住的地板上，跳上一整天踢踏舞。	Dancing		category: no official source yet
-ArticunoGalarian	f99647344f	Known as Articuno, this #mon fires beams that can im-{PARA}mobilize opponents as if they had been frozen solid.	这种宝可梦被称为急冻鸟。{PARA}放出的光线，会让对手像冻僵一样无法动弹。	Cruel		category: no official source yet
-ZapdosGalarian	1b986481cf	When its feathers rub together, they produce a{PARA}crackling sound like the zapping of electricity.	羽毛互相摩擦时，{PARA}会发出噼里啪啦的声音，就像放电一样。	Strong Legs		category: no official source yet
-MoltresGalarian	c37f32cee3	The sinister aura that blazes like molten fire around{PARA}this #mon is what inspired the name Moltres.	身上的邪恶气息，像熔岩一样燃烧。{PARA}火焰鸟这个名字，就是由此而来。	Malevolent		category: no official source yet
-SlowkingGalarian	ca81917277	A combination of toxins and the shock of evolving{PARA}has caused Shell- der to take con- trol of Slowking.	在毒素和进化的刺激之下，{PARA}大舌贝控制了呆呆王。	Hexpert		category: no official source yet
+MrMimeGalarian	bc63b03bb5	It can radiate chilliness from the bottoms of its{PARA}feet. It will tap dance all day on a frozen floor.	脚底能散发出寒气。{PARA}会在冻住的地板上，跳上一整天踢踏舞。	Dancing	舞蹈宝可梦	category: 52poke
+ArticunoGalarian	f99647344f	Known as Articuno, this #mon fires beams that can im-{PARA}mobilize opponents as if they had been frozen solid.	这种宝可梦被称为急冻鸟。{PARA}放出的光线，会让对手像冻僵一样无法动弹。	Cruel	冷酷宝可梦	category: 52poke
+ZapdosGalarian	1b986481cf	When its feathers rub together, they produce a{PARA}crackling sound like the zapping of electricity.	羽毛互相摩擦时，{PARA}会发出噼里啪啦的声音，就像放电一样。	Strong Legs	健脚宝可梦	category: 52poke
+MoltresGalarian	c37f32cee3	The sinister aura that blazes like molten fire around{PARA}this #mon is what inspired the name Moltres.	身上的邪恶气息，像熔岩一样燃烧。{PARA}火焰鸟这个名字，就是由此而来。	Malevolent	邪恶宝可梦	category: 52poke
+SlowkingGalarian	ca81917277	A combination of toxins and the shock of evolving{PARA}has caused Shell- der to take con- trol of Slowking.	在毒素和进化的刺激之下，{PARA}大舌贝控制了呆呆王。	Hexpert	诅咒师宝可梦	category: 52poke
 CorsolaGalarian	46a32ba926	Sudden climate change wiped out this #mon.{PARA}It absorbs others' life-force through its branches.	因为气候突然改变而灭绝了。{PARA}会用枝条吸取别人的生命力。	Coral	珊瑚宝可梦	
-GrowlitheHisuian	5abe0a7c17	They patrol their territory in pairs. Their fur{PARA}has igneous rock components from volcanic activity.	会两只一起在地盘里巡逻。{PARA}因为火山活动，毛里含有火成岩的成分。	Scout		category: no official source yet
+GrowlitheHisuian	5abe0a7c17	They patrol their territory in pairs. Their fur{PARA}has igneous rock components from volcanic activity.	会两只一起在地盘里巡逻。{PARA}因为火山活动，毛里含有火成岩的成分。	Scout	放哨宝可梦	category: 52poke
 ArcanineHisuian	7c2189c394	Despite its bulk, it deftly feints every which way,{PARA}leading opponents on a chase as it dances past them.	虽然体形庞大，却能灵巧地左右虚晃，{PARA}一边耍弄对手，一边闪过去。	Legendary	传说宝可梦	
-VoltorbHisuian	2d5900e972	When excited, it discharges the electric current{PARA}stored in its belly, then lets out a laugh.	兴奋的时候，会放出肚子里储存的电，{PARA}然后放声大笑。	Sphere		category: no official source yet
-ElectrodeHisuian	90ac3663cf	The tissue on the surface of its body is curious-{PARA}ly similar in composition to an Apricorn.	身体表面的组织，{PARA}跟球果的成分相似得让人不可思议。	Sphere		category: no official source yet
-TyphlosionHisuian	b2be48fc27	Said to purify lost, forsaken souls with its{PARA}flames and guide them to the afterlife.	据说会用火焰净化迷失而孤单的灵魂，{PARA}带领它们前往另一个世界。	Ghost Flame		category: no official source yet
+VoltorbHisuian	2d5900e972	When excited, it discharges the electric current{PARA}stored in its belly, then lets out a laugh.	兴奋的时候，会放出肚子里储存的电，{PARA}然后放声大笑。	Sphere	丸宝可梦	category: 52poke
+ElectrodeHisuian	90ac3663cf	The tissue on the surface of its body is curious-{PARA}ly similar in composition to an Apricorn.	身体表面的组织，{PARA}跟球果的成分相似得让人不可思议。	Sphere	丸宝可梦	category: 52poke
+TyphlosionHisuian	b2be48fc27	Said to purify lost, forsaken souls with its{PARA}flames and guide them to the afterlife.	据说会用火焰净化迷失而孤单的灵魂，{PARA}带领它们前往另一个世界。	Ghost Flame	鬼火宝可梦	category: 52poke
 QwilfishHisuian	8b53412559	Fishers detest it because it sprays poison from its{PARA}spines, getting it everywhere.	会从尖刺喷出毒液，弄得到处都是，{PARA}所以渔夫非常讨厌它。	Balloon	气球宝可梦	
 SneaselHisuian	93659d7aea	Its sturdy claws are ideal for tra- versing cliffs.{PARA}These claws drip venom that infil- trates its prey.	结实的爪子，最适合在悬崖上行走。{PARA}爪子会滴下毒液，渗进猎物的体内。	Sharp Claw	钩爪宝可梦	
-WooperPaldean	e35404619e	They line up in groups of three or four and help each{PARA}other as they walk across the danger- ous wetlands.	会三四只排成一列，{PARA}互相帮助，一起走过危险的湿地。	Poison Fish		category: no official source yet
+WooperPaldean	e35404619e	They line up in groups of three or four and help each{PARA}other as they walk across the danger- ous wetlands.	会三四只排成一列，{PARA}互相帮助，一起走过危险的湿地。	Poison Fish	毒鱼宝可梦	category: 52poke
 TaurosPaldean	3d24953026	The “Combat Breed” fights in close quarters. It uses{PARA}its short horns to strike the foe's weak spots.	被称为斗战种，擅长近身战。{PARA}会用短短的角，刺向敌人的要害。	Wild Bull	暴牛宝可梦	
 TaurosPaldeanFire	aac47300fe	The “Blaze Breed's” horns can reach over 1800 degrees.{PARA}Those gored by them will suffer wounds and burns.	被称为火炽种，角能超过980度。{PARA}被刺中的话，会同时受伤和烧伤。	Wild Bull	暴牛宝可梦	
 TaurosPaldeanWater	a4a0499ca0	The “Aqua Breed” swims by jetting water from its{PARA}horns. Its high body fat allows it to float easily.	被称为水澜种，会用角喷出的水流来游泳。{PARA}体脂肪很高，很容易浮起来。	Wild Bull	暴牛宝可梦	
