@@ -101,6 +101,10 @@ class Runner:
         """A register of the external audio (../gba-gxa/SPEC.md)."""
         return int.from_bytes(self._do("gxa", register), "little")
 
+    def film(self, path=""):
+        """Records every frame to path.video and what is heard to path.pcm, until called without a path."""
+        self._do("film", path)
+
     def speed(self, times):
         """Fast-forward with the music kept at 1x."""
         self._do("speed", times)

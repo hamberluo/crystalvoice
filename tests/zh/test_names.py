@@ -125,6 +125,7 @@ def test_player_picks_a_name(rom_zh, rom_en, tmp_path):
     with Runner(rom_zh) as r:
         picked = to_bedroom(r, preset=3)
         assert picked == encode("Juana") + b"\x53"
+        assert r.read("wPlayerName", 11)[8:] == bytes(3)  # every Pokémon caught gets these as its Hyper Training
         save_in_game(r)
         sav = tmp_path / "zh.sav"
         sav.write_bytes(r.save())

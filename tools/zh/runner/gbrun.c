@@ -58,11 +58,13 @@ static uint8_t printer_write_sc(struct GBSIODriver *d, uint8_t v) {
 // Fast-forward as GoGBA does it: the game's music keeps 1x in a lane of its own, apart from the pack's.
 static int speed = 1;
 static int lane_frames, lane_loud;
+static FILE *film;   // every frame, as in screen
 
 static void run(int frames) {
 	static int due;
 	while (frames-- > 0) {
 		retro_run();
+		if (film) fwrite(screen, sizeof screen, 1, film);
 		if (speed == 1 || ++due < speed) continue;
 		due = 0;
 		retro_bgm_run(1);
@@ -183,6 +185,19 @@ int main(int argc, char **argv) {
 		} else if (!strcmp(cmd, "gxa")) {   // a register of the external audio
 			uint16_t v = GXARead16(gb->gxa, atoi(arg[1]));
 			reply(&v, 2);
+		} else if (!strcmp(cmd, "film")) {   // into path.video and path.pcm, until the next one; no path: stops
+			if (film) fclose(film);
+			if (heard) fclose(heard);
+			film = heard = NULL;
+			if (*arg[1]) {
+				char path[1024];
+				snprintf(path, sizeof path, "%s.video", arg[1]);
+				film = fopen(path, "wb");
+				snprintf(path, sizeof path, "%s.pcm", arg[1]);
+				heard = fopen(path, "wb");
+				if (!film || !heard) { fprintf(stderr, "cannot film to %s\n", arg[1]); return 1; }
+			}
+			reply(NULL, 0);
 		} else if (!strcmp(cmd, "speed")) {
 			speed = atoi(arg[1]);
 			if (speed < 1 || !realtimeBgm) { fprintf(stderr, "no speed %d\n", speed); return 1; }

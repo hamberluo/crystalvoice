@@ -120,7 +120,7 @@ ZhNamePlayer::
 	ld de, wPlayerName
 	ld bc, PLAYER_NAME_LENGTH
 	rst CopyBytes
-	ld a, '@'
+	xor a ; not '@': a caught Pokémon takes these too, as its Hyper Training
 rept NAME_LENGTH - PLAYER_NAME_LENGTH
 	ld [de], a
 	inc de

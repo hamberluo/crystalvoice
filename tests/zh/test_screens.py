@@ -8,7 +8,7 @@ import scan_latin
 import text
 from conftest import ROOT
 from gbrun import load_symbols
-from oracle import assert_line, assert_text, encode, line_at, render, same
+from oracle import LV, assert_line, assert_text, encode, line_at, render, same
 from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WARP, WRITETEXT, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
 from test_menus import constant, fill_bag, item, until
@@ -194,6 +194,7 @@ def test_summary(talk):
     assert_line(r, 9, 36, "固执", 11)
     assert_line(r, 8, 58, "个性／", 12)
     assert_line(r, 8, 74, "喜欢胡闹", 12)
+    assert_line(r, 5, 108, f"在{LV}12时相遇", 14)
     assert_line(r, 1, 124, "若叶镇", 18)
     r.press("b")
     r.wait(200)

@@ -12,6 +12,7 @@ from conftest import ROOT
 BUILT = ROOT / "build/zh"
 CONTROL = {"\n": 0x57, "\v": 0x58, "\f": 0x59}  # <LINE> <CONT> <PARA>
 DONE = 0x52
+LV = "\ue000"  # <LV>, a single character
 GLYPH_Y = 4  # in the 16 px of a line
 
 
@@ -22,6 +23,7 @@ def codes():
     table = {c: bytes([int(v, 16)]) for c, v in re.findall(r'^\s*charmap "(.)",\s*\$(..)\s*$', game, re.M)}
     zh = (BUILT / "zh/zh_charmap.inc").read_text(encoding="utf-8")
     table.update({c: bytes([int(a, 16), int(b, 16)]) for c, a, b in re.findall(r'"(.)", \$(..), \$(..)', zh)})
+    table[LV] = b"\xD6"
     return table
 
 

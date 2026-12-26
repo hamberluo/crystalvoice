@@ -106,18 +106,28 @@ INCLUDE "gfx/stats/orange_page.pal"
 	jr z, .traded
 	ld [wSummaryCaughtLevel], a
 	ld de, .str_level
+if DEF(ZH)
+	; one string, for the number to follow without a gap
+	push hl
+	ld hl, wStringBuffer1
+	call CopyName2
+	dec hl
+	ld de, wSummaryCaughtLevel
+	lb bc, PRINTNUM_LEFTALIGN | 1, 3
+	call PrintNum
+	ld de, .str_after_level
+	call CopyName2
+	pop hl
+	ld de, wStringBuffer1
+	rst PlaceString
+	ret
+else
 	rst PlaceString
 	ld h, b
 	ld l, c
 ;	hlcoord = 15, 9
 	ld de, wSummaryCaughtLevel
 	lb bc, PRINTNUM_LEFTALIGN | 1, 3
-if DEF(ZH)
-	call PrintNum
-	ld de, .str_after_level
-	rst PlaceString
-	ret
-else
 	jmp PrintNum
 endc
 .hatched
