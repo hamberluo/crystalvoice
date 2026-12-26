@@ -1,0 +1,141 @@
+"""Voices and music from packs, played by the core GoGBA ships."""
+import re
+
+import pytest
+import voice
+import voice_pack
+from conftest import DATA, ROOT
+from gbrun import Runner
+from oracle import DONE, encode
+from talk import Talk
+
+GAMEVOL, MUSIC_TRACK, MUSIC_STATE, VOICE_TRACK, VOICE_STATE = 0x0A, 0x10, 0x18, 0x20, 0x28
+PLAYING, LONG, SHORT = 1, 16001, 16002  # tracks of voice.gxa: 6 s and 1 s
+
+
+def cue(track):
+    return bytes([0x4C, 0x80 | track >> 7, 0x80 | track & 0x7F])
+
+
+@pytest.fixture
+def packed(rom_zh, tmp_path):
+    """The ROM beside the packs asked for."""
+    def make(*packs):
+        for suffix in (".gbc", ".sym"):
+            (tmp_path / f"x{suffix}").symlink_to(rom_zh.with_suffix(suffix))
+        for i, pack in enumerate(packs):
+            (tmp_path / f"x.{i}.gxa").symlink_to(DATA / f"{pack}.gxa")
+        return tmp_path / "x.gbc"
+    return make
+
+
+def say(t, data, wait=60):
+    t.prepare("", 3)
+    t.r.write_at(0xFF, 0x4100, data + bytes([DONE]))
+    t.r.press("a")
+    t.r.wait(wait)
+
+
+def test_a_page_speaks_and_the_next_one_stops_it(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(LONG) + encode("你好\f再见"))
+    assert (t.r.gxa(VOICE_TRACK), t.r.gxa(VOICE_STATE), t.r.gxa(GAMEVOL)) == (LONG, PLAYING, 128)
+    t.r.press("a")
+    t.r.wait(60)
+    assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)
+
+
+def test_the_next_page_speaks_at_full_volume(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(LONG) + encode("你好\f") + cue(SHORT) + encode("再见"))
+    t.r.press("a")
+    t.r.wait(30)
+    assert (t.r.gxa(VOICE_TRACK), t.r.gxa(VOICE_STATE), t.r.gxa(0x24)) == (SHORT, PLAYING, 256)
+    t.r.wait(80)
+    assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)  # it ended by itself
+
+
+def test_closing_the_text_stops_the_voice(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(LONG) + encode("你好"))
+    assert t.r.gxa(VOICE_STATE) == PLAYING
+    t.close()
+    assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)
+
+
+def test_a_soft_reset_stops_the_voice(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(LONG) + encode("你好"))
+    assert t.r.gxa(VOICE_STATE) == PLAYING
+    t.r.hold("a+b+start+select")
+    t.r.wait(30)
+    t.r.hold()
+    t.r.wait(30)
+    assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)
+
+
+def test_a_soft_reset_stops_the_music(packed):
+    with Runner(packed("music")) as r:
+        r.wait(600)
+        r.press("start")
+        r.wait(100)
+        assert r.gxa(MUSIC_STATE) & PLAYING
+        r.hold("a+b+start+select")
+        r.wait(30)
+        r.hold()
+        r.wait(30)
+        assert not r.gxa(MUSIC_STATE) & PLAYING
+
+
+def test_a_line_the_pack_lacks_is_only_silent(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(5) + encode("你好"))
+    assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)
+
+
+@pytest.mark.parametrize("packs", [(), ("voice",)])
+def test_the_cue_shows_nothing(packed, packs):
+    t = Talk(packed(*packs))
+    say(t, encode("你好，世界"), 90)
+    plain = t.r.image()
+    t.close()
+    say(t, cue(SHORT) + encode("你好，世界"), 90)
+    assert t.r.image().crop((0, 96, 160, 144)).tobytes() == plain.crop((0, 96, 160, 144)).tobytes()
+
+
+def test_the_title_plays_the_packs_music(packed):
+    with Runner(packed("music")) as r:
+        r.wait(600)
+        r.press("start")  # skips the opening
+        r.wait(100)
+        assert (r.gxa(MUSIC_TRACK), r.gxa(MUSIC_STATE), r.gxa(0x14), r.gxa(0x60)) == (2, PLAYING, 256, 1)
+        for _ in range(20):
+            r.wait(7)
+            assert r.read_at(0, 0xFF12)[0] & 0xF0 == 0 and r.read_at(0, 0xFF17)[0] & 0xF0 == 0  # the game's is mute
+        r.press("start")
+        for _ in range(30):
+            r.press("a")
+            r.wait(20)
+            if not r.gxa(MUSIC_STATE) & PLAYING:
+                break
+        assert not r.gxa(MUSIC_STATE) & PLAYING
+
+
+def test_the_games_own_music_goes_on_without_a_pack_for_it(packed):
+    with Runner(packed("voice")) as r:
+        r.wait(600)
+        r.press("start")
+        r.wait(100)
+        heard = set()
+        for _ in range(40):
+            r.wait(3)
+            heard.add(r.read_at(0, 0xFF12)[0] & 0xF0)
+        assert not r.gxa(MUSIC_STATE) & PLAYING and heard - {0}
+
+
+def test_every_recorded_page_has_its_cue():
+    asm = (ROOT / "build/zh/zh/zh_text.asm").read_text(encoding="utf-8")
+    code = "".join(re.findall(r"\$(4c, \$[89a-f]., \$[89a-f].)", asm)).replace(", $", "")
+    found = [((int(code[i + 2:i + 4], 16) & 0x7F) << 7) | int(code[i + 4:i + 6], 16) & 0x7F for i in range(0, len(code), 6)]
+    track = voice_pack.known()
+    assert sorted(found) == sorted(track[r["key"], r["page"]] for r in voice.script(ROOT))

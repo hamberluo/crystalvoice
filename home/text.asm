@@ -1,5 +1,6 @@
 ClearSpeechBox::
 if DEF(ZH)
+	call ZhStopVoice
 	; the first line's characters start a row higher
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
@@ -228,11 +229,36 @@ ZhPlaceChar:
 	inc de
 	ld a, [de]
 	ld c, a
+	ld a, b
+	cp ZH_VOICE
+	jr z, .voice
 	push de
 	farcall _ZhPlaceChar
 	pop de
 	call PrintLetterDelay
 	jr NextChar
+
+.voice
+; followed by the track's number, 7 bits a byte with bit 7 set
+	inc de
+	push de
+	ld a, [de]
+	add a ; its bit 7 leaves
+	ld e, a
+	ld a, c
+	and $7f
+	ld d, a
+	srl d
+	rr e
+	farcall _ZhVoice
+	pop de
+	jr NextChar
+
+ZhStopVoice::
+	ld a, [wZhVoice]
+	and a
+	ret z
+	farjp _ZhStopVoice
 endc
 
 SpaceChar::

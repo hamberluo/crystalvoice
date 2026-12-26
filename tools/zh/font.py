@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[2]
 FUSION = ROOT.parent / "fusion-pixel-font/2026.10.25/fusion-pixel-12px-proportional-zh_hans.otf"
 SIZE, TOP = 12, 3  # the font leaves 3 empty rows above a character
-FIRST, LAST, PAGE = 0x0A, 0x4C, 128
+FIRST, LAST, PAGE = 0x0A, 0x4B, 128  # $4c is ZH_VOICE
 CAPACITY = (LAST - FIRST + 1) * PAGE
 PAGES_PER_BANK = 5
 BANK_BYTES = PAGES_PER_BANK * PAGE * 24

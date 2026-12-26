@@ -20,6 +20,9 @@ RefreshScreenFast::
 	farjp ReanchorBGMap_NoOAMUpdate_NoDelay
 
 CloseText::
+if DEF(ZH)
+	call ZhStopVoice
+endc
 	ldh a, [hOAMUpdate]
 	push af
 	ld a, $1

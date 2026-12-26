@@ -75,6 +75,94 @@ MusicOff:
 	ld [wMusicPlaying], a
 	ret
 
+if DEF(ZH)
+ZhUpdateMusic::
+; Every VBlank: let a pack play the song if one has it, as track wMusicID. See zh/voice.asm.
+	ld a, [wZhVoice]
+	and a
+	jr z, .no_voice
+	ld a, GXA_CHANNEL1 + GXA_STATE
+	ldh [rGXAINDEX], a
+	ldh a, [rGXALOW]
+	rra
+	jr c, .no_voice
+	xor a
+	ld [wZhVoice], a
+	gxa GXA_GAMEVOL, 256
+.no_voice
+	ld a, [wMusicID]
+	ld e, a
+	ld hl, wZhMusic
+	cp [hl]
+	jr nz, .new
+	ld a, [wZhMusicOn]
+	and a
+	ret z
+	; a state from another emulator, or loaded without the pack?
+	ld a, GXA_CHANNEL0 + GXA_STATE
+	ldh [rGXAINDEX], a
+	ldh a, [rGXALOW]
+	rra
+	jmp c, .volume
+	xor a
+	ld [wZhMusicOn], a
+	ret
+
+.new
+	ld [hl], a
+	ld a, [wZhMusicOn]
+	and a
+	jr z, .stopped
+	xor a
+	ld [wZhMusicOn], a
+	gxa GXA_CHANNEL0 + GXA_CTRL, GXA_STOP
+.stopped
+	ld a, e
+	and a
+	ret z
+	ld d, 0
+	gxa_has
+	ret z
+	gxa GXA_MUSIC, 1 << 0
+	ld a, GXA_CHANNEL0 + GXA_TRACK
+	ldh [rGXAINDEX], a
+	ld a, e
+	ldh [rGXALOW], a
+	xor a
+	ldh [rGXAHIGH], a
+	gxa GXA_CHANNEL0 + GXA_CTRL, GXA_LOOP
+	gxa GXA_CHANNEL0 + GXA_FADE, 0
+	ld a, TRUE
+	ld [wZhMusicOn], a
+	ld a, -1
+	ld [wZhMusicVolume], a
+.volume
+	ld a, [wVolume]
+	and $7
+	ld hl, wZhMusicVolume
+	cp [hl]
+	ret z
+	ld [hl], a
+	; 0-7 to 1-256: at 0 the channel would stop
+	swap a
+	add a
+	ld e, a
+	ld d, 0
+	inc de
+	cp 7 * 32
+	jr nz, .got_volume
+	ld de, 256
+.got_volume
+	ld a, GXA_CHANNEL0 + GXA_VOL
+	ldh [rGXAINDEX], a
+	ld a, e
+	ldh [rGXALOW], a
+	ld a, d
+	ldh [rGXAHIGH], a
+	gxa GXA_CHANNEL0 + GXA_FADE, 130
+	ret
+endc
+
 _UpdateSound::
 ; called once per frame
 	; no use updating audio if it's not playing
@@ -91,7 +179,11 @@ _UpdateSound::
 	ld hl, wChannel1Flags - wChannel1
 	add hl, bc
 	bit SOUND_CHANNEL_ON, [hl]
+if DEF(ZH)
+	jmp z, .nextchannel
+else
 	jr z, .nextchannel
+endc
 	; check time left in the current note
 	ld hl, wChannel1NoteDuration - wChannel1
 	add hl, bc
@@ -132,6 +224,16 @@ _UpdateSound::
 	; vibrato, noise
 	call HandleTrackVibrato ; handle vibrato and other things
 	call HandleNoise
+if DEF(ZH)
+	; does a pack play the music?
+	ld a, [wCurChannel]
+	cp CHAN5
+	jr nc, .own_music
+	ld a, [wZhMusicOn]
+	and a
+	jr nz, .restnote
+.own_music
+endc
 	; turn off music when playing sfx?
 	ld a, [wSFXPriority]
 	and a

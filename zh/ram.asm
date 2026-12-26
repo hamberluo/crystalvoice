@@ -18,6 +18,12 @@ wZhHudShown:: db ; on the battle screen: 1 + the cells of the names that no box 
 wZhLongAnim:: db ; whether the last picture's animation needs the tiles of the names in battle
 wZhPoolFail:: db ; how often the pool had no tile left
 
+; See zh/voice.asm.
+wZhVoice:: db ; whether a voice is playing
+wZhMusic:: db ; the song ZhUpdateMusic saw last
+wZhMusicOn:: db ; whether a pack plays it, and the game must not
+wZhMusicVolume:: db ; as in wVolume
+
 ; See ZhEnterBank1.
 wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3
 wZhLowStart:: db ; the tiles below $80 that text may use, none if the end is 0

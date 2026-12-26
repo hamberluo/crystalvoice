@@ -40,6 +40,7 @@ BREAKS = {"line": "BR", "cont": "CONT", "para": "PARA", "next": "NEXT", "next1":
 COMMANDS = {"text_ram": ("RAM", 1), "text_decimal": ("NUM", 3), "text_sound": ("SOUND", 1), "text_pause": ("PAUSE", 0),
             "text_promptbutton": ("WAIT", 0), "text_today": ("DAY", 0), "text_plural": ("PLURAL", 0)}
 ENDS = {"done": 0x52, "text_end": 0x53, "prompt": 0x54}
+VOICE = 0x4C  # ZH_VOICE: two more bytes follow, the track's number in 7 bits each with bit 7 set
 BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x55}
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
 COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10, "CALC": 3}
@@ -392,8 +393,8 @@ def names():
     return {n: int(v, 16) for n, v in re.findall(r'^\s*charmap "<(\w+)>",\s*\$(..)', source, re.M)}
 
 
-def assemble(zh, end, glyphs):
-    """(assembly lines, size) of one translated text."""
+def assemble(zh, end, glyphs, voices=None):
+    """(assembly lines, size) of one translated text. voices: {page: the track that is its voice}"""
     game = GAME_CHARS
     special = names()
     lines, data, size = [], [], 0
@@ -403,6 +404,15 @@ def assemble(zh, end, glyphs):
             lines.append("\tdb " + ", ".join(f"${b:02x}" for b in data))
             data.clear()
 
+    def cue():
+        track = (voices or {}).get(page)
+        if track is None:
+            return 0
+        data.extend((VOICE, 0x80 | track >> 7, 0x80 | track & 0x7F))
+        return 3
+
+    page = 1
+    size += cue()
     for marker, ch in TOKEN.findall(zh):
         name, _, args = marker.partition(":")
         if ch:
@@ -418,6 +428,9 @@ def assemble(zh, end, glyphs):
         elif name in BREAK_BYTES or name in special and name not in ("RAM", "NUM", "SOUND", "PAUSE", "WAIT", "DAY"):
             data.append(BREAK_BYTES.get(name) or special[name])
             size += 1
+            if name == "PARA":
+                page += 1
+                size += cue()
         else:
             flush()
             lines.append(f'\tdb "<{name}>"')
@@ -438,13 +451,24 @@ def assemble(zh, end, glyphs):
     return lines, size + len(ends)
 
 
+def tracks(root):
+    """{text: {page: track}} of the pages that are recorded."""
+    out = {}
+    if not (root / "zh/voice/tracks.tsv").exists():
+        return out
+    number = {(r["key"], r["page"]): int(r["track"]) for r in read_table(root / "zh/voice/tracks.tsv")}
+    for r in read_table(root / "zh/voice/script.tsv"):
+        out.setdefault(r["key"], {})[int(r["page"])] = number[r["key"], r["page"]]
+    return out
+
+
 def inject(root, glyphs):
     """({source file: its text with the translations called for}, the assembly of the translations).
 
     Texts that are not translated, or whose English changed, stay English.
     """
     changed, asm, bank, room = {}, [], FIRST_BANK - 1, 0
-    base, words = root / "zh/text", glossary_words(root)
+    base, words, voices = root / "zh/text", glossary_words(root), tracks(root)
     for file in sorted(base.rglob("*/*.tsv")):
         path = file.relative_to(base).with_suffix(".asm").as_posix()
         rows = {r["key"]: r for r in read_table(file)}
@@ -456,7 +480,7 @@ def inject(root, glyphs):
             if not row or not row["zh"] or row["en_hash"] != t.hash:
                 continue
             zh = finished(t, row, words)
-            body, size = assemble(zh, t.end, glyphs)
+            body, size = assemble(zh, t.end, glyphs, voices.get(t.key))
             for name in set(re.findall(r"\w+", " ".join(re.findall(r"\{CALC:([^}]*)\}", zh)))) & local.keys():
                 asm.append(f"DEF {name} EQU {local.pop(name)}\n")
             if size > room:

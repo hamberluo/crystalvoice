@@ -198,11 +198,13 @@ def test_game_shows_the_translation(rom_zh):
     rows = {r["key"].split(":")[1]: r for r in text.read_table(ROOT / "zh/text/maps/VioletGym.tsv")}
     zh = rows["FalknerIntroText#1"]["zh"]
     first = text.layout(zh, text.glossary_words(ROOT)).split("{")[0]
+    track = text.tracks(ROOT)[rows["FalknerIntroText#1"]["key"]][1]
     far = at("FalknerIntroText", 4)
     assert far[0] == 8 and far[1] & 0x80
     bank, addr = far[3], (far[1] & 0x7F) << 8 | far[2]
     assert bank >= 0x90
-    assert data[bank * 0x4000 + addr - 0x4000:].startswith(encode(first))
+    assert data[bank * 0x4000 + addr - 0x4000:].startswith(
+        bytes([text.VOICE, 0x80 | track >> 7, 0x80 | track & 0x7F]) + encode(first))
 
 
 def texts(source):

@@ -7,6 +7,7 @@ import dex
 import scan_latin
 import text
 from conftest import ROOT
+from gbrun import load_symbols
 from oracle import assert_line, assert_text, encode, line_at, render, same
 from talk import END, WAITBUTTON, WARP, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
@@ -598,6 +599,15 @@ def test_pokegear(talk):
     assert_text(r, 12, 4, "宝可装置", 7)
 
 
+@pytest.mark.parametrize("group, words", [
+    (6, "若叶镇 吉花市 桧皮镇"), (7, "飞行 虫 草"), (10, "宝可梦讲座 宝可梦音乐 幸运频道")])
+def test_the_passwords_of_the_radio(rom_zh, group, words):
+    """Which one is on air depends on the day."""
+    bank, table = load_symbols(rom_zh.with_suffix(".sym"))["BuenasPasswordTable"]
+    data = rom_zh.read_bytes()[bank * 0x4000 + table - 0x4000 + group:]
+    assert data[data[0] + 2:].startswith(b"".join(encode(w) + b"\x53" for w in words.split()))
+
+
 @pytest.mark.parametrize("station, landmark, line", [
     (16, None, "由我胡桃主持！"), (28, None, None), (32, None, None), (40, None, None),
     (64, "PALLET_TOWN", None), (72, "PALLET_TOWN", None), (78, "PALLET_TOWN", None), (80, "MAHOGANY_TOWN", None)])
@@ -622,7 +632,8 @@ def test_radio(talk, station, landmark, line):
         pages.add(r.image().crop((0, 104, 160, 144)).tobytes())
         assert r.read("hCrashCode")[0] == 0
         assert r.read("wZhPoolFail")[0] == 0
-        assert not [w for w in scan_latin.words(r.image()) if w[2] > 11]
+        # IMAKUNI is that trainer's name in Chinese too
+        assert not [w for w in scan_latin.words(r.image()) if w[2] > 11 and w[0] != "IMAKUNI"]
     r.shot(f"build/shots/radio{station}.png")
     assert len(pages) > 5 or station > 72  # only music
     dex_press(r, "b")

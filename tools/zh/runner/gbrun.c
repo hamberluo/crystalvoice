@@ -4,6 +4,7 @@
 #include "libretro.c"
 
 #include <mgba/internal/gb/gb.h>
+#include <mgba/internal/gba/gxa.h>
 #include <stdio.h>
 #include <unistd.h>
 
@@ -16,7 +17,11 @@ static void on_video(const void *data, unsigned w, unsigned h, size_t pitch) {
 	if (data && w == 160 && h == 144)
 		for (unsigned y = 0; y < h; y++) memcpy(screen + y * w, (const uint8_t *)data + y * pitch, w * 2);
 }
-static size_t on_audio(const int16_t *data, size_t frames) { (void)data; return frames; }
+static FILE *heard;   // $GBRUN_PCM: what is heard, 16-bit stereo at the core's rate
+static size_t on_audio(const int16_t *data, size_t frames) {
+	if (heard) fwrite(data, 4, frames, heard);
+	return frames;
+}
 static void on_sample(int16_t l, int16_t r) { (void)l; (void)r; }
 static void on_poll(void) {}
 static int16_t on_input(unsigned port, unsigned dev, unsigned idx, unsigned id) {
@@ -65,6 +70,7 @@ int main(int argc, char **argv) {
 	retro_set_audio_sample(on_sample);
 	retro_set_input_poll(on_poll);
 	retro_set_input_state(on_input);
+	if (getenv("GBRUN_PCM")) heard = fopen(getenv("GBRUN_PCM"), "wb");
 	retro_init();
 	struct retro_game_info game = { .path = argv[1] };
 	if (!retro_load_game(&game)) { fprintf(stderr, "cannot load %s\n", argv[1]); return 1; }
@@ -97,8 +103,9 @@ int main(int argc, char **argv) {
 			}
 			reply(NULL, 0);
 		} else if (!strcmp(cmd, "hold")) {   // until the next press or hold
-			int id = button(arg[1]);
-			keys = id < 0 ? 0 : 1 << id;
+			keys = 0;
+			for (char *b = strtok(arg[1], "+"); b; b = strtok(NULL, "+"))
+				if (button(b) >= 0) keys |= 1 << button(b);
 			reply(NULL, 0);
 		} else if (!strcmp(cmd, "shot")) {
 			reply(screen, sizeof screen);
@@ -126,6 +133,9 @@ int main(int argc, char **argv) {
 			uint8_t v = core->busRead8(core, atoi(arg[2]));
 			core->busWrite8(core, 0x2000, old);
 			reply(&v, 1);
+		} else if (!strcmp(cmd, "gxa")) {   // a register of the external audio
+			uint16_t v = GXARead16(gb->gxa, atoi(arg[1]));
+			reply(&v, 2);
 		} else if (!strcmp(cmd, "save")) {
 			reply(retro_get_memory_data(RETRO_MEMORY_SAVE_RAM), retro_get_memory_size(RETRO_MEMORY_SAVE_RAM));
 		} else if (!strcmp(cmd, "info")) {

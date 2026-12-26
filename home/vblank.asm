@@ -205,6 +205,9 @@ VBlankUpdateSound::
 	ei
 	ld a, BANK(_UpdateSound)
 	rst Bankswitch
+if DEF(ZH)
+	call ZhUpdateMusic ; far-ok
+endc
 	jmp _UpdateSound ; far-ok
 
 VBlank2::

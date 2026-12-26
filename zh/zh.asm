@@ -24,6 +24,7 @@ ZhFont::
 	INCBIN "zh/zh_font.bin", first * ZH_GLYPH_BYTES, count * ZH_GLYPH_BYTES
 ENDR
 
+INCLUDE "zh/voice.asm"
 INCLUDE "zh/render.asm"
 INCLUDE "zh/names.asm"
 INCLUDE "zh/battle.asm"

@@ -57,7 +57,7 @@ class Runner:
         self._do("press", button, times)
 
     def hold(self, button=""):
-        """Keeps a button down until the next press or hold; no button lets go."""
+        """Keeps a button (or "a+b") down until the next press or hold; no button lets go."""
         self._do("hold", button)
 
     def image(self):
@@ -92,6 +92,10 @@ class Runner:
 
     def rom_byte(self, bank, addr):
         return self._do("rombyte", bank, addr)[0]
+
+    def gxa(self, register):
+        """A register of the external audio (../gba-gxa/SPEC.md)."""
+        return int.from_bytes(self._do("gxa", register), "little")
 
     def save(self):
         return self._do("save")

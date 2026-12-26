@@ -12,14 +12,14 @@ HANZI = [chr(c) for c in range(0x4E00, 0x9FA6)]
 def test_codes():
     table = font.Table(HANZI[:font.CAPACITY])
     codes = [table.encode(c) for c in table.chars]
-    assert font.CAPACITY == 67 * 128 == len(set(codes))
+    assert font.CAPACITY == 66 * 128 == len(set(codes))
     assert all(0x0A <= a <= 0x4C and 0x80 <= b <= 0xFF for a, b in codes)
     assert table.chars == sorted(table.chars) and codes == sorted(codes)
     assert codes[0] == b"\x0a\x80" and codes[128] == b"\x0b\x80"
 
 
 def test_too_many_characters():
-    with pytest.raises(ValueError, match="8577"):
+    with pytest.raises(ValueError, match="8449"):
         font.Table(HANZI[:font.CAPACITY + 1])
 
 

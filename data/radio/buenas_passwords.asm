@@ -5,7 +5,11 @@ MACRO password_group
 		dp \4, NO_FORM
 		dp \5, NO_FORM
 	else
-		db \3, \4, \5
+		; a translated string is a list of bytes
+		rept _NARG - 2
+			db \3
+			shift
+		endr
 	endc
 ENDM
 

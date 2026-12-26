@@ -1,8 +1,10 @@
-"""Build the voice pack (a .gxa, see ../gba-gxa/SPEC.md) from the clips in build/voice.
+"""Build the packs (.gxa, see ../gba-gxa/SPEC.md): the voices from the clips in build/voice, the title music from a file.
 
 zh/voice/tracks.tsv gives every page its track number. A number is never used again for another page.
 
-usage: voice_pack.py number | pack ROM OUT
+A music pack is for the devices of whoever owns the recording: it is not part of what is released.
+
+usage: voice_pack.py number | pack ROM OUT | title AUDIO ROM OUT
 """
 import array
 import hashlib
@@ -18,7 +20,8 @@ import record
 import text
 import voice
 
-FIRST = 1000  # below: music
+FIRST = 1000  # below: music, by its number in the game
+TITLE = (2, 187)  # MUSIC_TITLE and, once in the Hall of Fame, MUSIC_TITLE_XY
 LEVEL = -20  # dBFS, of the loud half of a take
 PEAK = -1.5
 TRACKS = voice.ROOT / "zh/voice/tracks.tsv"
@@ -57,6 +60,21 @@ def gain(samples):
     return round(min(LEVEL - level, PEAK - peak), 1)
 
 
+def build(folder, title, rom, tracks, out):
+    data = Path(rom).read_bytes()
+    match = [{"sha1": hashlib.sha1(data).hexdigest()},
+             {"title": data[0x134:0x13F].rstrip(b"\0 ").decode(), "code": data[0x13F:0x143].decode()}]
+    manifest = {"spec": 1, "title": title, "version": "1.0", "match": match, "tracks": tracks}
+    (Path(folder) / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
+    subprocess.run([PYTHON, GXA, folder, out], check=True)
+
+
+def title(audio, rom, out):
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-vn", "-af", "loudnorm=I=-18:TP=-1.5", "-ar", "44100", f"{tmp}/title.wav"], check=True)
+        build(tmp, "Polished Crystal 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, out)
+
+
 def pack(rom, out):
     check()
     track, texts = known(), {}
@@ -77,11 +95,7 @@ def pack(rom, out):
                 n = track[key, r["page"]]
                 (Path(tmp) / f"{n}.wav").symlink_to(clip)
                 tracks[str(n)] = {"file": f"{n}.wav", "gain": db}
-        manifest = {"spec": 1, "title": "Polished Crystal 中文语音", "version": "1.0",
-                    "match": [{"sha1": hashlib.sha1(Path(rom).read_bytes()).hexdigest()}],
-                    "tracks": dict(sorted(tracks.items(), key=lambda t: int(t[0])))}
-        (Path(tmp) / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
-        subprocess.run([PYTHON, GXA, tmp, out], check=True)
+        build(tmp, "Polished Crystal 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), out)
 
 
 if __name__ == "__main__":
@@ -91,5 +105,7 @@ if __name__ == "__main__":
         TRACKS.write_text("".join("\t".join(x) + "\n" for x in lines), encoding="utf-8")
     elif len(sys.argv) == 4 and sys.argv[1] == "pack":
         pack(*sys.argv[2:])
+    elif len(sys.argv) == 5 and sys.argv[1] == "title":
+        title(*sys.argv[2:])
     else:
         sys.exit(__doc__)

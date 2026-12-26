@@ -72,6 +72,9 @@ _Init::
 	call ClearWRAM
 	ld a, 1
 	ldh [rWBK], a
+if DEF(ZH)
+	farcall _ZhResetSound
+endc
 	call ClearVRAM
 	call ClearSprites
 
