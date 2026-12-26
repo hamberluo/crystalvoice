@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
-maps/DimCave2F.asm:GenericTrainerEngineerLang#1	9636e39cb2	Three years ago{BR}the Power Plant{CONT}was a wreck.{PARA}We got it up and{BR}running to power{PARA}the Magnet Train{BR}to Johto.	三年前，无人发电厂还是一片废墟。{PARA}我们把它修好，让它重新运转，{PARA}给通往城都的磁浮列车供电。	
-maps/DimCave2F.asm:GenericTrainerEngineerLang.SeenText#1	7c19f947ca	We mined ore from{BR}this mountain to{PARA}refurbish the{BR}Power Plant!	我们从这座山里开采矿石，翻修了无人发电厂！	
+maps/DimCave2F.asm:GenericTrainerEngineerLang#1	9636e39cb2	Three years ago{BR}the Power Plant{CONT}was a wreck.{PARA}We got it up and{BR}running to power{PARA}the Magnet Train{BR}to Johto.	三年前，发电厂还是一片废墟。{PARA}我们把它修好，让它重新运转，{PARA}给通往城都的磁浮列车供电。	
+maps/DimCave2F.asm:GenericTrainerEngineerLang.SeenText#1	7c19f947ca	We mined ore from{BR}this mountain to{PARA}refurbish the{BR}Power Plant!	我们从这座山里开采矿石，翻修了发电厂！	
 maps/DimCave2F.asm:GenericTrainerEngineerLang.BeatenText#1	6efcfeb373	A power failure!	停电了！	
 maps/DimCave2F.asm:GenericTrainerHikerDerrick#1	040c9b3f76	It goes without{BR}saying, but I love{PARA}hiking with my{BR}#mon.	这不用说也知道，我最爱带着宝可梦去登山了。	
 maps/DimCave2F.asm:GenericTrainerHikerDerrick.SeenText#1	c204b62d81	♪ A-hiking we{BR}will go, a-hiking{CONT}we will go… ♪	♪爬山去，爬山去，我们一起爬山去……♪	

@@ -11,4 +11,4 @@ maps/DimCave3F.asm:GenericTrainerHikerFloyd.SeenText#1	baced9a385	This cave make
 maps/DimCave3F.asm:GenericTrainerHikerFloyd.BeatenText#1	6901956475	I got beat down by{BR}a kid!	居然被一个小鬼打败了！	
 maps/DimCave3F.asm:DimCave3FPokefanmScript#1	6f3f31c63f	What?! Do you{BR}have a map?	什么？你有地图？	
 maps/DimCave3F.asm:DimCave3FPokefanmScript.QuestionText#1	3766ffd059	Are you lost?	你迷路了吗？	
-maps/DimCave3F.asm:DimCave3FPokefanmScript.YesText#1	0757c138d4	Me too!{PARA}The Power Plant{BR}messes with my{PARA}compass, and I{BR}don't have a map.	我也是！{PARA}无人发电厂干扰了我的指南针，我又没有地图。	
+maps/DimCave3F.asm:DimCave3FPokefanmScript.YesText#1	0757c138d4	Me too!{PARA}The Power Plant{BR}messes with my{PARA}compass, and I{BR}don't have a map.	我也是！{PARA}发电厂干扰了我的指南针，我又没有地图。	

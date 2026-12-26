@@ -2,7 +2,7 @@ key	en_hash	en	zh	note
 maps/DimCave1F.asm:GenericTrainerSuper_nerdGregg#1	741c65b2f9	The Magnet Train{BR}is fast, but it{CONT}can't drift.	磁浮列车很快，可是不能漂移。	
 maps/DimCave1F.asm:GenericTrainerSuper_nerdGregg.SeenText#1	eb3df5c6ed	These carts are{BR}lame! They can't{CONT}drift at all!	这些矿车真差劲！根本不能漂移！	
 maps/DimCave1F.asm:GenericTrainerSuper_nerdGregg.BeatenText#1	7be3b3ad68	I don't care!	我才不在乎！	
-maps/DimCave1F.asm:GenericTrainerScientistDexter#1	8e4e6f79c6	I work for the{BR}Power Plant.{PARA}We use the water-{BR}fall from this{CONT}cave for clean,{CONT}renewable energy!	我在无人发电厂工作。{PARA}我们用这个洞窟的瀑布，生产清洁的可再生能源！	
+maps/DimCave1F.asm:GenericTrainerScientistDexter#1	8e4e6f79c6	I work for the{BR}Power Plant.{PARA}We use the water-{BR}fall from this{CONT}cave for clean,{CONT}renewable energy!	我在发电厂工作。{PARA}我们用这个洞窟的瀑布，生产清洁的可再生能源！	
 maps/DimCave1F.asm:GenericTrainerScientistDexter.SeenText#1	7dc9c2b67c	I'm a hydrologist{BR}first, and a{CONT}trainer second.	我首先是水文学家，其次才是训练家。	
 maps/DimCave1F.asm:GenericTrainerScientistDexter.BeatenText#1	591dff277b	I should stick to{BR}hydrology…	我还是专心研究水文学吧……	
 maps/DimCave1F.asm:TrainerGuitaristmBiff.Script#1	6c872e61ed	I love heavy metal{BR}and heavy metals!	重金属音乐，我爱！重金属矿石，我也爱！	

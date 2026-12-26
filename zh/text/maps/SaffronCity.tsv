@@ -1,12 +1,12 @@
 key	en_hash	en	zh	note
 maps/SaffronCity.asm:SaffronCityLass1Script#1	d9485ba357	A little girl who{BR}is an expert at{PARA}mimicking people{BR}lives here.{PARA}She even mimics{BR}the people she's{PARA}conversing with.{BR}It's confusing.	这里住着一个小女孩，模仿别人的本事可大了。{PARA}连跟她说话的人都会被她模仿，搞得人晕头转向。	
 maps/SaffronCity.asm:SaffronCityPokefanMScript#1	ff2989e719	You came out from{BR}Johto?{PARA}You can zip back{BR}home if the Magnet{CONT}Train's running.	你是从城都出来的？{PARA}要是磁浮列车在开，一下子就能飞奔回家了。	
-maps/SaffronCity.asm:SaffronCityFisherScript#1	fde0a955a2	Chew… Chew…{PARA}I hear there's big{BR}trouble brewing at{CONT}the Power Plant.{PARA}Chew… Chew…	嚼嚼……{PARA}听说无人发电厂出大事了。{PARA}嚼嚼……	
+maps/SaffronCity.asm:SaffronCityFisherScript#1	fde0a955a2	Chew… Chew…{PARA}I hear there's big{BR}trouble brewing at{CONT}the Power Plant.{PARA}Chew… Chew…	嚼嚼……{PARA}听说发电厂出大事了。{PARA}嚼嚼……	
 maps/SaffronCity.asm:SaffronCityLass1Text_ReturnedMachinePart#1	a2a256b4ee	The Copycat girl{BR}looked unhappy.{PARA}She said she lost{BR}her favorite #{CONT}Doll--Clefairy.	模仿少女看起来不开心。{PARA}她说自己弄丢了最喜欢的皮皮玩偶。	
 maps/SaffronCity.asm:SaffronCityPokefanMText_ReturnedMachinePart#1	d33ef5eb55	You came out from{BR}Johto?{PARA}You can zip back{BR}home by hopping on{CONT}the Magnet Train.	你是从城都出来的？{PARA}坐上磁浮列车，一下子就能回家了。	
 maps/SaffronCity.asm:SaffronCityCooltrainerMText#1	483adce978	I went to the Gym,{BR}raring for battles{CONT}against trainers…{PARA}It turns out, I{BR}stumbled into the{PARA}Fighting Dojo{BR}next door.{PARA}Boy, I was pretty{BR}embarrassed.	我摩拳擦掌地去道馆，想跟训练家对战……{PARA}结果，闯进了隔壁的格斗道场。{PARA}哎呀，真是丢脸。	
 maps/SaffronCity.asm:SaffronCityCooltrainerFText#1	7ee761e50b	This is Silph Co.,{BR}famous for #mon{CONT}merchandise.{PARA}In the past, Team{BR}Rocket wanted the{PARA}company because of{BR}that.	这里是西尔佛公司，因为宝可梦商品而出名。{PARA}就因为这个，以前火箭队也打过这家公司的主意。	
-maps/SaffronCity.asm:SaffronCityFisherText_ReturnedMachinePart#1	31b55578f6	Chew… Chew…{PARA}I hear there was{BR}big trouble at the{CONT}Power Plant.{PARA}Chew… Chew…{BR}Haaah, I'm full!	嚼嚼……{PARA}听说无人发电厂之前出了大事。{PARA}嚼嚼……哈啊，吃饱了！	
+maps/SaffronCity.asm:SaffronCityFisherText_ReturnedMachinePart#1	31b55578f6	Chew… Chew…{PARA}I hear there was{BR}big trouble at the{CONT}Power Plant.{PARA}Chew… Chew…{BR}Haaah, I'm full!	嚼嚼……{PARA}听说发电厂之前出了大事。{PARA}嚼嚼……哈啊，吃饱了！	
 maps/SaffronCity.asm:SaffronCityYoungster1Text#1	75e2b0f46f	Going into an{BR}alley for the{PARA}first time makes{BR}me sorta anxious.	第一次走进小巷，总有点紧张。	
 maps/SaffronCity.asm:SaffronCityYoungster2Text#1	ecb13b7868	There's a place{BR}called Trainer{PARA}House in Viridian{BR}where trainers{PARA}gather from all{BR}over the place.	常青市有个叫训练家之家的地方，{PARA}各地的训练家都会聚到那里。	
 maps/SaffronCity.asm:SaffronCityLass2Text#1	ef78d60f2c	Our city was{BR}featured on a{CONT}radio program.{PARA}It's nice to hear{BR}praise for your{PARA}city, but it's a{BR}bit embarrassing{CONT}too.	我们的城市在电台节目里被介绍了。{PARA}听到别人夸自己的城市，当然开心，{PARA}不过也有点不好意思。	

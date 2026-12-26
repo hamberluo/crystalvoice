@@ -5,4 +5,4 @@ data/phone/text/ralph_callee.asm:RalphAnswerPhoneNiteText#1	66cb63a546	Yes? Ah, 
 data/phone/text/ralph_callee.asm:RalphGreetText#1	1bd77a8435	Hiya, it's Uncle{BR}{RAM:wStringBuffer3}.	你好啊，我是{RAM:wStringBuffer3}叔叔。	
 data/phone/text/ralph_callee.asm:RalphGreetDayText#1	1bd77a8435	Hiya, it's Uncle{BR}{RAM:wStringBuffer3}.	你好啊，我是{RAM:wStringBuffer3}叔叔。	
 data/phone/text/ralph_callee.asm:RalphGreetNiteText#1	1bd77a8435	Hiya, it's Uncle{BR}{RAM:wStringBuffer3}.	你好啊，我是{RAM:wStringBuffer3}叔叔。	
-data/phone/text/ralph_callee.asm:RalphGenericText#1	b51b7cdb59	Are you taking{BR}good care of your{PARA}#mon? You have{BR}to be good to your{CONT}partners!	你有好好照顾宝可梦吗？{PARA}要善待自己的伙伴啊！	
+data/phone/text/ralph_callee.asm:RalphGenericText#1	b51b7cdb59	Are you taking{BR}good care of your{PARA}#mon? You have{BR}to be good to your{CONT}partners!	你把宝可梦照顾得好吗？{PARA}要善待自己的伙伴啊！	

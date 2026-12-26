@@ -1,5 +1,5 @@
 key	en_hash	en	zh	note
-data/phone/text/vance_callee.asm:VanceAnswerPhoneText#1	9d09f4cd50	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Morning, {PLAYER}!{PARA}Are you using bird{BR}#mon?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}早上好，{PLAYER}！{PARA}你有在用鸟宝可梦吗？	
+data/phone/text/vance_callee.asm:VanceAnswerPhoneText#1	9d09f4cd50	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Morning, {PLAYER}!{PARA}Are you using bird{BR}#mon?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}早上好，{PLAYER}！{PARA}你在用鸟宝可梦吗？	
 data/phone/text/vance_callee.asm:VanceAnswerPhoneDayText#1	1ea4fc8112	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Hi, {PLAYER}!{PARA}Are your bird{BR}#mon flying?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}你好，{PLAYER}！{PARA}你的鸟宝可梦在飞吗？	
 data/phone/text/vance_callee.asm:VanceAnswerPhoneNiteText#1	0cede9cc42	Yes, hello?{BR}{RAM:wStringBuffer3} here!{PARA}Evening, {PLAYER}!{BR}Are you letting{PARA}your bird #mon{BR}see some action?	喂，你好？我是{RAM:wStringBuffer3}！{PARA}晚上好，{PLAYER}！{PARA}你有让鸟宝可梦上场活跃吗？	
 data/phone/text/vance_callee.asm:VanceGreetText#1	5dc59bf647	Good morning,{BR}{PLAYER}!{PARA}It's {RAM:wStringBuffer3}!{BR}Good morning!	早上好，{PLAYER}！{PARA}我是{RAM:wStringBuffer3}！早上好！	

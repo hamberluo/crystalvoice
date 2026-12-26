@@ -134,7 +134,7 @@ Ditto	0e0f731e51	When it encounters another Ditto, it will move{PARA}faster than
 Eevee	8e49781b09	Its ability to evolve into many forms allows it to{PARA}adapt smoothly and perfectly to any environment.	能够进化成许多种样子，{PARA}所以无论什么环境，都能顺利而完美地适应。	Evolution	进化宝可梦	
 Vaporeon	d482893ec3	As it uses the fins on the tip of its tail to{PARA}swim, it blends with the water perfectly.	用尾巴尖的鳍来游泳，{PARA}就会跟水完美地融为一体。	Bubble Jet	吐泡宝可梦	
 Jolteon	aad7a69a87	The negatively charged ions generated in its{PARA}fur create a constant sparking noise.	毛皮中会产生带负电的离子，{PARA}不停地发出噼里啪啦的声音。	Lightning	雷宝可梦	
-Flareon	72f875ac51	Once it has stored up enough heat, this #mon's{PARA}body temperature can reach up to 1700 degrees.	体内储存了足够的热量后，{PARA}体温最高能达到华氏1700度。	Flame	火宝可梦	
+Flareon	72f875ac51	Once it has stored up enough heat, this #mon's{PARA}body temperature can reach up to 1700 degrees.	体内储存了足够的热量后，{PARA}体温最高能超过900度。	Flame	火宝可梦	
 Porygon	445d85e759	An artificial #mon created due to extensive{PARA}research, it can perform only what is in its program.	经过大量研究后诞生的人造宝可梦。{PARA}只能做出程序里写好的动作。	Virtual	虚拟宝可梦	
 Omanyte	40f289a291	In prehistoric times, it swam on the sea floor,{PARA}eating plankton. Its fossils are sometimes found.	远古时代，会在海底游动，吃浮游生物。{PARA}有时能找到它的化石。	Spiral	漩涡宝可梦	
 Omastar	c570bb8487	Its heavy shell allowed it to reach only nearby{PARA}food. This could be the reason it is extinct.	外壳太重，只能吃到附近的食物。{PARA}这也许就是它灭绝的原因。	Spiral	漩涡宝可梦	
@@ -238,7 +238,7 @@ Tyrogue	dbb8a9bf3d	To brush up on its fighting skills, it will challenge{PARA}an
 Hitmontop	138afa2588	After doing a handstand to throw off the{PARA}opponent's timing, it presents its fancy kick moves.	会用倒立打乱对手的节奏，{PARA}然后使出华丽的踢技。	Handstand	倒立宝可梦	
 Smoochum	d2aef4c93f	The sensitivity of its lips develops most quickly.{PARA}It uses them to try to identify unknown objects.	嘴唇的感觉最先变得灵敏。{PARA}会用嘴唇来确认没见过的东西是什么。	Kiss	亲吻宝可梦	
 Elekid	84516da7a7	It loves violent thunder. The space between its horns{PARA}flickers bluish- white when it is charging energy.	最喜欢猛烈的雷声。{PARA}充电的时候，两角之间会闪烁蓝白色的光。	Electric	电气宝可梦	
-Magby	1b21f56801	It naturally spits an 1100-degree flame. It is said{PARA}when many appear, it heralds a volcanic eruption.	天生就会喷出华氏1100度的火焰。{PARA}据说大量出现时，就是火山喷发的预兆。	Live Coal	火种宝可梦	
+Magby	1b21f56801	It naturally spits an 1100-degree flame. It is said{PARA}when many appear, it heralds a volcanic eruption.	天生就会喷出将近600度的火焰。{PARA}据说大量出现时，就是火山喷发的预兆。	Live Coal	火种宝可梦	
 Miltank	7e0e227d89	In order to milk a Miltank, one must have a knack for{PARA}rhythmically pull- ing up and down on its udders.	想从大奶罐身上挤奶，要掌握诀窍，{PARA}有节奏地上下拉动乳头才行。	Milk Cow	奶牛宝可梦	
 Blissey	f2d7546e91	Biting into one of the delicious eggs that Blissey{PARA}provides will make everyone around smile with joy.	只要咬一口幸福蛋分的美味的蛋，{PARA}周围所有人都会露出幸福的笑容。	Happiness	幸福宝可梦	
 Raikou	d20afa35a4	This rough #mon stores energy inside its body,{PARA}then sweeps across the land, shooting off electricity.	会在体内储存能量。{PARA}性情粗犷，一边放电，一边在大地上飞奔。	Thunder	天雷宝可梦	
@@ -284,7 +284,7 @@ Kleavor	68ead5e3bf	A violent creature that fells tower- ing trees with its{PARA}
 Ursaluna	75a45bee7b	This #mon has a burly physique and a newfound capa-{PARA}city to manipulate peat at will.	有着强壮的体格，{PARA}还学会了随心所欲地操控泥炭。	Peat	泥炭宝可梦	
 Sneasler	9fc885979e	It has virulent poison and daunt- ing physical prow-{PARA}ess. Preferring solitude, it does not form packs.	拥有猛烈的毒素和惊人的体能。{PARA}喜欢独来独往，不会成群结队。	Free Climb	攀崖宝可梦	
 Overqwil	b490fa02a2	Its spikes and sa- vage temperament have earned it the{PARA}name Sea Fiend. It slurps poison to nourish itself.	因为尖刺和凶暴的性情，被称为海中恶魔。{PARA}会吸食毒素作为养分。	Pin Cluster	剑山宝可梦	
-Dudunsparce	f1d89da01c	It makes its nest with its hard tail by boring holes{PARA}into deep bedrock. The nest can reach over six miles.	会用坚硬的尾巴，在深处的岩层挖洞筑巢。{PARA}巢穴能长达6英里以上。	Land Snake	地蛇宝可梦	
+Dudunsparce	f1d89da01c	It makes its nest with its hard tail by boring holes{PARA}into deep bedrock. The nest can reach over six miles.	会用坚硬的尾巴，在深处的岩层挖洞筑巢。{PARA}巢穴能长达近10公里。	Land Snake	地蛇宝可梦	
 Farigiraf	67f112a1bd	Now that the brain waves from its head and tail are{PARA}synced up, its psychic power is 10 times stronger.	头和尾巴的脑波达到了同步。{PARA}如今，超能力是以前的10倍。	Long Neck	长颈宝可梦	
 Clodsire	e4a52805e2	When attacked, it will retaliate by sticking thick{PARA}spines out from its body. It's a risky move.	受到攻击时，会从身体里伸出粗刺反击。{PARA}这是伴随着危险的招数。	Spiny Fish	刺鱼宝可梦	
 Annihilape	c41f47eeaa	When its anger rose beyond a cri- tical point, it{PARA}gained power unfe- ttered by its physical body.	当愤怒超过了极限，{PARA}就得到了不受肉体束缚的力量。	Rage Monkey	愤怒猴宝可梦	
@@ -330,6 +330,6 @@ QwilfishHisuian	8b53412559	Fishers detest it because it sprays poison from its{P
 SneaselHisuian	93659d7aea	Its sturdy claws are ideal for tra- versing cliffs.{PARA}These claws drip venom that infil- trates its prey.	结实的爪子，最适合在悬崖上行走。{PARA}爪子会滴下毒液，渗进猎物的体内。	Sharp Claw	钩爪宝可梦	
 WooperPaldean	e35404619e	They line up in groups of three or four and help each{PARA}other as they walk across the danger- ous wetlands.	会三四只排成一列，{PARA}互相帮助，一起走过危险的湿地。	Poison Fish		category: no official source yet
 TaurosPaldean	3d24953026	The “Combat Breed” fights in close quarters. It uses{PARA}its short horns to strike the foe's weak spots.	被称为斗战种，擅长近身战。{PARA}会用短短的角，刺向敌人的要害。	Wild Bull	暴牛宝可梦	
-TaurosPaldeanFire	aac47300fe	The “Blaze Breed's” horns can reach over 1800 degrees.{PARA}Those gored by them will suffer wounds and burns.	被称为火炽种，角能超过华氏1800度。{PARA}被刺中的话，会同时受伤和烧伤。	Wild Bull	暴牛宝可梦	
+TaurosPaldeanFire	aac47300fe	The “Blaze Breed's” horns can reach over 1800 degrees.{PARA}Those gored by them will suffer wounds and burns.	被称为火炽种，角能超过980度。{PARA}被刺中的话，会同时受伤和烧伤。	Wild Bull	暴牛宝可梦	
 TaurosPaldeanWater	a4a0499ca0	The “Aqua Breed” swims by jetting water from its{PARA}horns. Its high body fat allows it to float easily.	被称为水澜种，会用角喷出的水流来游泳。{PARA}体脂肪很高，很容易浮起来。	Wild Bull	暴牛宝可梦	
 UrsalunaBloodmoon	4c076d0ab2	It can see in the dark with its left eye, and protects{PARA}itself with mud that is as hard as iron.	左眼在黑暗中也看得见。{PARA}会用像铁一样坚硬的泥巴，保护自己的身体。	Peat	泥炭宝可梦	

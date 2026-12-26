@@ -119,7 +119,7 @@ def test_next_after_fainting(talk):
     menu(r)
     r.press("a")
     r.wait(90)
-    until(r, box(r, "要派出下一只宝可梦吗？"), "a")
+    until(r, box(r, "要派出下一只宝可梦吗？"), "a", 300)  # Ekans may waste turns first
     r.wait(40)
     r.press("a")
     r.wait(150)
@@ -610,6 +610,8 @@ def test_radio(talk, station, landmark, line):
     dex_press(r, "right", "right", "right")
     if landmark:
         r.write("wPokegearMapPlayerIconLandmark", [constant("constants/landmark_constants.asm", landmark)])
+    # Buena's show airs only in the evening, and the clock follows the computer's
+    r.write("wStartHour", [(r.read("wStartHour")[0] + 20 - r.read("hHours")[0]) % 24])
     r.write("wRadioTuningKnob", [station - 2])
     r.press("up")
     if line:

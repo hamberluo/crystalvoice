@@ -409,7 +409,7 @@ data/text/common.asm:_OakRating10#1	d1a5bab43f	Your #dex is{BR}filling up. Keep{
 data/text/common.asm:_OakRating11#1	580bc0f5a0	I'm impressed.{BR}You're evolving{PARA}#mon, not just{BR}catching them.	真让我佩服。你不只是捉宝可梦，还让它们进化了。	
 data/text/common.asm:_OakRating12#1	406346f26c	Have you met Kurt?{BR}His custom Balls{CONT}should help.	见过钢铁师傅了吗？他做的特制精灵球一定能帮上忙。	
 data/text/common.asm:_OakRating13#1	56e85c090c	Wow. You've found{BR}more #mon than{PARA}the last #dex{BR}research project.	哇。你找到的宝可梦，比上一次图鉴研究计划还要多。	
-data/text/common.asm:_OakRating14#1	45ebc902fb	Are you trading{BR}your #mon?{PARA}It's tough to do{BR}this alone!	你有在交换宝可梦吗？{PARA}光靠自己可是很难的！	
+data/text/common.asm:_OakRating14#1	45ebc902fb	Are you trading{BR}your #mon?{PARA}It's tough to do{BR}this alone!	你跟别人交换宝可梦吗？{PARA}光靠自己可是很难的！	
 data/text/common.asm:_OakRating15#1	bf0fea23ab	Wow! You've hit{BR}200! Your #dex{CONT}is looking great!	哇！已经到200种了！你的图鉴真漂亮！	
 data/text/common.asm:_OakRating16#1	13349ab584	You've found so{BR}many #mon!{PARA}You've really{BR}helped my studies!	你竟然找到了这么多宝可梦！{PARA}真的给我的研究帮了大忙！	
 data/text/common.asm:_OakRating17#1	2ad7c59081	Magnificent! You{BR}could become a{PARA}#mon professor{BR}right now!	了不起！你现在就能当宝可梦博士了！	

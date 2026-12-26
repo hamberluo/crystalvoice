@@ -254,7 +254,7 @@ data/items/descriptions.asm:CardKeyDesc#1	00ccf2ec1b	Opens shutters in{NEXT}the 
 data/items/descriptions.asm:BasementKeyDesc#1	8b7f34dd70	Opens doors.	用来打开门的钥匙。	
 data/items/descriptions.asm:SSTicketDesc#1	c0985a6507	A ticket for the{NEXT}S.S.Aqua.	水流号的船票。	
 data/items/descriptions.asm:PassDesc#1	a8edf4fd4c	A ticket for the{NEXT}Magnet Train.	磁浮列车的车票。	
-data/items/descriptions.asm:MachinePartDesc#1	3377d04cd3	A machine part for{NEXT}the Power Plant.	无人发电厂的机械零件。	
+data/items/descriptions.asm:MachinePartDesc#1	3377d04cd3	A machine part for{NEXT}the Power Plant.	发电厂的机械零件。	
 data/items/descriptions.asm:LostItemDesc#1	d63242b325	The # Doll lost{NEXT}by the Copycat.	模仿少女弄丢的皮皮玩偶。	
 data/items/descriptions.asm:RainbowWingDesc#1	026e044085	A mystical feather{NEXT}of rainbow colors.	七彩的神秘羽毛。	
 data/items/descriptions.asm:SilverWingDesc#1	f78b4ebf03	A strange, silver-{NEXT}colored feather.	奇妙的银色羽毛。	

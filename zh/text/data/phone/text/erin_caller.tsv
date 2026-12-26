@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
 data/phone/text/erin_caller.asm:ErinMonIsMuchStrongerText#1	0e03ed94f0	{RAM:wStringBuffer3}'s {RAM:wStringBuffer4}{BR}is much stronger{CONT}than before!	{RAM:wStringBuffer3}的{RAM:wStringBuffer4}比以前强多了！	
-data/phone/text/erin_caller.asm:ErinDefeatedMonText#1	34af808da9	And, and…{BR}I just battled and{CONT}beat {RAM:wStringBuffer4}!{PARA}I've raised my{BR}#mon properly!	还有，还有……我刚刚对战，打败了{RAM:wStringBuffer4}！{PARA}我有好好培育宝可梦哦！	
+data/phone/text/erin_caller.asm:ErinDefeatedMonText#1	34af808da9	And, and…{BR}I just battled and{CONT}beat {RAM:wStringBuffer4}!{PARA}I've raised my{BR}#mon properly!	还有，还有……我刚刚对战，打败了{RAM:wStringBuffer4}！{PARA}我可是很用心地培育宝可梦的哦！	
 data/phone/text/erin_caller.asm:ErinLostAMonText#1	e61cbefaf1	But, but…{PARA}A wild {RAM:wStringBuffer4}{BR}got away from me{PARA}again. It's just{BR}not fair!	可是，可是……{PARA}野生的{RAM:wStringBuffer4}又从我手里逃掉了。太过分了！	
 data/phone/text/erin_caller.asm:ErinBattleRematchText#1	f0eac18964	I'm Erin. Want to{BR}battle me again?{PARA}I won't lose this{BR}time!{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}!	我是惠美。要再跟我对战一次吗？{PARA}这次我可不会输！{PARA}我在{RAM:wStringBuffer5}等你！	
 data/phone/text/erin_caller.asm:ErinHangUpText#1	ab475bb47a	See you. Bye-bye!	再见。拜拜！	

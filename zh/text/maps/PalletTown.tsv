@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 maps/PalletTown.asm:PalletTownTeacherText#1	2e2e2c3378	I'm raising #-{BR}mon too.{PARA}They serve as my{BR}private guards.	我也在培育宝可梦。{PARA}它们是我的私人保镖。	
 maps/PalletTown.asm:PalletTownFisherText#1	4f27c2093e	Technology is{BR}incredible!{PARA}You can now make{BR}games just by{PARA}writing code in-{BR}stead of editing{CONT}binary data.	科技的力量真伟大！{PARA}现在只要写代码就能做游戏，{PARA}再也不用改二进制数据了。	
-maps/PalletTown.asm:PalletTownYoungsterText#1	190146f557	Smell ya later!{PARA}…People started{BR}saying that around{CONT}here, but it's{PARA}kinda weird if you{BR}think about it.	拜拜啦您嘞！{PARA}……这一带的人都开始这么说了，{PARA}不过仔细想想，有点怪怪的。	青绿的口头禅 Smell ya later
+maps/PalletTown.asm:PalletTownYoungsterText#1	190146f557	Smell ya later!{PARA}…People started{BR}saying that around{CONT}here, but it's{PARA}kinda weird if you{BR}think about it.	先走一步啦！{PARA}……这一带的人都开始这么说了，{PARA}不过仔细想想，有点怪怪的。	青绿的口头禅 Smell ya later
 maps/PalletTown.asm:PalletTownSignText#1	637f267a3f	Pallet Town{PARA}A Tranquil Setting{BR}of Peace & Purity	真新镇{PARA}宁静而纯净的地方	
 maps/PalletTown.asm:RedsHouseSignText#1	3b72953f10	Red's House	赤红的家	
 maps/PalletTown.asm:OaksLabSignText#1	28b2010aa7	Oak #mon{BR}Research Lab	大木宝可梦研究所	

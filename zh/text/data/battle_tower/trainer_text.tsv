@@ -104,7 +104,7 @@ data/battle_tower/trainer_text.asm:_BTWinF9Text#1	0b685fd0e1	Sob… That's not{B
 data/battle_tower/trainer_text.asm:_BTGreetingF10Text#1	39ca163ca2	I'm good!{BR}You can't win.	我很厉害的！你赢不了。	
 data/battle_tower/trainer_text.asm:_BTLossF10Text#1	fd39e0e9d7	Giving up? You're{BR}pretty weak!	认输了吗？你还真弱啊！	
 data/battle_tower/trainer_text.asm:_BTWinF10Text#1	1d1f7291b5	I won't accept{BR}this… No way!	我不接受……这不可能！	
-data/battle_tower/trainer_text.asm:_BTGreetingF11Text#1	2a07243384	Are you treating{BR}this seriously?	你有在认真对待吗？	
+data/battle_tower/trainer_text.asm:_BTGreetingF11Text#1	2a07243384	Are you treating{BR}this seriously?	你是认真的吗？	
 data/battle_tower/trainer_text.asm:_BTLossF11Text#1	4102fbecbd	Oh, sorry! Looks{BR}like I won!	啊，对不起！好像是我赢了！	
 data/battle_tower/trainer_text.asm:_BTWinF11Text#1	cc0ed79c35	Oh, how nasty!{BR}You were serious!	啊，好过分！原来你是认真的！	
 data/battle_tower/trainer_text.asm:_BTGreetingF12Text#1	748db2ca53	Ahahah! I'll take{BR}it easy on you!	啊哈哈！我会对你手下留情的！	

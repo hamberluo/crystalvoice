@@ -276,12 +276,12 @@ data/text/battle.asm:ChuckFinalPkmnText#1	8375929ebc	We haven't lost{BR}yet!	我
 data/text/battle.asm:JasmineFinalPkmnText#1	88b72b634e	Well-tempered{BR}steel will hang on{CONT}to the very last!	千锤百炼的钢铁，会坚持到最后一刻！	
 data/text/battle.asm:PryceFinalPkmnText#1	455e00034f	Humph… You are{BR}quite the Trainer.	哼……你这个训练家很不简单。	
 data/text/battle.asm:ClairFinalPkmnText#1	b4f293c683	One last #mon?{BR}This is where the{CONT}real fight begins!	最后一只宝可梦？真正的战斗现在才开始！	
-data/text/battle.asm:WillFinalPkmnText#1	425edc5470	We Psychics don't{BR}give up until we{CONT}reach zero!	我们超能力者，在一只不剩之前绝不放弃！	
+data/text/battle.asm:WillFinalPkmnText#1	425edc5470	We Psychics don't{BR}give up until we{CONT}reach zero!	我们超能力者，不到最后一只倒下，绝不放弃！	
 data/text/battle.asm:KogaFinalPkmnText#1	d600252704	Fwahaha! I've been{BR}counting on this{PARA}one from the very{BR}beginning!	哇哈哈！我从一开始，就指望着这一只了！	
 data/text/battle.asm:BrunoFinalPkmnText#1	948f3c5110	Fight as hard as{BR}you can 'til you{CONT}faint!	拼尽全力去战斗，直到倒下为止！	
-data/text/battle.asm:KarenFinalPkmnText#1	3b97dda7a0	This is far from{BR}being backed into{CONT}a corner!	这离走投无路还远着呢！	
+data/text/battle.asm:KarenFinalPkmnText#1	3b97dda7a0	This is far from{BR}being backed into{CONT}a corner!	想把我逼上绝路，还早着呢！	
 data/text/battle.asm:ChampionFinalPkmnText#1	93edf5fb30	All right! I{BR}thought this would{CONT}never happen!	好极了！没想到真的会有这一天！	
-data/text/battle.asm:BrockFinalPkmnText#1	c2dc035dc1	Ah ha ha!{BR}It itches!	啊哈哈！痒痒的！	
+data/text/battle.asm:BrockFinalPkmnText#1	c2dc035dc1	Ah ha ha!{BR}It itches!	啊哈哈！就像在挠痒痒！	
 data/text/battle.asm:MistyFinalPkmnText#1	824c826e19	Hmm… You're{BR}pretty good…	嗯……你还挺厉害的……	
 data/text/battle.asm:LtSurgeFinalPkmnText#1	c3fd524d0e	It's not over yet.{BR}It's just getting{CONT}started!	还没结束呢。好戏现在才开始！	
 data/text/battle.asm:ErikaFinalPkmnText#1	8992568e0f	Don't go easy on{BR}me. Give me every-{CONT}thing you've got!	不要手下留情。请使出你的全力！	

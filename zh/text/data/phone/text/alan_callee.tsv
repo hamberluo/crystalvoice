@@ -5,4 +5,4 @@ data/phone/text/alan_callee.asm:AlanAnswerPhoneNiteText#1	4a0d452e5c	Yup, it's {
 data/phone/text/alan_callee.asm:AlanGreetText#1	473b26dda9	Hello! It's me,{BR}{RAM:wStringBuffer3}!	你好！是我，{RAM:wStringBuffer3}！	
 data/phone/text/alan_callee.asm:AlanGreetDayText#1	473b26dda9	Hello! It's me,{BR}{RAM:wStringBuffer3}!	你好！是我，{RAM:wStringBuffer3}！	
 data/phone/text/alan_callee.asm:AlanGreetNiteText#1	473b26dda9	Hello! It's me,{BR}{RAM:wStringBuffer3}!	你好！是我，{RAM:wStringBuffer3}！	
-data/phone/text/alan_callee.asm:AlanGenericText#1	faea8941c5	{PLAYER}, are you{BR}raising your{CONT}#mon properly?{PARA}I read in a book{BR}that you should{PARA}raise any #mon{BR}you catch with{CONT}love and care.	{PLAYER}，你有好好培育宝可梦吗？{PARA}我在书上读到，{PARA}捉到了宝可梦，就要用爱心去培育它。	
+data/phone/text/alan_callee.asm:AlanGenericText#1	faea8941c5	{PLAYER}, are you{BR}raising your{CONT}#mon properly?{PARA}I read in a book{BR}that you should{PARA}raise any #mon{BR}you catch with{CONT}love and care.	{PLAYER}，你是不是在用心培育宝可梦呀？{PARA}我在书上读到，{PARA}捉到了宝可梦，就要用爱心去培育它。	

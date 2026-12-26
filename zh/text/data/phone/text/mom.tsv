@@ -4,7 +4,7 @@ data/phone/text/mom.asm:MomPhoneLandmarkText#1	2e0517b56e	Oh, so you're in{BR}{R
 data/phone/text/mom.asm:MomPhoneGenericAreaText#1	275f1cb331	Really, you're in{BR}{RAM:wStringBuffer3}?{PARA}I've never gone{BR}there. That's kind{CONT}of neat, {PLAYER}.	真的呀，你在{RAM:wStringBuffer3}？{PARA}我从来没去过呢。{PLAYER}，真让人羡慕。	
 data/phone/text/mom.asm:MomPhoneNewBarkText#1	b3f58982f0	What? You're in{BR}{RAM:wStringBuffer3}?{PARA}Come see your Mom{BR}sometime!	什么？你在{RAM:wStringBuffer3}？{PARA}那就来看看妈妈呀！	
 data/phone/text/mom.asm:MomPhoneCherrygroveText#1	2a18fde1d8	You're visiting{BR}{RAM:wStringBuffer3}?{PARA}How about coming{BR}home for a bit?	你在{RAM:wStringBuffer3}呀？{PARA}要不要回家待一会儿？	
-data/phone/text/mom.asm:MomOtherAreaText#1	bd475f9d4a	Wow, you're in{BR}{RAM:wStringBuffer3}?{PARA}Good luck on your{BR}#mon quest!	哇，你在{RAM:wStringBuffer3}呀？{PARA}宝可梦的旅途，要加油哦！	
+data/phone/text/mom.asm:MomOtherAreaText#1	bd475f9d4a	Wow, you're in{BR}{RAM:wStringBuffer3}?{PARA}Good luck on your{BR}#mon quest!	哇，你在{RAM:wStringBuffer3}呀？{PARA}宝可梦之旅，要加油哦！	
 data/phone/text/mom.asm:MomDeterminedText#1	4753d9689d	That sounds really{BR}tough.{PARA}But, {PLAYER}, I{BR}know you're really{PARA}determined. You'll{BR}be OK, right?	听起来真不容易呢。{PARA}不过，{PLAYER}，我知道你很有决心。一定没问题的，对吧？	
 data/phone/text/mom.asm:MomCheckBalanceText#1	4bbaad8733	By the way, you've{BR}saved up ¥{RAM:wStringBuffer3}.{PARA}Do you want to{BR}keep on saving?	对了，你已经存了¥{RAM:wStringBuffer3}。{PARA}要继续存钱吗？	
 data/phone/text/mom.asm:MomImportantToSaveText#1	b8baeca3d4	It's important to{BR}save your money.	存钱可是很重要的哦。要存起来吗？	
