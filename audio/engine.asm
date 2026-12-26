@@ -77,7 +77,7 @@ MusicOff:
 
 if DEF(ZH)
 ZhUpdateMusic::
-; Every VBlank: let a pack play the song if one has it, as track wMusicID. See zh/voice.asm.
+; Every VBlank: let a pack play the song if one has it, with its number as the track. See zh/voice.asm.
 	ld a, [wZhVoice]
 	and a
 	jr z, .no_voice
@@ -90,7 +90,7 @@ ZhUpdateMusic::
 	ld [wZhVoice], a
 	gxa GXA_GAMEVOL, 256
 .no_voice
-	ld a, [wMusicID]
+	ld a, [wChannel1MusicID] ; wMusicID is also the last effect or cry
 	ld e, a
 	ld hl, wZhMusic
 	cp [hl]
@@ -102,8 +102,11 @@ ZhUpdateMusic::
 	ld a, GXA_CHANNEL0 + GXA_STATE
 	ldh [rGXAINDEX], a
 	ldh a, [rGXALOW]
+	cp $ff ; no GXA here
+	jr z, .gone
 	rra
 	jmp c, .volume
+.gone
 	xor a
 	ld [wZhMusicOn], a
 	ret
@@ -2151,6 +2154,9 @@ _PlayMusic::
 	ld a, e
 	ld [hli], a ; song number
 	ld [hl], d ; wMusicIDHi (always 0)
+if DEF(ZH)
+	ld [wChannel1MusicID], a ; for ZhUpdateMusic: not every song uses the channel
+endc
 	ld hl, Music
 	add hl, de ; three
 	add hl, de ; byte

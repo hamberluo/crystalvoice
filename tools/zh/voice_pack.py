@@ -71,7 +71,7 @@ def build(folder, title, rom, tracks, out):
 
 def title(audio, rom, out):
     with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-vn", "-af", "loudnorm=I=-18:TP=-1.5", "-ar", "44100", f"{tmp}/title.wav"], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-vn", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", f"{tmp}/title.wav"], check=True)
         build(tmp, "Polished Crystal 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, out)
 
 

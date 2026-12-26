@@ -7,7 +7,7 @@ import voice_pack
 from conftest import DATA, ROOT
 from gbrun import Runner
 from oracle import DONE, encode
-from talk import Talk
+from talk import END, Talk, command
 
 GAMEVOL, MUSIC_TRACK, MUSIC_STATE, VOICE_TRACK, VOICE_STATE = 0x0A, 0x10, 0x18, 0x20, 0x28
 PLAYING, LONG, SHORT = 1, 16001, 16002  # tracks of voice.gxa: 6 s and 1 s
@@ -119,6 +119,38 @@ def test_the_title_plays_the_packs_music(packed):
             if not r.gxa(MUSIC_STATE) & PLAYING:
                 break
         assert not r.gxa(MUSIC_STATE) & PLAYING
+
+
+def play(t, kind, number):
+    t.script(command(f"play{kind}"), number, END)
+    t.r.press("a")
+    t.r.wait(100)
+
+
+def test_only_songs_choose_the_packs_music(packed):
+    """Sound effects and cries put their numbers in wMusicID too."""
+    t = Talk(packed("music"))
+    for sound in (2, 0x20):  # SFX_CAUGHT_MON has the number of MUSIC_TITLE
+        play(t, "sound", sound)
+        assert not t.r.gxa(MUSIC_STATE) & PLAYING
+    play(t, "music", 2)
+    assert t.r.gxa(MUSIC_STATE) & PLAYING
+    for sound in (2, 0x20):
+        play(t, "sound", sound)
+        assert t.r.gxa(MUSIC_STATE) & PLAYING
+    t.script(command("cry"), 25, 1, END)
+    t.r.press("a")
+    t.r.wait(100)
+    assert t.r.gxa(MUSIC_STATE) & PLAYING
+
+
+@pytest.mark.parametrize("song", [5, 1, 0])  # MUSIC_MOM does not use channel 1
+def test_another_song_ends_the_packs(packed, song):
+    t = Talk(packed("music"))
+    play(t, "music", 2)
+    assert t.r.gxa(MUSIC_STATE) & PLAYING
+    play(t, "music", song)
+    assert not t.r.gxa(MUSIC_STATE) & PLAYING and not t.r.read("wZhMusicOn")[0]
 
 
 def test_the_games_own_music_goes_on_without_a_pack_for_it(packed):
