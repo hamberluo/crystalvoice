@@ -33,12 +33,12 @@ def sources(root):
 
 def mirror(src, dst, changed=None):
     """Copies src, or writes what `changed` says it should contain."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
     if changed is not None:
         font.write(dst, changed.encode())
         return
     if dst.exists() and filecmp.cmp(src, dst, shallow=False):
         return
-    dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(src, dst)  # a new mtime, whatever the source's is
     shutil.copymode(src, dst)
 

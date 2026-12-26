@@ -68,6 +68,7 @@ class Runner:
         return Image.frombytes("RGB", (160, 144), bytes(rgb))
 
     def shot(self, path):
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
         self.image().save(path)
 
     def vram(self):
