@@ -1,6 +1,6 @@
 """Build the packs (.gxa, see ../gba-gxa/SPEC.md): the voices from the clips in build/voice, the title music from a file.
 
-zh/voice/tracks.tsv gives every page its track number. A number is never used again for another page.
+zh/voice/tracks.tsv gives every page its track number, by its words too: a number is never used again for other words.
 
 A music pack is for the devices of whoever owns the recording: it is not part of what is released.
 
@@ -25,7 +25,7 @@ TITLE = (2, 187)  # MUSIC_TITLE and, once in the Hall of Fame, MUSIC_TITLE_XY
 LEVEL = -20  # dBFS, of the loud half of a take
 PEAK = -1.5
 TRACKS = voice.ROOT / "zh/voice/tracks.tsv"
-FIELDS = ("track", "key", "page")
+FIELDS = ("track", "key", "page", "line")
 GXA = voice.ROOT.parent / "gba-gxa/tools/gxa_pack.py"
 PYTHON = voice.ROOT.parent / "langrisser/.venv/bin/python"  # has soundfile
 
@@ -41,12 +41,12 @@ def numbers(old, pages):
 
 
 def known():
-    return {(r["key"], r["page"]): int(r["track"]) for r in text.read_table(TRACKS)} if TRACKS.exists() else {}
+    return {(r["key"], r["page"], r["line"]): int(r["track"]) for r in text.read_table(TRACKS)} if TRACKS.exists() else {}
 
 
 def check():
     have = known()
-    missing = [r["key"] for r in voice.script(voice.ROOT) if (r["key"], r["page"]) not in have]
+    missing = [r["key"] for r in voice.script(voice.ROOT) if text.spoken(r) not in have]
     assert not missing, f"run voice_pack.py number: {missing[:5]}"
 
 
@@ -92,7 +92,7 @@ def pack(rom, out):
                     whole.frombytes(w.readframes(w.getnframes()))
             db = gain(whole)
             for r, clip in zip(rows, clips):
-                n = track[key, r["page"]]
+                n = track[text.spoken(r)]
                 (Path(tmp) / f"{n}.wav").symlink_to(clip)
                 tracks[str(n)] = {"file": f"{n}.wav", "gain": db}
         build(tmp, "Polished Crystal 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), out)
@@ -100,7 +100,7 @@ def pack(rom, out):
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["number"]:
-        table = numbers(known(), [(r["key"], r["page"]) for r in voice.script(voice.ROOT)])
+        table = numbers(known(), [text.spoken(r) for r in voice.script(voice.ROOT)])
         lines = [FIELDS] + [(str(n), *page) for page, n in sorted(table.items(), key=lambda t: t[1])]
         TRACKS.write_text("".join("\t".join(x) + "\n" for x in lines), encoding="utf-8")
     elif len(sys.argv) == 4 and sys.argv[1] == "pack":

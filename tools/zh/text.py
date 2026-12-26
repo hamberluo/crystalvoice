@@ -48,7 +48,7 @@ NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)"
 # one page of two lines
 DESCRIPTIONS = ("data/abilities/descriptions.asm:", "data/items/descriptions.asm:", "data/moves/descriptions.asm:")
 # trainers' names that are also words, which `check` cannot tell apart
-ALSO_WORDS = set("Will Hope Rose April Joy Grace Faith Max French Mark Rob Pat Al Day Red Blue Green Yellow Buck Ray Max Rex "
+ALSO_WORDS = set("Park Will Hope Rose April Joy Grace Faith Max French Mark Rob Pat Al Day Red Blue Green Yellow Buck Ray Max Rex "
                  "Bill Al Day Kay Jay Mei En Li Lance Olive Holly Heather Brooke Victor Grant Dale Hall Miller Smith Boy boy "
                  "Grunt Luna Dick Dean Sage Ginger Lily Iris Dent Rich Pierce Parker Carter Tucker Leaf Petrel Archer Piers "
                  "Spin Sue Fox Lung Lang Rod Jack Major Troy Cal Ivy Earl Joe Charles Doug Frank Harry Gail Bridget Misty "
@@ -451,14 +451,22 @@ def assemble(zh, end, glyphs, voices=None):
     return lines, size + len(ends)
 
 
+def spoken(row):
+    """What a track number stands for: the page and its words, as other words need another recording."""
+    return row["key"], row["page"], hashlib.sha1(row["say"].encode()).hexdigest()[:10]
+
+
 def tracks(root):
     """{text: {page: track}} of the pages that are recorded."""
     out = {}
     if not (root / "zh/voice/tracks.tsv").exists():
         return out
-    number = {(r["key"], r["page"]): int(r["track"]) for r in read_table(root / "zh/voice/tracks.tsv")}
+    number = {(r["key"], r["page"], r["line"]): int(r["track"]) for r in read_table(root / "zh/voice/tracks.tsv")}
     for r in read_table(root / "zh/voice/script.tsv"):
-        out.setdefault(r["key"], {})[int(r["page"])] = number[r["key"], r["page"]]
+        page = spoken(r)
+        if page not in number:
+            sys.exit(f"{r['key']}, page {r['page']}: no track says this line, run tools/zh/voice_pack.py number")
+        out.setdefault(r["key"], {})[int(r["page"])] = number[page]
     return out
 
 
@@ -478,6 +486,8 @@ def inject(root, glyphs):
         for t in reversed(parse(path, source)):
             row = rows.get(t.key)
             if not row or not row["zh"] or row["en_hash"] != t.hash:
+                if row and row["zh"]:
+                    print(f"left in English, the source changed: {t.key}", file=sys.stderr)
                 continue
             zh = finished(t, row, words)
             body, size = assemble(zh, t.end, glyphs, voices.get(t.key))

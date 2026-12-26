@@ -144,7 +144,7 @@ def test_names_are_terms_too(tree):
         assert ("Violet City is 桔梗市" in run(tree, "check").stdout) == found
 
 
-def test_changed_source_is_stale(tree):
+def test_changed_source_is_stale(tree, capsys):
     translate(tree, *GOOD)
     source = tree / "maps/A.asm"
     source.write_text(source.read_text(encoding="utf-8").replace("The end.", "The very end."), encoding="utf-8")
@@ -156,6 +156,7 @@ def test_changed_source_is_stale(tree):
     assert result.returncode != 0 and f"{KEYS[3]}: stale" in result.stdout
     changed, _ = text.inject(tree, font.Table("你好我是阿速，！。有得到了"))
     assert 'text "The very end."' in changed["maps/A.asm"]
+    assert f"source changed: {KEYS[3]}" in capsys.readouterr().err  # the build says so
     assert 'text "Got "' not in changed["maps/A.asm"]
 
 

@@ -1162,6 +1162,16 @@ ParseMusic:
 	ld hl, wChannel1Flags - wChannel1
 	add hl, bc
 	res SOUND_CHANNEL_ON, [hl]
+if DEF(ZH)
+	; a pack's song goes on when the game's ends
+	ld a, [wCurChannel]
+	and a ; CHAN1
+	jr nz, .clear_id
+	ld a, [wZhMusicOn]
+	and a
+	jr nz, .rest
+.clear_id
+endc
 	; clear music id & bank
 	ld hl, wChannel1MusicID - wChannel1
 	add hl, bc

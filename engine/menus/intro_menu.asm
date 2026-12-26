@@ -1320,6 +1320,14 @@ TitleScreenTimer:
 	jr z, .ok
 	ld de, 56 * 60
 .ok
+if DEF(ZH)
+	; a pack's opening song is about 87 seconds long
+	ld a, [wZhMusicOn]
+	and a
+	jr z, .no_pack
+	ld de, 86 * 60
+.no_pack
+endc
 	ld hl, wTitleScreenTimer
 	ld a, e
 	ld [hli], a

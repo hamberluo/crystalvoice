@@ -23,6 +23,11 @@ def test_high_banks(rom_zh):
         assert r.rom_byte(0xFF, 0x4000) == 0xA5
 
 
+def test_english_rom_is_built_from_the_sources(rom_en):
+    """Or the next test would look at an old one."""
+    assert subprocess.run(["make", "-q", rom_en.name], cwd=ROOT, capture_output=True).returncode == 0, "run make"
+
+
 def test_english_rom_unchanged(rom_en):
     # The title screen carries the year of the last commit, so the baseline holds for YEAR=2026 only.
     assert hashlib.sha1(rom_en.read_bytes()).hexdigest() == BASELINE, \

@@ -3,6 +3,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 M=$(cd "${MGBA:-../../../../libretro-mgba}" && pwd)
+grep -q GXA_GB_INDEX "$M/include/mgba/internal/gba/gxa.h" || {
+	echo "$M has no GXA for Game Boy games: set MGBA to a checkout with it (branch gxa-gb)" >&2
+	exit 1
+}
 DEFS=$(sed -n '/^DEFINES=(/,/^)/p' "$M/libretro-build/run_tests.sh" | grep -o '\-D[A-Za-z_0-9=]*' | sort -u | tr '\n' ' ')
 FLAGS="-O2 -w -DINLINE=inline -DCOLOR_16_BIT -DRESAMPLE_LIBRARY=2 -DM_PI=3.14159265358979323846 -DMGBA_STANDALONE
 -DPATH_MAX=1024 -fwrapv -D__LIBRETRO__ -DMINIMAL_CORE=2 -DM_CORE_GB -DM_CORE_GBA -DENABLE_VFS -DENABLE_VFS_FILE

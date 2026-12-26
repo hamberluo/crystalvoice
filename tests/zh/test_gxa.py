@@ -2,6 +2,7 @@
 import re
 
 import pytest
+import text
 import voice
 import voice_pack
 from conftest import DATA, ROOT
@@ -121,6 +122,18 @@ def test_the_title_plays_the_packs_music(packed):
         assert not r.gxa(MUSIC_STATE) & PLAYING
 
 
+@pytest.mark.parametrize("pack, seconds", [("music", 86), ("voice", 74)])
+def test_the_title_waits_for_the_packs_song(packed, pack, seconds):
+    with Runner(packed(pack)) as r:
+        r.wait(600)
+        r.press("start")
+        r.wait(60)
+        low, high = r.read("wTitleScreenTimer", 2)
+        assert abs((high * 256 + low + 60) / 59.73 - seconds) < 2
+        r.wait(4600)  # the game's song has ended at 73 s, the pack's has not
+        assert r.gxa(MUSIC_STATE) & PLAYING == (pack == "music")
+
+
 def play(t, kind, number):
     t.script(command(f"play{kind}"), number, END)
     t.r.press("a")
@@ -170,4 +183,4 @@ def test_every_recorded_page_has_its_cue():
     code = "".join(re.findall(r"\$(4c, \$[89a-f]., \$[89a-f].)", asm)).replace(", $", "")
     found = [((int(code[i + 2:i + 4], 16) & 0x7F) << 7) | int(code[i + 4:i + 6], 16) & 0x7F for i in range(0, len(code), 6)]
     track = voice_pack.known()
-    assert sorted(found) == sorted(track[r["key"], r["page"]] for r in voice.script(ROOT))
+    assert sorted(found) == sorted(track[text.spoken(r)] for r in voice.script(ROOT))

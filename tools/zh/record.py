@@ -87,6 +87,15 @@ def ask(voice_id, sent, key):
         return json.load(r)
 
 
+def answer(file, ask):
+    """What was paid for goes to disk before anything can reject it, and is not asked for again."""
+    if not file.exists():
+        got = json.dumps(ask())
+        file.with_suffix(".part").write_text(got)
+        file.with_suffix(".part").rename(file)
+    return json.loads(file.read_text())
+
+
 def main():
     limit, only = int(sys.argv[1]), re.compile(sys.argv[2] if len(sys.argv) > 2 else "")
     key = (Path.home() / ".config/elevenlabs/key").read_text().strip()
@@ -109,16 +118,18 @@ def main():
         done = OUT / "takes" / f"{take}.json"
         if done.exists() and take not in redo:
             return "kept"
+        raw = OUT / "takes" / f"{take}.raw.json"
+        price = 0 if raw.exists() else len(sent)
         with lock:
-            if spent[0] + len(sent) > limit:
+            if spent[0] + price > limit:
                 return "over the limit"
-            spent[0] += len(sent)
+            spent[0] += price
             spent_file.write_text(str(spent[0]))
         try:
-            r = ask(voice_id, sent, key)
+            r = answer(raw, lambda: ask(voice_id, sent, key))
         except urllib.error.HTTPError as e:
             with lock:
-                spent[0] -= len(sent)
+                spent[0] -= price
                 spent_file.write_text(str(spent[0]))
             return f"HTTP {e.code} {e.read()[:200]}"
         except OSError as e:
@@ -126,13 +137,14 @@ def main():
         samples = array.array("h", base64.b64decode(r["audio_base64"]))
         times = r["alignment"]
         if "".join(times["characters"]) != sent:
-            return f"times of other words: {take}"
+            return f"times of other words, delete {raw} to record it again"
         ends = cuts(samples, times["character_start_times_seconds"], times["character_end_times_seconds"], spans, sent)
         for n, (a, b) in enumerate(zip(ends, ends[1:])):
             write(OUT / "takes" / f"{take}_{n}.wav", samples[a:b])
         done.write_text(json.dumps({"sent": sent, "pages": [sent[a:b] for a, b in spans],
                                     "starts": times["character_start_times_seconds"],
                                     "ends": times["character_end_times_seconds"]}, ensure_ascii=False))
+        raw.unlink()
         with lock:
             if take in redo:
                 redo.discard(take)

@@ -1,5 +1,6 @@
 from array import array
 
+import pytest
 import record
 
 
@@ -15,3 +16,20 @@ def test_the_cut_is_in_the_pause_even_if_the_times_are_late():
     samples = array("h", loud + quiet + loud[:2400] + shut + loud)
     first, cut, last = record.cuts(samples, [0.2, 0.6, 0.75], [0.5, 0.75, 1.2], [(0, 2), (2, 3)], "好。来")
     assert (first, last) == (0, len(samples)) and 12000 < cut < 16800
+
+
+def test_what_was_paid_for_is_kept(tmp_path):
+    file, asked = tmp_path / "take.raw.json", []
+
+    def ask():
+        asked.append(1)
+        return {"audio_base64": "AA=="}
+
+    assert record.answer(file, ask) == record.answer(file, ask) == {"audio_base64": "AA=="}
+    assert len(asked) == 1 and file.exists()
+
+    def broken():
+        raise OSError("lost")
+    with pytest.raises(OSError):
+        record.answer(tmp_path / "other.raw.json", broken)
+    assert not (tmp_path / "other.raw.json").exists()
