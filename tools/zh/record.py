@@ -152,7 +152,7 @@ def main():
         return "recorded"
 
     count = {}
-    with cf.ThreadPoolExecutor(4) as pool:
+    with cf.ThreadPoolExecutor(8) as pool:
         for result in pool.map(one, jobs.items()):
             count[result] = count.get(result, 0) + 1
     print(count, "sent so far:", spent[0])

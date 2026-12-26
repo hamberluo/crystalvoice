@@ -2,6 +2,7 @@
 
 voices.tsv  each speaker's name in the text and usual tone
 cast.tsv    who speaks which texts, by file and label (regular expressions; the first match counts)
+people.tsv  who speaks each text that cast.tsv leaves out, from a page on; "-" for nobody, and why
 acting.tsv  the tone from a page on, and what is said where it differs from what is shown
 
 usage: voice.py build | count
@@ -26,6 +27,7 @@ def spoken(page):
     """What to say for a page, "" if there is nothing, None if it holds something known only in the game."""
     s = re.sub(r"\{(BR|CONT|PAUSE)\}", "", page)
     s = re.sub(r"\{LV\}(\d+)", r"\1级", s)
+    s = re.sub(r"¥([\d,]+)", lambda m: m[1].replace(",", "") + "元", s)
     s = s.replace("喂，{PLAYER}吗", "喂，是你吗").replace("，{PLAYER}你", "，你")
     s = re.sub(r"^\{PLAYER\}[，！？。]?", "", s)
     s = re.sub(r"，\{PLAYER\}(?=[，！？。…])", "", s)
@@ -38,9 +40,10 @@ def spoken(page):
     return s if re.search(r"[\u4e00-\u9fffA-Za-z]", s) else ""
 
 
-def pages(zh, speaker, names):
-    """(number, speaker, text) of every page; a name in front of one changes the speaker from there."""
+def pages(zh, speaker, names, turns=None):
+    """(number, speaker, text) of every page; a name in front of one changes the speaker from there, as turns do."""
     for n, page in enumerate(zh.split("{PARA}"), 1):
+        speaker = (turns or {}).get(str(n), speaker)
         m = PREFIX.match(page)
         if m and m[1] in names:
             speaker, page = names[m[1]], page[m.end():]
@@ -55,21 +58,25 @@ def tables(root):
 
 def script(root):
     voices = text.read_table(root / "zh/voice/voices.tsv")
-    names = {r["zh"]: r["speaker"] for r in voices} | {"奶奶": None, "{RIVAL}": "silver"}
+    names = {r["zh"]: r["speaker"] for r in voices} | {"{RIVAL}": "silver"}
     tone = {r["speaker"]: r["tag"] for r in voices}
     cast = [(r["speaker"], re.compile(r["file"]), re.compile(r["label"])) for r in text.read_table(root / "zh/voice/cast.tsv")]
     acting = {(r["key"], r["page"]): r for r in text.read_table(root / "zh/voice/acting.tsv")}
-    left, used, rows = set(acting), set(), []
+    people = {}
+    for r in text.read_table(root / "zh/voice/people.tsv"):
+        people.setdefault(r["key"], {})[r["page"]] = None if r["speaker"] == "-" else r["speaker"]
+    left, used, rows = set(acting) | {(key, "1") for key in people}, set(), []
     for path in tables(root):
         for row in text.read_table(path):
             key = row["key"]
             label = key.split(":", 1)[-1]
             who = next((i for i, (_, f, l) in enumerate(cast) if f.fullmatch(path.stem) and l.search(label)), None)
-            if who is None or SILENT.search(key):
+            if SILENT.search(key) or who is None and key not in people:
                 continue
             used.add(who)
             tag, last = "", None
-            for n, speaker, page in pages(row["zh"], cast[who][0], names):
+            left.discard((key, "1"))
+            for n, speaker, page in pages(row["zh"], None if who is None else cast[who][0], names, people.get(key)):
                 act = acting.get((key, str(n)), {})
                 left.discard((key, str(n)))
                 if speaker != last:

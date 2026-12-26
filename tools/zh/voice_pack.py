@@ -37,6 +37,7 @@ def numbers(old, pages):
         if page not in out:
             out[page] = after
             after += 1
+    assert after <= 0x4000, "a page's cue has 14 bits for its track"
     return out
 
 
