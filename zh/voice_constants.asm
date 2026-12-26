@@ -8,6 +8,7 @@ DEF rGXAHIGH EQU $ff62 ; writing it stores both bytes
 DEF GXA_HANDSHAKE EQU $04
 DEF GXA_GAMEVOL EQU $0a
 DEF GXA_HAS EQU $0e
+DEF GXA_PACKVER EQU $50 ; 16 bytes: the version of the pack HAS found
 DEF GXA_MUSIC EQU $60
 DEF GXA_CHANNEL0 EQU $10 ; music
 DEF GXA_CHANNEL1 EQU $20 ; voice
@@ -53,6 +54,8 @@ MACRO gxa_has
 	xor a
 .got\@
 ENDM
+
+DEF ZH_FIRST_VOICE EQU 1000 ; FIRST in tools/zh/voice_pack.py
 
 DEF ZH_VOICE EQU $4c ; in a text: say the track of the next two bytes. After the last glyph's first byte.
 ; Track 0: the sentence goes on, so the page turns by itself when it has been said

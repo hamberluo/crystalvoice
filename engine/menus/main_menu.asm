@@ -11,8 +11,16 @@ MainMenu:
 	call MainMenu_PrintCurrentTimeAndDay
 	ld hl, .MenuDataHeader
 	call LoadMenuHeader
+if DEF(ZH)
+	farcall ZhShowVersions
+endc
 	call MainMenuJoypadLoop
 	call CloseWindow
+if DEF(ZH)
+	push af
+	farcall ZhHideVersions
+	pop af
+endc
 	ret c
 	ld a, '<BLACK>'
 	call FillTileMap

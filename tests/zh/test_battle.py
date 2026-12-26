@@ -307,6 +307,7 @@ def test_a_hit_leaves_our_name_alone(battle, ours, foe, move):
     battle.wild(foe, 7)
     menu(r)
     r.write("wEnemyMonMoves", [move, 0, 0, 0])
+    r.write("wCurEnemyMove", [move])  # it has chosen already
     r.press("a")
     r.wait(61)
     r.press("a")

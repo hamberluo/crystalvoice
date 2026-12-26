@@ -96,3 +96,111 @@ endr
 	ld d, a
 .done
 	reti
+
+ZhShowVersions::
+; In the main menu, white on black: the translation's version, and that of the voice pack if there is one.
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	ldh [hBGMapMode], a ; until the letters and their colors go at once
+	ld hl, .Palette
+	ld de, wBGPals1 palette 1
+	ld bc, 1 palettes
+	ld a, BANK(.Palette)
+	call FarCopyBytesToColorWRAM
+	call SetDefaultBGPAndOBP
+	call DelayFrame
+	hlcoord 7, 10
+	lb bc, 4, 13
+	call ClearBox
+	ld a, 1
+	call ZhVersionsAttributes
+	call .Place
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
+	call SafeCopyTilemapAtOnce
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+.Palette:
+	RGB 00, 00, 00
+	RGB 00, 00, 00
+	RGB 31, 31, 31
+	RGB 31, 31, 31
+
+.Place:
+	hlcoord 7, 11
+	ld de, .Translation
+	rst PlaceString
+	hlcoord 13, 11
+	ld de, .Version
+	rst PlaceString
+
+	ld de, ZH_FIRST_VOICE
+	di
+	gxa_has
+	jr z, .done
+	ld hl, wStringBuffer1
+	ld c, GXA_PACKVER
+.loop
+	ld a, c
+	ldh [rGXAINDEX], a
+	ldh a, [rGXALOW]
+	call .Character
+	jr nc, .end
+	ldh a, [rGXAHIGH]
+	call .Character
+	jr nc, .end
+	inc c
+	inc c
+	ld a, c
+	cp GXA_PACKVER + 16
+	jr nz, .loop
+.end
+	ei
+	ld [hl], '@'
+	hlcoord 7, 13
+	ld de, .Voices
+	rst PlaceString
+	hlcoord 13, 13
+	ld de, wStringBuffer1
+	rst PlaceString
+	ret
+
+.done
+	reti
+
+.Character:
+; Add the ASCII digit or point a to hl; nc if it is neither.
+	sub $30
+	cp 10
+	jr c, .digit
+	cp LOW($2e - $30)
+	ld a, '.' - '0'
+	jr z, .digit
+	and a
+	ret
+.digit
+	add '0'
+	ld [hli], a
+	scf
+	ret
+
+.Translation: db "Translation@"
+.Voices: db "Voice Pack@"
+.Version: rawchar "{ZH_VERSION}@"
+
+ZhHideVersions::
+	hlcoord 7, 10
+	lb bc, 4, 13
+	ld a, '<BLACK>'
+	call FillBoxWithByte
+	xor a
+	call ZhVersionsAttributes
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
+	jmp SafeCopyTilemapAtOnce
+
+ZhVersionsAttributes:
+	hlcoord 7, 10, wAttrmap
+	lb bc, 4, 13
+	jmp FillBoxWithByte

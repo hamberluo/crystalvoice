@@ -1,5 +1,7 @@
 """Voices and music from packs, played by the core GoGBA ships."""
+import json
 import re
+import zipfile
 
 import pytest
 import text
@@ -9,6 +11,7 @@ from conftest import DATA, ROOT
 from gbrun import Runner
 from oracle import DONE, assert_text, encode
 from talk import END, Talk, command
+from test_menus import main_menu
 
 GAMEVOL, MUSIC_TRACK, MUSIC_STATE, VOICE_TRACK, VOICE_STATE = 0x0A, 0x10, 0x18, 0x20, 0x28
 POS = 0x1C  # low half
@@ -169,6 +172,38 @@ def test_the_cue_shows_nothing(packed, packs):
     t.close()
     say(t, cue(SHORT) + encode("你好，世界"), 90)
     assert t.r.image().crop((0, 96, 160, 144)).tobytes() == plain.crop((0, 96, 160, 144)).tobytes()
+
+
+@pytest.mark.parametrize("save", [None, DATA / "en-3.3.0.sav"])
+@pytest.mark.parametrize("version, shown", [(None, ""), ("1.10.2", "1.10.2"), ("2.0 beta", "2.0")])
+def test_the_main_menu_shows_the_versions(packed, tmp_path, save, version, shown):
+    if version:
+        with zipfile.ZipFile(tmp_path / "x.0.gxa", "w") as z:
+            z.writestr("manifest.json", json.dumps({"spec": 1, "title": "voice", "version": version, "tracks": {"1000": {"file": "a.ogg"}},
+                                                    "match": [{"code": "PKPC", "title": "PKPCRYSTAL"}]}))
+            z.writestr("a.ogg", zipfile.ZipFile(DATA / "voice.gxa").read("a.ogg"))
+    with Runner(packed(), save) as r:
+        main_menu(r)
+        assert_text(r, 7, 11, "中文版", 5, white=True)
+        assert_text(r, 7, 13, "语音包" if version else "", 5, white=True)
+        assert_text(r, 13, 11, voice_pack.ZH_VERSION, 7, white=True)
+        assert_text(r, 13, 13, shown, 7, white=True)
+
+
+def test_the_versions_appear_and_go_without_a_flash(packed):
+    with Runner(packed("voice"), DATA / "en-3.3.0.sav") as r:
+        main_menu(r)
+        r.press("down", 2)
+        for button in "a", "b":  # into the options and back
+            r.hold(button)
+            for frame in range(200):
+                r.wait(1)
+                if frame == 4:
+                    r.hold()
+                screen = r.image().convert("L")
+                if screen.crop((0, 72, 40, 104)).getextrema() == (0, 0):  # beside them, the menu's black
+                    assert sum(screen.crop((56, 72, 160, 104)).histogram()[128:]) < 1000, (button, frame)
+        assert_text(r, 7, 11, "中文版", 5, white=True)
 
 
 def test_the_title_plays_the_packs_music(packed):

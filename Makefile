@@ -79,7 +79,7 @@ endif
 # Run by the zh target inside build/zh
 ifeq ($(filter zh-rom,$(MAKECMDGOALS)),zh-rom)
 MODIFIERS := $(MODIFIERS)-zh
-RGBASMFLAGS += -DZH
+RGBASMFLAGS += -DZH -DZH_VERSION=$(ZH_VERSION)
 LAYOUT := zh/layout.link
 BANKS := 256
 endif
