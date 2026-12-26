@@ -55,7 +55,28 @@ static uint8_t printer_write_sc(struct GBSIODriver *d, uint8_t v) {
 	return v;
 }
 
-static void run(int frames) { while (frames-- > 0) retro_run(); }
+// Fast-forward as GoGBA does it: the game's music keeps 1x in a lane of its own, apart from the pack's.
+static int speed = 1;
+static int lane_frames, lane_loud;
+
+static void run(int frames) {
+	static int due;
+	while (frames-- > 0) {
+		retro_run();
+		if (speed == 1 || ++due < speed) continue;
+		due = 0;
+		retro_bgm_run(1);
+		int16_t lane[2048 * 2];
+		size_t n = RealtimeBgmRead(realtimeBgm, lane, 2048);
+		int low = INT16_MAX, high = INT16_MIN;
+		for (size_t i = 0; i < n; i++) {
+			if (lane[i * 2] < low) low = lane[i * 2];
+			if (lane[i * 2] > high) high = lane[i * 2];
+		}
+		lane_frames++;
+		lane_loud += high - low > 500;
+	}
+}
 
 static void reply(const void *data, size_t n) {
 	const uint8_t *p = data;
@@ -161,6 +182,15 @@ int main(int argc, char **argv) {
 			reply(&v, 1);
 		} else if (!strcmp(cmd, "gxa")) {   // a register of the external audio
 			uint16_t v = GXARead16(gb->gxa, atoi(arg[1]));
+			reply(&v, 2);
+		} else if (!strcmp(cmd, "speed")) {
+			speed = atoi(arg[1]);
+			if (speed < 1 || !realtimeBgm) { fprintf(stderr, "no speed %d\n", speed); return 1; }
+			retro_bgm_set_speed(speed, true);
+			reply(NULL, 0);
+		} else if (!strcmp(cmd, "lane")) {   // in how many percent of its frames the game's own music sounded since the last time
+			uint16_t v = lane_frames ? 100 * lane_loud / lane_frames : 0;
+			lane_frames = lane_loud = 0;
 			reply(&v, 2);
 		} else if (!strcmp(cmd, "save")) {
 			reply(retro_get_memory_data(RETRO_MEMORY_SAVE_RAM), retro_get_memory_size(RETRO_MEMORY_SAVE_RAM));

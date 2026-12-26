@@ -78,6 +78,13 @@ MusicOff:
 if DEF(ZH)
 ZhUpdateMusic::
 ; Every VBlank: let a pack play the song if one has it, with its number as the track. See zh/voice.asm.
+	call .update
+; For the engine: in fast-forward GoGBA runs it on a copy of the RAM, renewed when a channel's song changes.
+	ld a, [wZhMusicOn]
+	ld [wChannel1MusicID + 1], a
+	ret
+
+.update
 	ld a, [wZhVoice]
 	and a
 	jr z, .no_voice
@@ -232,7 +239,7 @@ if DEF(ZH)
 	ld a, [wCurChannel]
 	cp CHAN5
 	jr nc, .own_music
-	ld a, [wZhMusicOn]
+	ld a, [wChannel1MusicID + 1]
 	and a
 	jr nz, .restnote
 .own_music
@@ -453,6 +460,11 @@ UpdateChannels:
 	; mute ch3
 	xor a
 	ldh [rAUD3LEVEL], a
+if DEF(ZH)
+	; fast-forward's copy may be from before _InitSound, and a pack's song loads it no waveform
+	ld a, $80
+	ldh [rAUD3ENA], a
+endc
 	ret
 
 .ch3_noise_sampling
@@ -1167,7 +1179,7 @@ if DEF(ZH)
 	ld a, [wCurChannel]
 	and a ; CHAN1
 	jr nz, .clear_id
-	ld a, [wZhMusicOn]
+	ld a, [wChannel1MusicID + 1]
 	and a
 	jr nz, .rest
 .clear_id

@@ -256,6 +256,29 @@ def test_the_games_own_music_goes_on_without_a_pack_for_it(packed):
         assert not r.gxa(MUSIC_STATE) & PLAYING and heard - {0}
 
 
+@pytest.mark.parametrize("pack", ["music", "voice"])
+@pytest.mark.parametrize("since", [0, 120, 2400])  # before the RAM is cleared, before the song and during it
+def test_fast_forward_plays_what_1x_does(packed, pack, since):
+    """The core's 1x lane runs the sound engine on a copy of the RAM: the pack's song alone, then the game's own."""
+    with Runner(packed(pack), DATA / "en-3.3.0.sav") as r:
+        r.wait(since)
+        r.speed(4)
+        r.wait(600)
+        r.press("start")
+        r.wait(200)
+        r.press("start")
+        r.wait(400)
+        r.lane()
+        r.wait(400)  # the main menu
+        assert (r.gxa(MUSIC_STATE) & PLAYING, r.lane() > 50) == ((1, False) if pack == "music" else (0, True))
+        for _ in range(3):
+            r.press("a")
+            r.wait(200)
+        r.lane()
+        r.wait(600)  # in the save
+        assert r.lane() > 90 and not r.gxa(MUSIC_STATE) & PLAYING
+
+
 def test_every_recorded_page_has_its_cue():
     asm = (ROOT / "build/zh/zh/zh_text.asm").read_text(encoding="utf-8")
     code = "".join(re.findall(r"\$(4c, \$[89a-f]., \$[89a-f].)", asm)).replace(", $", "")

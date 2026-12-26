@@ -101,6 +101,14 @@ class Runner:
         """A register of the external audio (../gba-gxa/SPEC.md)."""
         return int.from_bytes(self._do("gxa", register), "little")
 
+    def speed(self, times):
+        """Fast-forward with the music kept at 1x."""
+        self._do("speed", times)
+
+    def lane(self):
+        """For how many percent of fast-forward since the last call the game's own music sounded."""
+        return int.from_bytes(self._do("lane"), "little")
+
     def printed(self):
         """Connects a printer; the paper so far."""
         raw = self._do("printer")

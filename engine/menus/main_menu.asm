@@ -39,14 +39,18 @@ MainMenu:
 	db "New Game@"
 	db "New Game+@"
 	db "Options@"
+if !DEF(ZH)
 	db "Music Player@"
+endc
 
 .Jumptable:
 	dw MainMenu_Continue
 	dw MainMenu_NewGame
 	dw MainMenu_NewGamePlus
 	dw MainMenu_Options
+if !DEF(ZH)
 	dw MainMenu_MusicPlayer
+endc
 
 	const_def
 	const MAINMENU_ITEM_CONTINUE      ; 0
@@ -57,25 +61,31 @@ MainMenu:
 
 MainMenuItems:
 ; MAINMENU_MENU_NEW_GAME
-	db 3
+	db 3 - DEF(ZH)
 	db MAINMENU_ITEM_NEW_GAME
 	db MAINMENU_ITEM_OPTION
+if !DEF(ZH)
 	db MAINMENU_ITEM_MUSIC_PLAYER
+endc
 	db -1
 ; MAINMENU_MENU_CONTINUE
-	db 4
+	db 4 - DEF(ZH)
 	db MAINMENU_ITEM_CONTINUE
 	db MAINMENU_ITEM_NEW_GAME
 	db MAINMENU_ITEM_OPTION
+if !DEF(ZH)
 	db MAINMENU_ITEM_MUSIC_PLAYER
+endc
 	db -1
 ; MAINMENU_MENU_NEW_GAME_PLUS
-	db 5
+	db 5 - DEF(ZH)
 	db MAINMENU_ITEM_CONTINUE
 	db MAINMENU_ITEM_NEW_GAME
 	db MAINMENU_ITEM_NEW_GAME_PLUS
 	db MAINMENU_ITEM_OPTION
+if !DEF(ZH)
 	db MAINMENU_ITEM_MUSIC_PLAYER
+endc
 	db -1
 
 	const_def
@@ -218,5 +228,7 @@ MainMenu_Options:
 MainMenu_Continue:
 	farjp Continue
 
+if !DEF(ZH)
 MainMenu_MusicPlayer:
 	farjp MusicPlayer
+endc

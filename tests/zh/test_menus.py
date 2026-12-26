@@ -52,7 +52,7 @@ def main_menu(r):
 
 def test_main_menu(saved):
     main_menu(saved)
-    assert_text(saved, 2, 2, "继续游戏\n新的游戏\n设置\n音乐播放器", 14)
+    assert_text(saved, 2, 2, "继续游戏\n新的游戏\n设置", 14)
     assert [d for d in DAYS if same(saved, 1, 16, d, 6)]
     assert [t for t in ("早上", "白天", "傍晚", "夜晚") if same(saved, 7, 16, t, 3)]
     assert len({tile(saved, x, 14) for x in range(1, 19)}) == 1, "the box's top"
@@ -88,7 +88,7 @@ def test_options(saved):
     saved.press("b")
     saved.wait(150)
     assert saved.read("wZhBank1")[0] == 0
-    assert_text(saved, 2, 2, "继续游戏\n新的游戏\n设置\n音乐播放器", 14)
+    assert_text(saved, 2, 2, "继续游戏\n新的游戏\n设置", 14)
 
 
 def test_save_info(saved):
@@ -119,7 +119,7 @@ def test_clock(new):
     """The rules, and setting the clock."""
     r = new
     main_menu(r)
-    assert_text(r, 2, 2, "新的游戏\n设置\n音乐播放器", 14)
+    assert_text(r, 2, 2, "新的游戏\n设置", 14)
     r.press("a")
     r.wait(60)
     until(r, lambda: same(r, 2, 1, "性格", 8), "a")

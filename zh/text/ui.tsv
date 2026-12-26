@@ -6,7 +6,6 @@ engine/menus/main_menu.asm	Continue@	继续游戏@
 engine/menus/main_menu.asm	New Game@	新的游戏@	
 engine/menus/main_menu.asm	New Game+@	新的游戏+@	
 engine/menus/main_menu.asm	Options@	设置@	
-engine/menus/main_menu.asm	Music Player@	音乐播放器@	
 engine/menus/main_menu.asm	Time not set@	时间未设定@	
 engine/menus/scrolling_menu.asm	Cancel@	取消@	
 engine/menus/options_menu_shared.asm	Done@	完成@	
