@@ -863,7 +863,7 @@ def test_print_the_diploma(talk):
     talk.special("PrintDiploma")
     until(r, lambda: r.printed().height == 288, tries=200)
     paper = r.printed()
-    for x, y, line in ((2, 5, "玩家"), (2, 8, "你已经完成了"), (2, 10, "全国图鉴！"), (3, 33, "游戏时间")):
+    for x, y, line in ((2, 5, "玩家"), (2, 8, "你已经完成了"), (2, 10, "全国图鉴！"), (2, 19, "抛光水晶"), (3, 33, "游戏时间")):
         cols = -(-len(line) * 3 // 2)
         ink = paper.crop((x * 8, y * 8 - 8, (x + cols) * 8, y * 8 + 8)).point(lambda v: 255 * (v < 100), "1")
         assert ImageChops.logical_xor(ink, render(line, cols)).getbbox() is None, line

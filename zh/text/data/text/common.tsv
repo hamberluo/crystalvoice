@@ -436,14 +436,14 @@ data/text/common.asm:_MailboxFullText#1	5d0c121c0d	Your PC's Mailbox{BR}is full.
 data/text/common.asm:_MailSentToPCText#1	08cfc63799	The Mail was sent{BR}to your PC.	邮件被送到了电脑里。	
 data/text/common.asm:_PokemonNotEnoughHPText#1	9fb820efb2	Not enough HP!	HP不够！	
 data/text/common.asm:_MayRegisterItemText#1	e7b4144273	An item in your{BR}Bag may be{PARA}registered for use{BR}on Select Button.	包包里的道具可以登录在Select键上，方便使用。	
-data/text/common.asm:_InitialOptionsText#1	bc4dd740e1	Please choose how{BR}you want to play{CONT}Polished Crystal.	请选择Polished Crystal的游玩方式。	
+data/text/common.asm:_InitialOptionsText#1	bc4dd740e1	Please choose how{BR}you want to play{CONT}Polished Crystal.	请选择抛光水晶的游玩方式。	
 data/text/common.asm:_ElmText1#1	651d4e6eb7	Hello! Sorry to{BR}keep you waiting!{PARA}Welcome to the{BR}world of #mon!{PARA}My name is Elm.{PARA}People call me the{BR}#mon Prof.	你好！让你久等了！{PARA}欢迎来到宝可梦的世界！{PARA}我叫空木。{PARA}大家都叫我宝可梦博士。	
 data/text/common.asm:_ElmText2#1	7cc4b9d177	This world is in-{BR}habited by crea-{CONT}tures that we call{CONT}#mon.@	这个世界上，生活着我们称为宝可梦的生物。@	
 data/text/common.asm:_ElmText4#1	f76ba0ce74	People and #mon{BR}live together by{PARA}supporting each{BR}other.{PARA}Some people play{BR}with #mon, some{CONT}battle with them.	人和宝可梦互相帮助，一起生活。{PARA}有人跟宝可梦一起玩耍，也有人用宝可梦来对战。	
 data/text/common.asm:_ElmText5#1	47c8c51421	But we don't know{BR}everything about{CONT}#mon yet.{PARA}There are still{BR}many mysteries to{CONT}solve.{PARA}That's why I study{BR}#mon every day.	可是，关于宝可梦，我们还有许多不了解的事。{PARA}还有数不清的谜等着我们去解开。{PARA}所以，我每天都在研究宝可梦。	
 data/text/common.asm:_ElmText6#1	8de2d23d60	Please tell me{BR}your name.	请告诉我你的名字。	
 data/text/common.asm:_ElmText7#1	548a96556c	{PLAYER}, are you{BR}ready?{PARA}Your very own{BR}#mon story is{CONT}about to unfold.{PARA}You'll face fun{BR}times and tough{CONT}challenges.{PARA}A world of dreams{BR}and adventures{PARA}with #mon{BR}awaits! Let's go!{PARA}I'll be seeing you{BR}later!	{PLAYER}，准备好了吗？{PARA}属于你自己的宝可梦故事，就要开始了。{PARA}等着你的，有快乐的时光，也有艰难的考验。{PARA}充满梦想和冒险的宝可梦世界在等着你！出发吧！{PARA}回头见！	
-data/text/common.asm:_WarnVBAText#1	7a703fb475	Warning!{PARA}This Game Boy{BR}emulator has bugs{PARA}that may crash{BR}Polished Crystal.{PARA}Please use a more{BR}accurate emulator,{PARA}such as BGB, mGBA,{BR}or Gambatte.	警告！{PARA}这个Game Boy模拟器有缺陷，{PARA}可能会让Polished Crystal死机。{PARA}请使用更准确的模拟器，{PARA}例如BGB、mGBA或Gambatte。	
+data/text/common.asm:_WarnVBAText#1	7a703fb475	Warning!{PARA}This Game Boy{BR}emulator has bugs{PARA}that may crash{BR}Polished Crystal.{PARA}Please use a more{BR}accurate emulator,{PARA}such as BGB, mGBA,{BR}or Gambatte.	警告！{PARA}这个Game Boy模拟器有缺陷，{PARA}可能会让抛光水晶死机。{PARA}请使用更准确的模拟器，{PARA}例如BGB、mGBA或Gambatte。	
 data/text/common.asm:_WarnVBAText#2	6581a42b21	Emulator test{BR}failed.	模拟器测试未通过。	
 data/text/common.asm:_ClockTimeMayBeWrongText#1	0f626cac06	The clock's time{BR}may be wrong.{PARA}Please reset the{BR}time.	时钟的时间可能不对。{PARA}请重新设定时间。	
 data/text/common.asm:_ClockSetWithControlPadText#1	66214cc26f	Set with the{BR}Control Pad.{PARA}Confirm: A Button{BR}Cancel:  B Button	用方向键来设定。{PARA}A键：确定{BR}B键：取消	break: a list

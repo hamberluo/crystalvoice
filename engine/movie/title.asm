@@ -63,10 +63,17 @@ _TitleScreen:
 	rst ByteFill
 
 ; 'POLISHED CRYSTAL'
+if DEF(ZH)
+	hlbgcoord 6, 9
+	lb bc, 2, 8
+	ld a, 1
+	call DrawTitleBGBox
+else
 	hlbgcoord 5, 9
 	ld bc, 11
 	ld a, 1
 	rst ByteFill
+endc
 
 ; Suicune and Unown gfx
 	hlbgcoord 1, 11
@@ -93,6 +100,11 @@ _TitleScreen:
 	ld hl, TitleVersionGFX
 	ld de, vTiles2
 	call Decompress
+if DEF(ZH)
+	ld hl, TitleNameGFX
+	ld de, vTiles2 tile $14
+	call Decompress
+endc
 
 ; Decompress background crystal
 	ld hl, TitleCrystalGFX
@@ -110,6 +122,17 @@ _TitleScreen:
 	lb bc, 7, 18
 	lb de, $80, 18
 	call DrawTitleGraphic
+if DEF(ZH)
+; The game's name, two tiles high, in place of the logo's
+	hlcoord 5, 9
+	ld bc, 11
+	ld a, ' '
+	rst ByteFill
+	hlcoord 6, 9
+	lb bc, 2, 8
+	lb de, $14, 8
+	call DrawTitleGraphic
+endc
 
 ; Draw copyright text
 	hlbgcoord 0, 0, vBGMap1
@@ -392,6 +415,11 @@ INCBIN "gfx/title/logo.2bpp.lzp"
 
 TitleVersionGFX:
 INCBIN "gfx/title/version.2bpp.lzp"
+
+if DEF(ZH)
+TitleNameGFX:
+INCBIN "gfx/title/name_zh.2bpp.lzp"
+endc
 
 TitleCrystalGFX:
 INCBIN "gfx/title/crystal.2bpp.lzp"

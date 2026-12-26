@@ -87,8 +87,12 @@ else
 endc
 
 .PolishedCrystal:
+if DEF(ZH)
+	db "Polished Crystal@"
+else
 	text "Polished Crystal"
 	done
+endc
 
 DiplomaGFX:
 INCBIN "gfx/diploma/diploma.2bpp.lzp"
