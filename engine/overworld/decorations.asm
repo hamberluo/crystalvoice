@@ -24,7 +24,7 @@ _PlayerDecorationMenu:
 	jr c, .exit_menu
 if DEF(ZH)
 	; the pool cannot hold this menu and the next; coming back draws it again
-	call ClearMenuBoxInterior
+	farcall ZhPutMenuAway
 endc
 	ld a, [wMenuSelection]
 	ld hl, .category_pointers
@@ -448,7 +448,7 @@ DecorationMenuFunction:
 
 DoDecorationAction2:
 if DEF(ZH)
-	call ClearMenuBoxInterior
+	farcall ZhPutMenuAway
 endc
 	ld a, [wMenuSelection]
 	call GetDecorationData

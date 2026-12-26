@@ -26,7 +26,7 @@ WON = re.compile(r"(?<=赢得)了(?=[我深大对])")  # "le": has won; elsewher
 def spoken(page):
     """What to say for a page, "" if there is nothing, None if it holds something known only in the game."""
     s = re.sub(r"\{(BR|CONT|PAUSE)\}", "", page)
-    s = re.sub(r"\{LV\}(\d+)", r"\1级", s)
+    s = re.sub(r"Lv(\d+)", r"\1级", s)
     s = re.sub(r"¥([\d,]+)", lambda m: m[1].replace(",", "") + "元", s)
     s = s.replace("喂，{PLAYER}吗", "喂，是你吗").replace("，{PLAYER}你", "，你")
     s = re.sub(r"^\{PLAYER\}[，！？。]?", "", s)

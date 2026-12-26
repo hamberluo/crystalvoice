@@ -66,6 +66,34 @@ def test_main_menu(saved):
     assert saved.image().crop(top).tobytes() == before.crop(top).tobytes()
 
 
+def test_saving_puts_the_menu_away(rom_zh):
+    """It is back when refused, never as an empty box."""
+    SAVE, BOX, ITEMS = 4, (80, 0, 160, 8), (100, 8, 152, 88)
+    with Talk(rom_zh).r as r:
+        r.press("start")
+        r.wait(60)
+        r.press("down", r.read("wMenuItemsList", 9)[1:].index(SAVE))
+        r.wait(20)
+        box, items = r.image().crop(BOX).tobytes(), r.image().crop(ITEMS).tobytes()
+        r.press("a")
+        r.wait(100)
+        assert_text(r, 1, 14, "要记录游戏吗？", 17)
+        assert tile(r, 19, 10) != tile(r, 19, 1)
+        r.hold("b")
+        after = []
+        for i in range(90):
+            r.wait(1)
+            after.append(r.image())
+        assert after[-1].crop(BOX).tobytes() == box and after[-1].crop(ITEMS).tobytes() == items
+        assert all(im.crop(ITEMS).tobytes() == items for im in after if im.crop(BOX).tobytes() == box)
+        r.hold()
+        r.press("a")  # and this time it is saved
+        r.wait(100)
+        r.press("a")
+        r.wait(400)
+        assert r.read("hCrashCode")[0] == 0
+
+
 def test_options(saved):
     main_menu(saved)
     saved.press("down", 2)
@@ -416,6 +444,48 @@ def test_players_pc(journal):
     r.press("b")
     r.wait(100)
     assert_text(r, 2, 2, "正辉的电脑\nAa的电脑\n关闭电源", 12)
+
+
+def test_no_menu_is_left_empty(journal):
+    """The pool cannot hold the PC's menus and what comes next: then the menu goes away, box and all."""
+    r = journal.r
+    corner = lambda: tile(r, 0, 0)
+    journal.give(CYNDAQUIL)
+    floor = corner()
+    journal.special("PokemonCenterPC")
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    assert corner() != floor
+    until(r, lambda: same(r, 1, 14, "打开了宝可梦寄放系统。"), "a")
+    assert corner() == floor
+
+
+def test_decorating_leaves_no_empty_menu(journal):
+    r = journal.r
+    bank, attributes = r.symbols["DecorationAttributes"]
+    bed = int.from_bytes(r.read_at(bank, attributes + 2 * 6 + 3, 2), "little")
+    bank, flags = r.symbols["wEventFlags"]
+    r.write_at(bank, flags + bed // 8, [0xFF] * 7)  # owns nearly all there are
+    floor = tile(r, 0, 0)
+    journal.special("Special_PlayersHousePC")
+    until(r, lambda: same(r, 2, 2, "取出道具", 12), "a")
+    assert_text(r, 1, 16, "要做什么？")
+    r.press("up", 2)
+    r.press("a")
+    r.wait(60)
+    assert_text(r, 7, 2, "床", 6)
+    assert tile(r, 0, 0) == floor
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    r.wait(60)
+    assert tile(r, 0, 0) == floor
+    assert not same(r, 2, 2, " " * 12, 12)
+    r.press("a")
+    r.wait(60)
+    r.press("b")
+    r.wait(60)
+    assert_text(r, 2, 2, "取出道具", 12)
+    assert_text(r, 1, 16, "要做什么？")
 
 
 def test_every_pc_owner_fits(journal):

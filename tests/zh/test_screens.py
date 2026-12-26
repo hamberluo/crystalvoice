@@ -8,7 +8,7 @@ import scan_latin
 import text
 from conftest import ROOT
 from gbrun import load_symbols
-from oracle import LV, assert_line, assert_text, encode, line_at, render, same
+from oracle import assert_line, assert_text, encode, line_at, render, same
 from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WARP, WRITETEXT, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
 from test_menus import constant, fill_bag, item, until
@@ -76,6 +76,146 @@ def test_party(talk):
     assert_text(r, 12, 2, "宝可梦\n包包", 6)
 
 
+def painted_over(r, button, frames=150):
+    """Presses a button; the cells of text that lost ink while they were still on the screen: {(x, y): frame}."""
+    def shown():
+        vram, (lcdc,) = r.vram(), r.read_at(0, 0xFF40)
+        x0, y0 = r.read("hSCX")[0] // 8, r.read("hSCY")[0] // 8
+        cells = {}
+        for y in range(18):
+            for x in range(20):
+                at = (0x1C00 if lcdc & 8 else 0x1800) + (y + y0) % 32 * 32 + (x + x0) % 32
+                tile, bank = vram[at], vram[0x2000 + at] >> 3 & 1
+                data = bank * 0x2000 + (0x1000 if tile < 0x80 else 0) + tile * 16
+                cells[x, y] = (tile, bank), int.from_bytes(vram[data:data + 16], "big")
+        return cells
+    out = {}
+    before = shown()
+    r.hold(button)
+    for frame in range(frames):
+        r.wait(1)
+        if frame == 4:
+            r.hold()
+        now = shown()
+        for at, (tile, ink) in now.items():
+            if before[at][0] == tile and before[at][1] & ~ink and (tile[0] >= 0x80 or tile[1]):
+                out.setdefault(at, frame)
+        before = now
+    return out
+
+
+def test_swapping_leaves_the_names_alone(talk):
+    r = talk.r
+    give_six(talk)
+    open_party(r)
+    r.press("a")
+    r.wait(60)
+    r.press("down")
+    r.wait(20)
+    r.press("a")
+    r.wait(90)
+    r.press("down")
+    r.wait(20)
+    assert painted_over(r, "a") == {}
+
+
+def test_choosing_for_the_battle_tower_leaves_the_names_alone(talk):
+    r = talk.r
+    give_six(talk)
+    call_and_stay(talk, "BT_PartySelect")
+    for _ in range(3):
+        assert painted_over(r, "a", 60) == {}
+        assert painted_over(r, "a", 100) == {}
+        r.press("down")
+        r.wait(20)
+
+
+def test_the_pokedex_changes_pages_without_garbage(talk):
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 2])
+    open_dex(r)
+    seen = {}
+    for button in ("select", "b", "start", "b", "select", "down", "down", "a", "b", "b", "a", "right", "right", "b"):
+        seen[button, len(seen)] = painted_over(r, button)
+    assert {k: v for k, v in seen.items() if v} == {}
+
+
+def test_the_pokedex_turns_to_another_page_at_once(talk):
+    """The list's icons are sprites; the rows with the Unown mode would jump if the lines' interrupts came late."""
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 2])
+    open_dex(r)
+
+    def looks(button, area):
+        r.hold(button)
+        images = []
+        for frame in range(80):
+            r.wait(1)
+            if frame == 4:
+                r.hold()
+            image = r.image().crop(area).tobytes()
+            if image not in images[-1:]:
+                images.append(image)
+        r.wait(40)
+        return len(images)
+
+    icons, modes = (0, 72, 150, 134), (0, 16, 160, 88)
+    assert looks("select", icons) == 2
+    dex_press(r, "down", "down")
+    assert looks("a", modes) == 2
+    dex_press(r, "b", "b")
+    assert looks("start", icons) == 2
+
+
+def test_closing_a_menu_shows_no_wrong_colors(talk):
+    """The tiles and their attributes have to change in the same frame."""
+    r = talk.r
+    give_six(talk)
+
+    def odd_frames(area, *buttons):
+        """Colors in the area that are there neither before nor after."""
+        for button in buttons[:-1]:
+            r.press(button)
+            r.wait(150)
+        shown = [r.image().convert("RGB").crop(area)]
+        r.hold(buttons[-1])
+        for frame in range(60):
+            r.wait(1)
+            if frame == 4:
+                r.hold()
+            shown.append(r.image().convert("RGB").crop(area))
+        colors = [{c for _, c in i.getcolors(9999)} for i in shown]
+        return [i for i, c in enumerate(colors) if c - colors[0] - colors[-1]]
+
+    assert odd_frames((112, 72, 152, 108), "start", "a", "a", "b") == []
+    r.press("b")
+    r.wait(150)
+    call_and_stay(talk, "BT_PartySelect")
+    assert odd_frames((104, 90, 152, 136), "a", "b") == []
+
+
+def test_saving_shows_the_room_as_it_was(talk):
+    r = talk.r
+    look = lambda: r.image().crop((88, 0, 160, 96)).tobytes()
+    room = look()
+    r.press("start")
+    r.wait(60)
+    r.press("down", 2)
+    r.wait(30)
+    menu = look()
+    r.hold("a")
+    for _ in range(60):
+        r.wait(1)
+        if look() != menu:
+            break
+    r.hold()
+    assert look() == room
+    r.wait(60)
+    assert_text(r, 1, 2, "主角", 3)
+
+
 def test_party_nickname(talk):
     r = talk.r
     talk.give(RATTATA)
@@ -136,7 +276,7 @@ def test_next_after_fainting(talk):
     r.press("a")
     until(r, box(r, "上吧！小拉达！"))
     menu(r)
-    assert_text(r, 0, 1, "阿柏蛇", 6)
+    assert_text(r, 1, 1, "阿柏蛇", 6)
     assert_text(r, 11, 8, "小拉达", 5)
 
 
@@ -194,7 +334,7 @@ def test_summary(talk):
     assert_line(r, 9, 36, "固执", 11)
     assert_line(r, 8, 58, "个性／", 12)
     assert_line(r, 8, 74, "喜欢胡闹", 12)
-    assert_line(r, 5, 108, f"在{LV}12时相遇", 14)
+    assert_line(r, 5, 108, "在Lv12时相遇", 14)
     assert_line(r, 1, 124, "若叶镇", 18)
     r.press("b")
     r.wait(200)
@@ -318,7 +458,7 @@ def test_summary_in_battle(talk):
     assert_party(r, ["火球鼠", "小拉达"])
     r.press("b")
     r.wait(200)
-    assert_text(r, 0, 1, "阿柏蛇", 6)
+    assert_text(r, 1, 1, "阿柏蛇", 6)
     assert_text(r, 11, 8, "火球鼠", 5)
 
 
@@ -569,7 +709,7 @@ def test_all_have_fainted(talk):
     r.write("wPartyMon1Speed", [0, 1])
     talk.wild(EKANS, 20)
     until(r, lambda: same(r, 1, LINE_1, "Aa眼前一黑！"), "a", 200)
-    assert_text(r, 0, 1, "阿柏蛇", 6)
+    assert_text(r, 1, 1, "阿柏蛇", 6)
 
 
 def test_save_with_everything_in_the_menu(talk):

@@ -4043,23 +4043,9 @@ CheckDanger:
 PrintPlayerHUD:
 	ld de, wBattleMonNickname
 if DEF(ZH)
-	farcall ZhFindName
+	farcall ZhNameColumns
 	jr nc, .letters
 	; Its upper half would reach into the foe's picture on the usual line, so it shares the level's.
-	ld hl, wZhName
-	ld bc, 0
-.length
-	ld a, [hli]
-	inc c
-	cp '@'
-	jr nz, .length
-	; c - 1 bytes are half as many characters, three tiles for two of them
-	srl c
-	ld a, c
-	inc a
-	srl a
-	add c
-	ld c, a
 	hlcoord 16, 8
 	ld a, l
 	sub c
@@ -4189,7 +4175,13 @@ DrawEnemyHUD:
 	ld de, wEnemyMonNickname
 .got_nickname
 if DEF(ZH)
-	hlcoord 0, 1
+	farcall ZhNameColumns
+	ld a, 7
+	cp c ; the level is in column 8
+	hlcoord 1, 1
+	jr nc, .got_coord
+	dec hl
+.got_coord
 	ld b, ZH_HUD_ENEMY
 	farcall ZhBeginHudName
 	rst PlaceString
@@ -5709,7 +5701,20 @@ endc
 	cp '┌'
 	push af
 	lb bc, 3, 9
+if DEF(ZH)
+	; unlike Textbox, leave the icons their colors, and show it all at once
+	call TextboxBorder
+	hlcoord 0, 7, wAttrmap
+	lb bc, 5, 11
+	ld a, PAL_BG_TEXT
+	call FillBoxWithByte
+	hlcoord 1, 8, wAttrmap
+	lb bc, 1, 6
+	ld a, PAL_BATTLE_BG_TYPE_CAT
+	call FillBoxWithByte
+else
 	call Textbox
+endc
 
 	ld hl, wMenuCursorY
 	dec [hl]
@@ -5828,6 +5833,12 @@ endc
 	inc a
 	dec b
 	jr nz, .loop
+if DEF(ZH)
+	pop af
+	push af
+	call nz, DelayFrame ; for the palette
+	farcall ZhSyncHud
+endc
 	pop af
 	call nz, ApplyTilemap
 	ret

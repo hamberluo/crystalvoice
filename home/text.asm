@@ -255,6 +255,8 @@ ZhPlaceChar:
 	jr NextChar
 
 ZhStopVoice::
+	xor a
+	ld [wZhFlow], a
 	ld a, [wZhVoice]
 	and a
 	ret z

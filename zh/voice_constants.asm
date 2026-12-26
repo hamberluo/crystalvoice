@@ -54,4 +54,5 @@ MACRO gxa_has
 .got\@
 ENDM
 
-DEF ZH_VOICE EQU $4c ; in a text: say the track of the next two bytes. After the last glyph's first byte
+DEF ZH_VOICE EQU $4c ; in a text: say the track of the next two bytes. After the last glyph's first byte.
+; Track 0: the sentence goes on, so the page turns by itself when it has been said

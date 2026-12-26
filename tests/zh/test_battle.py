@@ -11,7 +11,7 @@ TACKLE, LEER, SMOKESCREEN, EMBER = 33, 43, 108, 52
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
 LINE_1, LINE_2 = 14, 16  # of the box at the bottom
-OUR_NAME, FOE_NAME = (11, 8), (0, 1)  # three characters, right-aligned; left-aligned
+OUR_NAME, FOE_NAME = (11, 8), (1, 1)  # three characters, right-aligned; left-aligned
 
 
 @pytest.fixture
@@ -241,7 +241,7 @@ def test_two_long_names_and_a_full_box(battle):
     battle.wild(MAGNETON, 5)
     menu(r)
     assert_text(r, 8, 8, "赫拉克罗斯", 8)
-    assert_text(r, *FOE_NAME, "三合一磁怪", 8)
+    assert_text(r, 0, 1, "三合一磁怪", 8)
     lines = CHARS[:12], CHARS[12:24]
     bank, far = r.symbols["StatFellText"]
     pointer = [r.rom_byte(bank, far + i) for i in range(1, 4)]
@@ -251,7 +251,7 @@ def test_two_long_names_and_a_full_box(battle):
     r.press("a")
     until(r, lambda: same(r, 1, LINE_1, lines[0], 18) and same(r, 1, LINE_2, lines[1], 18), "a")
     assert_text(r, 8, 8, "赫拉克罗斯", 8)
-    assert_text(r, *FOE_NAME, "三合一磁怪", 8)
+    assert_text(r, 0, 1, "三合一磁怪", 8)
 
 
 def test_words_before_the_last_pokemon(battle):
@@ -294,3 +294,42 @@ def test_a_long_animation_borrows_the_names_tiles(battle, species, form):
     names(r, foe="咕咕")
     ours.discard(r.image().crop((64, 57, 104, 71)).tobytes())
     assert len(ours) == 1  # without the name
+
+
+@pytest.mark.parametrize("ours, foe, move", [(133, 152, TACKLE), (133, PIDGEY, 16), (1, 152, TACKLE)])
+def test_a_hit_leaves_our_name_alone(battle, ours, foe, move):
+    """The name is drawn again with the new HP, on the screen."""
+    r = battle.r
+    battle.give(ours, 14)
+    r.write("wPartyMon1Moves", [LEER, 0, 0, 0])
+    r.write("wPartyMon1PP", [30])
+    r.write("wPartyMon1Speed", [0, 99])
+    battle.wild(foe, 7)
+    menu(r)
+    r.write("wEnemyMonMoves", [move, 0, 0, 0])
+    r.press("a")
+    r.wait(61)
+    r.press("a")
+    r.wait(200)
+    before = r.read("wBattleMonHP", 2)
+    seen = []
+    for i in range(420):
+        r.hold("a" if 5 <= i % 40 < 9 else "")
+        r.wait(1)
+        seen.append(r.image().crop((64, 56, 128, 72)).tobytes())
+    assert r.read("wBattleMonHP", 2) != before
+    assert [i for i in range(2, 419) if seen[i - 2] == seen[i - 1] == seen[i + 1] != seen[i]] == []
+
+
+def test_the_icons_of_a_move_have_colors(battle):
+    r = battle.r
+    lead(battle, 12, TACKLE, EMBER)
+    battle.wild(RATTATA, 3)
+    menu(r)
+    seen = []
+    for button in ("a", "down", "up", "right"):
+        r.press(button)
+        r.wait(60)
+        seen.append({c for _, c in r.image().convert("RGB").crop((8, 64, 56, 72)).getcolors() if max(c) - min(c) > 40})
+    assert all(seen)
+    assert seen[0] != seen[3]

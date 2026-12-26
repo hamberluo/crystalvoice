@@ -370,6 +370,24 @@ endc
 
 BT_DisplayMenu:
 	call CopyMenuHeader
+if DEF(ZH)
+	; take the menu away before the attributes of its cells change
+	ld a, MENU_BACKUP_TILES
+	ld [wMenuFlags], a
+	call PushWindow
+	call .Display
+	push af
+	ld a, [wMenuCursorY]
+	push af
+	call ExitMenu
+	call ApplyTilemap
+	pop af
+	ld [wMenuCursorY], a
+	pop af
+	ret
+
+.Display:
+endc
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a

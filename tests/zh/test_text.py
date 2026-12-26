@@ -267,6 +267,17 @@ def test_longest_name_counts(tmp_path):
         assert found == bad
 
 
+def test_a_page_within_a_sentence_is_marked():
+    """Only one with a voice, and with a page to go on to."""
+    glyphs = font.Table("，。…")
+    flow = f"${text.VOICE:02x}, $80, $80"
+    for zh, voices, marks in (("A，{PARA}A。{PARA}A，", {1: 1000, 2: 1001, 3: 1002}, 1), ("A，{BR}{PARA}A", {1: 1000}, 1),
+                              ("A，{PARA}A", {2: 1000}, 0), ("A……{PARA}A", {1: 1000}, 0)):
+        lines, size = text.assemble(zh, "done", glyphs, voices)
+        assert " ".join(lines).count(flow) == marks
+        assert size == sum(line.count("$") for line in lines)
+
+
 def test_text_that_runs_on():
     """The string's end and the text's end: with one, the game reads on into the next translation."""
     lines, size = text.assemble("A", None, None)

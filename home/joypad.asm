@@ -385,6 +385,10 @@ ButtonSound::
 	and a
 	jr nz, .link
 	call .wait_input
+if DEF(ZH)
+	call .zh_turns
+	ret nz
+endc
 	push de
 	ld de, SFX_READ_TEXT_2
 	call PlaySFX
@@ -411,6 +415,10 @@ ButtonSound::
 	call .blink_cursor
 	call CheckIfAOrBPressed
 	jr nz, .received_input
+if DEF(ZH)
+	call .zh_turns
+	jr nz, .received_input
+endc
 	call RTC
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
@@ -421,6 +429,18 @@ ButtonSound::
 	pop af
 	ldh [hOAMUpdate], a
 	ret
+
+if DEF(ZH)
+.zh_turns
+; nz if the sentence goes on, on the next page, and this one has been said
+	push hl
+	ld a, [wZhVoice]
+	xor TRUE
+	ld hl, wZhFlow
+	and [hl]
+	pop hl
+	ret
+endc
 
 .autoinput_a
 	db NO_INPUT, $50

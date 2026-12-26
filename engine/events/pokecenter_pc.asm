@@ -160,7 +160,7 @@ PC_PlayShutdownSound:
 PC_PlayChoosePCSound:
 if DEF(ZH)
 	; the pool cannot hold this menu and its question and the next; coming back draws them again
-	call ClearMenuBoxInterior
+	farcall ZhPutMenuAway
 	call ClearSpeechBox
 endc
 	ld de, SFX_CHOOSE_PC_OPTION
@@ -203,12 +203,6 @@ PlayersPCTurnOnText:
 _PlayersPC:
 	ld a, b
 	ld [wWhichIndexSet], a
-if DEF(ZH)
-	; In the house the menu covers the text's upper half.
-	ld a, b
-	and a
-	jr nz, .PlayersPC
-endc
 	ld hl, PlayersPCAskWhatDoText
 	call PC_DisplayTextWaitMenu
 	call .PlayersPC
@@ -399,7 +393,7 @@ PlayerTossItemMenu:
 
 PlayerDecorationMenu:
 if DEF(ZH)
-	call ClearMenuBoxInterior
+	farcall ZhPutMenuAway
 endc
 	farcall _PlayerDecorationMenu
 	ld a, c

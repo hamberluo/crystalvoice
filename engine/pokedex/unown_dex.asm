@@ -4,15 +4,9 @@ Pokedex_Unown:
 
 if DEF(ZH)
 	; text has been where the Unown font was
+	farcall ZhHideBank1Text
 	farcall ZhDex_ForgetBank1
-	ld a, 1
-	ldh [rVBK], a
-	ld de, FontUnown
-	ld hl, vTiles4
-	lb bc, BANK(FontUnown), $20
-	call Get1bpp
-	xor a
-	ldh [rVBK], a
+	farcall ZhDex_LoadUnownFont
 endc
 
 	; Reset the cursor for Unown Mode.

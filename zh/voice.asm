@@ -3,7 +3,15 @@
 SECTION "Zh Voice", ROMX
 
 _ZhVoice::
-; Say track de.
+; Say track de. 0 marks the page being said as one that turns by itself.
+	ld a, d
+	or e
+	jr nz, .say
+	ld a, [wZhVoice]
+	ld [wZhFlow], a
+	ret
+
+.say
 	di
 	gxa_has
 	jr z, .done

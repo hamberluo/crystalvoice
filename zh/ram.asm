@@ -17,6 +17,9 @@ wZhName:: ds 2 * 5 + 1 ; what ZhFindName found
 wZhHudShown:: db ; on the battle screen: 1 + the cells of the names that no box covers. See zh/battle.asm
 wZhLongAnim:: db ; whether the last picture's animation needs the tiles of the names in battle
 wZhPoolFail:: db ; how often the pool had no tile left
+wZhKeepShown:: db ; whether ZhCollect leaves the tiles alone that the LCD still shows
+wZhLateHalf:: db ; whether a half-empty column is left undrawn until its other half is there
+wZhFlow:: db ; whether the page turns by itself after its voice
 
 ; See ZhEnterBank1.
 wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3

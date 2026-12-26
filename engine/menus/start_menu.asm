@@ -323,9 +323,15 @@ StartMenu_Save:
 	call ClearSprites
 	call BufferScreen
 if DEF(ZH)
-	call ClearMenuBoxInterior ; the pool cannot hold all its items and the questions
-endc
+	; the pool cannot hold all the menu's items and the questions, so it is put away
+	farcall ZhPutMenuAway
 	farcall SaveMenu
+	push af
+	call c, DrawVariableLengthMenuBox
+	pop af
+else
+	farcall SaveMenu
+endc
 	jr nc, .saved
 	xor a
 	ret

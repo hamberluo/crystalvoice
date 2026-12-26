@@ -221,6 +221,14 @@ endc
 	ret
 
 .PrintStatDisplay:
+if DEF(ZH)
+	; characters take time to draw, so show the box when all are there
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+endc
 	push de
 	push bc
 	call .PrintStatNames
@@ -233,6 +241,10 @@ endc
 	pop bc
 	pop de
 	call .PrintStats
+if DEF(ZH)
+	pop af
+	ldh [hBGMapMode], a
+endc
 	jmp WaitPressAorB_BlinkCursor
 
 .PrintStatNames:

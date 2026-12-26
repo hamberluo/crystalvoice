@@ -77,6 +77,24 @@ _ZhPlaceChar.second
 	ld de, 0
 	jr ZhPlaceColumn
 
+ZhDrawLastHalf::
+; Draw the half-empty column that wZhLateHalf left out, if the text ends in one.
+	xor a
+	ld [wZhLateHalf], a
+	ld hl, wZhHalfChar
+	ld a, [hli]
+	and a
+	ret z
+	ld b, a
+	ld c, [hl]
+	ld hl, wZhNextCoord
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	dec hl
+	ld de, ZH_HALF_EMPTY << 8
+	jr ZhPlaceColumn
+
 ZhGoOn:
 ; out: z and hl a column back if the text at hl goes on from a half-empty one. Preserves bc.
 	ld a, [wZhHalfChar]
@@ -216,6 +234,13 @@ ZhGetTile:
 	jr c, .failed
 	ld [wZhFresh], a
 	ld l, a
+	ld a, [wZhKey + 2]
+	cp ZH_HALF_EMPTY
+	jr nz, .now
+	ld a, [wZhLateHalf]
+	and a
+	jr nz, .later
+.now
 	ld a, [wZhBank1]
 	add HIGH(wZhPool0)
 	ld h, a
@@ -228,6 +253,7 @@ rept 4
 endr
 	ld a, l
 	call ZhWriteTile
+.later
 	ld a, [wZhFresh]
 .done
 	ld b, a
@@ -303,6 +329,9 @@ ZhFindTile:
 ZhTakeTile:
 ; Find a free tile, going round the pool so that a tile rests as long as it can before it changes.
 ; out: a = tile, or carry if there is none
+	call .Find
+	ret nc
+	call ZhCollectHidden
 	call .Find
 	ret nc
 	call ZhCollect
@@ -390,14 +419,236 @@ ZhForgetMessage:
 	ret
 
 ZhFreeTiles::
-; Collect while the screen shows what wTilemap has. Later, the tiles of a line just cleared would still be on it.
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wZhPool0)
 	ldh [rWBK], a
-	call ZhCollect
+	call ZhCollectHidden
 	pop af
 	ldh [rWBK], a
+	ret
+
+ZhReserveShown::
+; Free what is not shown, and take what is from others, such as icons, so that no text is drawn over it.
+; Text then begins at tile b.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhPool0)
+	ldh [rWBK], a
+	ld a, b
+	ld [wZhPoolNext], a
+	call ZhCollectHidden
+	ld a, [wZhBank1]
+	and a
+	ld bc, wZhScreenMark + $80
+	ld hl, wZhScreenPool + $80
+	jr nz, .loop
+	ld bc, wZhMark
+	ld hl, wZhPool0 + $80
+.loop
+	ld a, [bc]
+	and a
+	jr z, .next
+	ld a, [hl]
+	and a
+	jr nz, .next
+	ld [hl], ZH_HUD_TAKEN
+.next
+	inc c
+	inc l
+	jr nz, .loop
+	pop af
+	ldh [rWBK], a
+	ret
+
+ZhCollectHidden:
+; The next screen may be drawn while the last is still there: only what is on neither is free.
+	ld a, TRUE
+	ld [wZhKeepShown], a
+	call ZhCollect
+	xor a
+	ld [wZhKeepShown], a
+	ret
+
+ZhMarkShown:
+; Mark the tiles that the LCD shows now, in wZhMark or, for bank 1's text, in wZhScreenMark.
+	ld a, [wZhKeepShown]
+	and a
+	ret z
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	ret z
+	ldh a, [hSCX]
+	call .Cells
+	ld e, a
+	ldh a, [hSCY]
+	call .Cells
+	ld d, a
+	ldh a, [rLCDC]
+	bit B_LCDC_BG_MAP, a
+	jr z, .got_map
+	set 5, d
+.got_map
+	lb bc, SCREEN_HEIGHT + 1, SCREEN_WIDTH + 1
+	call .Area
+
+	ldh a, [rLCDC]
+	bit B_LCDC_WINDOW, a
+	ret z
+	ld de, 0
+	bit B_LCDC_WIN_MAP, a
+	jr z, .got_window_map
+	set 5, d
+.got_window_map
+	ldh a, [hWX]
+	cp SCREEN_WIDTH_PX + 7
+	ret nc
+	ldh a, [hWY]
+	cpl
+	add SCREEN_HEIGHT_PX + 7 + 1
+	ret nc
+	call .Cells
+	ret z
+	ld b, a
+	ld c, SCREEN_WIDTH
+.Area:
+; b rows of c cells from row d and column e on, both going round; bit 5 of d: in the second map
+	push bc
+	push de
+	ld a, d
+	rrca
+	rrca
+	rrca
+	ld h, a
+	and -TILEMAP_WIDTH
+	ld l, a
+	ld a, h
+	and %111
+	or HIGH(vBGMap0)
+	ld h, a
+.cell
+	ld a, l
+	and -TILEMAP_WIDTH
+	or e
+	ld l, a
+	inc e
+	res 5, e
+	push de
+	push hl
+	call .Mark
+	pop hl
+	pop de
+	dec c
+	jr nz, .cell
+	pop de
+	ld a, d
+	inc a
+	xor d
+	and TILEMAP_HEIGHT - 1
+	xor d
+	ld d, a
+	pop bc
+	dec b
+	jr nz, .Area
+	ret
+
+.Cells:
+	rrca
+	rrca
+	rrca
+	and TILEMAP_WIDTH - 1
+	ret
+
+.Mark:
+	call ZhAvoidLine
+	ldh a, [rVBK]
+	push af
+	di
+	xor a
+	ldh [rVBK], a
+.wait
+	ldh a, [rSTAT]
+	and %10 ; as in ZhWriteTile
+	jr nz, .wait
+	ld d, [hl]
+	inc a
+	ldh [rVBK], a
+	ld e, [hl]
+	pop af
+	ldh [rVBK], a
+	ei
+	ld a, [wZhBank1]
+	and a
+	ld a, d
+	jr nz, .bank_1
+	bit B_BG_BANK1, e
+	ret nz
+	sub $80
+	ret c
+	ld h, HIGH(wZhMark)
+	jr .got_mark
+.bank_1
+	bit B_BG_BANK1, e
+	ret z
+	ld h, HIGH(wZhScreenMark)
+.got_mark
+	ld l, a
+	ld [hl], h ; not 0
+	ret
+
+ZhHideBank1Text::
+; Take the text in bank 1's tiles off the screen, before others are loaded there.
+	ld hl, vBGMap0
+	ldh a, [rLCDC]
+	bit B_LCDC_BG_MAP, a
+	jr z, .got_map
+	ld hl, vBGMap1
+.got_map
+	ld bc, TILEMAP_AREA
+.loop
+	call ZhAvoidLine
+	di
+	ld a, 1
+	ldh [rVBK], a
+.wait
+	ldh a, [rSTAT]
+	and %10
+	jr nz, .wait
+	bit B_BG_BANK1, [hl]
+	ldh [rVBK], a ; 0
+	jr z, .next
+	bit 7, [hl]
+	jr z, .next
+	ld [hl], ' '
+	inc a
+	ldh [rVBK], a
+	res B_BG_BANK1, [hl]
+	dec a
+	ldh [rVBK], a
+.next
+	ei
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .loop
+	ret
+
+ZhAvoidLine:
+; The Pokédex changes palettes and scrolling at certain lines, which must not wait for this.
+	ld a, [wZhSummary]
+	cp ZH_SCREEN_POKEDEX
+	ret nz
+	push hl
+.busy_line
+	ldh a, [rLYC]
+	ld l, a
+	ldh a, [rLY]
+	sub l
+	inc a
+	cp 2 ; the line before, and the line itself
+	jr c, .busy_line
+	pop hl
 	ret
 
 ZhCollect:
@@ -413,6 +664,7 @@ ZhCollect:
 	ld hl, wTilemap
 	ld bc, SCREEN_AREA
 	call .MarkBank0
+	call ZhMarkShown
 
 	ld a, [wZhSummary]
 	cp ZH_SCREEN_POKEDEX
@@ -523,6 +775,7 @@ ZhCollect:
 	jr nz, .screen_loop
 	dec b
 	jr nz, .screen_loop
+	call ZhMarkShown
 	; and the windows opened since
 	ld hl, wWindowStackPointer
 	ld a, [hli]
@@ -622,11 +875,29 @@ ZhEnterBank1::
 ; Boxes drawn with Textbox get the bank's attribute; set it by hand elsewhere, before any text is drawn.
 ; in: b, c = the first tile below $80 that is free there and the end; d = the first free one from $80 on
 	ld hl, wZhLowStart
+	ld a, [wZhBank1]
+	and a
+	jr z, .enter
+	; Drawn anew while its text is on the screen: the same text goes into the same tiles.
+	ld a, [hli]
+	cp b
+	jr nz, .enter
+	ld a, [hli]
+	cp c
+	jr nz, .enter
+	ld a, [hl]
+	cp d
+	jr z, .windows
+.enter
+	xor a
+	ld [wZhBank1], a
+	ld hl, wZhLowStart
 	ld a, b
 	ld [hli], a
 	ld a, c
 	ld [hli], a
 	ld [hl], d
+.windows
 	ld hl, wWindowStackPointer
 	ld a, [hli]
 	ld h, [hl]
@@ -634,6 +905,9 @@ ZhEnterBank1::
 	ld [wZhWindows], a
 	ld a, h
 	ld [wZhWindows + 1], a
+	ld a, [wZhBank1]
+	and a
+	jr nz, .load
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wZhScreenPool)
@@ -646,6 +920,7 @@ ZhEnterBank1::
 	ldh [rWBK], a
 	ld a, HIGH(wZhScreenPool) - HIGH(wZhPool0)
 	ld [wZhBank1], a
+.load
 	call LoadFrame
 	jmp LoadStandardFont
 
@@ -688,7 +963,7 @@ ZhRedrawPool::
 	xor a
 	ld [wZhGlyphs], a ; the font may be another
 	ld [wZhGlyphs + 26], a
-	call ZhCollect
+	call ZhCollectHidden
 	ld l, 0
 .loop
 	ld a, [wZhBank1]
@@ -696,6 +971,8 @@ ZhRedrawPool::
 	ld h, a
 	ld a, [hl]
 	and a
+	jr z, .next
+	cp ZH_HUD_TAKEN
 	jr z, .next
 	push hl
 	ld de, wZhKey
@@ -1148,7 +1425,7 @@ endr
 	ld a, BANK(FontTiles)
 	jmp FarCopyBytes
 
-ZhWriteTile:
+ZhWriteTile::
 ; Copy wZhTile to tile a, between the lines the LCD is reading.
 	ld h, HIGH(vTiles0)
 	bit 7, a
@@ -1174,21 +1451,7 @@ ZhWriteTile:
 	ld de, wZhTile
 	ld b, TILE_1BPP_SIZE
 .loop
-	; the Pokédex changes palettes and scrolling at certain lines, which must not wait for this
-	ld a, [wZhSummary]
-	cp ZH_SCREEN_POKEDEX
-	jr nz, .no_line
-.busy_line
-	push hl
-	ldh a, [rLYC]
-	ld l, a
-	ldh a, [rLY]
-	sub l
-	pop hl
-	inc a
-	cp 2 ; the line before, and the line itself
-	jr c, .busy_line
-.no_line
+	call ZhAvoidLine
 	; VBlank copies the screen to whichever bank it finds, so it must not find this one
 	di
 	ld a, [wZhBank1]

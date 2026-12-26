@@ -7,7 +7,7 @@ import voice
 import voice_pack
 from conftest import DATA, ROOT
 from gbrun import Runner
-from oracle import DONE, encode
+from oracle import DONE, assert_text, encode
 from talk import END, Talk, command
 
 GAMEVOL, MUSIC_TRACK, MUSIC_STATE, VOICE_TRACK, VOICE_STATE = 0x0A, 0x10, 0x18, 0x20, 0x28
@@ -71,6 +71,56 @@ def test_a_held_button_waits_for_the_voice(packed):
     t.r.press("a")  # a press still does not wait
     t.r.wait(40)
     assert not t.r.gxa(VOICE_STATE) & PLAYING
+
+
+FLOW = bytes([0x4C, 0x80, 0x80])
+
+
+def test_a_sentence_goes_on_by_itself(packed):
+    """Its first page turns when it has been said, and not before; the last one waits for a button."""
+    t = Talk(packed("voice"))
+    say(t, cue(SHORT) + FLOW + encode("你好，\f") + cue(SHORT) + encode("再见。\f") + cue(LONG) + encode("你好"), 40)
+    assert_text(t.r, 1, 14, "你好，")
+    t.r.wait(90)
+    assert_text(t.r, 1, 14, "再见。")
+    t.r.wait(200)
+    assert_text(t.r, 1, 14, "再见。")
+    t.r.press("a")
+    t.r.wait(40)
+    assert t.r.gxa(VOICE_TRACK) == LONG
+
+
+def test_a_button_still_turns_the_page_of_a_sentence(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(LONG) + FLOW + encode("你好，\f再见。"), 40)
+    t.r.press("a")
+    t.r.wait(60)
+    assert_text(t.r, 1, 14, "再见。")
+
+
+def test_a_sentence_said_before_its_text_is_out(packed):
+    t = Talk(packed("voice"))
+    t.prepare("", 0)
+    t.r.write("wOptions1", [t.r.read("wOptions1")[0] & ~3 | 2])  # slow
+    t.r.write_at(0xFF, 0x4100, cue(SHORT) + FLOW + encode("你好你好你好你好你好，\f再见。") + bytes([DONE]))
+    t.r.press("a")
+    t.r.wait(330)
+    assert_text(t.r, 1, 14, "再见。")
+
+
+def test_without_a_pack_a_sentence_waits(packed):
+    t = Talk(packed())
+    say(t, cue(SHORT) + FLOW + encode("你好，\f再见。"), 300)
+    assert_text(t.r, 1, 14, "你好，")
+
+
+def test_a_sentence_waits_for_the_voice_in_fast_forward(packed):
+    t = Talk(packed("voice"))
+    say(t, cue(SHORT) + FLOW + encode("你好，\f再见。"), 20)
+    t.r.speed(4)
+    t.r.wait(400)
+    t.r.speed(1)
+    assert_text(t.r, 1, 14, "再见。")
 
 
 def test_closing_the_text_stops_the_voice(packed):
@@ -284,4 +334,5 @@ def test_every_recorded_page_has_its_cue():
     code = "".join(re.findall(r"\$(4c, \$[89a-f]., \$[89a-f].)", asm)).replace(", $", "")
     found = [((int(code[i + 2:i + 4], 16) & 0x7F) << 7) | int(code[i + 4:i + 6], 16) & 0x7F for i in range(0, len(code), 6)]
     track = voice_pack.known()
+    found = [n for n in found if n]  # 0: the sentence goes on
     assert sorted(found) == sorted(track[text.spoken(r)] for r in voice.script(ROOT))

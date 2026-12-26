@@ -20,7 +20,12 @@ endc
 	call MonMenuLoop
 	ld [wMenuSelection], a
 
+if DEF(ZH)
+	call ExitMenu
+	jmp ApplyTilemap
+else
 	jmp ExitMenu
+endc
 
 .MenuDataHeader:
 	db MENU_BACKUP_TILES

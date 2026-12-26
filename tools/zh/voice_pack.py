@@ -2,14 +2,17 @@
 
 zh/voice/tracks.tsv gives every page its track number, by its words too: a number is never used again for other words.
 
-A music pack is for the devices of whoever owns the recording: it is not part of what is released.
+Whether a music pack may be given to others depends on the rights to its recording.
 
-usage: voice_pack.py number | pack ROM OUT | title AUDIO ROM OUT
+Named for the game's version and the translation's own: build/voice/polishedcrystal_3.3.0_zh_1.0.0_<voice|music>.gxa.
+
+usage: voice_pack.py number | pack ROM | title AUDIO ROM
 """
 import array
 import hashlib
 import json
 import math
+import re
 import subprocess
 import sys
 import tempfile
@@ -27,6 +30,7 @@ LEVEL = -14  # dBFS, of the loud half of a take: 8 dB or so above the music, whi
 PEAK = -1.5  # louder moments are held here
 TRACKS = voice.ROOT / "zh/voice/tracks.tsv"
 FIELDS = ("track", "key", "page", "line")
+VERSION, ZH_VERSION = (re.search(rf"^{name} := (\S+)$", (voice.ROOT / "Makefile").read_text(), re.M)[1] for name in ("VERSION", "ZH_VERSION"))
 GXA = voice.ROOT.parent / "gba-gxa/tools/gxa_pack.py"
 PYTHON = voice.ROOT.parent / "langrisser/.venv/bin/python"  # has soundfile
 
@@ -67,22 +71,22 @@ def limit(clip, db, out):
     subprocess.run(["ffmpeg", "-v", "error", "-i", clip, "-af", held, "-ar", str(record.RATE), out], check=True)
 
 
-def build(folder, title, rom, tracks, out):
+def build(folder, title, rom, tracks, kind):
     data = Path(rom).read_bytes()
     match = [{"sha1": hashlib.sha1(data).hexdigest()},
              {"title": data[0x134:0x13F].rstrip(b"\0 ").decode(), "code": data[0x13F:0x143].decode(), "version": [data[0x14C]] * 2}]
-    manifest = {"spec": 1, "title": title, "version": "1.0", "match": match, "tracks": tracks}
+    manifest = {"spec": 1, "title": title, "version": ZH_VERSION, "match": match, "tracks": tracks}
     (Path(folder) / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
-    subprocess.run([PYTHON, GXA, folder, out], check=True)
+    subprocess.run([PYTHON, GXA, folder, voice.ROOT / f"build/voice/polishedcrystal_{VERSION}_zh_{ZH_VERSION}_{kind}.gxa"], check=True)
 
 
-def title(audio, rom, out):
+def title(audio, rom):
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-vn", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", f"{tmp}/title.wav"], check=True)
-        build(tmp, "Polished Crystal 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, out)
+        build(tmp, "Polished Crystal 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, "music")
 
 
-def pack(rom, out):
+def pack(rom):
     check()
     track, texts = known(), {}
     ids = json.loads((voice.ROOT / "build/voice-sample/voices.json").read_text())
@@ -110,7 +114,7 @@ def pack(rom, out):
                     tracks[str(n)] = {"file": file.name, "gain": db}
         for job in jobs:
             job.result()
-        build(tmp, "Polished Crystal 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), out)
+        build(tmp, "Polished Crystal 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), "voice")
 
 
 if __name__ == "__main__":
@@ -118,9 +122,9 @@ if __name__ == "__main__":
         table = numbers(known(), [text.spoken(r) for r in voice.script(voice.ROOT)])
         lines = [FIELDS] + [(str(n), *page) for page, n in sorted(table.items(), key=lambda t: t[1])]
         TRACKS.write_text("".join("\t".join(x) + "\n" for x in lines), encoding="utf-8")
-    elif len(sys.argv) == 4 and sys.argv[1] == "pack":
+    elif len(sys.argv) == 3 and sys.argv[1] == "pack":
         pack(*sys.argv[2:])
-    elif len(sys.argv) == 5 and sys.argv[1] == "title":
+    elif len(sys.argv) == 4 and sys.argv[1] == "title":
         title(*sys.argv[2:])
     else:
         sys.exit(__doc__)

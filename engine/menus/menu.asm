@@ -646,6 +646,34 @@ RestoreTileBackup::
 	jr nz, .row
 	ret
 
+if DEF(ZH)
+ZhPutMenuAway::
+; Show what is under the last window until it is drawn again, as the pool may not hold its text and what comes next.
+	ldh a, [rWBK]
+	push af
+	ld a, $7
+	ldh [rWBK], a
+	ld hl, wMenuCursorBuffer
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	push hl
+	call GetWindowStackTop
+	call PopWindow
+	ld d, h
+	ld e, l
+	call RestoreTileBackup
+	pop de
+	ld hl, wMenuCursorBuffer
+	ld a, e
+	ld [hli], a
+	ld [hl], d
+	pop af
+	ldh [rWBK], a
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
+	jmp SafeCopyTilemapAtOnce
+endc
+
 _ExitMenu::
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0

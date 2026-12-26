@@ -75,6 +75,7 @@ ZhDex_Print:
 	jr ZhDex_Print
 
 ZhDex_List::
+	farcall ZhHideBank1Text
 	call ZhDex_ForgetBank1
 	call ZhDex_Strip
 	ld a, [wPokedex_InSearchMode]
@@ -390,6 +391,7 @@ ZhDex_Mode::
 	ld hl, .Text
 	call ZhDex_Print
 	call ZhDex_UseBank1
+	call ZhDex_ReserveShown
 	ld a, [wPokedex_MenuCursorY]
 	ld hl, .Descriptions
 	call GetNthString
@@ -416,6 +418,83 @@ ZhDex_Mode::
 	db "Unown information.@"
 	db "Back to the list.@"
 
+ZhDex_ReserveShown:
+; Draw no text over what is on the screen, the list's icons included. They are sprites, in 3 of 4 rows of 20 tiles.
+	ld b, $a0 ; past the Unown font
+	farcall ZhReserveShown
+	ldh a, [hSCY]
+	cp 12
+	ret z ; the mode page, not the list
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhScreenPool)
+	ldh [rWBK], a
+	ld a, [wPokedex_Offset]
+	ld b, 3
+.row
+	and 3
+	push af
+	ld hl, wZhScreenPool + $a0
+	ld de, 20
+.find_row
+	and a
+	jr z, .got_row
+	add hl, de
+	dec a
+	jr .find_row
+.got_row
+	ld c, e
+.tile
+	ld a, [hl]
+	and a
+	jr nz, .next
+	ld [hl], ZH_HUD_TAKEN
+.next
+	inc l
+	dec c
+	jr nz, .tile
+	pop af
+	inc a
+	dec b
+	jr nz, .row
+	pop af
+	ldh [rWBK], a
+	ret
+
+ZhDex_LoadUnownFont::
+; A line at a time: loading it as usual would hold up what the page does at certain lines.
+	call ZhDex_UseBank1
+	xor a
+	ld [wZhOpaque], a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhTile)
+	ldh [rWBK], a
+	ld hl, FontUnown
+	ld a, $80
+.tile
+	push af
+	push hl
+	ld de, wZhTile
+	ld bc, TILE_1BPP_SIZE
+	ld a, BANK(FontUnown)
+	call FarCopyBytes
+	pop hl
+	ld bc, TILE_1BPP_SIZE
+	add hl, bc
+	pop af
+	push af
+	push hl
+	farcall ZhWriteTile
+	pop hl
+	pop af
+	inc a
+	cp $a0
+	jr nz, .tile
+	pop af
+	ldh [rWBK], a
+	jmp ZhDex_UseBank0
+
 ZhDex_Header:
 ; The colored bar is not as high as a character.
 	ld a, 2
@@ -431,6 +510,9 @@ ZhDex_Search::
 	hlcoord 7, 3, wAttrmap
 	lb bc, 12, 7
 	farcall ZhBank1Area
+	call ZhDex_UseBank1
+	call ZhDex_ReserveShown
+	call ZhDex_UseBank0
 	ld hl, .Text
 	call ZhDex_Print
 	; the cursor

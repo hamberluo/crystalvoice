@@ -44,13 +44,50 @@ ZhBeginHudName::
 	ldh [rWBK], a
 	ld a, HIGH(wZhScreenPool) - HIGH(wZhPool0)
 	ld [wZhBank1], a
+	; The same name is often on the screen in these tiles: no half of a character may go missing while it is drawn again.
+	ld a, TRUE
+	ld [wZhLateHalf], a
 	pop bc
 	pop hl
+	ret
+
+ZhNameColumns::
+; out: c = how many columns the name de takes, carry if it is a Chinese one
+	farcall ZhFindName
+	push hl
+	push af
+	ld h, d
+	ld l, e
+	jr nc, .got_name
+	ld hl, wZhName
+.got_name
+	ld c, -1
+.length
+	ld a, [hli]
+	inc c
+	cp '@'
+	jr nz, .length
+	pop af
+	pop hl
+	ret nc
+	; c bytes are half as many characters, three columns for two of them
+	srl c
+	ld a, c
+	inc a
+	srl a
+	add c
+	ld c, a
+	scf
 	ret
 
 ZhEndHudName::
 ; Preserves bc, de and hl.
 	push hl
+	push de
+	push bc
+	farcall ZhDrawLastHalf
+	pop bc
+	pop de
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wZhPoolNext)

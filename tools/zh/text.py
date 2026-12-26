@@ -40,7 +40,8 @@ BREAKS = {"line": "BR", "cont": "CONT", "para": "PARA", "next": "NEXT", "next1":
 COMMANDS = {"text_ram": ("RAM", 1), "text_decimal": ("NUM", 3), "text_sound": ("SOUND", 1), "text_pause": ("PAUSE", 0),
             "text_promptbutton": ("WAIT", 0), "text_today": ("DAY", 0), "text_plural": ("PLURAL", 0)}
 ENDS = {"done": 0x52, "text_end": 0x53, "prompt": 0x54}
-VOICE = 0x4C  # ZH_VOICE: two more bytes follow, the track's number in 7 bits each with bit 7 set
+VOICE = 0x4C  # ZH_VOICE: two more bytes follow, the track's number in 7 bits each with bit 7 set. 0: the sentence goes on
+CLOSED = re.compile(r"[。！？…”」』♪～~—♥!?.](\{\w+\})*$")  # a page that ends with its sentence
 BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x55}
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
 COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10, "CALC": 3}
@@ -409,9 +410,12 @@ def assemble(zh, end, glyphs, voices=None):
         if track is None:
             return 0
         data.extend((VOICE, 0x80 | track >> 7, 0x80 | track & 0x7F))
-        return 3
+        if page == len(pages) or CLOSED.search(pages[page - 1]):
+            return 3
+        data.extend((VOICE, 0x80, 0x80))
+        return 6
 
-    page = 1
+    pages, page = zh.split("{PARA}"), 1
     size += cue()
     for marker, ch in TOKEN.findall(zh):
         name, _, args = marker.partition(":")

@@ -64,10 +64,7 @@ def test_yes_no_over_a_page(talk):
 def test_covered_window_keeps_its_tiles(talk):
     """The save prompt covers most of the start menu while the pool runs out."""
     r = talk.r
-    bank, addr = r.symbols["StartMenu_Save"]
-    code = r.read_at(bank, addr, 32)
-    clear = b"\xcd" + r.symbols["ClearMenuBoxInterior"][1].to_bytes(2, "little")
-    r.write_at(bank, addr + code.index(clear), [0, 0, 0])  # as if the menu was not emptied first
+    r.write_at(*r.symbols["ZhPutMenuAway"], [0xC9])  # as if the menu was not put away first
 
     def drawing(tiles):
         vram = r.vram()
