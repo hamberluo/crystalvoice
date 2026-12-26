@@ -274,6 +274,14 @@ _Autoscroll:
 	and AUTOSCROLL_MASK
 	ret z
 
+if DEF(ZH)
+	ld a, [wZhVoice]
+	cpl
+	and TRUE
+	ret z ; a button that is held lets the voice finish
+	ld a, [wOptions1]
+	and AUTOSCROLL_MASK
+endc
 	push hl
 	call .do_it
 	pop hl

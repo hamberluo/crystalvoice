@@ -56,6 +56,21 @@ def test_the_next_page_speaks_at_full_volume(packed):
     assert (t.r.gxa(VOICE_STATE) & PLAYING, t.r.gxa(GAMEVOL)) == (0, 256)  # it ended by itself
 
 
+def test_a_held_button_waits_for_the_voice(packed):
+    """The text that scrolls while a button is held."""
+    t = Talk(packed("voice"))
+    say(t, cue(SHORT) + encode("你好\f") + cue(LONG) + encode("再见"), 20)
+    t.r.write("wOptions1", [t.r.read("wOptions1")[0] | 0b00100])  # Start
+    t.r.hold("start")
+    t.r.wait(20)
+    assert t.r.gxa(VOICE_TRACK) == SHORT
+    t.r.wait(60)
+    assert (t.r.gxa(VOICE_TRACK), t.r.gxa(VOICE_STATE)) == (LONG, PLAYING)
+    t.r.press("a")  # a press still does not wait
+    t.r.wait(40)
+    assert not t.r.gxa(VOICE_STATE) & PLAYING
+
+
 def test_closing_the_text_stops_the_voice(packed):
     t = Talk(packed("voice"))
     say(t, cue(LONG) + encode("你好"))
