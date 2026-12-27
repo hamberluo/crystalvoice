@@ -144,7 +144,8 @@ ZhFinishBattleLayout::
 	and a
 	jr z, .all
 	cp [hl]
-	jr nz, ZhUploadHud
+	ld b, MAPS_COPY_SET_DEFAULT_PALS ; the box that goes away had colors of its own
+	jmp nz, SafeCopyTilemapAtOnce
 .all
 	farjp ApplyAttrMap
 
@@ -191,7 +192,7 @@ ZhSyncHud::
 	ld [hl], a
 	; fallthrough
 ZhUploadHud:
-	ld b, MAPS_COPY_SKIP_PALS
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING ; colors that wait go with it
 	jmp SafeCopyTilemapAtOnce
 
 ZhCountHudCells:

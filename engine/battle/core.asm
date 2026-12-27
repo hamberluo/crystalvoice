@@ -5793,7 +5793,13 @@ endc
 
 .icons
 	farcall LoadBattleCategoryAndTypePals
+if DEF(ZH)
+	pop af
+	push af
+	call z, SetDefaultBGPAndOBP ; a new box and its colors go up together, below
+else
 	call SetDefaultBGPAndOBP
+endc
 	ld hl, CategoryIconGFX
 	ld bc, 2 tiles
 	ld a, [wPlayerMoveStruct + MOVE_CATEGORY]
@@ -5836,7 +5842,7 @@ endc
 if DEF(ZH)
 	pop af
 	push af
-	call nz, DelayFrame ; for the palette
+	call nz, SetDefaultBGPAndOBP
 	farcall ZhSyncHud
 endc
 	pop af

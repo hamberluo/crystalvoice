@@ -366,3 +366,24 @@ def test_the_names_are_right_all_the_way_back_from_the_party(battle):
         r.wait(1)
         seen.append(shown())
     assert {n for b, n in seen if b == bar} == {name}
+
+
+@pytest.mark.parametrize("button", ("a", "b"))
+def test_the_move_box_comes_and_goes_with_its_colors(battle, button):
+    """Its icons have colors of their own, in cells that show our Pokémon without it."""
+    r = battle.r
+    lead(battle, 12, EMBER)
+    battle.wild(PIDGEY, 3)
+    menu(r)
+    seen = []
+    for pressed in ("a", button):
+        r.hold(pressed)
+        for _ in range(25):
+            back = r.image().crop((0, 56, 64, 96)).tobytes()
+            if back not in seen[-1:]:
+                seen.append(back)
+            r.wait(1)
+        r.hold()
+        r.wait(20)
+    assert len(seen) == 3  # without it, with it, without it
+    assert seen[0] == seen[2]
