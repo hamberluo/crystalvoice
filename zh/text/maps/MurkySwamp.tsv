@@ -1,13 +1,13 @@
 key	en_hash	en	zh	note
 maps/MurkySwamp.asm:MurkySwampCherylScript.ChallengeText#1	a84dcb6fd6	Hello, my name's{BR}Cheryl.{CONT}And you are…?{PARA}OK, so your name{BR}is {PLAYER}.{PARA}I'm sincerely glad{BR}to meet you.{PARA}I'm afraid of the{BR}ghosts in this{CONT}swamp, so how{PARA}about a battle to{BR}ward them off?	你好，我叫芽米。你是……？{PARA}好的，你叫{PLAYER}呀。{PARA}能认识你，我真的很高兴。{PARA}我很怕这片沼泽里的幽灵……{PARA}要不要来对战，把它们赶跑？	
-maps/MurkySwamp.asm:MurkySwampCherylScript.YesText#1	9708d95e89	I should warn you,{BR}my #mon can be{CONT}quite rambunc-{CONT}tious.	我得先提醒你，我的宝可梦有时会很闹腾哦。	
+maps/MurkySwamp.asm:MurkySwampCherylScript.YesText#1	9708d95e89	I should warn you,{BR}my #mon can be{CONT}quite rambunc-{CONT}tious.	我要先提醒你，我的宝可梦有时会很闹腾哦。	
 maps/MurkySwamp.asm:MurkySwampCherylScript.NoText#1	0947fbe4e9	Oh, but my #mon{BR}were itching for{CONT}a battle…	哎呀，可是我的宝可梦都等不及想对战了……	
 maps/MurkySwamp.asm:MurkySwampCherylScript.BeatenText#1	c66f80076d	Striking the right{BR}balance of offense{CONT}and defense…{PARA}It's not easy{BR}to do.	攻击与防守，要拿捏好平衡……{PARA}真不容易呢。	
 maps/MurkySwamp.asm:MurkySwampCherylScript.ItemText#1	66a1f8f383	Thank you,{BR}{PLAYER}!{PARA}Now I can confi-{BR}dently get through{CONT}this swamp.{PARA}It reminds me of a{BR}forest far away…{PARA}Oh, this is my{BR}token of appreci-{CONT}ation.{PARA}Please accept it!	谢谢你，{PLAYER}！{PARA}这下我就能安心地走出这片沼泽了。{PARA}这里让我想起了遥远的一片森林……{PARA}啊，这是我的一点谢意。{PARA}请收下吧！	
 maps/MurkySwamp.asm:MurkySwampCherylScript.GoodbyeText#1	293b419bda	I'm heading to the{BR}Battle Tower near{CONT}Olivine City.{PARA}Have you heard of{BR}it?{PARA}Perhaps we'll meet{BR}again there!{PARA}Bye for now!	我要去浅葱市附近的对战塔。{PARA}你听说过吗？{PARA}说不定我们会在那里再见面呢！{PARA}先再见啦！	
 maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.Beaten#1	8163b98508	All better now!	全都治好啦！	
 maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.SeenText#1	6b5cc5de67	I'm a Nurse!{BR}Defeat me and I'll{CONT}heal your #mon!	我是护士！打败我，我就帮你治疗宝可梦！	
-maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.BeatenText#1	bb94246fb7	But first I need{BR}to heal my own{CONT}#mon…	不过，我得先治疗自己的宝可梦……	
+maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.BeatenText#1	bb94246fb7	But first I need{BR}to heal my own{CONT}#mon…	不过，我要先治疗自己的宝可梦……	
 maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.AfterText#1	89723c61a8	Making #mon{BR}feel better--{PARA}that's why I{BR}came here!	让宝可梦好起来，我就是为了这个才来这里的！	
 maps/MurkySwamp.asm:BloodmoonUrsalunaText#1	eee422749a	Wa-gaaah!	哇嘎啊——！	
 maps/MurkySwamp.asm:GenericTrainerBug_catcherOscar#1	43b4bc2da5	I came here to{BR}find bugs!{PARA}Nobody warned me{BR}about ghosts!	我是来这里找虫宝可梦的！{PARA}谁也没告诉我这里有幽灵啊！	

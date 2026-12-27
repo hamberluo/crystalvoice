@@ -19,7 +19,7 @@ maps/TeamRocketBaseB2F.asm:RocketBaseLanceWhirlpoolText#1	48a8b619b3	That's Thie
 maps/TeamRocketBaseB2F.asm:RocketBaseLanceMonMasterText#1	bca2ee705b	{PLAYER}…{PARA}The journey to be-{BR}coming the #mon{PARA}Master is long and{BR}difficult.{PARA}Knowing that, will{BR}you keep going?{PARA}…{PARA}I see. No, you're{BR}right.{PARA}If you would give{BR}up that easily,{PARA}you would have{BR}never chased that{PARA}dream in the first{BR}place.{PARA}I look forward to{BR}seeing you again!	{PLAYER}……{PARA}成为宝可梦大师的路，漫长又艰难。{PARA}即使知道这些，你还要继续走下去吗？{PARA}……{PARA}是吗。嗯，你说得对。{PARA}会这么轻易放弃的话，一开始就不会追逐那个梦想了。{PARA}期待与你再次相见！	
 maps/TeamRocketBaseB2F.asm:LanceHealsText1#1	d06622a502	Lance: Are you all{BR}right?{PARA}Your #mon are{BR}hurt and tired.{PARA}Here, give them{BR}some of my medi-{CONT}cine.	阿渡：你没事吧？{PARA}你的宝可梦受了伤，也累了。{PARA}来，给它们用我的药吧。	
 maps/TeamRocketBaseB2F.asm:LanceHealsText2#1	f64d2c6e38	Lance: {PLAYER},{BR}let's give it our{CONT}best for #mon.	阿渡：{PLAYER}，为了宝可梦，我们全力以赴吧。	
-maps/TeamRocketBaseB2F.asm:GruntM17SeenText#1	4fe9d2566b	The door won't{BR}open?{PARA}Well, duh.{BR}It has to have a{PARA}password that only{BR}Team Rocket knows.	门打不开？{PARA}那当然了。{PARA}得有暗号才行，而暗号只有火箭队才知道。	
+maps/TeamRocketBaseB2F.asm:GruntM17SeenText#1	4fe9d2566b	The door won't{BR}open?{PARA}Well, duh.{BR}It has to have a{PARA}password that only{BR}Team Rocket knows.	门打不开？{PARA}那当然了。{PARA}要有暗号才行，而暗号只有火箭队才知道。	
 maps/TeamRocketBaseB2F.asm:GruntM17BeatenText#1	a52e6882ba	What? I lost?	什么？我输了？	
 maps/TeamRocketBaseB2F.asm:GruntM18SeenText#1	f7199f0e12	Oh, a kid? I don't{BR}really like this,{PARA}but eliminate you{BR}I must.	哦，小鬼？虽然不太情愿，但也只能把你除掉了。	
 maps/TeamRocketBaseB2F.asm:GruntM18BeatenText#1	6a038312ac	I knew I'd lose…	就知道会输……	

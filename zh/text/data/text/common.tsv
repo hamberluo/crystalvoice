@@ -167,7 +167,7 @@ data/text/common.asm:_BuenaRadioText6#1	ddf7687eaa	{BR}I'm in Goldenrod's	{BR}�
 data/text/common.asm:_BuenaRadioText7#1	c2b16440a6	{BR}Radio Tower!	{BR}电台里！	break: one radio line
 data/text/common.asm:_BuenaRadioMidnightText1#1	de8fc0c507	{BR}Buena: Oh my…	{BR}葵妍：哎呀……	break: one radio line
 data/text/common.asm:_BuenaRadioMidnightText2#1	ac182efb77	{BR}It's midnight! I	{BR}已经半夜12点了！	break: one radio line
-data/text/common.asm:_BuenaRadioMidnightText3#1	3bc8e92d91	{BR}have to shut down!	{BR}我得收工了！	break: one radio line
+data/text/common.asm:_BuenaRadioMidnightText3#1	3bc8e92d91	{BR}have to shut down!	{BR}我要收工了！	break: one radio line
 data/text/common.asm:_BuenaRadioMidnightText4#1	66672f0d7f	{BR}Thanks for tuning	{BR}感谢各位	break: one radio line
 data/text/common.asm:_BuenaRadioMidnightText5#1	d64b5b6496	{BR}in to the end! But	{BR}一直听到最后！不过，	break: one radio line
 data/text/common.asm:_BuenaRadioMidnightText6#1	1c8ec13406	{BR}don't stay up too	{BR}可别熬夜	break: one radio line
@@ -238,7 +238,7 @@ data/text/common.asm:_AreWeGeniusesText#1	34f87410fd	Are we geniuses or{BR}what?
 data/text/common.asm:_YourMonHasGrownText#1	6c8135435f	Your {RAM:wStringBuffer1}{BR}has grown a lot.{PARA}Its level grew{BR}by {NUM:wStringBuffer2 + 1,1,3}.{PARA}If you want your{BR}#mon back, it{CONT}will cost ¥{NUM:wStringBuffer2 + 2,3,5}.	你的{RAM:wStringBuffer1}长大了不少。{PARA}等级提升了{NUM:wStringBuffer2 + 1,1,3}。{PARA}要接回宝可梦的话，需要¥{NUM:wStringBuffer2 + 2,3,5}。	
 data/text/common.asm:_PerfectHeresYourMonText#1	d86c5ade95	Perfect! Here's{BR}your #mon.	好极了！来，这是你的宝可梦。	
 data/text/common.asm:_GotBackMonText#1	a5b3632c2f	{PLAYER} got back{BR}{RAM:wStringBuffer1}.	{PLAYER}接回了{RAM:wStringBuffer1}。	
-data/text/common.asm:_BackAlreadyText#1	8ed4a8901a	Huh? Back already?{BR}Your {RAM:wStringBuffer1}{PARA}needs a little{BR}more time with us.{PARA}If you want your{BR}#mon back, it{CONT}will cost ¥100.	咦？这么快就回来了？你的{RAM:wStringBuffer1}还得在我们这里多待一会儿。{PARA}要接回宝可梦的话，需要¥100。	
+data/text/common.asm:_BackAlreadyText#1	8ed4a8901a	Huh? Back already?{BR}Your {RAM:wStringBuffer1}{PARA}needs a little{BR}more time with us.{PARA}If you want your{BR}#mon back, it{CONT}will cost ¥100.	咦？这么快就回来了？你的{RAM:wStringBuffer1}还要在我们这里多待一会儿。{PARA}要接回宝可梦的话，需要¥100。	
 data/text/common.asm:_HaveNoRoomText#1	ce1fda5903	You have no room{BR}for it.	你带不下它了。	
 data/text/common.asm:_NotEnoughMoneyText#1	0bc016d8e3	You don't have{BR}enough money.	你的钱不够。	
 data/text/common.asm:_OhFineThenText#1	930fd0099c	Oh, fine then.	哦，那就算了。	
@@ -361,7 +361,7 @@ data/text/common.asm:MailEggText#1	2bca69ed29	An Egg can't hold{BR}any Mail.	蛋
 data/text/common.asm:MailMovedFromBoxText#1	fa88b9a00e	The Mail was moved{BR}from the Mailbox.	从邮箱里取出了邮件。	
 data/text/common.asm:_ReceivedGiftMonText#1	5c90a530ab	{PLAYER} received{BR}{RAM:wMonOrItemNameBuffer}!	{PLAYER}得到了{RAM:wMonOrItemNameBuffer}！	
 data/text/common.asm:_EggSentToPCText#1	2302a73ae8	The Egg was sent{BR}to {RAM:wStringBuffer1}.	蛋被送到了{RAM:wStringBuffer1}。	
-data/text/common.asm:_PCGottaHavePokemonText#1	d90ed430d7	You gotta have{BR}#mon to call!	得有宝可梦才能打电话！	
+data/text/common.asm:_PCGottaHavePokemonText#1	d90ed430d7	You gotta have{BR}#mon to call!	要有宝可梦才能打电话！	
 data/text/common.asm:_ContestCaughtMonText#1	26da83408a	Caught {RAM:wStringBuffer1}!	捉到了{RAM:wStringBuffer1}！	
 data/text/common.asm:_ContestAskSwitchText#1	7e8a842a84	Switch #mon?	要替换宝可梦吗？	
 data/text/common.asm:_ContestAlreadyCaughtText#1	9101fd35ac	You already caught{BR}a {RAM:wStringBuffer1}.	已经捉到了{RAM:wStringBuffer1}。	
@@ -399,7 +399,7 @@ data/text/common.asm:_OakPCText3#1	413138f818	{NUM:wTempDexSeen,2,3} #mon seen{B
 data/text/common.asm:_OakRating01#1	a4b6a89a9e	Look for #mon{BR}in grassy areas!	去草丛里找找宝可梦吧！	
 data/text/common.asm:_OakRating02#1	15616a28b7	Good. I see you{BR}understand how to{CONT}use # Balls.	不错。看来你知道怎么用精灵球了。	
 data/text/common.asm:_OakRating03#1	7555084640	You're getting{BR}good at this.{PARA}But you have a{BR}long way to go.	你越来越熟练了。{PARA}不过，路还长着呢。	
-data/text/common.asm:_OakRating04#1	099b465df5	You need to fill{BR}up the #dex.{PARA}Catch different{BR}kinds of #mon!	你得把图鉴填满才行。{PARA}去捉各种各样的宝可梦吧！	
+data/text/common.asm:_OakRating04#1	099b465df5	You need to fill{BR}up the #dex.{PARA}Catch different{BR}kinds of #mon!	你要把图鉴填满才行。{PARA}去捉各种各样的宝可梦吧！	
 data/text/common.asm:_OakRating05#1	de04a55092	You're trying--I{BR}can see that.{PARA}Your #dex is{BR}coming together.	看得出来，你很努力。{PARA}你的图鉴也渐渐有模有样了。	
 data/text/common.asm:_OakRating06#1	36f10849e9	To evolve, some{BR}#mon grow,{PARA}others use the{BR}effects of Stones.	有些宝可梦长大后就会进化，{PARA}有些要靠石头的力量才会进化。	
 data/text/common.asm:_OakRating07#1	00845bcf61	Have you gotten a{BR}fishing Rod? You{PARA}can catch #mon{BR}by fishing.	有钓竿了吗？钓鱼也能捉到宝可梦。	

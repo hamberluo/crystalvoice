@@ -12,6 +12,6 @@ maps/DimCave5F.asm:GenericTrainerSuper_nerdFoote.BeatenText#1	0e7d01a52c	You ans
 maps/DimCave5F.asm:GenericTrainerEngineerHoward#1	efa6cc6934	Water flows south{BR}from Cerulean Cape{PARA}and follows a{BR}steady course to{CONT}the Power Plant.	水从华蓝岬向南流，一路平稳地流到发电厂。	
 maps/DimCave5F.asm:GenericTrainerEngineerHoward.SeenText#1	47a934b56e	This waterfall{BR}provides energy{CONT}throughout Kanto!	这条瀑布，为整个关都提供能源！	
 maps/DimCave5F.asm:GenericTrainerEngineerHoward.BeatenText#1	6da1fe44f2	No! A blackout…	不！停电了……	
-maps/DimCave5F.asm:GenericTrainerSuper_nerdDave#1	c58f45af4d	You need a mining{BR}pick to mine.{PARA}But you can't get{BR}them around here.	要采矿，就得有矿镐。{PARA}可是这附近弄不到。	
+maps/DimCave5F.asm:GenericTrainerSuper_nerdDave#1	c58f45af4d	You need a mining{BR}pick to mine.{PARA}But you can't get{BR}them around here.	想采矿，就要有矿镐。{PARA}可是这附近弄不到。	
 maps/DimCave5F.asm:GenericTrainerSuper_nerdDave.SeenText#1	72af0c2888	I've maxed out my{BR}mining, jeweling,{PARA}smelting, and{BR}crafting skills!	我的采矿、宝石加工、冶炼和制作技能，全都练满了！	
 maps/DimCave5F.asm:GenericTrainerSuper_nerdDave.BeatenText#1	eae7ec1ca0	But not{BR}battling…	唯独没练对战……	

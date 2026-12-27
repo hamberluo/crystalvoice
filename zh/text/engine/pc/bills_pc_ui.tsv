@@ -15,11 +15,11 @@ engine/pc/bills_pc_ui.asm:BillsPC_ReleaseAll.TheRestWasnt#1	0270703eef	The rest 
 engine/pc/bills_pc_ui.asm:BillsPC_Release.ReleasedEgg#1	ec8718045f	The Egg was sent{BR}to Prof.Elm.	蛋被送到了空木博士那里。	
 engine/pc/bills_pc_ui.asm:BillsPC_Release.ReallyReleaseMon#1	ee6f19ed6a	Really release{BR}{RAM:wTempMonNickname}?	真的要放生{RAM:wTempMonNickname}吗？	
 engine/pc/bills_pc_ui.asm:BillsPC_Release.WasReleasedOutside#1	1460d6868e	{RAM:wStringBuffer1} was{BR}released outside.{CONT}Bye, {RAM:wStringBuffer1}!	{RAM:wStringBuffer1}被放回了野外。再见，{RAM:wStringBuffer1}！	
-engine/pc/bills_pc_ui.asm:BillsPC_Theme.PickAThemeText#1	b2c4a5b7d8	Please{BR}pick a theme.	请选择主题。	
-engine/pc/bills_pc_ui.asm:BillsPC_Change.PickABoxToChangeToText#1	92d46291c9	Pick a{BR}Box to change to.	请选择要切换的盒子。	
+engine/pc/bills_pc_ui.asm:BillsPC_Theme.PickAThemeText#1	b2c4a5b7d8	Please{BR}pick a theme.	请选择{BR}主题。	break: the menu covers the row above
+engine/pc/bills_pc_ui.asm:BillsPC_Change.PickABoxToChangeToText#1	92d46291c9	Pick a{BR}Box to change to.	请选择{BR}要切换的盒子。	break: the menu covers the row above
 engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.PartyIsFull#1	339ddabd88	The party is full.	队伍已经满了。	
 engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.BoxIsFull#1	d87b6d75d7	The Box is full.	盒子已经满了。	
-engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.IsHoldingMail#1	fcefa25c3b	Held Mail must be{BR}removed first.	得先取下它带着的邮件。	
+engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.IsHoldingMail#1	fcefa25c3b	Held Mail must be{BR}removed first.	要先取下它带着的邮件。	
 engine/pc/bills_pc_ui.asm:BillsPC_SwapStorage.CantStoreMail#1	895164c245	Can't place Mail in{BR}storage.	邮件不能寄放。	
 engine/pc/bills_pc_ui.asm:BillsPC_LastPartyMon#1	7c7d03e5a6	That's your last{BR}healthy #mon!	这是最后一只能战斗的宝可梦！	
 engine/pc/bills_pc_ui.asm:BillsPC_MysteriousEgg#1	b218d29fe9	That's a mysterious{BR}#mon Egg!	那是神奇的宝可梦蛋！	

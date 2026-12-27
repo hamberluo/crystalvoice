@@ -12,7 +12,7 @@ maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorAlreadyHaveTMText#1	3
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoMoreRoomText#1	dc439c3cd3	Oh, no. You can't{BR}carry any more and{CONT}your Box is full.{PARA}I'll return your{BR}coins to you.	哎呀。你带不下了，盒子也满了。{PARA}代币还给你。	
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorQuitText#1	acfe832fb5	OK. Please save{BR}your coins and{CONT}come again!	好的。攒够代币，欢迎再来！	
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoCoinCaseText#1	fded3a797f	Oh? You don't have{BR}a Coin Case.	哦？你没有代币盒啊。	
-maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	c0fcd23c38	Today's my pay day!{BR}Time to celebrate{CONT}with some slots!{PARA}…You know, #mon{BR}get a Pay Day too.	今天是发薪日！得玩几把老虎机庆祝一下！{PARA}……对了，宝可梦也有发薪日，{PARA}就是聚宝功嘛。	
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	c0fcd23c38	Today's my pay day!{BR}Time to celebrate{CONT}with some slots!{PARA}…You know, #mon{BR}get a Pay Day too.	今天是发薪日！要玩几把老虎机庆祝一下！{PARA}……对了，宝可梦也有发薪日，{PARA}就是聚宝功嘛。	
 maps/GoldenrodGameCorner.asm:Text_GoldenrodGameCornerTutorPayDayQuestion#1	35da6aed38	If you give me a{BR}Silver Leaf, I'll{PARA}teach Pay Day to{BR}your #mon.	给我一片银色叶子，我就教你的宝可梦学聚宝功。	
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPharmacistText#1	4fcfd00f42	I always play this{BR}slot machine. It{PARA}pays out more than{BR}others, I think.	我总是玩这台老虎机。{PARA}总觉得它比别的更容易出奖。	
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPokefanM1Text#1	3f482bf2bc	I just love this{BR}new slot machine.{PARA}It's more of a{BR}challenge than the{CONT}ones in Celadon.	我就是喜欢这台新的老虎机。{PARA}比玉虹市的那些更有挑战性。	

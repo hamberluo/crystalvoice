@@ -1,10 +1,10 @@
 key	en_hash	en	zh	note
 maps/Route15.asm:GenericTrainerTeacherColette#1	449192d59f	Before I became a{BR}teacher, I used to{PARA}forget a lot of{BR}things.	当老师以前，我也老是忘东忘西。	
 maps/Route15.asm:TrainerTeacherHillary.Script#1	38408bd90b	Studying is impor-{BR}tant, but exercise{CONT}is just as vital.	学习固然重要，运动也一样不能少。	
-maps/Route15.asm:GenericTrainerSchoolboyKipp#1	b38cc3c87c	My mom worries so{BR}much about me, I{PARA}have to phone her{BR}all the time.	妈妈总是很担心我，所以我得经常给她打电话。	
+maps/Route15.asm:GenericTrainerSchoolboyKipp#1	b38cc3c87c	My mom worries so{BR}much about me, I{PARA}have to phone her{BR}all the time.	妈妈总是很担心我，所以我要经常给她打电话。	
 maps/Route15.asm:GenericTrainerSchoolboyTommy#1	5d3158dcbb	Sayonara! I just{BR}learned that in my{CONT}Japanese class.	撒哟娜拉！{PARA}这是我刚在日语课上学到的。	
 maps/Route15.asm:GenericTrainerSchoolboyBilly#1	261d96ce2c	If #mon were a{BR}subject at school,{CONT}I'd be the best!	学校里要是有宝可梦这门课，我肯定拿第一！	
-maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	bfe42962a1	I'm tired of walk-{BR}ing. I need to{CONT}take a break.	走得好累。我得歇一会儿。	
+maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	bfe42962a1	I'm tired of walk-{BR}ing. I need to{CONT}take a break.	走得好累。我要歇一会儿。	
 maps/Route15.asm:GenericTrainerPokefanfBoone#1	11c3be9c3e	When you battle,{BR}you get to see{CONT}#mon you've{CONT}never seen before.{PARA}It's so great!	对战的时候，能看到从来没见过的宝可梦。{PARA}真是太棒了！	
 maps/Route15.asm:GenericTrainerPokefanfEleanor#1	eff5af592e	My #mon aren't{BR}weak! Your #mon{CONT}are too strong!	不是我的宝可梦弱！{PARA}是你的宝可梦太强了！	
 maps/Route15.asm:GenericTrainerTwinsKayandtia1#1	10b71c66a9	Absolute truth--{BR}I'm Kay! Maybe…	绝对是真的，我是小凯！大概吧……	
@@ -13,7 +13,7 @@ maps/Route15.asm:TeacherColetteSeenText#1	038e4b2fa8	Have you forgotten{BR}anyth
 maps/Route15.asm:TeacherColetteBeatenText#1	0de32664fd	Kyaaah!	呀啊！	
 maps/Route15.asm:TeacherHillarySeenText#1	85e8950c3d	On sunny days, I{BR}think that the{PARA}kids would rather{BR}be playing in the{PARA}schoolyard than{BR}studying in class.	天气好的时候，我觉得孩子们与其在教室里上课，{PARA}更想去操场上玩吧。	
 maps/Route15.asm:TeacherHillaryBeatenText#1	ecf8045e0a	I didn't want to{BR}lose…	我可不想输啊……	
-maps/Route15.asm:SchoolboyKippSeenText#1	9518c8db19	Hang on. I have to{BR}phone my mom.	等一下，我得给妈妈打个电话。	
+maps/Route15.asm:SchoolboyKippSeenText#1	9518c8db19	Hang on. I have to{BR}phone my mom.	等一下，我要给妈妈打个电话。	
 maps/Route15.asm:SchoolboyKippBeatenText#1	180fdbeb6d	Sorry, Mom!{BR}I was beaten!	对不起，妈妈！我输了！	
 maps/Route15.asm:SchoolboyTommySeenText#1	1a8f8413d6	Let's battle.{BR}I won't lose!	来对战吧。我不会输的！	
 maps/Route15.asm:SchoolboyTommyBeatenText#1	375767518f	I forgot to do my{BR}homework!	我忘记写作业了！	

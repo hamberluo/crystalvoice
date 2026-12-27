@@ -388,7 +388,11 @@ endc
 
 YesNoMenuDataHeader::
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 10, 4, 15, 9
+else
 	menu_coords 10, 5, 15, 9
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -406,7 +410,11 @@ NoString::
 
 NoYesMenuDataHeader::
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 14, 6, 19, 11
+else
 	menu_coords 14, 7, 19, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 

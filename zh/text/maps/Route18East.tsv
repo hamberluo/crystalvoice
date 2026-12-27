@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 maps/Route18East.asm:GenericTrainerBird_keeperBoris#1	23f547d566	Since you're so{BR}strong, it must be{CONT}fun to battle.	你这么强，对战起来一定很开心吧。	
 maps/Route18East.asm:GenericTrainerBird_keeperBob#1	9a1598546b	If you don't have{BR}a Bicycle, you're{PARA}not allowed to use{BR}the shortcut.	没有自行车，可不能走这条近路。	
-maps/Route18East.asm:Bird_keeperBorisSeenText#1	172e4b40f2	If you're looking{BR}for #mon, you{PARA}have to look in{BR}the tall grass.	想找宝可梦的话，就得去高高的草丛里找。	
+maps/Route18East.asm:Bird_keeperBorisSeenText#1	172e4b40f2	If you're looking{BR}for #mon, you{PARA}have to look in{BR}the tall grass.	想找宝可梦的话，就要去高高的草丛里找。	
 maps/Route18East.asm:Bird_keeperBorisBeatenText#1	b30767fa10	Ayieee!	哎呀呀！	
 maps/Route18East.asm:Bird_keeperBobSeenText#1	57fbe6964b	Cycling Road is a{BR}quick shortcut to{CONT}Celadon.	自行车道是通往玉虹市的近路，很快就到。	
 maps/Route18East.asm:Bird_keeperBobBeatenText#1	b8ae8b845b	…Whew!	……呼！	

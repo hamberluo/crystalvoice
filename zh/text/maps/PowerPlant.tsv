@@ -8,7 +8,7 @@ maps/PowerPlant.asm:PowerPlantTutorZapCannonScript.TutorRefused#1	81b699a024	Hav
 maps/PowerPlant.asm:PowerPlantTutorZapCannonScript.TeachMove#1	4b19857d40	Now your #mon{BR}knows Zap Cannon!{PARA}Wahahah!	你的宝可梦学会电磁炮了！{PARA}哇哈哈！	
 maps/PowerPlant.asm:PowerPlantOfficer1CeruleanShadyCharacterText#1	43e6f556d2	I just got word{BR}from Cerulean.{PARA}It appears that a{BR}shady character{PARA}has been loitering{BR}around.	我刚接到华蓝市的消息。{PARA}好像有个可疑的人物在那里转悠。	
 maps/PowerPlant.asm:PowerPlantOfficer1CouldIAskForYourCooperationText#1	1a4f2833cf	Could I ask for{BR}your cooperation?	能请你协助我们吗？	
-maps/PowerPlant.asm:PowerPlantOfficer1HaveToBeefUpSecurityText#1	08b633b750	We'll have to beef{BR}up our security{CONT}presence.	看来得加强警备了。	
+maps/PowerPlant.asm:PowerPlantOfficer1HaveToBeefUpSecurityText#1	08b633b750	We'll have to beef{BR}up our security{CONT}presence.	看来要加强警备了。	
 maps/PowerPlant.asm:PowerPlantGymGuide1GeneratorUpAndRunningText#1	e16e33a404	The generator's up{BR}and running. It's{PARA}making electricity{BR}to spare.	发电机已经运转起来了，发的电多得用不完。	
 maps/PowerPlant.asm:PowerPlantGymGuide2GeneratorIsRunningAgainText#1	784255775f	The generator's{BR}running again!	发电机又运转起来了！	
 maps/PowerPlant.asm:PowerPlantOfficer2ManagerHasBeenCheerfulText#1	5cedfcf890	Since the gener-{BR}ator's been fixed,{PARA}the Manager has{BR}been cheerful.	发电机修好以后，厂长一直心情很好。	

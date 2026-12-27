@@ -36,7 +36,7 @@ data/battle_tower/trainer_text.asm:_BTLossM11Text#1	1	m_cool	quiet, faintly surp
 data/battle_tower/trainer_text.asm:_BTWinM11Text#1	1	m_cool	quiet, deflated	…………输了？
 data/battle_tower/trainer_text.asm:_BTGreetingM12Text#1	1	boy	challenging, spirited	你想当馆主吗？
 data/battle_tower/trainer_text.asm:_BTGreetingM12Text#1	2	boy	challenging, spirited	那就跟我对战吧！
-data/battle_tower/trainer_text.asm:_BTLossM12Text#1	1	boy	lecturing, superior	依我看，你还得再修炼10年，才会变强。
+data/battle_tower/trainer_text.asm:_BTLossM12Text#1	1	boy	lecturing, superior	依我看，你还要再修炼10年，才会变强。
 data/battle_tower/trainer_text.asm:_BTWinM12Text#1	1	boy	amazed, admiring	你的天赋太惊人了。
 data/battle_tower/trainer_text.asm:_BTWinM12Text#1	2	boy	amazed, admiring	现在，已经没有人是你的对手了！
 data/battle_tower/trainer_text.asm:_BTGreetingM13Text#1	1	grandpa	confident, threatening	今天，我要把你打得落花流水。
@@ -170,11 +170,11 @@ data/phone/text/alan_caller.asm:AlanHaventPickedUpAnythingText#1	1	m_bright	apol
 data/phone/text/alan_caller.asm:AlanHaventPickedUpAnythingText#1	2	m_bright	apologetic, friendly	找到了东西，我会打给你的。
 data/phone/text/alan_caller.asm:AlanReminderText#1	1	m_bright	urgent, playful	再不快点对战，我就要把战术忘光了！
 data/phone/text/alan_caller.asm:AlanReminderText#1	2	m_bright	urgent, playful	我在老地方等你！
-data/phone/text/alan_caller.asm:AlanComePickUpGiftText#1	1	m_bright	hurried, asking	我还得写作业呢，
+data/phone/text/alan_caller.asm:AlanComePickUpGiftText#1	1	m_bright	hurried, asking	我还要写作业呢，
 data/phone/text/alan_caller.asm:AlanComePickUpGiftText#1	2	m_bright	hurried, asking	你能不能马上来拿礼物？
 data/phone/text/alan_caller.asm:AlanComePickUpGiftText#1	3	m_bright	hurried, asking	我在老地方等你！
 data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	1	m_bright	studious, friendly	偶尔看看课本，还是很有好处的。
-data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	2	m_bright	studious, friendly	我边走路边看书的时候，眼睛得往下看，
+data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	2	m_bright	studious, friendly	我边走路边看书的时候，眼睛要往下看，
 data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	3	m_bright	studious, friendly	所以会发现掉在地上的道具。
 data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	4	m_bright	studious, friendly	下次找到什么，就送给你吧。
 data/phone/text/alan_overworld.asm:AlanAskNumber1Text#1	5	m_bright	studious, friendly	能告诉我你的电话号码吗？
@@ -223,7 +223,7 @@ data/phone/text/anthony_caller.asm:AnthonyHangUpText#1	1	uncle_rough	hearty fare
 data/phone/text/anthony_caller.asm:AnthonySwarmText#1	1	uncle_rough	excited, amazed	太惊人了！
 data/phone/text/anthony_caller.asm:AnthonySwarmText#1	2	uncle_rough	excited, amazed	昨天我不是去爬山了吗？
 data/phone/text/anthony_caller.asm:AnthonySwarmText#1	3	uncle_rough	excited, amazed	那里到处都是宝可梦！
-data/phone/text/anthony_caller.asm:AnthonySwarmText#1	4	uncle_rough	excited, amazed	你一定得来看看！
+data/phone/text/anthony_caller.asm:AnthonySwarmText#1	4	uncle_rough	excited, amazed	你一定要来看看！
 data/phone/text/anthony_caller.asm:AnthonySwarmText#1	5	uncle_rough	excited, amazed	我觉得它们可能很胆小。
 data/phone/text/anthony_caller.asm:AnthonySwarmText#1	6	uncle_rough	excited, amazed	有强大的宝可梦在的地方，就一只也看不到。
 data/phone/text/anthony_caller.asm:AnthonyWasntPayingAttentionText#1	1	uncle_rough	sheepish, apologetic	稀有的宝可梦？
@@ -274,7 +274,7 @@ data/phone/text/arnie_caller.asm:ArnieHangUpText#1	1	boy	casual farewell	下次�
 data/phone/text/arnie_caller.asm:ArnieSwarmText#1	1	boy	excited, urgent	哎呀，你接电话了，太好了！
 data/phone/text/arnie_caller.asm:ArnieSwarmText#1	2	boy	excited, urgent	我这附近，
 data/phone/text/arnie_caller.asm:ArnieSwarmText#1	3	boy	excited, urgent	出现了一大群宝可梦！
-data/phone/text/arnie_caller.asm:ArnieSwarmText#1	4	boy	excited, urgent	你一定得来看看！
+data/phone/text/arnie_caller.asm:ArnieSwarmText#1	4	boy	excited, urgent	你一定要来看看！
 data/phone/text/arnie_caller.asm:ArnieHaventSeenRareMonText#1	1	boy	glum but hopeful	最近运气不好，一直没看到稀有的宝可梦……
 data/phone/text/arnie_caller.asm:ArnieHaventSeenRareMonText#1	2	boy	glum but hopeful	不过，它们肯定就在某个地方！
 data/phone/text/arnie_caller.asm:ArnieReminderText#1	1	boy	eager	喂，你现在在哪里？
@@ -418,7 +418,7 @@ data/phone/text/bill.asm:BillPhoneNewlyFullText#1	1	bill	friendly	喂，是你�
 data/phone/text/bill.asm:BillPhoneNewlyFullText#1	2	bill	friendly	谢谢你使用我的寄放系统。
 data/phone/text/bill.asm:BillPhoneNewlyFullText#1	3	bill	laughing, impressed	刚才那只宝可梦，把我的系统塞满了！
 data/phone/text/bill.asm:BillWholePCFullText#1	1	bill	astonished	哇，你把整个服务器都装满了。
-data/phone/text/bill.asm:BillWholePCFullText#1	2	bill	astonished	得放生一些宝可梦，才能腾出空间。
+data/phone/text/bill.asm:BillWholePCFullText#1	2	bill	astonished	要放生一些宝可梦，才能腾出空间。
 data/phone/text/bill.asm:BillFlushBySaving#1	1	bill	friendly	要先清理一下系统垃圾，才能继续使用。
 data/phone/text/bill.asm:BillFlushBySaving#1	2	bill	friendly	记录游戏之后，就可以接着用电脑了。
 data/phone/text/bill.asm:BillFlushBySaving#1	3	bill	friendly	要现在记录吗？
@@ -495,7 +495,7 @@ data/phone/text/brent_overworld.asm:BrentNumberAcceptedText#1	3	m_bright	dreamy,
 data/phone/text/brent_overworld.asm:BrentNumberDeclinedText#1	1	m_bright	ominous, sulky	你会后悔的……
 data/phone/text/brent_overworld.asm:BrentNumberDeclinedText#1	2	m_bright	ominous, sulky	到时候我可不管……
 data/phone/text/brent_overworld.asm:BrentPhoneFullText#1	1	m_bright	surprised, fussy	嗯？你的电话簿满了。
-data/phone/text/brent_overworld.asm:BrentPhoneFullText#1	2	m_bright	surprised, fussy	当怪兽狂，可得好好整理才行！
+data/phone/text/brent_overworld.asm:BrentPhoneFullText#1	2	m_bright	surprised, fussy	当怪兽狂，可要好好整理才行！
 data/phone/text/brent_overworld.asm:BrentRematchText#1	1	m_bright	excited, proud	我等你很久了。
 data/phone/text/brent_overworld.asm:BrentRematchText#1	2	m_bright	excited, proud	你看，这就是我的宝可梦！
 data/phone/text/buena.asm:BuenaPhoneMorningAnswerText#1	1	buena	sleepy, sweet	喂，我是葵妍……
@@ -526,7 +526,7 @@ data/phone/text/buena.asm:BuenaPhoneRocketText#1	5	buena	urgent, worried	你一�
 data/phone/text/buena.asm:BuenaPhoneWentOutWithBenText#1	1	buena	giddy, excited	前几天，我跟DJ阿本出去吃饭了！厉害吧？
 data/phone/text/buena.asm:BuenaPhoneWentOutWithBenText#1	2	buena	giddy, excited	不光这样，他还说我节目里的音乐很好听！
 data/phone/text/buena.asm:BuenaPhoneWentOutWithBenText#1	3	buena	flustered	哇，怎么办呀？我该怎么办才好？
-data/phone/text/buena.asm:BuenaPhoneWentOutWithBenText#1	4	buena	flustered	……哎呀，我得去准备节目了！回头再聊！
+data/phone/text/buena.asm:BuenaPhoneWentOutWithBenText#1	4	buena	flustered	……哎呀，我要去准备节目了！回头再聊！
 data/phone/text/buena.asm:BuenaPhoneReceptionistText#1	1	buena	playful, gossiping	你知道电台前台的那位接待员吧？
 data/phone/text/buena.asm:BuenaPhoneReceptionistText#1	2	buena	playful, gossiping	她总是只说一句“欢迎光临”。
 data/phone/text/buena.asm:BuenaPhoneReceptionistText#1	3	buena	playful, gossiping	其实，她才是电台里最爱说话的人。
@@ -554,7 +554,7 @@ data/phone/text/buena.asm:BuenaPhoneProfessorOakText#1	5	buena	excited, chatty	�
 data/phone/text/buena.asm:BuenaPhoneProfessorOakText#1	6	buena	excited, chatty	回头再聊！
 data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	1	buena	stuffy, sniffling	……咳咳，咳咳！
 data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	2	buena	stuffy, sniffling	唔，对不几，偶现在敢冒了。
-data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	3	buena	stuffy, sniffling	不过偶系专业的，得想办法遮过去，
+data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	3	buena	stuffy, sniffling	不过偶系专业的，要想办法遮过去，
 data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	4	buena	stuffy, sniffling	播音的习候，不能让人听粗来。
 data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	5	buena	stuffy, sniffling	偶现在就把桑子治好。
 data/phone/text/buena.asm:BuenaPhoneGotAColdText#1	6	buena	stuffy, sniffling	有空再聊！以上是葵妍为你播出！
@@ -616,7 +616,7 @@ data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	1	buena	exci
 data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	2	buena	excited, secretive	跟你说，我有一台最喜欢的机器……
 data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	3	buena	excited, secretive	出币出得可多了，不骗你！
 data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	4	buena	excited, secretive	嗯？不行不行，这是我的秘密！
-data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	5	buena	excited, secretive	你得自己去找！
+data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	5	buena	excited, secretive	你要自己去找！
 data/phone/text/buena.asm:BuenaPhoneFavoriteSlotMachineAnswerText#1	6	buena	excited, secretive	回头再聊！
 data/phone/text/buena.asm:BuenaPhonePokegearAnswerText#1	1	buena	chatty, friendly	喂。你是用宝可装置听广播的吧？
 data/phone/text/buena.asm:BuenaPhonePokegearAnswerText#1	2	buena	chatty, friendly	听说宝可装置还能看城镇地图。
@@ -653,7 +653,7 @@ data/phone/text/chad_caller.asm:ChadLostAMonText#1	2	boy	regretful	可惜还是�
 data/phone/text/chad_caller.asm:ChadLostAMonText#1	3	boy	regretful	我一直很想观察它的。
 data/phone/text/chad_caller.asm:ChadLostAMonText#1	4	boy	regretful	真可惜……
 data/phone/text/chad_caller.asm:ChadBattleRematchText#1	1	boy	polite, eager	想对战吗？
-data/phone/text/chad_caller.asm:ChadBattleRematchText#1	2	boy	polite, eager	我也得时不时对战一下，不然会生疏的。
+data/phone/text/chad_caller.asm:ChadBattleRematchText#1	2	boy	polite, eager	我也要时不时对战一下，不然会生疏的。
 data/phone/text/chad_caller.asm:ChadBattleRematchText#1	3	boy	polite, eager	我会在老地方！
 data/phone/text/chad_caller.asm:ChadHangUpText#1	1	boy	cheerful farewell	回头见！
 data/phone/text/chad_caller.asm:ChadBlueGossipText#1	1	boy	admiring, informative	你知道青绿吗？
@@ -676,7 +676,7 @@ data/phone/text/chad_caller.asm:ChadLeagueGossipText#1	4	boy	informative, admiri
 data/phone/text/chad_caller.asm:ChadPokemonTalkGossipText#1	1	boy	informative, chatty	大木博士的宝可梦讲座，是个很受欢迎的广播节目吧？
 data/phone/text/chad_caller.asm:ChadPokemonTalkGossipText#1	2	boy	informative, chatty	你知道吗？一开始，他本来想推掉这个节目的。
 data/phone/text/chad_caller.asm:ChadPokemonTalkGossipText#1	3	boy	informative, chatty	不过，胡桃又热情又有毅力，终于说动了他。
-data/phone/text/chad_caller.asm:ChadPokemonTalkGossipText#1	4	boy	informative, chatty	所以，我们得谢谢胡桃才行！
+data/phone/text/chad_caller.asm:ChadPokemonTalkGossipText#1	4	boy	informative, chatty	所以，我们要谢谢胡桃才行！
 data/phone/text/chad_caller.asm:ChadProfOakTrainerGossipText#1	1	boy	informative	很久以前，大木博士也是训练家。
 data/phone/text/chad_caller.asm:ChadProfOakTrainerGossipText#1	2	boy	informative	不过，比起对战，他对宝可梦本身更感兴趣。
 data/phone/text/chad_caller.asm:ChadProfOakTrainerGossipText#1	3	boy	informative	所以他不再当训练家，专心走上了研究的路。
@@ -770,7 +770,7 @@ data/phone/text/derek_callee.asm:DerekGreetDayText#1	1	uncle_mild	bubbly, cutesy
 data/phone/text/derek_callee.asm:DerekGreetDayText#1	2	uncle_mild	bubbly, cutesy	是我，你过得皮卡好吗？
 data/phone/text/derek_callee.asm:DerekGreetNiteText#1	1	uncle_mild	bubbly, cutesy	皮卡，晚上好！
 data/phone/text/derek_callee.asm:DerekGreetNiteText#1	2	uncle_mild	bubbly, cutesy	是我。你还皮卡醒着吗？
-data/phone/text/derek_callee.asm:DerekGenericText#1	1	uncle_mild	gushing, excited	你一定得听听这个！
+data/phone/text/derek_callee.asm:DerekGenericText#1	1	uncle_mild	gushing, excited	你一定要听听这个！
 data/phone/text/derek_callee.asm:DerekGenericText#1	2	uncle_mild	gushing, excited	我心爱的宝可梦看着我，咧嘴笑了！
 data/phone/text/derek_callee.asm:DerekGenericText#1	3	uncle_mild	gushing, excited	肯定是因为我们心心相印！
 data/phone/text/derek_caller.asm:DerekCheekPinchingText#1	1	uncle_mild	confiding, pleased	听我说。
@@ -784,7 +784,7 @@ data/phone/text/derek_caller.asm:DerekDefeatedMonText#1	4	uncle_mild	excited, br
 data/phone/text/derek_caller.asm:DerekDefeatedMonText#1	5	uncle_mild	excited, bragging	我的皮卡丘天下第一！
 data/phone/text/derek_caller.asm:DerekLostAMonText#1	1	uncle_mild	dismissive	还有，刚才我看到了一只野生的宝可梦。
 data/phone/text/derek_caller.asm:DerekLostAMonText#1	2	uncle_mild	dismissive	不过不怎么可爱，所以我就没管它……
-data/phone/text/derek_caller.asm:DerekLostAMonText#1	3	uncle_mild	dismissive	宝可梦嘛，就得可爱才行。
+data/phone/text/derek_caller.asm:DerekLostAMonText#1	3	uncle_mild	dismissive	宝可梦嘛，就要可爱才行。
 data/phone/text/derek_caller.asm:DerekLostAMonText#1	4	uncle_mild	dismissive	不可爱的可不要。
 data/phone/text/derek_caller.asm:DerekHangUpText#1	1	uncle_mild	cheerful farewell	那么，下次再聊吧！
 data/phone/text/derek_caller.asm:DerekBugCatchingContestText#1	1	uncle_mild	cheerful, excited	你还记得吗？今天有捕虫大赛哦。
@@ -891,7 +891,7 @@ data/phone/text/erin_caller.asm:ErinWorkingHardText#1	2	girl	determined, cheerfu
 data/phone/text/erin_caller.asm:ErinComeBattleText#1	1	girl	eager, perky	啊！来跟惠美对战吧！
 data/phone/text/erin_caller.asm:ErinComeBattleText#1	2	girl	eager, perky	我在老地方等你！
 data/phone/text/erin_overworld.asm:ErinAskNumber1Text#1	1	girl	frustrated but perky	输了真让人不甘心。
-data/phone/text/erin_overworld.asm:ErinAskNumber1Text#1	2	girl	frustrated but perky	看来得更努力锻炼才行……
+data/phone/text/erin_overworld.asm:ErinAskNumber1Text#1	2	girl	frustrated but perky	看来要更努力锻炼才行……
 data/phone/text/erin_overworld.asm:ErinAskNumber1Text#1	3	girl	frustrated but perky	这是我的号码。我叫惠美，别忘了哦！要再跟我对战一次吗？
 data/phone/text/erin_overworld.asm:ErinAskNumber2Text#1	1	girl	hopeful, asking	我想再跟你对战一次。
 data/phone/text/erin_overworld.asm:ErinAskNumber2Text#1	2	girl	hopeful, asking	要不要交换电话号码？
@@ -1199,7 +1199,7 @@ data/phone/text/jack_caller.asm:JackHeardSomeGreatTipsText#1	2	boy	excited, prom
 data/phone/text/jack_caller.asm:JackHeardSomeGreatTipsText#1	3	boy	excited, promising	等他告诉我了，我马上打给你。
 data/phone/text/jack_caller.asm:JackReminderText#1	1	boy	eager, reminding	喂！
 data/phone/text/jack_caller.asm:JackReminderText#1	2	boy	eager, reminding	还记得我们的约定吗？
-data/phone/text/jack_caller.asm:JackReminderText#1	3	boy	eager, reminding	我们得快点对战才行！
+data/phone/text/jack_caller.asm:JackReminderText#1	3	boy	eager, reminding	我们要快点对战才行！
 data/phone/text/jack_caller.asm:JackReminderText#1	4	boy	eager, reminding	我会在老地方。
 data/phone/text/jack_overworld.asm:JackAskNumber1Text#1	1	boy	admiring, friendly	你懂得真多！
 data/phone/text/jack_overworld.asm:JackAskNumber1Text#1	2	boy	admiring, friendly	我很欣赏你！
@@ -1356,7 +1356,7 @@ data/phone/text/kenji_overworld.asm:KenjiAskNumber1Text#1	3	uncle_rough	hearty, 
 data/phone/text/kenji_overworld.asm:KenjiAskNumber1Text#1	4	uncle_rough	hearty, earnest	我忙着修炼，恐怕没什么时间聊天……
 data/phone/text/kenji_overworld.asm:KenjiAskNumber2Text#1	1	uncle_rough	earnest, asking	我忙着修炼，很难抽空聊天，
 data/phone/text/kenji_overworld.asm:KenjiAskNumber2Text#1	2	uncle_rough	earnest, asking	不过，你愿意记下我的号码吗？
-data/phone/text/kenji_overworld.asm:KenjiNumberAcceptedText#1	1	uncle_rough	determined	为了成为最强的人，我得更努力修炼！
+data/phone/text/kenji_overworld.asm:KenjiNumberAcceptedText#1	1	uncle_rough	determined	为了成为最强的人，我要更努力修炼！
 data/phone/text/kenji_overworld.asm:KenjiNumberDeclinedText#1	1	uncle_rough	calm, friendly	要是想要我的号码了，就来找我。
 data/phone/text/kenji_overworld.asm:KenjiPhoneFullText#1	1	uncle_rough	brisk	你的电话簿好像满了。
 data/phone/text/kenji_overworld.asm:KenjiPhoneFullText#1	2	uncle_rough	brisk	待会儿再来吧！
@@ -1384,7 +1384,7 @@ data/phone/text/liz_callee.asm:LizGenericText#1	3	f_lively	chatty, cheerful	我�
 data/phone/text/liz_callee.asm:LizGenericText#1	4	f_lively	chatty, cheerful	去桔梗市的宝可梦中心，
 data/phone/text/liz_callee.asm:LizGenericText#1	5	f_lively	chatty, cheerful	所以它的状态好得不得蓼！
 data/phone/text/liz_callee.asm:LizGenericText#1	6	f_lively	chatty, cheerful	我跟那里的接待员是好朋友哦！
-data/phone/text/liz_caller.asm:LizMonAlwaysWantsToNuzzleText#1	1	f_lively	gushing	啊，这个你一定得听听。
+data/phone/text/liz_caller.asm:LizMonAlwaysWantsToNuzzleText#1	1	f_lively	gushing	啊，这个你一定要听听。
 data/phone/text/liz_caller.asm:LizMonAlwaysWantsToNuzzleText#1	2	f_lively	gushing	我的宝可梦真是太可爱了！
 data/phone/text/liz_caller.asm:LizMonAlwaysWantsToNuzzleText#1	3	f_lively	gushing	它老是想来蹭我！
 data/phone/text/liz_caller.asm:LizDefeatedMonText#1	1	f_lively	excited, chatty	还有还有！呃……
@@ -1721,7 +1721,7 @@ data/phone/text/tiffany_caller.asm:TiffanyBattleRematchText#1	3	girl	polite, hes
 data/phone/text/tiffany_caller.asm:TiffanyItsAwfulText#1	2	girl	panicked, frantic	糟糕了。我的皮皮……
 data/phone/text/tiffany_caller.asm:TiffanyItsAwfulText#1	3	girl	panicked, frantic	咦？
 data/phone/text/tiffany_caller.asm:TiffanyItsAwfulText#1	4	girl	panicked, frantic	啊，对不起！我太着急了，所以……
-data/phone/text/tiffany_caller.asm:TiffanyItsAwfulText#1	5	girl	panicked, frantic	我得走了！拜拜！
+data/phone/text/tiffany_caller.asm:TiffanyItsAwfulText#1	5	girl	panicked, frantic	我该走了！拜拜！
 data/phone/text/tiffany_caller.asm:TiffanyHangUpText#1	1	girl	cheerful farewell	拜拜！
 data/phone/text/tiffany_caller.asm:TiffanyFoundItemText#1	1	girl	cheerful, generous	我在满金百货公司，给我的皮皮买了几个粉红蝴蝶结。
 data/phone/text/tiffany_caller.asm:TiffanyFoundItemText#1	2	girl	cheerful, generous	买得太多了，所以送你一个！
@@ -1782,7 +1782,7 @@ data/phone/text/todd_caller.asm:ToddDepartmentStoreBargainSaleText#1	3	m_bright	
 data/phone/text/todd_caller.asm:ToddDepartmentStoreBargainSaleText#1	4	m_bright	loud sales pitch, excited	满金的好机会，千万别错过！
 data/phone/text/todd_caller.asm:ToddDepartmentStoreBargainSaleText#1	5	m_bright	sheepish, cheerful	咦？我像个叫卖的？
 data/phone/text/todd_caller.asm:ToddDepartmentStoreBargainSaleText#1	6	m_bright	sheepish, cheerful	嗯，是啊。我刚才在学他们说话……
-data/phone/text/todd_caller.asm:ToddDepartmentStoreBargainSaleText#1	7	m_bright	sheepish, cheerful	总之，你得赶快去才行！
+data/phone/text/todd_caller.asm:ToddDepartmentStoreBargainSaleText#1	7	m_bright	sheepish, cheerful	总之，你要赶快去才行！
 data/phone/text/todd_caller.asm:ToddSavingUpForBargainSaleText#1	1	m_bright	hopeful	我在存钱，等着下次大减价。
 data/phone/text/todd_caller.asm:ToddSavingUpForBargainSaleText#1	2	m_bright	hopeful	不知道下次是什么时候？
 data/phone/text/todd_caller.asm:ToddLookingForwardToBattleText#1	1	m_bright	eager	你在哪里？
@@ -1838,7 +1838,7 @@ data/phone/text/tully_caller.asm:TullyFoundItemText#1	2	uncle_rough	easygoing, g
 data/phone/text/tully_caller.asm:TullyFoundItemText#1	3	uncle_rough	easygoing, generous	我会在老地方等你。
 data/phone/text/tully_caller.asm:TullyNoItemText#1	1	uncle_rough	patient, easygoing	有没有找到好东西？
 data/phone/text/tully_caller.asm:TullyNoItemText#1	2	uncle_rough	patient, easygoing	没有，还没呢。
-data/phone/text/tully_caller.asm:TullyNoItemText#1	3	uncle_rough	patient, easygoing	这跟钓鱼一样，得有耐心才行。
+data/phone/text/tully_caller.asm:TullyNoItemText#1	3	uncle_rough	patient, easygoing	这跟钓鱼一样，要有耐心才行。
 data/phone/text/tully_caller.asm:TullyForwardText#1	1	uncle_rough	puzzled	对，我是小实……
 data/phone/text/tully_caller.asm:TullyForwardText#1	2	uncle_rough	puzzled	什么？你迷路了？
 data/phone/text/tully_caller.asm:TullyForwardText#1	3	uncle_rough	puzzled	我们要在老地方对战哦。
@@ -2005,10 +2005,10 @@ data/phone/text/wilton_caller.asm:WiltonHangUpText#1	1	uncle_rough	casual farewe
 data/phone/text/wilton_caller.asm:WiltonFoundItemText#1	1	uncle_rough	relaxed, friendly	我钓鱼的时候，钓上来一个道具。
 data/phone/text/wilton_caller.asm:WiltonFoundItemText#1	2	uncle_rough	relaxed, friendly	到老地方来拿吧。
 data/phone/text/wilton_caller.asm:WiltonHaventFoundAnythingText#1	1	uncle_rough	patient, calm	没有，还没找到值得你跑一趟的东西。
-data/phone/text/wilton_caller.asm:WiltonHaventFoundAnythingText#1	2	uncle_rough	patient, calm	你得有耐心。
+data/phone/text/wilton_caller.asm:WiltonHaventFoundAnythingText#1	2	uncle_rough	patient, calm	你要有耐心。
 data/phone/text/wilton_caller.asm:WiltonNotBitingText#1	1	uncle_rough	sighing, inviting	唉……老地方这里，
 data/phone/text/wilton_caller.asm:WiltonNotBitingText#1	2	uncle_rough	sighing, inviting	不像以前那么容易上钩了……
-data/phone/text/wilton_caller.asm:WiltonNotBitingText#1	3	uncle_rough	sighing, inviting	你一定得过来对战！
+data/phone/text/wilton_caller.asm:WiltonNotBitingText#1	3	uncle_rough	sighing, inviting	你一定要过来对战！
 data/phone/text/wilton_caller.asm:WiltonWantThisText#1	1	uncle_rough	patient, explaining	你不想要这个道具了吗？
 data/phone/text/wilton_caller.asm:WiltonWantThisText#1	2	uncle_rough	patient, explaining	啊？不知道在哪里？
 data/phone/text/wilton_caller.asm:WiltonWantThisText#1	3	uncle_rough	patient, explaining	老地方啊……
@@ -2220,7 +2220,7 @@ data/text/common.asm:_YourMonHasGrownText#1	1	granny	pleased	你的宝可梦长�
 data/text/common.asm:_YourMonHasGrownText#1	2	granny	pleased	等级也提升了。
 data/text/common.asm:_YourMonHasGrownText#1	3	granny	pleased	要接回宝可梦的话，需要付一点费用。
 data/text/common.asm:_PerfectHeresYourMonText#1	1	granny	cheerful	好极了！来，这是你的宝可梦。
-data/text/common.asm:_BackAlreadyText#1	1	granny	surprised, gentle	咦？这么快就回来了？你的宝可梦还得在我们这里多待一会儿。
+data/text/common.asm:_BackAlreadyText#1	1	granny	surprised, gentle	咦？这么快就回来了？你的宝可梦还要在我们这里多待一会儿。
 data/text/common.asm:_BackAlreadyText#1	2	granny	surprised, gentle	要接回宝可梦的话，需要一百元。
 data/text/common.asm:_HaveNoRoomText#1	1	granny	apologetic	你带不下它了。
 data/text/common.asm:_NotEnoughMoneyText#1	1	granny	apologetic	你的钱不够。
@@ -2276,7 +2276,7 @@ data/text/common.asm:_OakRating01#1	1	oak	hearty	去草丛里找找宝可梦吧�
 data/text/common.asm:_OakRating02#1	1	oak	hearty	不错。看来你知道怎么用精灵球了。
 data/text/common.asm:_OakRating03#1	1	oak	encouraging	你越来越熟练了。
 data/text/common.asm:_OakRating03#1	2	oak	encouraging	不过，路还长着呢。
-data/text/common.asm:_OakRating04#1	1	oak	hearty	你得把图鉴填满才行。
+data/text/common.asm:_OakRating04#1	1	oak	hearty	你要把图鉴填满才行。
 data/text/common.asm:_OakRating04#1	2	oak	hearty	去捉各种各样的宝可梦吧！
 data/text/common.asm:_OakRating05#1	1	oak	hearty	看得出来，你很努力。
 data/text/common.asm:_OakRating05#1	2	oak	hearty	你的图鉴也渐渐有模有样了。
@@ -2521,7 +2521,7 @@ maps/AzaleaGym.asm:GenericTrainerBug_catcherAl#1	1	boy	puzzled, wistful	虫宝�
 maps/AzaleaGym.asm:GenericTrainerBug_catcherAl#1	2	boy	puzzled, wistful	真搞不懂为什么……
 maps/AzaleaGym.asm:GenericTrainerBug_catcherAl.SeenText#1	1	boy	fired up	虫宝可梦又帅又强！我这就证明给你看！
 maps/AzaleaGym.asm:GenericTrainerBug_catcherAl.BeatenText#1	1	boy	deflated	结果证明了你有多强……
-maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh#1	1	m_bright	thoughtful, muttering	看来我得教它们一些更好的招式……
+maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh#1	1	m_bright	thoughtful, muttering	看来我要教它们一些更好的招式……
 maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.SeenText#1	1	m_bright	admiring, then confident	呆呆兽都是你救出来的？哇，你真厉害！
 maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.SeenText#1	2	m_bright	admiring, then confident	不过，我那些长大了的宝可梦也很强哦！
 maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.BeatenText#1	1	m_bright	groaning, defeated	呜呃呃！
@@ -2537,7 +2537,7 @@ maps/AzaleaMart.asm:AzaleaMartBugCatcherText#1	1	boy	casual, informative	想捉�
 maps/AzaleaMart.asm:AzaleaMartBugCatcherText#1	2	boy	casual, informative	不过有的时候，钢铁师傅做的球可能更好。
 maps/AzaleaMart.asm:AzaleaMartLadyText#1	1	f_calm	proud, chatty	好多道具在我家那边的满金市就能买到。
 maps/AzaleaMart.asm:AzaleaMartLadyText#1	2	f_calm	proud, chatty	可是要提升火属性招式的威力，
-maps/AzaleaMart.asm:AzaleaMartLadyText#1	3	f_calm	proud, chatty	还得是桧皮镇的木炭！
+maps/AzaleaMart.asm:AzaleaMartLadyText#1	3	f_calm	proud, chatty	还是桧皮镇的木炭好！
 maps/AzaleaMart.asm:AzaleaMartRockerText#1	1	m_cool	casual, relieved	钢铁师傅做的球，最早的试制品有些毛病。
 maps/AzaleaMart.asm:AzaleaMartRockerText#1	2	m_cool	casual, relieved	甜蜜球只对相同性别的宝可梦有效，
 maps/AzaleaMart.asm:AzaleaMartRockerText#1	3	m_cool	casual, relieved	速度球只对三种宝可梦管用。
@@ -2660,7 +2660,7 @@ maps/BattleTower1F.asm:Text_BattleTowerBugCatcher#1	2	boy	curious, nervous	千�
 maps/BattleTower2F.asm:BattleTower2FCherylScript#1	1	f_calm	soft, friendly	哦，你好。
 maps/BattleTower2F.asm:BattleTower2FCherylScript#1	2	f_calm	soft, friendly	好久不见……对吧？
 maps/BattleTower2F.asm:BattleTower2FCherylScript#1	3	f_calm	soft, friendly	愿意跟我对战一场吗？
-maps/BattleTower2F.asm:BattleTower2FCherylScript#2	1	f_calm	gentle, warning	我得先提醒你，我的宝可梦有时会很闹腾哦。
+maps/BattleTower2F.asm:BattleTower2FCherylScript#2	1	f_calm	gentle, warning	我要先提醒你，我的宝可梦有时会很闹腾哦。
 maps/BattleTower2F.asm:BattleTower2FCherylScript.AfterText#1	1	f_calm	cheerful, sincere	当训练家可不轻松。
 maps/BattleTower2F.asm:BattleTower2FCherylScript.AfterText#1	2	f_calm	cheerful, sincere	对战得越多，就会有越多新发现。
 maps/BattleTower2F.asm:BattleTower2FCherylScript.AfterText#1	3	f_calm	cheerful, sincere	不过，你知道吗？我也喜欢宝可梦的这一点！
@@ -2682,7 +2682,7 @@ maps/BattleTower2F.asm:BattleTower2FBuckScript#1	1	boy	boisterous	诶嘿嘿！�
 maps/BattleTower2F.asm:BattleTower2FBuckScript#1	2	boy	boisterous	那么，要对战吗？
 maps/BattleTower2F.asm:BattleTower2FBuckScript#2	1	boy	fired up	我能感觉到，我的宝可梦在精灵球里兴奋得发抖！
 maps/BattleTower2F.asm:BattleTower2FBuckScript.AfterText#1	1	boy	astonished, cheerful	呼哇！太厉害了！
-maps/BattleTower2F.asm:BattleTower2FBuckScript.AfterText#1	2	boy	astonished, cheerful	看来我的队伍还得继续磨练。
+maps/BattleTower2F.asm:BattleTower2FBuckScript.AfterText#1	2	boy	astonished, cheerful	看来我的队伍还要继续磨练。
 maps/BattleTower2F.asm:BattleTower2FBuckScript.BeatenText#1	1	boy	laughing, impressed	嘿嘿嘿！你可真够火热的！
 maps/BattleTower2F.asm:BattleTower2FBuckScript.RefuseText#1	1	boy	disappointed, grumbling	啊，什么嘛？真扫兴。
 maps/BattleTower2F.asm:BattleTower2FMarleyScript#1	1	girl	quiet, hesitant	……嗯？要对战？跟我？
@@ -2707,7 +2707,7 @@ maps/BattleTower2F.asm:BattleTower2FAnabelScript.AfterText#1	1	f_calm	soft, happ
 maps/BattleTower2F.asm:BattleTower2FAnabelScript.AfterText#1	2	f_calm	soft, happy	我还从来没有过这么愉快的宝可梦对战……
 maps/BattleTower2F.asm:BattleTower2FAnabelScript.BeatenText#1	1	f_calm	soft, grateful	谢谢你……
 maps/BattleTower2F.asm:BattleTower2FAnabelScript.RefuseText#1	1	f_calm	soft, disappointed	真令人失望……
-maps/BattleTower2F.asm:BattleTower2FCooltrainermText#1	1	m_bright	excited, hurried	我得走了，可是这场对战实在让人移不开眼睛！
+maps/BattleTower2F.asm:BattleTower2FCooltrainermText#1	1	m_bright	excited, hurried	我该走了，可是这场对战实在让人移不开眼睛！
 maps/BattleTower2F.asm:BattleTower2FLadyText#1	1	f_lively	cheerful	当训练家，什么最让我开心？
 maps/BattleTower2F.asm:BattleTower2FLadyText#1	2	f_lively	cheerful	就是宝可梦会带给我好多好多朋友！
 maps/BattleTower2F.asm:BattleTower2FTwinText#1	1	f_lively	matter-of-fact, cheeky	有些人在对战塔看到我这样的小女孩，会很惊讶。
@@ -2767,7 +2767,7 @@ maps/BeautifulBeach.asm:GenericTrainerSightseerfRosie#1	1	f_calm	excited, admiri
 maps/BeautifulBeach.asm:GenericTrainerSightseerfRosie#1	2	f_calm	excited, admiring	真想快点把这里全都拍下来。
 maps/BeautifulBeach.asm:GenericTrainerSightseerfRosie.SeenText#1	1	f_calm	excited, indecisive	神社、三座神殿、古老的遗迹……
 maps/BeautifulBeach.asm:GenericTrainerSightseerfRosie.SeenText#1	2	f_calm	excited, indecisive	先去哪里好呢？
-maps/BeautifulBeach.asm:GenericTrainerSightseerfRosie.BeatenText#1	1	f_calm	resigned	看来得先去宝可梦中心了。
+maps/BeautifulBeach.asm:GenericTrainerSightseerfRosie.BeatenText#1	1	f_calm	resigned	看来要先去宝可梦中心了。
 maps/BeautifulBeach.asm:TrainerSwimmerfRachel.Script#1	1	f_lively	relaxed	我可以在这片海水里泡上一整天。
 maps/BeautifulBeach.asm:TrainerSwimmerfRachel.SeenText#1	1	f_lively	dreamy, delighted	白色的沙滩，蓝色的海水……
 maps/BeautifulBeach.asm:TrainerSwimmerfRachel.SeenText#1	2	f_lively	dreamy, delighted	绮丽海边真是名不虚传！
@@ -2815,7 +2815,7 @@ maps/BillsHouse.asm:BillsHouseBillScript.IntroText#1	5	bill	dreamy	话虽这么�
 maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	1	bill	amazed	你把传说中的三圣兽都捉到了？
 maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	2	bill	amazed	太厉害了！
 maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	3	bill	curious	你觉得，它们以前真的跟伊布有关系吗？
-maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	4	bill	eager	哎呀，这下我非得让你看看我的队伍不可！
+maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	4	bill	eager	哎呀，这下我非要让你看看我的队伍不可！
 maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	5	bill	eager	把你对战过的三只传说宝可梦，
 maps/BillsHouse.asm:BillsHouseBillScript.SeenText#1	6	bill	eager	跟我的宝可梦比一比吧！
 maps/BillsHouse.asm:BillsHouseBillScript.BeatenText#1	1	bill	whooping	呀哈！
@@ -3178,7 +3178,7 @@ maps/CeladonGameCorner.asm:CeladonGameCornerGrampsText#1	2	grandpa	muttering, in
 maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_notenoughcoins#1	1	uncle_mild	polite, regretful	你的代币不够。
 maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomGentlemanText#1	1	m_bright	wistful	我想要多边兽，可是还差100枚代币……
 maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomPharmacistText#1	1	nerd	tense, muttering	呼……
-maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomPharmacistText#1	2	nerd	tense, muttering	我得保持冷静……
+maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomPharmacistText#1	2	nerd	tense, muttering	我要保持冷静……
 maps/CeladonGameCornerPrizeRoom.asm:CeladonGameCornerPrizeRoomPharmacistText#1	3	nerd	tense, muttering	一急起来，钱就会输光的……
 maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_PrizeVendorIntroText#1	1	uncle_rough	cheerful, welcoming	欢迎光临！
 maps/CeladonGameCornerPrizeRoom.asm:CeladonPrizeRoom_PrizeVendorIntroText#1	2	uncle_rough	cheerful, welcoming	我们用你的代币，兑换超棒的奖品！
@@ -3371,7 +3371,7 @@ maps/CeladonUniversity1F.asm:CeladonUniversity1FSuperNerdText#1	3	nerd	dismayed	
 maps/CeladonUniversity1F.asm:CeladonUniversity1FLassText#1	1	girl	bright, enthusiastic	这里开设各种课程，
 maps/CeladonUniversity1F.asm:CeladonUniversity1FLassText#1	2	girl	bright, enthusiastic	从插花到宝可梦心理学，什么都有！
 maps/CeladonUniversity1F.asm:CeladonUniversity1FCooltrainermText#1	1	m_bright	proud, explaining	这所大学的每个人，都是宝可梦训练家。
-maps/CeladonUniversity1F.asm:CeladonUniversity1FCooltrainermText#1	2	m_bright	proud, explaining	想要入学，得通过一系列宝可梦对战测试。
+maps/CeladonUniversity1F.asm:CeladonUniversity1FCooltrainermText#1	2	m_bright	proud, explaining	想要入学，要通过一系列宝可梦对战测试。
 maps/CeladonUniversity1F.asm:CeladonUniversity1FYoungsterText#1	1	boy	enthusiastic, inspired	鲤鱼王是这所大学的吉祥物宝可梦。
 maps/CeladonUniversity1F.asm:CeladonUniversity1FYoungsterText#1	2	boy	enthusiastic, inspired	它象征着，谁都可以追求伟大！
 maps/CeladonUniversity1F.asm:CeladonUniversity1FChildText#1	1	kid	panicked, flustered	哎呀！我找不到下节课的教室了……
@@ -3454,7 +3454,7 @@ maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Te
 maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text1#1	8	nerd	surprised	你想跟我对战？
 maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text2#1	1	nerd	whiny, dramatic	别这样嘛，太狠心了！
 maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text2#1	2	nerd	whiny, dramatic	我要哭给你看了！
-maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text3#1	1	nerd	playful challenge	可以，不过我赢了的话，你就得跳舞！
+maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text3#1	1	nerd	playful challenge	可以，不过我赢了的话，你就要跳舞！
 maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text4#1	1	nerd	breezy, carefree	就算输了，又有什么大不蓼的呢？
 maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text5#1	1	nerd	impressed, then sheepish	嘿！你挺厉害的嘛！
 maps/CeladonUniversityClassroom1.asm:CeladonUniversityClassroom1ImakuniScript.Text5#1	2	nerd	impressed, then sheepish	这颗树果给你，我输了的事可别告诉别人，好吗？
@@ -3661,7 +3661,7 @@ maps/CeladonUniversityPool.asm:CeladonUniversityPoolFergusScript.FinalText#1	3	m
 maps/CeladonUniversityPool.asm:CeladonUniversityPoolLassText#1	1	girl	wincing in pain	哎哟！
 maps/CeladonUniversityPool.asm:CeladonUniversityPoolLassText#1	2	girl	wincing in pain	我的腿抽筋了，正在揉呢。
 maps/CeladonUniversityPool.asm:CeladonUniversityPoolSwimmer_girlText#1	1	f_lively	excited, determined	我申请了去双子岛学习的特别课程！
-maps/CeladonUniversityPool.asm:CeladonUniversityPoolSwimmer_girlText#1	2	f_lively	excited, determined	得为高强度的游泳做好准备。
+maps/CeladonUniversityPool.asm:CeladonUniversityPoolSwimmer_girlText#1	2	f_lively	excited, determined	要为高强度的游泳做好准备。
 maps/CeladonUniversityPool.asm:CeladonUniversityPoolTeacherText#1	1	aunt	brisk, coaching	好，再游五圈！
 maps/CeladonUniversityPrincipalsOffice.asm:CeladonUniversityPrincipalsOfficeMatsumotoScript.Text2#1	1	uncle_mild	jolly, relaxed	为了让学校顺利运转，我每天都很努力，
 maps/CeladonUniversityPrincipalsOffice.asm:CeladonUniversityPrincipalsOfficeMatsumotoScript.Text2#1	2	uncle_mild	jolly, relaxed	所以时不时就吃颗糖放松一下。
@@ -3723,7 +3723,7 @@ maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan.SeenText#1	1	f_lively	rousi
 maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan.BeatenText#1	1	f_lively	exhilarated	真是一场摇滚味十足的对战！
 maps/CeruleanCape.asm:TrainerLadyJessica.SeenText#1	1	f_calm	elegant, eager	啊！那边的你！要不要跟我对战？
 maps/CeruleanCape.asm:TrainerLadyJessica.BeatenText#1	1	f_calm	dismayed wail	哎呀！我的裙子全湿了！
-maps/CeruleanCape.asm:TrainerLadyJessica.AfterText1#1	1	f_calm	sulking, muttering	得买一只更好的宝可梦……
+maps/CeruleanCape.asm:TrainerLadyJessica.AfterText1#1	1	f_calm	sulking, muttering	要买一只更好的宝可梦……
 maps/CeruleanCape.asm:TrainerLadyJessica.AfterText1#1	3	f_calm	sulking, muttering	还要买一条新裙子……
 maps/CeruleanCape.asm:TrainerLadyJessica.AfterText2#1	1	f_calm	suspicious, annoyed	你怎么还在这里？
 maps/CeruleanCape.asm:TrainerLadyJessica.AfterText2#1	2	f_calm	suspicious, annoyed	别一直盯着我看！
@@ -3903,7 +3903,7 @@ maps/CherrygroveCity.asm:CherrygroveRivalTextAfter2#1	2	silver	angry	喂！还�
 maps/CherrygroveCity.asm:CherrygroveRivalTextAfter2#1	3	silver	seething	可恶……你看到我的名字了……
 maps/CherrygroveCity.asm:CherrygroveTeacherText_HaveMapCard#1	1	aunt	cheerful	有宝可梦陪着，去哪里都很开心。
 maps/CherrygroveCity.asm:CherrygroveYoungsterText_HavePokedex#1	1	boy	upset, urgent	我跟路上的训练家对战了。
-maps/CherrygroveCity.asm:CherrygroveYoungsterText_HavePokedex#1	2	boy	upset, urgent	我的宝可梦输了，浑身是伤！得赶快送它们去宝可梦中心。
+maps/CherrygroveCity.asm:CherrygroveYoungsterText_HavePokedex#1	2	boy	upset, urgent	我的宝可梦输了，浑身是伤！要赶快送它们去宝可梦中心。
 maps/CherrygroveCity.asm:MysticWaterGuyTextBefore#1	1	uncle_rough	casual, offering	我捉到的一只宝可梦身上带着道具。
 maps/CherrygroveCity.asm:MysticWaterGuyTextBefore#1	2	uncle_rough	casual, offering	好像是神秘水滴。
 maps/CherrygroveCity.asm:MysticWaterGuyTextBefore#1	3	uncle_rough	casual, offering	我用不着，你要不要？
@@ -3933,7 +3933,7 @@ maps/CianwoodCity.asm:CianwoodCityChucksWife#1	1	aunt	sympathetic	你是渡海�
 maps/CianwoodCity.asm:CianwoodCityChucksWife#1	2	aunt	sympathetic	一定很辛苦吧。
 maps/CianwoodCity.asm:CianwoodCityChucksWife#1	3	aunt	sympathetic	要是你的宝可梦会飞翔，就轻松多了……
 maps/CianwoodCity.asm:ChucksWifeChubbyText#1	1	aunt	surprised, then amused	那是湛蓝道馆的徽章！
-maps/CianwoodCity.asm:ChucksWifeChubbyText#1	2	aunt	surprised, then amused	我丈夫输给了你，看来他得更努力地修炼了。
+maps/CianwoodCity.asm:ChucksWifeChubbyText#1	2	aunt	surprised, then amused	我丈夫输给了你，看来他要更努力地修炼了。
 maps/CianwoodCity.asm:ChucksWifeChubbyText#1	3	aunt	surprised, then amused	这样也好，他最近有点发福了。
 maps/CianwoodCity.asm:ChucksWifeChubbyText#1	4	aunt	surprised, then amused	从这里往北，47号道路的瀑布是个修炼的好地方。
 maps/CianwoodCity.asm:CianwoodCityYoungsterText#1	1	boy	casual tip	用飞翔的话，一眨眼就能回到浅葱市。
@@ -4048,7 +4048,7 @@ maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FLassText#1	1	girl	gossiping, u
 maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FLassText#1	2	girl	gossiping, unimpressed	他老是炫耀自己稀有的宝可梦。
 maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FSuperNerdText#1	1	uncle_rough	boastful, cheerful	我最喜欢炫耀自己养大的宝可梦了。你不也是吗？
 maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FSuperNerdText#1	2	uncle_rough	boastful, cheerful	我要到处去对战，好好炫耀我的宝可梦！
-maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FRichBoyText#1	1	boy	complaining mildly	这个城里没有友好商店，东西都得从海对面运过来。
+maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FRichBoyText#1	1	boy	complaining mildly	这个城里没有友好商店，东西都要从海对面运过来。
 maps/CinnabarIsland.asm:CinnabarIslandBlue.HeardIntro#1	1	blue	lazy, smug	想跟我对战，就先让我看看你有几枚关都的徽章。
 maps/CinnabarIsland.asm:CinnabarIslandBlue.HeardIntro#1	2	blue	lazy, smug	还不到七枚……你还没有资格跟我对战。
 maps/CinnabarIsland.asm:CinnabarIslandBlueText#1	1	blue	bored	你是谁？
@@ -4212,8 +4212,8 @@ maps/DanceTheatre.asm:DanceTheatreCooltrainerMText#1	1	m_bright	puzzled, amused	
 maps/DanceTheatre.asm:DanceTheatreCooltrainerMText#1	2	m_bright	puzzled, amused	说是想要一只又会冲浪又会跳舞的宝可梦。
 maps/DanceTheatre.asm:DanceTheatreCooltrainerMText#1	3	m_bright	puzzled, amused	他是想培养一只会花样游泳的宝可梦吗？
 maps/DanceTheatre.asm:DanceTheatreGrannyText#1	1	granny	admiring, reflective	和服女孩们真美啊……
-maps/DanceTheatre.asm:DanceTheatreGrannyText#1	2	granny	admiring, reflective	不过，她们得经过严格的训练。
-maps/DanceTheatre.asm:DanceTheatreGrannyText#1	3	granny	admiring, reflective	还得学会各种规矩，才能在大家面前登台。
+maps/DanceTheatre.asm:DanceTheatreGrannyText#1	2	granny	admiring, reflective	不过，她们要经过严格的训练。
+maps/DanceTheatre.asm:DanceTheatreGrannyText#1	3	granny	admiring, reflective	还要学会各种规矩，才能在大家面前登台。
 maps/DanceTheatre.asm:DanceTheatreGrannyText#1	4	granny	admiring, reflective	可是只要真心喜欢，就没有做不到的事。
 maps/DanceTheatre.asm:DanceTheatreLadyText#1	1	f_calm	curious	伊布可以进化成叶伊布、冰伊布，或者仙子伊布，
 maps/DanceTheatre.asm:DanceTheatreLadyText#1	2	f_calm	curious	可是这里一只都没看到。
@@ -4377,7 +4377,7 @@ maps/DimCave5F.asm:GenericTrainerSuper_nerdFoote.BeatenText#1	1	nerd	awed, solem
 maps/DimCave5F.asm:GenericTrainerEngineerHoward#1	1	uncle_rough	informative	水从华蓝岬向南流，一路平稳地流到发电厂。
 maps/DimCave5F.asm:GenericTrainerEngineerHoward.SeenText#1	1	uncle_rough	proud	这条瀑布，为整个关都提供能源！
 maps/DimCave5F.asm:GenericTrainerEngineerHoward.BeatenText#1	1	uncle_rough	dismayed	不！停电了……
-maps/DimCave5F.asm:GenericTrainerSuper_nerdDave#1	1	uncle_mild	matter of fact	要采矿，就得有矿镐。
+maps/DimCave5F.asm:GenericTrainerSuper_nerdDave#1	1	uncle_mild	matter of fact	想采矿，就要有矿镐。
 maps/DimCave5F.asm:GenericTrainerSuper_nerdDave#1	2	uncle_mild	matter of fact	可是这附近弄不到。
 maps/DimCave5F.asm:GenericTrainerSuper_nerdDave.SeenText#1	1	uncle_mild	boastful, nerdy	我的采矿、宝石加工、冶炼和制作技能，全都练满了！
 maps/DimCave5F.asm:GenericTrainerSuper_nerdDave.BeatenText#1	1	uncle_mild	deflated	唯独没练对战……
@@ -4441,7 +4441,7 @@ maps/DragonShrine.asm:DragonShrineRisingBadgeExplanationText#1	2	clair	composed,
 maps/DragonShrine.asm:DragonShrineRisingBadgeExplanationText#1	3	clair	composed, grudging	乖乖听从你的每一个命令。
 maps/DragonShrine.asm:KimonoGirlMinaScript.OutroText#1	1	f_calm	graceful, content	大老远从缘朱市来到这里，真是值得呢。
 maps/DragonShrine.asm:KimonoGirlMinaScript.OutroText#1	2	f_calm	graceful, content	龙穴对我来说，是再理想不过的修行之地了。
-maps/DragonShrine.asm:KimonoGirlMinaScript.BagFullText#1	1	f_calm	polite, gentle	……不过，得先等你的包包腾出些空位才行呢。
+maps/DragonShrine.asm:KimonoGirlMinaScript.BagFullText#1	1	f_calm	polite, gentle	……不过，要先等你的包包腾出些空位才行呢。
 maps/DragonShrine.asm:KimonoGirlMinaScript.IntroText#1	1	f_calm	elegant, friendly	我是和服女孩。
 maps/DragonShrine.asm:KimonoGirlMinaScript.IntroText#1	2	f_calm	elegant, friendly	你见过我在缘朱市跳舞的五位表姐妹了吗？
 maps/DragonShrine.asm:KimonoGirlMinaScript.IntroText#1	3	f_calm	elegant, friendly	要是见过了，就告诉我一声哦。
@@ -4508,7 +4508,7 @@ maps/EarlsPokemonAcademy.asm:AcademyEarlTeachMoreText#1	1	uncle_rough	eccentric,
 maps/EarlsPokemonAcademy.asm:AcademyEarlNoMoreToTeachText#1	1	uncle_rough	eccentric, delighted	哦！聪明的学生，你是！没有东西可以教了，我！
 maps/EarlsPokemonAcademy.asm:AcademyEarlNoMoreToTeachText#1	2	uncle_rough	eccentric, delighted	对宝可梦好，你一定要！
 maps/EarlsPokemonAcademy.asm:EarlsPokemonAcademyYoungster1Text#1	1	m_bright	diligent	老师讲的内容，我正在做笔记。
-maps/EarlsPokemonAcademy.asm:EarlsPokemonAcademyYoungster1Text#1	2	m_bright	diligent	黑板上写的，也得抄下来才行。
+maps/EarlsPokemonAcademy.asm:EarlsPokemonAcademyYoungster1Text#1	2	m_bright	diligent	黑板上写的，也要抄下来才行。
 maps/EarlsPokemonAcademy.asm:EarlsPokemonAcademyGameboyKid1Text#1	1	girl	cheerful	我把最棒的宝可梦，换给旁边的人了。
 maps/EarlsPokemonAcademy.asm:EarlsPokemonAcademyGameboyKid2Text#1	1	kid	surprised, pleased	咦？我刚换来的宝可梦，身上带着东西！
 maps/EarlsPokemonAcademy.asm:EarlsPokemonAcademyYoungster2Text#1	1	kid	studious	宝可梦带着树果，就能在对战中自己恢复。
@@ -4626,7 +4626,7 @@ maps/EcruteakHouse.asm:EcruteakTinTowerEntranceGrampsText#1	1	grandpa	wistful, s
 maps/EcruteakHouse.asm:EcruteakTinTowerEntranceGrampsText#1	2	grandpa	wistful, slow	其中一座烧毁之后，两只宝可梦都飞走了，再也没有回来。
 maps/EcruteakItemfinderHouse.asm:ItemfinderExplanationText#1	1	m_bright	helpful, explaining	有很多道具落在不起眼的地方。
 maps/EcruteakItemfinderHouse.asm:ItemfinderExplanationText#1	2	m_bright	helpful, explaining	用探宝器，就能查出附近的地上有没有道具。
-maps/EcruteakItemfinderHouse.asm:ItemfinderExplanationText#1	3	m_bright	helpful, explaining	不过它不会显示准确的位置，还得自己去找。
+maps/EcruteakItemfinderHouse.asm:ItemfinderExplanationText#1	3	m_bright	helpful, explaining	不过它不会显示准确的位置，还要自己去找。
 maps/EcruteakItemfinderHouse.asm:ItemfinderExplanationText#1	4	m_bright	helpful, explaining	对了，听说缘朱市的烧焦塔里就有道具。
 maps/EcruteakItemfinderHouse.asm:EcruteakItemfinderAdventureText#1	1	m_bright	cheerful, eager	哦，你正和宝可梦一起冒险？
 maps/EcruteakItemfinderHouse.asm:EcruteakItemfinderAdventureText#1	2	m_bright	cheerful, eager	冒险怎么能少了寻宝呢？
@@ -4651,14 +4651,14 @@ maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.IntroText#1	1	bill	
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.IntroText#1	2	bill	friendly	嗯，你来得正是时候。
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.IntroText#1	3	bill	frazzled	时光胶囊彻底坏了，我正想找人帮忙呢。
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	1	bill	explaining quickly	时光胶囊停机之前，这只伊布刚好被传送了过来。
-maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	2	bill	sheepish	得有人照顾它才行，可是我不喜欢往外面跑。
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	2	bill	sheepish	要有人照顾它才行，可是我不喜欢往外面跑。
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.QuestionText#1	3	bill	hopeful	能拜托你陪它玩吗？
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.YesText#1	1	bill	overjoyed	我就知道你靠得住！
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.YesText#1	2	bill	overjoyed	太好了！你真够意思！
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.YesText#1	3	bill	overjoyed	那就拜托你了。
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.YesText#1	4	bill	warm	好好照顾它哦！
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	1	bill	excited	空木博士说，伊布可能会有未知的全新进化。
-maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	2	bill	excited	我得赶紧回满金市看看爸妈，
+maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	2	bill	excited	我要赶紧回满金市看看爸妈，
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	3	bill	excited	然后就要回关都去了。
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.GoodbyeText#1	4	bill	cheerful	拜拜！
 maps/EcruteakPokeCenter1F.asm:EcruteakPokeCenter1FBillScript.NoText#1	1	bill	stumped	哎呀……这下怎么办呢？
@@ -5036,7 +5036,7 @@ maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlySeenText#1	2	uncle_rough	defensiv
 maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlySeenText#1	3	uncle_rough	defensive, flustered	这间客舱空着，我只是稍微睡了一下！
 maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlySeenText#1	4	uncle_rough	giving up, brash	啊，算了！来对战吧！
 maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyBeatenText#1	1	uncle_rough	apologetic, flustered	对不起！都是我不好！
-maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyAfterBattleText#1	1	uncle_rough	weary, grumbling	当水手，就得干体力活。累死人了！
+maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyAfterBattleText#1	1	uncle_rough	weary, grumbling	当水手，就要干体力活。累死人了！
 maps/FastShipCabins_NNW_NNE_NE.asm:GentlemanEdwardSeenText#1	1	uncle_mild	worried, polite	哦，不好。我弄丢了非常重要的东西。
 maps/FastShipCabins_NNW_NNE_NE.asm:GentlemanEdwardBeatenText#1	1	uncle_mild	dismayed, muttering	找……找不到……
 maps/FastShipCabins_NNW_NNE_NE.asm:BurglarCoreySeenText#1	1	m_cool	gleeful	呀呼！真走运！
@@ -5049,8 +5049,8 @@ maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmColin#1	2	unc
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg1#1	1	kid	indignant, childish	管我们女孩子叫小宝宝，太没礼貌了！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg2#1	1	girl	cheeky, proud	有时候，小孩比大人还聪明！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPsychicRodney#1	1	m_bright	realizing	我懂了。在高速船上，能听到城都的电台。
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmJeremy#1	1	uncle_rough	cheerful, determined	我得去宝可梦美容院，把它们打扮得漂漂亮亮！
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanfGeorgia#1	1	aunt	suddenly remembering	哦，对了！我得去培育屋，把我的宝可梦接回来！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmJeremy#1	1	uncle_rough	cheerful, determined	我要去宝可梦美容院，把它们打扮得漂漂亮亮！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanfGeorgia#1	1	aunt	suddenly remembering	哦，对了！我要去培育屋，把我的宝可梦接回来！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerSupernerdShawn#1	1	nerd	advising, nerdy	应该根据情况，选用合适的球。
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaCaptainHowDoYouLikeText#1	1	m_cool	proud, friendly	水流号坐起来怎么样？
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaCaptainHowDoYouLikeText#1	2	m_cool	proud, friendly	它简直就像在海浪上滑行。
@@ -5068,7 +5068,7 @@ maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterCaptainPlayWithM
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	1	kid	cheerful, childish	你好！你要陪我玩吗？
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	2	kid	surprised, hurried	……哦！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	3	kid	surprised, hurried	爷爷在担心我？
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	4	kid	surprised, hurried	我得走了！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	4	kid	surprised, hurried	我该走了！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	5	kid	surprised, hurried	我要去找爷爷！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterWasPlayingText#1	1	kid	excited, childish	爷爷，我在这里！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterWasPlayingText#1	2	kid	excited, childish	我刚才跟船长，还有这个大孩子玩呢！
@@ -5224,7 +5224,7 @@ maps/FuchsiaCity.asm:FuchsiaCityYoungsterText#1	2	boy	puzzled, gossipy	听说他
 maps/FuchsiaCity.asm:FuchsiaCityPokefanMText#1	1	uncle_mild	informative	阿桔加入四天王以后，他的女儿接任了道馆馆主。
 maps/FuchsiaCity.asm:FuchsiaCityTeacherText#1	1	f_calm	regretful, then hopeful	狩猎游戏取消了……
 maps/FuchsiaCity.asm:FuchsiaCityTeacherText#1	2	f_calm	regretful, then hopeful	至少狩猎地带还开放着。
-maps/FuchsiaCity.asm:FuchsiaCityTeacherText#1	3	f_calm	regretful, then hopeful	不过，想在里面探险，得有强大的宝可梦才行。
+maps/FuchsiaCity.asm:FuchsiaCityTeacherText#1	3	f_calm	regretful, then hopeful	不过，想在里面探险，要有强大的宝可梦才行。
 maps/FuchsiaCity.asm:FuchsiaCityPokefanFText#1	1	aunt	proud, friendly	狩猎地带的园长走了以后，
 maps/FuchsiaCity.asm:FuchsiaCityPokefanFText#1	2	aunt	proud, friendly	动物园的展览一直由居民们维持。
 maps/FuchsiaCity.asm:FuchsiaCityPokefanFText#1	3	aunt	proud, friendly	我们还把他以前的办公室改成了水族馆！
@@ -5281,12 +5281,12 @@ maps/FuchsiaPokeCenter1F.asm:FuchsiaPokeCenter1FCooltrainerFText#1	2	f_calm	star
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript#1	1	uncle_mild	troubled, muttering	这么多，我该拿它们怎么办啊？
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.NotEnoughMoney#1	1	uncle_mild	apologetic, plain	你的钱不够。
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.IntroText#1	1	uncle_mild	friendly sales pitch	我以前是管狩猎游戏的。
-maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.IntroText#1	2	uncle_mild	friendly sales pitch	现在停办了，我得另外想办法赚钱。
+maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.IntroText#1	2	uncle_mild	friendly sales pitch	现在停办了，我要另外想办法赚钱。
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.IntroText#1	3	uncle_mild	friendly sales pitch	要不要买几个剩下的狩猎球？这可是收藏品哦！
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.GoodbyeText#1	1	uncle_mild	cheerful, grateful	谢啦，朋友！
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.BagFullText#1	1	uncle_mild	matter of fact	你拿不下了！
 maps/GiovannisCave.asm:GiovannisCaveGiovanniIntroText#1	2	giovanni	quiet menace	我不知道你为什么会来这里，
-maps/GiovannisCave.asm:GiovannisCaveGiovanniIntroText#1	3	giovanni	quiet menace	但我得警告你，这不是你这种小孩该来的地方。
+maps/GiovannisCave.asm:GiovannisCaveGiovanniIntroText#1	3	giovanni	quiet menace	但我要警告你，这不是你这种小孩该来的地方。
 maps/GiovannisCave.asm:GiovannisCaveGiovanniIntroText#1	4	lyra	cheerful	咦？这不就是刚才跟那个男孩吵架的人吗？
 maps/GiovannisCave.asm:GiovannisCaveGiovanniMemoriesText#1	1	giovanni	studying, cold	你这副神情……
 maps/GiovannisCave.asm:GiovannisCaveGiovanniMemoriesText#1	2	giovanni	recognising	我想起来了！
@@ -5426,7 +5426,7 @@ maps/GoldenrodCity.asm:GoldenrodCityMoveTutorAsk4000CoinsOkayText#1	1	uncle_mild
 maps/GoldenrodCity.asm:GoldenrodCityMoveTutorAwwButTheyreAmazingText#1	1	uncle_mild	disappointed, sighing	唉……可是真的很厉害啊……
 maps/GoldenrodCity.asm:GoldenrodCityMoveTutorWhichMoveShouldITeachText#1	1	uncle_mild	jolly, eager	哇哈哈！你不会后悔的！
 maps/GoldenrodCity.asm:GoldenrodCityMoveTutorWhichMoveShouldITeachText#1	2	uncle_mild	jolly, eager	要学哪个招式？
-maps/GoldenrodCity.asm:GoldenrodCityMoveTutorHmTooBadText#1	1	uncle_mild	regretful	唔，真可惜。我得回家去拿点钱来……
+maps/GoldenrodCity.asm:GoldenrodCityMoveTutorHmTooBadText#1	1	uncle_mild	regretful	唔，真可惜。我要回家去拿点钱来……
 maps/GoldenrodCity.asm:GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText#1	1	uncle_mild	proud, teacherly	要是你明白这个招式厉害在哪里，
 maps/GoldenrodCity.asm:GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText#1	2	uncle_mild	proud, teacherly	就算是个合格的训练家了。
 maps/GoldenrodCity.asm:GoldenrodCityMoveTutorBButText#1	1	uncle_mild	stammering	可、可是……
@@ -5543,7 +5543,7 @@ maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoMoreRoomText#1	1	f_
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoMoreRoomText#1	2	f_calm	apologetic, polite	代币还给你。
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorQuitText#1	1	f_calm	cheerful, polite	好的。攒够代币，欢迎再来！
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerPrizeVendorNoCoinCaseText#1	1	f_calm	puzzled, polite	哦？你没有代币盒啊。
-maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	1	uncle_rough	jolly, excited	今天是发薪日！得玩几把老虎机庆祝一下！
+maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	1	uncle_rough	jolly, excited	今天是发薪日！要玩几把老虎机庆祝一下！
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	2	uncle_rough	jolly, excited	……对了，宝可梦也有发薪日，
 maps/GoldenrodGameCorner.asm:GoldenrodGameCornerFisherText#1	3	uncle_rough	jolly, excited	就是聚宝功嘛。
 maps/GoldenrodGameCorner.asm:Text_GoldenrodGameCornerTutorPayDayQuestion#1	1	uncle_rough	offering, hearty	给我一片银色叶子，我就教你的宝可梦学聚宝功。
@@ -5597,7 +5597,7 @@ maps/GoldenrodGym.asm:WhitneyGoodCryText#1	2	whitney	refreshed, happy	要再来�
 maps/GoldenrodGym.asm:LassCathySeenText#1	1	girl	sweet, then threatening	别被我宝可梦可爱的样子骗了。
 maps/GoldenrodGym.asm:LassCathySeenText#1	2	girl	sweet, then threatening	它们能把你打得落花流水！
 maps/GoldenrodGym.asm:LassCathyBeatenText#1	1	girl	bitter, surprised	可恶……我还以为你很弱……
-maps/GoldenrodGym.asm:SrandjrJoandcath1SeenText#1	1	f_lively	bold, playful	想见小茜，得先过我这一关！
+maps/GoldenrodGym.asm:SrandjrJoandcath1SeenText#1	1	f_lively	bold, playful	想见小茜，要先过我这一关！
 maps/GoldenrodGym.asm:SrandjrJoandcath1SeenText#1	2	f_lively	bold, playful	凯丝，刚才那句话帅不帅？
 maps/GoldenrodGym.asm:SrandjrJoandcath1BeatenText#1	1	f_lively	sulky	输了就一点也不帅了！
 maps/GoldenrodGym.asm:SrandjrJoandcath2SeenText#1	1	f_calm	earnest, determined	我正在努力，想要打败小茜。
@@ -5638,8 +5638,8 @@ maps/GoldenrodHarbor.asm:TrainerSwimmerfKatie.Script#1	1	f_lively	wondering, dre
 maps/GoldenrodHarbor.asm:TrainerSwimmerfKatie.Script#1	2	f_lively	wondering, dreamy	听说是因为映出了天空的颜色……
 maps/GoldenrodHarbor.asm:TrainerSwimmerfKatie.Script#1	3	f_lively	wondering, dreamy	可是，那天空又为什么是蓝的呢？
 maps/GoldenrodHarbor.asm:GenericTrainerSwimmermJames#1	1	m_bright	defensive, playful	泳裤小伙子偶尔划划小船，不行吗？
-maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	1	uncle_rough	hushed, then loud	钓鱼的时候得安静，不然会吓到宝可梦。
-maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	2	uncle_rough	hushed, then loud	可是要盖过海浪声，说话又得很大声！
+maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	1	uncle_rough	hushed, then loud	钓鱼的时候要安静，不然会吓到宝可梦。
+maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	2	uncle_rough	hushed, then loud	可是要盖过海浪声，说话又要很大声！
 maps/GoldenrodHarbor.asm:Text_GoldenrodHarborTutorHyperVoice#1	1	uncle_rough	offering, hearty	给我一片银色叶子，我就教你的宝可梦学巨声。
 maps/GoldenrodHarbor.asm:Text_GoldenrodHarborTutorQuestion#1	1	uncle_rough	asking, hearty	要让你的宝可梦学习巨声吗？
 maps/GoldenrodHarbor.asm:FisherPatonSeenText#1	1	uncle_mild	amazed, excited	我钓上来的鱼，身上还连着另一只宝可梦！
@@ -5809,7 +5809,7 @@ maps/GoldenrodPokecomCenterOffice.asm:AdminVulcanText#1	3	uncle_mild	sly, proud	
 maps/GoldenrodPokecomCenterOffice.asm:AdminVulcanText#1	4	uncle_mild	sly, proud	结果我推翻了自己的想法！
 maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	1	uncle_rough	jolly, enthusiastic	对战时的招式动画，你觉得怎么样？
 maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	2	uncle_rough	jolly, enthusiastic	我最喜欢让每个招式用起来都很过瘾了！
-maps/GoldenrodUnderground.asm:GenericTrainerSupernerdEric#1	1	m_cool	resigned, muttering	看来我还是得堂堂正正地来……
+maps/GoldenrodUnderground.asm:GenericTrainerSupernerdEric#1	1	m_cool	resigned, muttering	看来我还是要堂堂正正地来……
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdTeru#1	1	nerd	confident, nerdy	宝可梦的属性相克，我一清二楚。
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdTeru#1	2	nerd	confident, nerdy	可是我只用一种属性的宝可梦。
 maps/GoldenrodUnderground.asm:GenericTrainerPokemaniacIssac#1	1	m_bright	friendly, advising	给宝可梦理理发，它们会更喜欢你哦。
@@ -6045,7 +6045,7 @@ maps/IlexForest.asm:IlexForestTutorHeadbuttScript.NoSilverLeaf#1	2	m_cool	surpri
 maps/IlexForest.asm:IlexForestTutorHeadbuttScript.TeachMove#1	1	m_cool	upbeat, explaining	用头锤去摇晃树木吧。
 maps/IlexForest.asm:IlexForestTutorHeadbuttScript.TeachMove#1	2	m_cool	upbeat, explaining	有时候，睡着的宝可梦会掉下来。
 maps/IlexForest.asm:GenericTrainerBugCatcherWayne#1	1	m_bright	excited, curious	我用头锤撞树，结果掉下来一只从没见过的宝可梦。
-maps/IlexForest.asm:GenericTrainerBugCatcherWayne#1	2	m_bright	excited, curious	我得去别的地方也试试头锤。
+maps/IlexForest.asm:GenericTrainerBugCatcherWayne#1	2	m_bright	excited, curious	我要去别的地方也试试头锤。
 maps/IlexForest.asm:IlexForestApprenticeAfterText#1	1	boy	relieved, grateful	哇！真是太谢谢你了！
 maps/IlexForest.asm:IlexForestApprenticeAfterText#1	2	boy	relieved, grateful	我没有徽章，师傅的宝可梦都不听我的话。
 maps/IlexForest.asm:Text_CharcoalMasterIntro#1	1	uncle_rough	relieved, grateful	啊！我的大葱鸭！
@@ -6059,7 +6059,7 @@ maps/IlexForest.asm:Text_CharcoalMasterOutro#1	2	uncle_rough	explaining, gruff	�
 maps/IlexForest.asm:Text_CharcoalMasterOutro#1	3	uncle_rough	explaining, gruff	就能砍掉细小的树木。
 maps/IlexForest.asm:Text_CharcoalMasterOutro#1	4	uncle_rough	explaining, gruff	要是不想在对战中使用，就不必教给它。
 maps/IlexForest.asm:Text_CharcoalMasterOutro#1	5	uncle_rough	explaining, gruff	不过，想在对战以外使用，
-maps/IlexForest.asm:Text_CharcoalMasterOutro#1	6	uncle_rough	explaining, gruff	得先拿到桧皮镇的道馆徽章。
+maps/IlexForest.asm:Text_CharcoalMasterOutro#1	6	uncle_rough	explaining, gruff	要先拿到桧皮镇的道馆徽章。
 maps/IlexForest.asm:Text_CharcoalMasterTalkAfter#1	1	uncle_rough	jovial, inviting	要不要拜我为师，一起烧炭？
 maps/IlexForest.asm:Text_CharcoalMasterTalkAfter#1	2	uncle_rough	jovial, inviting	只要十年，你就能成为一流的烧炭师傅！
 maps/IlexForest.asm:Text_HeadbuttIntro#1	1	m_cool	enthusiastic, explaining	我在做什么？
@@ -6068,7 +6068,7 @@ maps/IlexForest.asm:Text_HeadbuttIntro#1	3	m_cool	enthusiastic, explaining	有�
 maps/IlexForest.asm:Text_HeadbuttIntro#1	4	m_cool	enthusiastic, explaining	不过，羽毛也很有用哦！
 maps/IlexForest.asm:Text_HeadbuttIntro#1	5	m_cool	enthusiastic, explaining	我的宝可梦好像因此变强了一点。
 maps/IlexForest.asm:Text_HeadbuttIntro#1	6	m_cool	enthusiastic, explaining	很好玩的。来，你也试试吧！
-maps/IlexForest.asm:Text_HeadbuttIntro#1	7	m_cool	enthusiastic, explaining	只是得有个盒子，才能装那些娇贵的羽毛……
+maps/IlexForest.asm:Text_HeadbuttIntro#1	7	m_cool	enthusiastic, explaining	只是要有个盒子，才能装那些娇贵的羽毛……
 maps/IlexForest.asm:Text_HeadbuttIntro2#1	1	m_cool	cheerful, reassuring	哦，你的宝可梦都不会头锤？
 maps/IlexForest.asm:Text_HeadbuttIntro2#1	2	m_cool	cheerful, reassuring	没问题！
 maps/IlexForest.asm:Text_IlexForestTutorHeadbutt#1	1	m_cool	offering, friendly	给我一片银色叶子，我就教你的宝可梦学头锤。
@@ -6122,7 +6122,7 @@ maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText1#1	4	silver	scoffing	我的�
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText1#1	5	silver	fierce	我要向你挑战！
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalWinText#1	2	silver	quiet, beaten	好吧，我输了……
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	1	silver	frustrated	……可恶……我还是赢不蓼……
-maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	2	silver	low, honest	我……我得再好好想想我的宝可梦……
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	2	silver	low, honest	我……我要再好好想想我的宝可梦……
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	3	silver	gruff	哼！你可别输了！
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalLoseText#1	2	silver	quietly proud	呼……我要和我的伙伴们一起，成为冠军！
 maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText1#1	2	lyra	excited	我一直在城都到处旅行，收集徽章，不断变强。
@@ -6161,7 +6161,7 @@ maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauTeleportGuyScript.Text#1	4	grand
 maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauTeleportGuyScript.YesText#1	1	grandpa	calm, soothing	好的，好的。在脑海里想象你家的样子……
 maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauTeleportGuyScript.NoText#1	1	grandpa	warm, encouraging	好的，好的。祝你好运！
 maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauCooltrainermText#1	1	m_bright	serious, informative	在宝可梦联盟，你要接受四天王的考验。
-maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauCooltrainermText#1	2	m_bright	serious, informative	你必须把他们全部打败。只要输了，就得从头再来！
+maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauCooltrainermText#1	2	m_bright	serious, informative	你必须把他们全部打败。只要输了，就要从头再来！
 maps/IvysLab.asm:ProfIvyScript.NoBerryText#1	1	ivy	disappointed, gentle	我明白了……
 maps/IvysLab.asm:ProfIvyScript.NoBerryText#1	2	ivy	disappointed, gentle	你拿不出三颗枝荔果啊。
 maps/IvysLab.asm:ProfIvyScript.RequestText#1	1	ivy	warm, friendly	又见面了！
@@ -6223,7 +6223,7 @@ maps/KogasRoom.asm:KogaScript.AfterRematchText#1	2	koga	low, secretive	我必须
 maps/KurtsHouse.asm:KurtsGranddaughter1#1	1	girl	worried, sad	呆呆兽都不见了……是被坏人带走了吗？
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	1	kurt	gruff, suspicious	嗯？你是谁？
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	2	kurt	gruff, suspicious	想让我给你做球？
-maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	3	kurt	gruff, suspicious	抱歉，得先等一等。
+maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	3	kurt	gruff, suspicious	抱歉，要先等一等。
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	4	kurt	angry, explaining	你知道火箭队吗？算了，
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	5	kurt	angry, explaining	不知道也没关系，我来告诉你。
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	6	kurt	angry, explaining	火箭队是利用宝可梦干坏事的恶棍团伙。
@@ -6235,7 +6235,7 @@ maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	1	kurt	hearty, impres
 maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	2	kurt	hearty, impressed	你在井里的表现，真像个大英雄。
 maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	3	kurt	hearty, impressed	我就喜欢你这股劲头！
 maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	4	kurt	hearty, impressed	能给你这样的训练家做球，是我的荣幸。
-maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	5	kurt	hearty, impressed	不过，得先有球果才行。
+maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	5	kurt	hearty, impressed	不过，要先有球果才行。
 maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	6	kurt	hearty, impressed	来，这个球果盒拿去吧！
 maps/KurtsHouse.asm:KurtsHouseKurtBallsFromApricornsText#1	1	kurt	plain, explaining	我用球果来做球。
 maps/KurtsHouse.asm:KurtsHouseKurtBallsFromApricornsText#1	2	kurt	plain, explaining	你从树上摘了球果，就拿来给我。
@@ -6439,7 +6439,7 @@ maps/LavenderTown.asm:LavenderTownPokefanMText#1	1	uncle_rough	friendly, proud	�
 maps/LavenderTown.asm:LavenderTownPokefanMText#1	2	uncle_rough	friendly, proud	那就是关都的广播塔。
 maps/LavenderTown.asm:LavenderTownTeacherText#1	1	aunt	cheerful	关都有许多好听的电台节目。
 maps/LavenderTown.asm:LavenderTownGrampsText#1	1	grandpa	quiet, solemn	各地的人都会来这里，悼念逝去的宝可梦的灵魂。
-maps/LavenderTown.asm:LavenderTownYoungsterText#1	1	m_bright	lively, matter of fact	要叫醒睡着的宝可梦，得有宝可梦之笛。
+maps/LavenderTown.asm:LavenderTownYoungsterText#1	1	m_bright	lively, matter of fact	想叫醒睡着的宝可梦，要有宝可梦之笛。
 maps/LavenderTown.asm:LavenderTownYoungsterText#1	2	m_bright	lively, matter of fact	这可是训练家的常识！
 maps/LavenderTown.asm:LavenderTownSuperNerdText#1	1	nerd	shocked, incredulous	还要回广播塔里去？
 maps/LavenderTown.asm:LavenderTownSuperNerdText#1	2	nerd	shocked, incredulous	你疯了吧！
@@ -6542,7 +6542,7 @@ maps/MahoganyGym.asm:BoarderBradSeenText#1	2	m_bright	playful, then serious	不�
 maps/MahoganyGym.asm:BoarderBradBeatenText#1	1	m_bright	defeated, earnest	现在知道我们有多认真了吧？
 maps/MahoganyGym.asm:BoarderDouglasSeenText#1	1	boy	sly, confident	我知道柳伯的秘密。
 maps/MahoganyGym.asm:BoarderDouglasBeatenText#1	1	boy	resigned	好吧。我就把柳伯的秘密告诉你。
-maps/MahoganyGym.asm:SkierRoxanneSeenText#1	1	f_lively	cool, advising	想到我们的馆主柳伯那里去，滑出去之前得先动动脑筋。
+maps/MahoganyGym.asm:SkierRoxanneSeenText#1	1	f_lively	cool, advising	想到我们的馆主柳伯那里去，滑出去之前要先动动脑筋。
 maps/MahoganyGym.asm:SkierRoxanneBeatenText#1	1	f_lively	defiant, sore	比滑雪的话，我可不会输给你！
 maps/MahoganyGym.asm:SkierClarissaSeenText#1	1	f_calm	energetic, showing off	看我的平行转弯！
 maps/MahoganyGym.asm:SkierClarissaBeatenText#1	1	f_calm	upset, complaining	不！你害我摔倒了！
@@ -6643,7 +6643,7 @@ maps/MountMoon1F.asm:LassMiriamSeenText#1	1	f_lively	nostalgic	我小时候，�
 maps/MountMoon1F.asm:LassMiriamBeatenText#1	1	f_lively	surprised, defeated	哦！我输了！
 maps/MountMoon1F.asm:SuperNerdJovanSeenText#1	1	m_bright	startled, scolding	哇！别悄悄跑到人家背后！
 maps/MountMoon1F.asm:SuperNerdJovanBeatenText#1	1	m_bright	dismayed	我的宝可梦不行啊！
-maps/MountMoon1F.asm:BugManiacRobbySeenText#1	1	uncle_mild	informative	要去华蓝市，就得穿过这个洞窟。
+maps/MountMoon1F.asm:BugManiacRobbySeenText#1	1	uncle_mild	informative	想去华蓝市，就要穿过这个洞窟。
 maps/MountMoon1F.asm:BugManiacRobbyBeatenText#1	1	uncle_mild	dejected	我输了……
 maps/MountMoon1F.asm:LassIrisSeenText#1	1	girl	excited, adoring	你看到皮皮了吗？
 maps/MountMoon1F.asm:LassIrisSeenText#1	2	girl	excited, adoring	它们好可爱！
@@ -6777,7 +6777,7 @@ maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	15	oak	proud	见过或捉到
 maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText1#1	16	oak	proud	是一本高科技的百科全书！
 maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	1	oak	encouraging	去认识各种各样的宝可梦，把那本图鉴填满吧！
 maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	2	oak	flustered	哎呀，待得太久了。
-maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	3	oak	flustered	我得赶去满金市，录我的广播节目。
+maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	3	oak	flustered	我要赶去满金市，录我的广播节目。
 maps/MrPokemonsHouse.asm:MrPokemonsHouse_OakText2#1	4	oak	warm	拜托你了！
 maps/MrPokemonsHouse.asm:MrPokemonText_GimmeTheScale#1	1	uncle_mild	amazed, excited	嗯？那片鳞片！是什么呀？红色的暴鲤龙？
 maps/MrPokemonsHouse.asm:MrPokemonText_GimmeTheScale#1	2	uncle_mild	amazed, excited	一定是它还是鲤鱼王时的颜色留下来了！
@@ -6797,7 +6797,7 @@ maps/MurkySwamp.asm:MurkySwampCherylScript.ChallengeText#1	2	f_calm	gentle, shy	
 maps/MurkySwamp.asm:MurkySwampCherylScript.ChallengeText#1	3	f_calm	gentle, shy	能认识你，我真的很高兴。
 maps/MurkySwamp.asm:MurkySwampCherylScript.ChallengeText#1	4	f_calm	timid, hopeful	我很怕这片沼泽里的幽灵……
 maps/MurkySwamp.asm:MurkySwampCherylScript.ChallengeText#1	5	f_calm	timid, hopeful	要不要来对战，把它们赶跑？
-maps/MurkySwamp.asm:MurkySwampCherylScript.YesText#1	1	f_calm	gentle, playful warning	我得先提醒你，我的宝可梦有时会很闹腾哦。
+maps/MurkySwamp.asm:MurkySwampCherylScript.YesText#1	1	f_calm	gentle, playful warning	我要先提醒你，我的宝可梦有时会很闹腾哦。
 maps/MurkySwamp.asm:MurkySwampCherylScript.NoText#1	1	f_calm	disappointed, gentle	哎呀，可是我的宝可梦都等不及想对战了……
 maps/MurkySwamp.asm:MurkySwampCherylScript.BeatenText#1	1	f_calm	reflective, gentle	攻击与防守，要拿捏好平衡……
 maps/MurkySwamp.asm:MurkySwampCherylScript.BeatenText#1	2	f_calm	reflective, gentle	真不容易呢。
@@ -6812,7 +6812,7 @@ maps/MurkySwamp.asm:MurkySwampCherylScript.GoodbyeText#1	3	f_calm	warm, hopeful	
 maps/MurkySwamp.asm:MurkySwampCherylScript.GoodbyeText#1	4	f_calm	warm, hopeful	先再见啦！
 maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.Beaten#1	1	f_calm	bright, cheerful	全都治好啦！
 maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.SeenText#1	1	f_calm	lively, challenging	我是护士！打败我，我就帮你治疗宝可梦！
-maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.BeatenText#1	1	f_calm	sheepish	不过，我得先治疗自己的宝可梦……
+maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.BeatenText#1	1	f_calm	sheepish	不过，我要先治疗自己的宝可梦……
 maps/MurkySwamp.asm:MurkySwampNurseBeatriceScript.AfterText#1	1	f_calm	sincere, cheerful	让宝可梦好起来，我就是为了这个才来这里的！
 maps/MurkySwamp.asm:GenericTrainerBug_catcherOscar#1	1	boy	upset, complaining	我是来这里找虫宝可梦的！
 maps/MurkySwamp.asm:GenericTrainerBug_catcherOscar#1	2	boy	upset, complaining	谁也没告诉我这里有幽灵啊！
@@ -7045,7 +7045,7 @@ maps/OaksLab.asm:OakMightBeReadyText#1	3	oak	impressed	也许你已经准备好�
 maps/OaksLab.asm:OakChallengeText#1	1	oak	grave	白银山是一座高山，
 maps/OaksLab.asm:OakChallengeText#1	2	oak	grave	栖息着许多野生宝可梦。
 maps/OaksLab.asm:OakChallengeText#1	3	oak	grave	那里对普通的训练家来说太危险了，所以禁止进入。
-maps/OaksLab.asm:OakChallengeText#1	4	oak	spirited	我得亲眼看看你的实力。
+maps/OaksLab.asm:OakChallengeText#1	4	oak	spirited	我要亲眼看看你的实力。
 maps/OaksLab.asm:OakChallengeText#1	5	oak	spirited	准备好对战了吗？
 maps/OaksLab.asm:OakRefusedText#1	1	oak	hearty	等你准备好了，再来吧。
 maps/OaksLab.asm:OakSeenText#1	1	oak	booming, spirited	把你的全部实力都拿出来吧！
@@ -7237,7 +7237,7 @@ maps/OlivineLighthouse3F.asm:Bird_keeperTheoFinalText#1	2	m_bright	frustrated	�
 maps/OlivineLighthouse3F.asm:SailorTerrellSeenText#1	1	uncle_rough	hearty, friendly	水手个个又温柔又强壮。你呢？
 maps/OlivineLighthouse3F.asm:SailorTerrellBeatenText#1	1	uncle_rough	conceding, admiring	你又温柔又强大……
 maps/OlivineLighthouse3F.asm:GentlemanPrestonSeenText#1	1	uncle_mild	polite, refined	我周游世界，锻炼我的宝可梦。请和我对战吧。
-maps/OlivineLighthouse3F.asm:GentlemanPrestonBeatenText#1	1	uncle_mild	sighing, humble	……唉……我还得再多锻炼锻炼……
+maps/OlivineLighthouse3F.asm:GentlemanPrestonBeatenText#1	1	uncle_mild	sighing, humble	……唉……我还要再多锻炼锻炼……
 maps/OlivineLighthouse4F.asm:GenericTrainerLassConnie#1	1	girl	gentle, caring	是啊，自己的宝可梦受了伤，谁都会担心的。
 maps/OlivineLighthouse4F.asm:GenericTrainerLassConnie#1	2	girl	gentle, caring	我会为这里的宝可梦祈祷，让阿蜜能早点回到道馆。
 maps/OlivineLighthouse4F.asm:SailorKentScript#1	1	uncle_rough	informative	说到生病，我听说湛蓝市有一家很好的药店。
@@ -7561,7 +7561,7 @@ maps/PowerPlant.asm:PowerPlantTutorZapCannonScript.TeachMove#1	2	uncle_rough	tri
 maps/PowerPlant.asm:PowerPlantOfficer1CeruleanShadyCharacterText#1	1	uncle_mild	serious, alert	我刚接到华蓝市的消息。
 maps/PowerPlant.asm:PowerPlantOfficer1CeruleanShadyCharacterText#1	2	uncle_mild	serious, alert	好像有个可疑的人物在那里转悠。
 maps/PowerPlant.asm:PowerPlantOfficer1CouldIAskForYourCooperationText#1	1	uncle_mild	polite, earnest	能请你协助我们吗？
-maps/PowerPlant.asm:PowerPlantOfficer1HaveToBeefUpSecurityText#1	1	uncle_mild	serious	看来得加强警备了。
+maps/PowerPlant.asm:PowerPlantOfficer1HaveToBeefUpSecurityText#1	1	uncle_mild	serious	看来要加强警备了。
 maps/PowerPlant.asm:PowerPlantGymGuide1GeneratorUpAndRunningText#1	1	nerd	cheerful	发电机已经运转起来了，发的电多得用不完。
 maps/PowerPlant.asm:PowerPlantGymGuide2GeneratorIsRunningAgainText#1	1	uncle_mild	happy, excited	发电机又运转起来了！
 maps/PowerPlant.asm:PowerPlantOfficer2ManagerHasBeenCheerfulText#1	1	m_bright	relieved	发电机修好以后，厂长一直心情很好。
@@ -7599,7 +7599,7 @@ maps/PsychicInversHouse.asm:InverseBattle10PointRewardText#1	1	m_cool	admiring, 
 maps/PsychicInversHouse.asm:InverseBattle10PointRewardText#1	2	m_cool	admiring, humble	我可比不上你。
 maps/PsychicInversHouse.asm:PsychicInverZeroRewardText#1	1	m_cool	kind, encouraging	不过，还是送你一点小东西吧。
 maps/PsychicInversHouse.asm:PsychicInverZeroRewardText#1	2	m_cool	kind, encouraging	一定要再来挑战哦！
-maps/PsychicInversHouse.asm:PsychicInverRewardText#1	1	m_cool	pleased, generous	你这样的对手，我得送点小东西才行！
+maps/PsychicInversHouse.asm:PsychicInverRewardText#1	1	m_cool	pleased, generous	你这样的对手，我要送点小东西才行！
 maps/PsychicInversHouse.asm:PsychicInverRewardText#1	2	m_cool	pleased, generous	来，拿去吧！
 maps/PsychicInversHouse.asm:PsychicInverTomorrowText#1	1	m_cool	solemn, polite	这种能反转属性相克的奇异力量……
 maps/PsychicInversHouse.asm:PsychicInverTomorrowText#1	2	m_cool	solemn, polite	我不能常常使用。
@@ -7637,7 +7637,7 @@ maps/QuietCaveB1F.asm:PokemaniacAidanBeatenText#1	1	nerd	sad	我的宝可梦…�
 maps/QuietCaveB1F.asm:HikerSteveSeenText#1	1	uncle_rough	proud, hearty	人家都叫我登山男，不过现在我是洞穴探险家！
 maps/QuietCaveB1F.asm:HikerSteveBeatenText#1	1	uncle_rough	dejected	现在我是失败者……
 maps/QuietCaveB1F.asm:PsychicVirgilSeenText#1	1	m_cool	hushing, irritated	嘘！安静！
-maps/QuietCaveB1F.asm:PsychicVirgilBeatenText#1	1	m_cool	weary, annoyed	对战为什么非得这么吵呢？
+maps/QuietCaveB1F.asm:PsychicVirgilBeatenText#1	1	m_cool	weary, annoyed	对战为什么非要这么吵呢？
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ChallengeText#1	1	girl	very quiet, shy	……我是米依。……你呢？
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ChallengeText#1	2	girl	very quiet, shy	哦……能请你跟我对战吗？
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.YesText#1	1	girl	quiet, earnest	……好。我会加油的。
@@ -7646,7 +7646,7 @@ maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.BeatenText#1	1	girl	quiet, sighin
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ItemText#1	1	girl	hesitant, soft	我……我不喜欢说话……
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ItemText#1	2	girl	hesitant, soft	我总是小心地挑选字句，可是，
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ItemText#1	3	girl	hesitant, soft	也许还是会不小心伤到别人……
-maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ItemText#1	4	girl	hesitant, soft	所以，我得用别的方式来表达感谢……
+maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.ItemText#1	4	girl	hesitant, soft	所以，我要用别的方式来表达感谢……
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.GoodbyeText#1	1	girl	soft, shy	……谢谢你跟我对战……
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.GoodbyeText#1	2	girl	soft, shy	……就一点点……
 maps/QuietCaveB3F.asm:QuietCaveB3FMarleyScript.GoodbyeText#1	3	girl	soft, shy	我要去对战塔……
@@ -7657,7 +7657,7 @@ maps/RadioTower1F.asm:RadioTower1FLuckyNumberManComeAgainText#1	1	f_calm	polite,
 maps/RadioTower1F.asm:RadioTower1FRadioCardWomanScript.WrongAnswer#1	1	f_lively	sympathetic, upbeat	哎呀，真可惜，答错了。
 maps/RadioTower1F.asm:RadioTower1FRadioCardWomanScript.WrongAnswer#1	2	f_lively	sympathetic, upbeat	请再挑战一次吧！
 maps/RadioTower1F.asm:GenericTrainerGruntM3#1	1	grunt	sulky	你太强了。
-maps/RadioTower1F.asm:GenericTrainerGruntM3#1	2	grunt	sulky	我们的计划会被毁掉的。得赶快通知其他人……
+maps/RadioTower1F.asm:GenericTrainerGruntM3#1	2	grunt	sulky	我们的计划会被毁掉的。要赶快通知其他人……
 maps/RadioTower1F.asm:RadioTower1FReceptionistNoToursText#1	1	f_calm	apologetic, polite	你好。很抱歉，今天不能参观。
 maps/RadioTower1F.asm:RadioTower1FLuckyNumberManAskToPlayText#1	1	f_calm	polite, inviting	你好，你是来参加幸运数字秀的吗？
 maps/RadioTower1F.asm:IntroduceFelicityText#1	1	f_calm	polite, professional	我是菲莉，今天由我来为你服务。
@@ -7703,7 +7703,7 @@ maps/RadioTower1F.asm:RadioTower1FYoungsterText#1	2	boy	admiring	不过，我只
 maps/RadioTower1F.asm:GruntM3SeenText#1	1	grunt	sneering	我们终于占领了广播塔！
 maps/RadioTower1F.asm:GruntM3SeenText#1	2	grunt	sneering	这下，所有人都要尝到火箭队真正的恐怖了！
 maps/RadioTower1F.asm:GruntM3SeenText#1	3	grunt	sneering	让你看看我们有多可怕！
-maps/RadioTower1F.asm:GruntM3BeatenText#1	1	grunt	groaning, defeated	太强了！得好好提防你才行……
+maps/RadioTower1F.asm:GruntM3BeatenText#1	1	grunt	groaning, defeated	太强了！要好好提防你才行……
 maps/RadioTower1F.asm:RadioTower1FWhitney1Text#1	1	whitney	cheerful	嗨！我是小倩！
 maps/RadioTower1F.asm:RadioTower1FWhitney1Text#1	2	whitney	cheerful	听说答对问题就能赢收音机卡，我就跑来了……
 maps/RadioTower1F.asm:RadioTower1FWhitney1Text#1	3	whitney	whining	可是题目好难哦！
@@ -7863,7 +7863,7 @@ maps/RadioTower5F.asm:FakeDirectorTextBefore2#1	1	petrel	dropping the act	……
 maps/RadioTower5F.asm:FakeDirectorTextBefore2#1	2	petrel	gleeful	错了！我是冒牌货！
 maps/RadioTower5F.asm:FakeDirectorTextBefore3#1	1	petrel	boastful	为了准备占领这里，我一直假扮真正的台长。
 maps/RadioTower5F.asm:FakeDirectorTextBefore3#1	2	petrel	boastful	想知道我们把真台长藏在哪里吗？
-maps/RadioTower5F.asm:FakeDirectorTextBefore3#1	3	petrel	taunting	可以啊，我告诉你。不过，你得先打败我！
+maps/RadioTower5F.asm:FakeDirectorTextBefore3#1	3	petrel	taunting	可以啊，我告诉你。不过，你要先打败我！
 maps/RadioTower5F.asm:FakeDirectorWinText#1	1	petrel	giving up, wheedling	好啦，好啦。我告诉你他在哪里。
 maps/RadioTower5F.asm:FakeDirectorTextAfter#1	1	petrel	sulky	真正的台长，被我们藏在地下仓库里。
 maps/RadioTower5F.asm:FakeDirectorTextAfter#1	2	petrel	sulky	就在地下通道的最深处。
@@ -7902,7 +7902,7 @@ maps/RadioTower5F.asm:RadioTower5FDirectorDescribeClearBellText#1	10	uncle_mild	
 maps/RadioTower5F.asm:RadioTower5FDirectorDescribeClearBellText#1	11	uncle_mild	suddenly remembering, hushed	铃铛塔那边，好像出了什么事。
 maps/RadioTower5F.asm:RadioTower5FDirectorDescribeClearBellText#1	12	uncle_mild	suddenly remembering, hushed	到底是什么事，我也不清楚，
 maps/RadioTower5F.asm:RadioTower5FDirectorDescribeClearBellText#1	13	uncle_mild	suddenly remembering, hushed	不过，你可以去看一看。
-maps/RadioTower5F.asm:RadioTower5FDirectorDescribeClearBellText#1	14	uncle_mild	suddenly remembering, hushed	好了，我得回办公室了。
+maps/RadioTower5F.asm:RadioTower5FDirectorDescribeClearBellText#1	14	uncle_mild	suddenly remembering, hushed	好了，我要回办公室了。
 maps/RadioTower5F.asm:RadioTower5FDirectorText#1	1	uncle_mild	cheerful, warm	你好！
 maps/RadioTower5F.asm:RadioTower5FDirectorText#1	2	uncle_mild	cheerful, warm	你知道吗，我最喜欢宝可梦了。
 maps/RadioTower5F.asm:RadioTower5FDirectorText#1	3	uncle_mild	cheerful, warm	建这座广播塔，就是为了表达我对宝可梦的爱。
@@ -8020,7 +8020,7 @@ maps/RocketHideoutB4F.asm:RocketHideoutB4FTeacherSerena.SeenText#1	1	aunt	strict
 maps/RocketHideoutB4F.asm:RocketHideoutB4FTeacherSerena.BeatenText#1	1	aunt	brisk, resigned	下课！
 maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.AfterText#1	1	nerd	casual, friendly	队长们老是吵架，不过他们是很好的朋友。
 maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.SeenText#1	1	nerd	challenging	你是来挑战队长们的吗？
-maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.SeenText#1	2	nerd	challenging	那就得先赢过我！
+maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.SeenText#1	2	nerd	challenging	那就先赢过我！
 maps/RocketHideoutB4F.asm:RocketHideoutB4FSuperNerdNolan.BeatenText#1	1	nerd	frustrated	关键时刻掉链子了！
 maps/RocketHideoutB4F.asm:RocketHideoutB4FDefeatedAllLeadersScript.FinalText#1	1	candela	impressed, sincere	你比我想的还要强。
 maps/RocketHideoutB4F.asm:RocketHideoutB4FDefeatedAllLeadersScript.FinalText#1	2	candela	impressed, sincere	我们给你的喷雾可没那么简单。
@@ -8039,7 +8039,7 @@ maps/RocketHideoutB4F.asm:RocketHideoutB4FDefeatedAllLeadersScript.FinalText#1	1
 maps/RockyBeach.asm:GenericTrainerSightseermBlaise#1	1	m_cool	cheerful, relaxed	Oui，我正带着宝可梦环游世界呢。
 maps/RockyBeach.asm:GenericTrainerSightseermBlaise.SeenText#1	1	m_cool	excited	Allons-y！我们开始吧！
 maps/RockyBeach.asm:GenericTrainerSightseermBlaise.BeatenText#1	1	m_cool	shocked, dramatic	Sacre bleu！我的天哪！
-maps/RockyBeach.asm:GenericTrainerBeautyIoana#1	1	f_lively	fretful	我天生皮肤白，晒太阳得小心。
+maps/RockyBeach.asm:GenericTrainerBeautyIoana#1	1	f_lively	fretful	我天生皮肤白，晒太阳要小心。
 maps/RockyBeach.asm:GenericTrainerBeautyIoana.SeenText#1	1	f_lively	breezy	我每年都来这里晒日光浴。
 maps/RockyBeach.asm:GenericTrainerBeautyIoana.BeatenText#1	1	f_lively	dismayed	我被烤焦了！
 maps/RockyBeach.asm:GenericTrainerSightseerfKamila#1	1	f_calm	friendly, recommending	阿罗拉是一片群岛，离这里非常遥远。
@@ -8052,7 +8052,7 @@ maps/RockyBeach.asm:GenericTrainerAromaLadyHeather#1	2	girl	graceful, proud	她�
 maps/RockyBeach.asm:GenericTrainerAromaLadyHeather.SeenText#1	1	girl	gentle, curious	这座岛上到处开着深红色的花。
 maps/RockyBeach.asm:GenericTrainerAromaLadyHeather.SeenText#1	2	girl	gentle, curious	你注意到了吗？
 maps/RockyBeach.asm:GenericTrainerAromaLadyHeather.BeatenText#1	1	girl	admiring, wondering	真是一场精彩的对战，不过那些花呢？
-maps/RockyBeach.asm:GenericTrainerBreederBrenda#1	1	f_calm	cheerful	想孵蛋，就得多走路。
+maps/RockyBeach.asm:GenericTrainerBreederBrenda#1	1	f_calm	cheerful	想孵蛋，就要多走路。
 maps/RockyBeach.asm:GenericTrainerBreederBrenda#1	2	f_calm	cheerful	还有哪里比阳光明媚的亚西亚岛更合适呢？
 maps/RockyBeach.asm:GenericTrainerBreederBrenda.SeenText#1	1	f_calm	earnest, confident	想把宝可梦培育好，关键是要有好的环境。
 maps/RockyBeach.asm:GenericTrainerBreederBrenda.SeenText#1	2	f_calm	earnest, confident	没有比这里更好的地方了！
@@ -8076,7 +8076,7 @@ maps/Route1.asm:GenericTrainerCooltrainerfQuinn#1	2	f_calm	admiring	一定训练
 maps/Route1.asm:SchoolboyDannySeenText#1	1	boy	confident	训练家相遇，首先要做的事就是对战。
 maps/Route1.asm:SchoolboyDannyBeatenText#1	1	boy	dejected	唉……我输的比赢的还多……
 maps/Route1.asm:SchoolboyShermanSeenText#1	1	m_cool	eager	一下课，我就跑到外面来练习！
-maps/Route1.asm:SchoolboyShermanBeatenText#1	1	m_cool	sheepish	我得照着课本来才行。
+maps/Route1.asm:SchoolboyShermanBeatenText#1	1	m_cool	sheepish	我要照着课本来才行。
 maps/Route1.asm:CooltrainermFrenchSeenText#1	1	m_bright	excited	你！
 maps/Route1.asm:CooltrainermFrenchSeenText#1	2	m_bright	excited	我一直在等像你这样的人！
 maps/Route1.asm:CooltrainermFrenchBeatenText#1	1	m_bright	impressed	嗯，果然跟我想的一样强！
@@ -8278,11 +8278,11 @@ maps/Route14.asm:GenericTrainerTeacherClarice.SeenText#1	1	aunt	brisk, teacherly
 maps/Route14.asm:GenericTrainerTeacherClarice.BeatenText#1	1	aunt	brisk, teacherly	好了！今天的对战就上到这里。
 maps/Route15.asm:GenericTrainerTeacherColette#1	1	f_calm	confiding	当老师以前，我也老是忘东忘西。
 maps/Route15.asm:TrainerTeacherHillary.Script#1	1	aunt	instructive	学习固然重要，运动也一样不能少。
-maps/Route15.asm:GenericTrainerSchoolboyKipp#1	1	boy	dutiful	妈妈总是很担心我，所以我得经常给她打电话。
+maps/Route15.asm:GenericTrainerSchoolboyKipp#1	1	boy	dutiful	妈妈总是很担心我，所以我要经常给她打电话。
 maps/Route15.asm:GenericTrainerSchoolboyTommy#1	1	m_cool	cheerful	撒哟娜拉！
 maps/Route15.asm:GenericTrainerSchoolboyTommy#1	2	m_cool	cheerful	这是我刚在日语课上学到的。
 maps/Route15.asm:GenericTrainerSchoolboyBilly#1	1	m_bright	boastful	学校里要是有宝可梦这门课，我肯定拿第一！
-maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	1	f_lively	tired	走得好累。我得歇一会儿。
+maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	1	f_lively	tired	走得好累。我要歇一会儿。
 maps/Route15.asm:GenericTrainerPokefanfBoone#1	1	f_calm	delighted	对战的时候，能看到从来没见过的宝可梦。
 maps/Route15.asm:GenericTrainerPokefanfBoone#1	2	f_calm	delighted	真是太棒了！
 maps/Route15.asm:GenericTrainerPokefanfEleanor#1	1	aunt	defensive	不是我的宝可梦弱！
@@ -8294,7 +8294,7 @@ maps/Route15.asm:TeacherColetteBeatenText#1	1	f_calm	shrieking	呀啊！
 maps/Route15.asm:TeacherHillarySeenText#1	1	aunt	thoughtful, warm	天气好的时候，我觉得孩子们与其在教室里上课，
 maps/Route15.asm:TeacherHillarySeenText#1	2	aunt	thoughtful, warm	更想去操场上玩吧。
 maps/Route15.asm:TeacherHillaryBeatenText#1	1	aunt	regretful	我可不想输啊……
-maps/Route15.asm:SchoolboyKippSeenText#1	1	boy	polite, hurried	等一下，我得给妈妈打个电话。
+maps/Route15.asm:SchoolboyKippSeenText#1	1	boy	polite, hurried	等一下，我要给妈妈打个电话。
 maps/Route15.asm:SchoolboyKippBeatenText#1	1	boy	apologetic, upset	对不起，妈妈！我输了！
 maps/Route15.asm:SchoolboyTommySeenText#1	1	m_cool	confident	来对战吧。我不会输的！
 maps/Route15.asm:SchoolboyTommyBeatenText#1	1	m_cool	panicked	我忘记写作业了！
@@ -8365,7 +8365,7 @@ maps/Route17South.asm:BikerReillySeenText#1	1	boy	rough, confrontational	喂，�
 maps/Route17South.asm:BikerReillyBeatenText#1	1	boy	impressed	哇，你真带劲！
 maps/Route17South.asm:GenericTrainerBikerJoel#1	1	m_cool	dejected, frank	我看起来很酷，可是很弱，
 maps/Route17South.asm:GenericTrainerBikerJoel#1	2	m_cool	dejected, frank	所以其实一点也不酷。
-maps/Route17South.asm:GenericTrainerBikerJoel#1	3	m_cool	dejected, frank	我得更努力训练才行……
+maps/Route17South.asm:GenericTrainerBikerJoel#1	3	m_cool	dejected, frank	我要更努力训练才行……
 maps/Route17South.asm:BikerJoelSeenText#1	1	m_cool	admiring	哇，你那辆自行车真酷！
 maps/Route17South.asm:BikerJoelBeatenText#1	1	m_cool	surprised	原来你不光是看起来酷……
 maps/Route17South.asm:GenericTrainerBikerGlenn#1	1	boy	cocky	在自行车道上，松开双手骑车才叫帅。
@@ -8376,7 +8376,7 @@ maps/Route17South.asm:BikerDaleSeenText#1	1	m_bright	taunting	你会输！我有
 maps/Route17South.asm:BikerDaleBeatenText#1	1	m_bright	sheepish	看来我的预感有点不准……
 maps/Route17South.asm:GenericTrainerBikerJacob#1	1	boy	casual, correcting	摩托？哦，我说的是我的自行车！
 maps/Route17South.asm:BikerJacobSeenText#1	1	boy	boastful, fretting	改装我的爱车可费钱了！
-maps/Route17South.asm:BikerJacobSeenText#1	2	boy	boastful, fretting	我得去找份工作！
+maps/Route17South.asm:BikerJacobSeenText#1	2	boy	boastful, fretting	我要去找份工作！
 maps/Route17South.asm:BikerJacobBeatenText#1	1	boy	groaning	啊啊，失败了！
 maps/Route17South.asm:GenericTrainerBikerAiden#1	1	m_bright	excited, imitating an engine	轰隆轰隆——！噗哇吧哩吧哩……！
 maps/Route17South.asm:GenericTrainerBikerAiden#1	2	m_bright	excited, imitating an engine	看，我模仿引擎的本事又进化了！
@@ -8406,7 +8406,7 @@ maps/Route17South.asm:RoughneckMarkeySeenText#1	2	m_cool	yelling, aggressive	挡
 maps/Route17South.asm:RoughneckMarkeyBeatenText#1	1	m_cool	curt	行，谢啦！
 maps/Route18East.asm:GenericTrainerBird_keeperBoris#1	1	m_bright	friendly	你这么强，对战起来一定很开心吧。
 maps/Route18East.asm:GenericTrainerBird_keeperBob#1	1	m_cool	advising	没有自行车，可不能走这条近路。
-maps/Route18East.asm:Bird_keeperBorisSeenText#1	1	m_bright	advising	想找宝可梦的话，就得去高高的草丛里找。
+maps/Route18East.asm:Bird_keeperBorisSeenText#1	1	m_bright	advising	想找宝可梦的话，就要去高高的草丛里找。
 maps/Route18East.asm:Bird_keeperBorisBeatenText#1	1	m_bright	dismayed	哎呀呀！
 maps/Route18East.asm:Bird_keeperBobSeenText#1	1	m_cool	informative	自行车道是通往玉虹市的近路，很快就到。
 maps/Route18East.asm:Bird_keeperBobBeatenText#1	1	m_cool	sighing	……呼！
@@ -8513,8 +8513,8 @@ maps/Route20.asm:GenericTrainerBird_keeperBert.BeatenText#1	1	m_cool	hearty, def
 maps/Route20.asm:GenericTrainerBird_keeperErnie#1	1	m_bright	admiring	你真不一般！
 maps/Route20.asm:GenericTrainerBird_keeperErnie.SeenText#1	1	m_bright	friendly, sly	嘿，嘿。跟我对战好吗？
 maps/Route20.asm:GenericTrainerBird_keeperErnie.BeatenText#1	1	m_bright	admiring	刚才真是太厉害了。
-maps/Route21.asm:GenericTrainerSwimmerfNikki#1	1	girl	cautious	我得当心，别让太阳晒出斑来。
-maps/Route21.asm:SwimmerfNikkiSeenText#1	1	girl	playful	我要是赢了，你得帮我涂防晒霜！
+maps/Route21.asm:GenericTrainerSwimmerfNikki#1	1	girl	cautious	我要当心，别让太阳晒出斑来。
+maps/Route21.asm:SwimmerfNikkiSeenText#1	1	girl	playful	我要是赢了，你要帮我涂防晒霜！
 maps/Route21.asm:SwimmerfNikkiBeatenText#1	1	girl	worried	好担心会晒伤啊……
 maps/Route21.asm:GenericTrainerSwimmerfChelan#1	1	f_lively	musing	电热比基尼的话，大概会触电吧！
 maps/Route21.asm:GenericTrainerSwimmerfChelan.SeenText#1	1	f_lively	enthusiastic	我最喜欢比基尼了！
@@ -8526,12 +8526,12 @@ maps/Route21.asm:GenericTrainerSwimmerfKendra.BeatenText#1	1	f_calm	sulking	我�
 maps/Route21.asm:GenericTrainerSwimmermEsteban#1	1	nerd	cheerful	我们都管那位老师叫蚊香君老师！
 maps/Route21.asm:GenericTrainerSwimmermEsteban.SeenText#1	1	nerd	amused	我的游泳老师，脸长得跟蚊香君一模一样。
 maps/Route21.asm:GenericTrainerSwimmermEsteban.BeatenText#1	1	nerd	apologetic	对不起，老师……
-maps/Route21.asm:GenericTrainerSwimmermDuane#1	1	boy	energetic	想赢得更多，就得多练练耐力！
+maps/Route21.asm:GenericTrainerSwimmermDuane#1	1	boy	energetic	想赢得更多，就要多练练耐力！
 maps/Route21.asm:GenericTrainerSwimmermDuane.SeenText#1	1	boy	enthusiastic	游泳是全身运动。
 maps/Route21.asm:GenericTrainerSwimmermDuane.SeenText#1	2	boy	enthusiastic	真的很能锻炼力气！
 maps/Route21.asm:GenericTrainerSwimmermDuane.BeatenText#1	1	boy	exhausted	我和宝可梦都没力气了……
 maps/Route21.asm:GenericTrainerSwimmermSeth#1	1	m_cool	gossiping	红莲镇的火山那里，有个傲慢的家伙。
-maps/Route21.asm:SwimmermSethSeenText#1	1	m_cool	determined, panting	看到陆地了！得继续游！
+maps/Route21.asm:SwimmermSethSeenText#1	1	m_cool	determined, panting	看到陆地了！要继续游！
 maps/Route21.asm:SwimmermSethBeatenText#1	1	m_cool	gurgling	咕噜噜……
 maps/Route21.asm:GenericTrainerFisherMurphy#1	1	m_cool	insistent, boasting	从我手里跑掉的那只宝可梦可大了。
 maps/Route21.asm:GenericTrainerFisherMurphy#1	2	m_cool	insistent, boasting	是真的！
@@ -8549,7 +8549,7 @@ maps/Route21.asm:GenericTrainerFisherGideon#1	1	uncle_rough	probing	你成为宝
 maps/Route21.asm:GenericTrainerFisherGideon.SeenText#1	1	uncle_rough	pondering	我是因为有耐心，才成为垂钓者的呢？
 maps/Route21.asm:GenericTrainerFisherGideon.SeenText#1	2	uncle_rough	pondering	还是因为成了垂钓者，才变得有耐心的呢？
 maps/Route21.asm:GenericTrainerFisherGideon.BeatenText#1	1	uncle_rough	pondering, stumped	嗯……唔……
-maps/Route21.asm:GenericTrainerBird_keeperKinsley#1	1	m_bright	determined	我还得多练练扇翅膀！
+maps/Route21.asm:GenericTrainerBird_keeperKinsley#1	1	m_bright	determined	我还要多练练扇翅膀！
 maps/Route21.asm:GenericTrainerBird_keeperKinsley.SeenText#1	1	m_bright	dreamy	说不定有一天，我也能像我的鸟宝可梦一样飞起来！
 maps/Route21.asm:GenericTrainerBird_keeperKinsley.BeatenText#1	1	m_bright	dejected	我飞不起来……
 maps/Route21.asm:GenericTrainerBird_keeperEaston#1	1	m_bright	philosophical, wary	我们以为是自己在使唤宝可梦。
@@ -8559,7 +8559,7 @@ maps/Route21.asm:GenericTrainerBird_keeperEaston.SeenText#1	1	m_bright	enthusias
 maps/Route21.asm:GenericTrainerBird_keeperEaston.BeatenText#1	1	m_bright	overwhelmed	我应付不来……
 maps/Route22.asm:KukuiScript.AfterText#1	1	m_bright	hearty, excited	太棒了！我正面进攻，结果还是你赢了！
 maps/Route22.asm:KukuiScript.AfterText#1	2	m_bright	hearty, excited	难怪你是冠军！
-maps/Route22.asm:KukuiScript.AfterText#1	3	m_bright	hearty, excited	在挑战联盟以前，我还得多训练训练。
+maps/Route22.asm:KukuiScript.AfterText#1	3	m_bright	hearty, excited	在挑战联盟以前，我还要多训练训练。
 maps/Route22.asm:KukuiScript.AfterText#1	4	m_bright	hearty, excited	等我练好了，再来跟你对战！喔——！
 maps/Route22.asm:KukuiScript.IntroText#1	1	m_bright	hearty, excited	嘿，你好啊！我叫库库伊。
 maps/Route22.asm:KukuiScript.IntroText#1	2	m_bright	hearty, excited	收到，朋友！
@@ -8622,7 +8622,7 @@ maps/Route22Past.asm:Route22PastLyraOhNoText#1	1	lyra	panicked	糟糕！又来�
 maps/Route22Past.asm:Route22PastLyraOhNoText#1	2	lyra	panicked	是时拉比的时空穿越！
 maps/Route23North.asm:Route23NorthHealOfficerScript#1	1	f_lively	encouraging	宝可梦联盟在等着你！
 maps/Route23North.asm:Route23NorthHealOfficerScript#1	2	f_lively	encouraging	千万别放弃哦！
-maps/Route23North.asm:Route23NorthHealOfficerScript.IntroText#1	1	f_lively	helpful, encouraging	在冠军之路上，什么都可能遇到，得做好准备。
+maps/Route23North.asm:Route23NorthHealOfficerScript.IntroText#1	1	f_lively	helpful, encouraging	在冠军之路上，什么都可能遇到，要做好准备。
 maps/Route23North.asm:Route23NorthHealOfficerScript.IntroText#1	2	f_lively	helpful, encouraging	让我来给你打打气吧！
 maps/Route23North.asm:Route23OfficerNoBadgeScript.NoBadgeText#1	1	f_calm	firm, official	你还没有需要的徽章！
 maps/Route23North.asm:Route23OfficerNoBadgeScript.NoBadgeText#1	2	f_calm	firm, official	没有它，就不能前往宝可梦联盟！
@@ -8685,10 +8685,10 @@ maps/Route25.asm:NuggetBridgeNotClearedText#1	2	m_bright	friendly, firm	我和�
 maps/Route25.asm:NuggetBridgeNotClearedText#1	3	m_bright	friendly, firm	你可不能跳过他们！
 maps/Route25.asm:NuggetBridgeNotClearedText#1	4	m_bright	friendly, firm	就在我们下面，有一条回24号道路的近路。
 maps/Route26.asm:GenericTrainerDragonTamerKazu#1	1	m_cool	determined	要在联盟获胜，可没那么容易。
-maps/Route26.asm:GenericTrainerDragonTamerKazu#1	2	m_cool	determined	我还得再多修炼修炼。
+maps/Route26.asm:GenericTrainerDragonTamerKazu#1	2	m_cool	determined	我还要再多修炼修炼。
 maps/Route26.asm:GenericTrainerDragonTamerKazu#1	3	m_cool	determined	听说联盟的四天王，比道馆的馆主还要厉害。
 maps/Route26.asm:GenericTrainerCooltrainerfJoyce#1	1	f_lively	regretful, resolved	我打败了八位道馆馆主，本来还很有信心的。
-maps/Route26.asm:GenericTrainerCooltrainerfJoyce#1	2	f_lively	regretful, resolved	下次得更加努力才行。
+maps/Route26.asm:GenericTrainerCooltrainerfJoyce#1	2	f_lively	regretful, resolved	下次要更加努力才行。
 maps/Route26.asm:GenericTrainerPsychicRichard#1	1	boy	wise, calm	人和宝可梦，都会从经验中成长。
 maps/Route26.asm:GenericTrainerPsychicRichard#1	2	boy	wise, calm	不要偷懒，也不要自满。
 maps/Route26.asm:GenericTrainerBattleGirlRonda#1	1	girl	enthusiastic	世界上最强的一些训练家，都会从这里经过。
@@ -8700,7 +8700,7 @@ maps/Route26.asm:DragonTamerKazuSeenText#1	1	m_cool	focused	为了宝可梦联�
 maps/Route26.asm:DragonTamerKazuBeatenText#1	1	m_cool	frustrated	我搞砸了！
 maps/Route26.asm:CooltrainermGaven1SeenText#1	1	m_bright	serious	经历过艰苦的对战，就会获得力量。
 maps/Route26.asm:CooltrainermGaven1BeatenText#1	1	m_bright	groaning, resolved	呜哇！人生还要更艰苦！
-maps/Route26.asm:CooltrainermGavenAfterText#1	1	m_bright	informative	想去宝可梦联盟，就得穿过冠军之路。
+maps/Route26.asm:CooltrainermGavenAfterText#1	1	m_bright	informative	想去宝可梦联盟，就要穿过冠军之路。
 maps/Route26.asm:CooltrainermGavenAfterText#1	2	m_bright	informative	可是冠军之路很难走，几乎没有人去那里！
 maps/Route26.asm:CooltrainerfJoyceSeenText#1	1	f_lively	confident, determined	既然你能走到这里，一定很厉害。
 maps/Route26.asm:CooltrainerfJoyceSeenText#1	2	f_lively	confident, determined	这场对战，我要使出全力！
@@ -8822,7 +8822,7 @@ maps/Route29.asm:TuscanyTuesdayText#1	3	aunt	warm, chatty	我是七个兄弟姐�
 maps/Route2946Gate.asm:Route29Route46GateOfficerText#1	1	uncle_mild	informative	台阶是爬不上去的。
 maps/Route2946Gate.asm:Route29Route46GateOfficerText#1	2	uncle_mild	informative	不过可以从上面跳下来抄近路。
 maps/Route2946Gate.asm:Route29Route46GateYoungsterText#1	1	boy	friendly, advising	从这里过去，会出现不一样的宝可梦。
-maps/Route2946Gate.asm:Route29Route46GateYoungsterText#1	2	boy	friendly, advising	想捉到所有宝可梦，就得到处找一找。
+maps/Route2946Gate.asm:Route29Route46GateYoungsterText#1	2	boy	friendly, advising	想捉到所有宝可梦，就要到处找一找。
 maps/Route2Gate.asm:Route2GateScientistText#1	1	nerd	pleasantly surprised	是你吧？
 maps/Route2Gate.asm:Route2GateScientistText#1	2	nerd	pleasantly surprised	我是大木博士的助手。
 maps/Route2Gate.asm:Route2GateScientistText#1	3	nerd	pleasantly surprised	真没想到你来到了这里。
@@ -8845,7 +8845,7 @@ maps/Route2South.asm:Bug_maniacRobSeenText#1	1	uncle_mild	taunting	我的虫宝�
 maps/Route2South.asm:Bug_maniacRobBeatenText#1	1	uncle_mild	dejected	被打得落花流水……
 maps/Route2South.asm:Bug_maniacDougSeenText#1	1	nerd	puzzled, wistful	为什么女孩子不喜欢虫宝可梦呢？
 maps/Route2South.asm:Bug_maniacDougBeatenText#1	1	nerd	dismayed	不行啊！
-maps/Route3.asm:GenericTrainerYoungsterRegis#1	1	boy	determined	看来我还得多训练！
+maps/Route3.asm:GenericTrainerYoungsterRegis#1	1	boy	determined	看来我还要多训练！
 maps/Route3.asm:GenericTrainerYoungsterRegis.SeenText#1	1	boy	indignant	短裤小子？天哪，真没礼貌！
 maps/Route3.asm:GenericTrainerYoungsterRegis.SeenText#1	2	boy	indignant	叫我短裤少年！
 maps/Route3.asm:GenericTrainerYoungsterRegis.BeatenText#1	1	boy	dejected	不对……应该叫失败少年……
@@ -8897,7 +8897,7 @@ maps/Route30.asm:Text_ThisIsABigBattle#1	1	m_bright	irritated, shouting	干什�
 maps/Route30.asm:YoungsterJoey1SeenText#1	1	boy	eager, brash	我刚输了一场，正想找更多宝可梦。
 maps/Route30.asm:YoungsterJoey1SeenText#1	2	boy	eager, brash	等等！你看起来很弱！来，跟我对战！
 maps/Route30.asm:YoungsterJoey1BeatenText#1	1	boy	frustrated	啊！又输了！真可恶！
-maps/Route30.asm:YoungsterJoey1AfterText#1	1	boy	wondering	想打得更好，就得有更多宝可梦吗？
+maps/Route30.asm:YoungsterJoey1AfterText#1	1	boy	wondering	想打得更好，就要有更多宝可梦吗？
 maps/Route30.asm:YoungsterJoey1AfterText#1	2	boy	stubborn, loyal	不！不管怎样，我都只认定这一只！
 maps/Route30.asm:YoungsterMikeySeenText#1	1	m_bright	eager	你是宝可梦训练家吧？
 maps/Route30.asm:YoungsterMikeySeenText#1	2	m_bright	eager	那就非对战不可！
@@ -8967,7 +8967,7 @@ maps/Route31.asm:Route31YoungsterText#1	1	m_cool	cheerful, determined	我在黑�
 maps/Route31.asm:Route31YoungsterText#1	2	m_cool	cheerful, determined	我要好好培育它，去挑战阿速。
 maps/Route31.asm:Route31YoungsterText#1	3	m_cool	cheerful, determined	他是桔梗市的道馆馆主。
 maps/Route31VioletGate.asm:Route31VioletGateOfficerText#1	1	uncle_mild	friendly	你好！去过喇叭芽之塔了吗？
-maps/Route31VioletGate.asm:Route31VioletGateCooltrainerFText#1	1	f_lively	tired	我走得太远了。得给家里打个电话！
+maps/Route31VioletGate.asm:Route31VioletGateCooltrainerFText#1	1	f_lively	tired	我走得太远了。要给家里打个电话！
 maps/Route32.asm:Route32CooltrainerMTrigger.AfterText2#1	1	m_cool	friendly, assured	你在桔梗市的经历，一定会对今后的旅途有帮助。
 maps/Route32.asm:Route32CooltrainerMTrigger.IntroText#1	1	m_cool	confident, friendly	你的宝可梦真不错。
 maps/Route32.asm:Route32CooltrainerMTrigger.IntroText#1	2	m_cool	confident, friendly	一定是在桔梗市一带好好锻炼过吧。
@@ -9048,7 +9048,7 @@ maps/Route32.asm:CamperRolandBeatenText#1	1	boy	flat, disappointed	唔。真让�
 maps/Route32.asm:PicnickerLiz1SeenText#1	1	f_lively	chatting, distracted	嗯嗯。对呀，我跟你说……
 maps/Route32.asm:PicnickerLiz1SeenText#1	2	f_lively	annoyed, impatient	什么事？要对战？我在打电话呢。
 maps/Route32.asm:PicnickerLiz1SeenText#1	3	f_lively	annoyed, impatient	哎，好吧好吧。快点结束哦。
-maps/Route32.asm:PicnickerLiz1BeatenText#1	1	f_lively	furious	啊！气死我了，得想办法消消气！
+maps/Route32.asm:PicnickerLiz1BeatenText#1	1	f_lively	furious	啊！气死我了，要想办法消消气！
 maps/Route32.asm:PicnickerLiz1AfterText#1	1	f_lively	pouting	人家刚才聊得正开心呢。
 maps/Route32.asm:Bird_keeperPeterSeenText#1	1	nerd	surprised	那枚徽章！是桔梗市的吧！
 maps/Route32.asm:Bird_keeperPeterSeenText#1	2	nerd	surprised	你打败阿速了？
@@ -9087,7 +9087,7 @@ maps/Route32Coast.asm:TrainerBird_keeperPowell.BeatenText#1	1	m_cool	alarmed	啊
 maps/Route32Coast.asm:GenericTrainerCosplayerChloe#1	1	f_calm	proud, sweet	穿成这样，不管去哪里，大家都说我最可爱。
 maps/Route32Coast.asm:GenericTrainerCosplayerChloe.SeenText#1	1	f_calm	sweet, playful	喜欢我的装扮吗？效果绝佳哦！
 maps/Route32Coast.asm:GenericTrainerCosplayerChloe.BeatenText#1	1	f_calm	disappointed	唉，看来效果不理想……
-maps/Route32Coast.asm:GenericTrainerFisherKiley#1	1	uncle_rough	advising	想钓到好宝可梦，就得有一根好钓竿。
+maps/Route32Coast.asm:GenericTrainerFisherKiley#1	1	uncle_rough	advising	想钓到好宝可梦，就要有一根好钓竿。
 maps/Route32Coast.asm:GenericTrainerFisherKiley.SeenText#1	1	uncle_rough	hearty	嘿，我今天手气正旺。来对战一场吧，孩子？
 maps/Route32Coast.asm:GenericTrainerFisherKiley.BeatenText#1	1	uncle_rough	rueful	哎呀。这回运气不好。
 maps/Route32Coast.asm:GenericTrainerCamperCraig#1	1	boy	enthusiastic	冒险就在帐篷外面，快出去玩个痛快吧！
@@ -9621,12 +9621,12 @@ maps/Route39Barn.asm:Text_WereFeedingMoomoo#1	1	kid	earnest	我们在给哞哞�
 maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.Cancel#1	1	uncle_mild	casual, folksy	不要啊？那下回再来哈！
 maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.NotEnoughMoney#1	1	uncle_mild	frank, folksy	对不住啊，没钱可不卖！
 maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.BagFull#1	1	uncle_mild	casual, folksy	我看你的包包都装满啦。
-maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.Milking#1	1	uncle_mild	hurried, folksy	俺得去挤奶喽。
+maps/Route39Farmhouse.asm:FarmerMScript_SellMilk.Milking#1	1	uncle_mild	hurried, folksy	俺要去挤奶喽。
 maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer#1	1	aunt	proud, concerned	我们家的牛奶，连关都都有人买。
 maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer#1	2	aunt	proud, concerned	要是自家的大奶罐不产奶，那可就麻烦了。
 maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer.GotAcrobatics#1	1	aunt	motherly, explaining	那个是杂技。
 maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer.GotAcrobatics#1	2	aunt	motherly, explaining	宝可梦身上要是没带道具，这招打起来就更疼。
-maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer.GotAcrobatics#1	3	aunt	motherly, explaining	该怎么用，你可得好好琢磨琢磨，孩子。
+maps/Route39Farmhouse.asm:PokefanF_AcrobaticsFarmer.GotAcrobatics#1	3	aunt	motherly, explaining	该怎么用，你可要好好琢磨琢磨，孩子。
 maps/Route39Farmhouse.asm:FarmerMText_SickCow#1	1	uncle_mild	worried, folksy	俺家的大奶罐不肯产奶了。
 maps/Route39Farmhouse.asm:FarmerMText_SickCow#1	2	uncle_mild	worried, folksy	俺们牧场的牛奶可有名啦，谁都想喝上一口。
 maps/Route39Farmhouse.asm:FarmerMText_SickCow#1	3	uncle_mild	worried, folksy	俺寻思着，只要喂它好多好多树果，
@@ -9760,13 +9760,13 @@ maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript.OpenText#1	1	
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript.OpenText#1	2	m_cool	eager, sheepish	我很想去，可是还没想好获胜时要说的帅气台词。
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript#1	1	girl	determined	我要好好锻炼我的宝可梦，为去对战塔做准备。
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	1	girl	busy, determined	我想用的宝可梦，等级全都不一样。
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	2	girl	busy, determined	我现在就得去锻炼它们！
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	2	girl	busy, determined	我现在就要去锻炼它们！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	1	m_bright	loud, cheerful	哟哈！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	2	m_bright	loud, cheerful	嗨，就是你吧！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	3	m_bright	loud, cheerful	我叫西子伊，是大海的男人！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	4	m_bright	loud, cheerful	我和我的宝可梦，是从合众地区一路游过来的！
 maps/Route41.asm:Route41MarlonScript.ChallengeText#1	1	m_bright	hearty, excited	看你挺强的嘛！不错不错！
-maps/Route41.asm:Route41MarlonScript.ChallengeText#1	2	m_bright	hearty, excited	我们一定得来一场对战！
+maps/Route41.asm:Route41MarlonScript.ChallengeText#1	2	m_bright	hearty, excited	我们一定要来一场对战！
 maps/Route41.asm:Route41MarlonScript.RematchText#1	1	m_bright	boisterous	哦嚯嚯！嗨！
 maps/Route41.asm:Route41MarlonScript.RematchText#1	2	m_bright	boisterous	又要跟你交手啦！
 maps/Route41.asm:Route41MarlonScript.RematchText#1	3	m_bright	boisterous	这次，你绝对会被海浪卷走的！
@@ -9796,7 +9796,7 @@ maps/Route41.asm:GenericTrainerSwimmermBerke#1	3	m_cool	storytelling, hushed	它
 maps/Route41.asm:GenericTrainerSwimmermKirk#1	1	boy	frustrated	海流太急，我到不蓼那座岛。
 maps/Route41.asm:GenericTrainerSwimmermMathew#1	1	m_cool	secretive, then blunt	告诉你漩涡岛的一个秘密……
 maps/Route41.asm:GenericTrainerSwimmermMathew#1	2	m_cool	secretive, then blunt	里面一片漆黑！
-maps/Route41.asm:GenericTrainerSwimmermLewis#1	1	m_bright	knowing	要想在水里不迷路，得有知识和经验才行。
+maps/Route41.asm:GenericTrainerSwimmermLewis#1	1	m_bright	knowing	想在水里不迷路，要有知识和经验才行。
 maps/Route41.asm:SwimmermCharlieSeenText#1	1	nerd	relaxed, game	这里的水好暖和，我浑身都舒展开了。
 maps/Route41.asm:SwimmermCharlieSeenText#1	2	nerd	relaxed, game	行，我来陪你打一场！
 maps/Route41.asm:SwimmermCharlieBeatenText#1	1	nerd	yelping	哎呀！皮肤都泡皱了！
@@ -9833,7 +9833,7 @@ maps/Route42.asm:Route42LyraGreetingText#1	2	lyra	pleasantly surprised	真巧啊
 maps/Route42.asm:Route42LyraGreetingText#1	3	lyra	pleasantly surprised	前阵子的雪崩对野生宝可梦有什么影响。
 maps/Route42.asm:Route42LyraGreetingText#1	4	lyra	pleasantly surprised	你是要去卡吉镇拿下一枚道馆徽章吧？
 maps/Route42.asm:Route42LyraGreetingText#1	5	lyra	teasing	那我有礼物要送你！
-maps/Route42.asm:Route42LyraGreetingText#1	6	lyra	teasing	不过，你得先赢了我才行！
+maps/Route42.asm:Route42LyraGreetingText#1	6	lyra	teasing	不过，你要先赢了我才行！
 maps/Route42.asm:Route42LyraWinText#1	1	lyra	happy	这份礼物，是你应得的！
 maps/Route42.asm:Route42LyraLossText#1	1	lyra	consoling	下次加油吧……
 maps/Route42.asm:Route42LyraPresentText#1	1	lyra	impressed	哇，你真是越来越强了！
@@ -9914,7 +9914,7 @@ maps/Route43.asm:SrandjrIvyandamy1BeatenText#1	1	girl	embarrassed, reproachful	�
 maps/Route43.asm:SrandjrIvyandamy2SeenText#1	1	f_lively	excited, pleading	是训练家！学姐，帮我赢下来吧！
 maps/Route43.asm:SrandjrIvyandamy2BeatenText#1	1	f_lively	disappointed	我们没能做到……
 maps/Route43Gate.asm:RocketText_TollFee#1	1	grunt	sneering	站住，小朋友！
-maps/Route43Gate.asm:RocketText_TollFee#1	2	grunt	sneering	要从这里过，得交1000块过路费。
+maps/Route43Gate.asm:RocketText_TollFee#1	2	grunt	sneering	要从这里过，先交1000块过路费。
 maps/Route43Gate.asm:RocketText_ThankYou#1	1	grunt	sneering	多谢惠顾！
 maps/Route43Gate.asm:RocketText_AllYouGot#1	1	grunt	sneering	那就有多少交多少吧。
 maps/Route43Gate.asm:RocketText_MakingABundle#1	1	grunt	sneering	嘿嘿嘿，这下赚翻了。
@@ -9928,7 +9928,7 @@ maps/Route43MahoganyGate.asm:Route43MahoganyGateOfficerRocketsClearedText#1	1	un
 maps/Route44.asm:Route44VeteranmScript.AfterText2#1	1	m_cool	wry, curious	你话真少啊。有没有人这样说过你？
 maps/Route44.asm:Route44VeteranmScript.IntroText#1	1	m_cool	confident, gruff	我的宝可梦都戴着凸凸头盔。
 maps/Route44.asm:Route44VeteranmScript.IntroText#1	2	m_cool	confident, gruff	想挑战它们吗？
-maps/Route44.asm:Route44VeteranmScript.IntroText#1	3	m_cool	confident, gruff	好啊，那你得先打败这条路上所有的训练家。
+maps/Route44.asm:Route44VeteranmScript.IntroText#1	3	m_cool	confident, gruff	好啊，那你要先打败这条路上所有的训练家。
 maps/Route44.asm:Route44VeteranmScript.QuestionText#1	1	m_cool	serious, impressed	你的对战我都看到了。你的宝可梦真的很强。
 maps/Route44.asm:Route44VeteranmScript.QuestionText#1	2	m_cool	serious, impressed	准备好了吗？
 maps/Route44.asm:Route44VeteranmScript.RefusedText#1	1	m_cool	teasing, puzzled	连火箭队都打败了，你还会怕我？
@@ -9979,7 +9979,7 @@ maps/Route45.asm:Route45Dragon_tamerScript.AfterText2#1	1	m_cool	passionate, inv
 maps/Route45.asm:Route45Dragon_tamerScript.AfterText2#1	2	m_cool	passionate, inviting	你也来当驯龙师吧。
 maps/Route45.asm:Route45Dragon_tamerScript.IntroText#1	1	m_cool	stern, proud	我在这里训练我的龙。
 maps/Route45.asm:Route45Dragon_tamerScript.IntroText#1	2	m_cool	stern, proud	嗯？要对战？我只想打精彩的对战，
-maps/Route45.asm:Route45Dragon_tamerScript.IntroText#1	3	m_cool	stern, proud	你得先证明自己够强。
+maps/Route45.asm:Route45Dragon_tamerScript.IntroText#1	3	m_cool	stern, proud	你要先证明自己够强。
 maps/Route45.asm:Route45Dragon_tamerScript.IntroText#1	4	m_cool	stern, proud	赢了这条路上所有的训练家，我就跟你对战。
 maps/Route45.asm:Route45Dragon_tamerScript.QuestionText#1	1	m_cool	serious, intense	哦，你准备好了啊。
 maps/Route45.asm:Route45Dragon_tamerScript.QuestionText#1	2	m_cool	serious, intense	你的宝可梦和我的龙，该一决高下了。
@@ -10011,7 +10011,7 @@ maps/Route45.asm:HikerErikSeenText#1	1	m_cool	gruff, challenging	什么情况都
 maps/Route45.asm:HikerErikSeenText#1	2	m_cool	gruff, challenging	让我看看，你的宝可梦有没有好好培养！
 maps/Route45.asm:HikerErikBeatenText#1	1	m_cool	frank, defeated	哦，我输了！
 maps/Route45.asm:HikerMichaelSeenText#1	1	uncle_rough	boisterous	哟！你很有精神嘛！不过告诉你，
-maps/Route45.asm:HikerMichaelSeenText#1	2	uncle_rough	boisterous	要说谁最有精神，那还得是我！
+maps/Route45.asm:HikerMichaelSeenText#1	2	uncle_rough	boisterous	要说谁最有精神，那当然是我！
 maps/Route45.asm:HikerMichaelBeatenText#1	1	uncle_rough	rueful, hearty	我的宝可梦精神还不够足！
 maps/Route45.asm:HikerParry1SeenText#1	1	uncle_mild	booming, proud	我的宝可梦全身都是力量！
 maps/Route45.asm:HikerParry1BeatenText#1	1	uncle_mild	laughing heartily	哇哈哈！我输惨了！
@@ -10026,7 +10026,7 @@ maps/Route45.asm:HikerParryGivesIronText#1	3	uncle_mild	hearty, encouraging	就�
 maps/Route45.asm:BlackbeltKenji1SeenText#1	1	uncle_rough	serious, intense	我一直独自在这里修行。
 maps/Route45.asm:BlackbeltKenji1SeenText#1	2	uncle_rough	serious, intense	看看我苦练的成果吧！
 maps/Route45.asm:BlackbeltKenji1BeatenText#1	1	uncle_rough	yelling, defeated	哇啊啊啊！
-maps/Route45.asm:BlackbeltKenjiAfterBattleText#1	1	uncle_rough	resolute, grim	看来得下狠心了。
+maps/Route45.asm:BlackbeltKenjiAfterBattleText#1	1	uncle_rough	resolute, grim	看来要下狠心了。
 maps/Route45.asm:BlackbeltKenjiAfterBattleText#1	2	uncle_rough	resolute, grim	我要到深山里去，一个人苦练。
 maps/Route45.asm:CooltrainermRyanSeenText#1	1	m_bright	serious, asking	你对培育宝可梦有什么看法？
 maps/Route45.asm:CooltrainermRyanBeatenText#1	1	m_bright	humble, sincere	我对你心服口服。
@@ -10058,7 +10058,7 @@ maps/Route46.asm:PicnickerErin1BeatenText#1	1	girl	annoyed, pouting	哎呀，真
 maps/Route46.asm:PicnickerErinAfterBattleText#1	1	girl	cheerful, chatty	我去过很多道馆，最喜欢的是满金市的那座。
 maps/Route46.asm:PicnickerErinAfterBattleText#1	2	girl	cheerful, chatty	里面开满了漂亮的花！
 maps/Route46.asm:PicnickerErin2BeatenText#1	1	girl	frustrated, then grateful	呜……我怎么老是输啊！
-maps/Route46.asm:PicnickerErin2BeatenText#1	2	girl	frustrated, then grateful	看来我得更加努力才行！
+maps/Route46.asm:PicnickerErin2BeatenText#1	2	girl	frustrated, then grateful	看来我要更加努力才行！
 maps/Route46.asm:PicnickerErin2BeatenText#1	3	girl	frustrated, then grateful	不过，谢谢你一次又一次地陪我对战。
 maps/Route46.asm:PicnickerErin2BeatenText#1	4	girl	frustrated, then grateful	这是上次说好的礼物。
 maps/Route46.asm:Route46LassText#1	1	f_lively	confused, lost	走不通了……？
@@ -10149,7 +10149,7 @@ maps/Route5SaffronCityGate.asm:Route5SaffronCityGateOfficerText#1	2	uncle_mild	f
 maps/Route5SaffronCityGate.asm:Route5SaffronCityGateBlackBeltScript.Text2#1	1	uncle_rough	hearty	多吃攻击增强剂，看着力量一点点长大！
 maps/Route5SaffronCityGate.asm:Route5SaffronCityGateBlackBeltScript.Text1#1	1	uncle_rough	boastful, booming	快看看这些肌肉！
 maps/Route5SaffronCityGate.asm:Route5SaffronCityGateBlackBeltScript.Text1#1	2	uncle_rough	boastful, booming	我知道，很了不起吧！
-maps/Route5SaffronCityGate.asm:Route5SaffronCityGateBlackBeltScript.Text1#1	3	uncle_rough	boastful, booming	你真是瘦小啊。想变得跟我一样壮，就得来点这个。
+maps/Route5SaffronCityGate.asm:Route5SaffronCityGateBlackBeltScript.Text1#1	3	uncle_rough	boastful, booming	你真是瘦小啊。想变得跟我一样壮，就要来点这个。
 maps/Route5UndergroundPathEntrance.asm:Route5UndergroundPathEntranceTeacherText#1	1	aunt	wistful, eager	城都有很多历史悠久的城市。真想去看看！
 maps/Route6.asm:GenericTrainerPokefanmRex#1	1	uncle_mild	doting, proud	看看我的小小象，举动多可爱啊！
 maps/Route6.asm:GenericTrainerPokefanmRex#1	2	uncle_mild	doting, proud	可爱得让人心都化了吧？
@@ -10232,7 +10232,7 @@ maps/Route8.asm:LassMeadowBeatenText#1	1	f_lively	startled	哎呀！
 maps/Route8SaffronGate.asm:Route8SaffronGateOfficerText#1	1	uncle_mild	casual, asking	你去过紫苑镇吗？
 maps/Route8SaffronGate.asm:Route8SaffronGateOfficerText#1	2	uncle_mild	casual, asking	那里有一座很高的广播塔。
 maps/Route9.asm:GenericTrainerCamperDean#1	1	boy	worried, hurried	我的宝可梦还没进岩山隧道，就受伤了。
-maps/Route9.asm:GenericTrainerCamperDean#1	2	boy	worried, hurried	我得赶快带它们去宝可梦中心。
+maps/Route9.asm:GenericTrainerCamperDean#1	2	boy	worried, hurried	我要赶快带它们去宝可梦中心。
 maps/Route9.asm:GenericTrainerPicnickerHeidi#1	1	girl	cheerful	我们会烤很多点心，分给大家吃。可好吃了！
 maps/Route9.asm:GenericTrainerCamperSid#1	1	m_bright	sheepish, apologetic	对不起，你没有乱扔垃圾。是我弄错了。
 maps/Route9.asm:GenericTrainerPicnickerEdna#1	1	f_lively	earnest	节约能源很重要，不过环境更重要。
@@ -10260,7 +10260,7 @@ maps/RuggedRoadNorth.asm:GenericTrainerBattleGirlMei.SeenText#1	2	f_lively	serio
 maps/RuggedRoadNorth.asm:GenericTrainerBattleGirlMei.BeatenText#1	1	f_lively	respectful	看得出来，你平时没少修炼。
 maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text2#1	1	uncle_rough	cheerful, reminding	等你到了山顶，别忘了谢谢你的幸运石！
 maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text1#1	1	uncle_rough	hearty, generous	想登上险峻的高山，光有本事可不够。
-maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text1#1	2	uncle_rough	hearty, generous	还得有运气帮忙才行！
+maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text1#1	2	uncle_rough	hearty, generous	还要有运气帮忙才行！
 maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text1#1	3	uncle_rough	hearty, generous	我捡到的这块浑圆之石，感觉能带来好运。
 maps/RuggedRoadNorth.asm:RuggedRoadNorthHikerScript.Text1#1	4	uncle_rough	hearty, generous	来，拿去吧！
 maps/RuggedRoadNorth.asm:RuggedRoadNorthFirebreatherScript#1	1	uncle_mild	panting, weary	呼……呼……
@@ -10352,14 +10352,14 @@ maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	2	m_bright	astonis
 maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	3	m_bright	astonished, thrilled	够我们研究好几年了！
 maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	4	m_bright	astonished, thrilled	……不过，刚才的地震声音可真大。
 maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	5	m_bright	astonished, thrilled	会不会在很远的地方，也有石室打开了？
-maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	6	m_bright	astonished, thrilled	我得赶快告诉同事们！
+maps/RuinsOfAlphOutside.asm:RuinsofAlphScientistClimax2Text#1	6	m_bright	astonished, thrilled	我要赶快告诉同事们！
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist3Script.Conclusion#1	1	nerd	careful, professional	我们打算慢慢研究新打开的石室。
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist3Script.Conclusion#1	2	nerd	careful, professional	一定要小心，不能破坏现场。
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script#1	1	m_cool	informative, wondering	这处遗迹大约有1500年的历史。
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script#1	2	m_cool	informative, wondering	可是，是谁建的，又为什么要建，都没人知道。
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script.UnownAppeared#1	1	m_cool	excited, surprised	遗迹里出现了宝可梦？
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script.UnownAppeared#1	2	m_cool	excited, surprised	真是惊人的消息！
-maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script.UnownAppeared#1	3	m_cool	excited, surprised	我们得好好调查一下。
+maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script.UnownAppeared#1	3	m_cool	excited, surprised	我们要好好调查一下。
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist1Script.GotUnownDex#1	1	m_cool	wondering	遗迹里到底有多少种宝可梦呢？
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist2Script#1	1	uncle_mild	intrigued	遗迹的墙上画着奇怪的图案。
 maps/RuinsOfAlphResearchCenter.asm:RuinsOfAlphResearchCenterScientist2Script#1	2	uncle_mild	intrigued	那一定就是解开遗迹之谜的钥匙。
@@ -10409,7 +10409,7 @@ maps/SafariZoneEast.asm:CowgirlAprilSeenText#1	1	f_lively	whooping, excited	咿�
 maps/SafariZoneEast.asm:CowgirlAprilBeatenText#1	1	f_lively	dismayed	哎呀，糟糕！
 maps/SafariZoneFuchsiaGate.asm:SafariZoneFuchsiaGateOfficerText#1	1	uncle_mild	friendly, apologetic	你好！
 maps/SafariZoneFuchsiaGate.asm:SafariZoneFuchsiaGateOfficerText#1	2	uncle_mild	friendly, apologetic	园长不在，所以狩猎游戏现在停办了。
-maps/SafariZoneFuchsiaGate.asm:SafariZoneFuchsiaGateOfficerText#1	3	uncle_mild	friendly, apologetic	想捉宝可梦的话，得自己带球来。
+maps/SafariZoneFuchsiaGate.asm:SafariZoneFuchsiaGateOfficerText#1	3	uncle_mild	friendly, apologetic	想捉宝可梦的话，要自己带球来。
 maps/SafariZoneHub.asm:GenericTrainerBug_maniacKai#1	1	nerd	puzzled, musing	毛球和巴大蝶真的好像！
 maps/SafariZoneHub.asm:GenericTrainerBug_maniacKai#1	2	nerd	puzzled, musing	体重、眼睛、特性，全都……
 maps/SafariZoneHub.asm:GenericTrainerBug_maniacKai#1	3	nerd	puzzled, musing	进化有时候真奇怪。
@@ -10426,10 +10426,10 @@ maps/SafariZoneNorth.asm:SafariZoneNorthTutorDoubleEdgeScript.TutorRefused#1	1	f
 maps/SafariZoneNorth.asm:SafariZoneNorthTutorDoubleEdgeScript.NoSilverLeaf#1	1	f_calm	regretful	你没有银色叶子啊……
 maps/SafariZoneNorth.asm:SafariZoneNorthTutorDoubleEdgeScript.TeachMove#1	1	f_calm	pleased	好了！你的宝可梦学会舍身冲撞了！
 maps/SafariZoneNorth.asm:BattleGirlPadmaSeenText#1	1	girl	energetic, proud	我和宝可梦对练，让我们的团队变得更强！
-maps/SafariZoneNorth.asm:BattleGirlPadmaBeatenText#1	1	girl	determined	我们得更加努力地训练！
+maps/SafariZoneNorth.asm:BattleGirlPadmaBeatenText#1	1	girl	determined	我们要更加努力地训练！
 maps/SafariZoneNorth.asm:YoungsterTylerSeenText#1	1	boy	excited	到处都能找到宝可梦！
 maps/SafariZoneNorth.asm:YoungsterTylerSeenText#1	2	boy	excited	草丛里、水里、洞窟里，还有树上！
-maps/SafariZoneNorth.asm:YoungsterTylerBeatenText#1	1	boy	determined	我得继续找！
+maps/SafariZoneNorth.asm:YoungsterTylerBeatenText#1	1	boy	determined	我要继续找！
 maps/SafariZoneNorth.asm:BeautyRachaelSeenText#1	1	f_lively	cheerful, showing off	我的太阳裙，最适合来狩猎地带玩一天了！
 maps/SafariZoneNorth.asm:BeautyRachaelBeatenText#1	1	f_lively	sheepish	不过不太适合对战……
 maps/SafariZoneNorth.asm:SafariZoneNorthCooltrainerFText#1	1	f_calm	delighted, generous	我捉到了一只吉利蛋！
@@ -10605,7 +10605,7 @@ maps/SaffronPokeCenter1F.asm:SaffronPokeCenter1FTeacherText#1	3	aunt	relieved, c
 maps/SaffronPokeCenter1F.asm:SaffronPokeCenter1FYoungsterText#1	1	m_bright	enthusiastic, recommending	西尔佛公司总部，还有磁浮列车车站，
 maps/SaffronPokeCenter1F.asm:SaffronPokeCenter1FYoungsterText#1	2	m_bright	enthusiastic, recommending	到了金黄市，这两个地方非看不可。
 maps/SaffronRichSpeechHouse.asm:SaffronRichSpeechHouseRichBoyText#1	1	boy	matter of fact	金黄市的房子很贵。
-maps/SaffronRichSpeechHouse.asm:SaffronRichSpeechHouseRichBoyText#1	2	boy	matter of fact	想住在这里，要么很有钱，要么得找人合租。
+maps/SaffronRichSpeechHouse.asm:SaffronRichSpeechHouseRichBoyText#1	2	boy	matter of fact	想住在这里，要么很有钱，要么就找人合租。
 maps/SaffronTrainStation.asm:SaffronMagnetTrainStationGymGuideScript#1	1	uncle_rough	proud, explaining	磁浮列车是最现代化的铁路，
 maps/SaffronTrainStation.asm:SaffronMagnetTrainStationGymGuideScript#1	2	uncle_rough	proud, explaining	靠电力和磁铁，跑出惊人的速度。
 maps/SaffronTrainStation.asm:SaffronMagnetTrainStationGymGuideScript#1	3	uncle_rough	worried, trailing off	不过，要是没有电……
@@ -10656,7 +10656,7 @@ maps/ScaryCave1F.asm:GenericTrainerRuin_maniacSmilte.BeatenText#1	1	uncle_rough	
 maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta#1	1	uncle_mild	rueful, thoughtful	看来再周密的计划，也会被打乱啊。
 maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.SeenText#1	1	uncle_mild	smug, confident	你赢不蓼我的！我有完美的计划！
 maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.BeatenText#1	1	uncle_mild	shocked, dejected	我的计划失败了？
-maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.BeatenText#1	2	uncle_mild	shocked, dejected	得从头想过了……
+maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.BeatenText#1	2	uncle_mild	shocked, dejected	要从头想过了……
 maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.Script#1	1	m_bright	brave, cheerful	我们在抓幽灵。
 maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.Script#1	2	m_bright	brave, cheerful	只要有小乔陪在身边，我就不怕！
 maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.SeenText#1	1	m_bright	scared, clinging	有幽灵！亲爱的小乔，别离开我！
@@ -10844,7 +10844,7 @@ maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.ChoseKantoStarterTex
 maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.GoodbyeText#1	1	ivy	warm, trusting	空木博士把宝可梦托付给了你，
 maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.GoodbyeText#1	2	ivy	warm, trusting	大木博士也送了你图鉴。
 maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.GoodbyeText#1	3	ivy	warm, trusting	所以我相信，你会好好照顾那只宝可梦的。
-maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.GoodbyeText#1	4	ivy	cheerful, saying goodbye	好了，我得坐渡轮回瓦伦西亚岛的研究所了。
+maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.GoodbyeText#1	4	ivy	cheerful, saying goodbye	好了，我要坐渡轮回瓦伦西亚岛的研究所了。
 maps/ShamoutiPokeCenter1F.asm:ShamoutiPokeCenter1FIvyScript.GoodbyeText#1	5	ivy	cheerful, saying goodbye	替我向大木博士问好！
 maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsLawrenceScript.SeenText#1	1	lawrence	grand, challenging	我走遍了许多地区，
 maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsLawrenceScript.SeenText#1	2	lawrence	grand, challenging	就为了捉到急冻鸟、闪电鸟和火焰鸟。
@@ -10870,7 +10870,7 @@ maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsGrampsText#1	2	grandpa	reminisci
 maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsGrampsText#1	3	grandpa	reminiscing, grateful	那场暴风雨威胁到了整座岛，
 maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsGrampsText#1	4	grandpa	reminiscing, grateful	不过海之守护神保护了我们。
 maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsGrampsText#1	5	grandpa	reminiscing, grateful	每年我都会来这里，感谢那只守护我们的伟大宝可梦。
-maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsLadyText#1	1	f_calm	cheerful, curious	我正在环游世界，亚西亚岛说什么也得来一趟。
+maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsLadyText#1	1	f_calm	cheerful, curious	我正在环游世界，亚西亚岛说什么也要来一趟。
 maps/ShamoutiShrineRuins.asm:ShamoutiShrineRuinsLadyText#1	2	f_calm	cheerful, curious	听说这里的某个地方，有一只会说话的宝可梦。
 maps/ShamoutiTouristCenter.asm:LarryScript.Done#1	1	uncle_mild	polite, matter of fact	好了，我该回去工作了。
 maps/ShamoutiTouristCenter.asm:LarryScript.Done#1	2	uncle_mild	polite, matter of fact	先失陪了。
@@ -11237,7 +11237,7 @@ maps/TeamRocketBaseB2F.asm:LanceHealsText1#1	3	lance	concerned	来，给它们�
 maps/TeamRocketBaseB2F.asm:LanceHealsText2#1	1	lance	firm, rallying	为了宝可梦，我们全力以赴吧。
 maps/TeamRocketBaseB2F.asm:GruntM17SeenText#1	1	grunt	sneering	门打不开？
 maps/TeamRocketBaseB2F.asm:GruntM17SeenText#1	2	grunt	sneering	那当然了。
-maps/TeamRocketBaseB2F.asm:GruntM17SeenText#1	3	grunt	sneering	得有暗号才行，而暗号只有火箭队才知道。
+maps/TeamRocketBaseB2F.asm:GruntM17SeenText#1	3	grunt	sneering	要有暗号才行，而暗号只有火箭队才知道。
 maps/TeamRocketBaseB2F.asm:GruntM17BeatenText#1	1	grunt	groaning, defeated	什么？我输了？
 maps/TeamRocketBaseB2F.asm:GruntM18SeenText#1	1	grunt	sneering	哦，小鬼？虽然不太情愿，但也只能把你除掉了。
 maps/TeamRocketBaseB2F.asm:GruntM18BeatenText#1	1	grunt	groaning, defeated	就知道会输……
@@ -11269,7 +11269,7 @@ maps/TeamRocketBaseB3F.asm:ExecutiveM4BeforeText#1	5	petrel	shouting	谁也别�
 maps/TeamRocketBaseB3F.asm:ExecutiveM4BeatenText#1	1	petrel	pitiful	我……我什么都没做到……
 maps/TeamRocketBaseB3F.asm:ExecutiveM4BeatenText#1	2	petrel	pitiful	坂木大人，请原谅我……
 maps/TeamRocketBaseB3F.asm:ExecutiveM4AfterText#1	1	petrel	pulling himself together	不，我不能为这点事动摇。
-maps/TeamRocketBaseB3F.asm:ExecutiveM4AfterText#1	2	petrel	pulling himself together	得赶快通知其他人……
+maps/TeamRocketBaseB3F.asm:ExecutiveM4AfterText#1	2	petrel	pulling himself together	要赶快通知其他人……
 maps/TeamRocketBaseB3F.asm:RocketBaseMurkrowText#1	1	m_cool	squawking, parroting	暗号是……
 maps/TeamRocketBaseB3F.asm:RocketBaseMurkrowText#1	2	m_cool	squawking, parroting	坂木大人万岁。
 maps/TeamRocketBaseB3F.asm:GruntF5SeenText#1	1	grunt_f	sneering	我知不知道暗号？
@@ -11287,7 +11287,7 @@ maps/TeamRocketBaseB3F.asm:GruntM28AfterBattleText#1	1	grunt	cackling	嘻哈哈�
 maps/TeamRocketBaseB3F.asm:GruntM28AfterBattleText#1	2	grunt	cackling	老大房间的暗号嘛……
 maps/TeamRocketBaseB3F.asm:GruntM28AfterBattleText#1	3	grunt	cackling	呃……好像是“拉达尾巴”。
 maps/TeamRocketBaseB3F.asm:RocketScientistRossSeenText#1	1	nerd	sneering, menacing	我以前在西尔佛公司工作，现在为火箭队做研究。
-maps/TeamRocketBaseB3F.asm:RocketScientistRossSeenText#1	2	nerd	sneering, menacing	你这种爱管闲事的小孩，得好好教训一下。
+maps/TeamRocketBaseB3F.asm:RocketScientistRossSeenText#1	2	nerd	sneering, menacing	你这种爱管闲事的小孩，要好好教训一下。
 maps/TeamRocketBaseB3F.asm:RocketScientistRossBeatenText#1	1	nerd	defensive, stiff	只不过是战术上的小小失误……
 maps/TeamRocketBaseB3F.asm:RocketScientistMitchSeenText#1	1	uncle_mild	cold, uncaring	就算我们的实验会伤害宝可梦，我也不在乎。
 maps/TeamRocketBaseB3F.asm:RocketScientistMitchBeatenText#1	1	uncle_mild	sour, defeated	我擅长的是动脑子，不是对战。
@@ -11352,7 +11352,7 @@ maps/TrainerHouse1F.asm:TrainerHouse1FCooltrainerMText#1	3	m_bright	informative,
 maps/TrainerHouse1F.asm:TrainerHouse1FCooltrainerMText#1	4	m_bright	informative, upbeat	所以才建了这个地方。
 maps/TrainerHouse1F.asm:TrainerHouse1FCooltrainerFText#1	1	f_lively	curious, eager	楼下会举行练习对战。
 maps/TrainerHouse1F.asm:TrainerHouse1FCooltrainerFText#1	2	f_lively	curious, eager	真想看看城都来的训练家有多厉害。
-maps/TrainerHouse1F.asm:TrainerHouse1FYoungsterText#1	1	boy	admiring	看来想当冠军，就得走遍各地，
+maps/TrainerHouse1F.asm:TrainerHouse1FYoungsterText#1	1	boy	admiring	看来想当冠军，就要走遍各地，
 maps/TrainerHouse1F.asm:TrainerHouse1FYoungsterText#1	2	boy	admiring	跟各种各样的人对战。
 maps/TrainerHouse1F.asm:TrainerHouse1FYoungsterText#1	3	boy	admiring	那位来自真新镇的冠军，就走遍了关都所有的城镇。
 maps/TrainerHouse1F.asm:TrainerHouse1FGentlemanText#1	1	uncle_mild	tired, sighing	呼……宝可梦对战，我先歇一会儿。
@@ -11397,7 +11397,7 @@ maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacLeland#1	1	uncle_mild	ambiti
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacLeland.SeenText#1	1	uncle_mild	eager	我正在寻找一处古代遗迹！
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacLeland.BeatenText#1	1	uncle_mild	grumbling	古人留下的线索，害我分心了。
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry#1	1	uncle_rough	enthusiastic, earnest	我热爱古代历史。
-maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry#1	2	uncle_rough	enthusiastic, earnest	不过要好好调查，还是得用现代科技。
+maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry#1	2	uncle_rough	enthusiastic, earnest	不过想好好调查，还是要用现代科技。
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry.SeenText#1	1	uncle_rough	determined	为了调查古老的秘密和传说，去哪里我都愿意。
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry.BeatenText#1	1	uncle_rough	curious, puzzled	你为什么这么强，有什么秘密吗？
 maps/UnionCaveB1FSouth.asm:GenericTrainerPokemaniacAndrew#1	1	m_bright	blissful	只有我和我的宝可梦。真是幸福得发昏。
@@ -11447,7 +11447,7 @@ maps/UragaChannelEast.asm:GenericTrainerSwimmerfWoda#1	1	f_lively	cheerful	这�
 maps/UragaChannelEast.asm:GenericTrainerSwimmerfWoda.SeenText#1	1	f_lively	friendly, curious	你也是来这里训练的吗？
 maps/UragaChannelEast.asm:GenericTrainerSwimmerfWoda.BeatenText#1	1	f_lively	impressed	你根本不用再训练了！
 maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran#1	1	m_bright	regretful, serious	我没能进入状态。
-maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran#1	2	m_bright	regretful, serious	得重新把心思放回对战上才行。
+maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran#1	2	m_bright	regretful, serious	要重新把心思放回对战上才行。
 maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran.SeenText#1	1	m_bright	intense, dramatic	宝可梦对战，一触即发！
 maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran.BeatenText#1	1	m_bright	flat, resigned	游戏结束。
 maps/UragaChannelEast.asm:GenericTrainerBikerTyrone#1	1	m_cool	embarrassed, grumbling	我在自行车道上耍帅的时候，掉进了水里。
@@ -11502,7 +11502,7 @@ maps/VermilionCity.asm:LawrenceIntroText#1	6	lawrence	passionate, proud	传说�
 maps/VermilionCity.asm:LawrenceIntroText#1	7	lawrence	passionate, proud	我坐海鸥号渡轮去了亚西亚岛，却没找到想要的那只。
 maps/VermilionCity.asm:LawrenceIntroText#1	8	lawrence	passionate, proud	哦，你遇到过城都传说中的宝可梦？
 maps/VermilionCity.asm:LawrenceIntroText#1	9	lawrence	passionate, proud	那么，同为收藏家，我们说不定还会再见面。
-maps/VermilionCity.asm:LawrenceIntroText#1	10	lawrence	hurried, courteous	不过我真的得走了。告辞！
+maps/VermilionCity.asm:LawrenceIntroText#1	10	lawrence	hurried, courteous	不过我真的该走了。告辞！
 maps/VermilionCity.asm:VermilionCityTeacherText#1	1	f_lively	proud, informative	枯叶港是关都通往大海的门户。
 maps/VermilionCity.asm:VermilionCityTeacherText#1	2	f_lively	proud, informative	世界各地的豪华客轮都会停靠在这里。
 maps/VermilionCity.asm:VermilionMachokeOwnerText#1	1	grandpa	proud, happy	我的宝可梦为建造那座大楼平整了土地！
@@ -11527,7 +11527,7 @@ maps/VermilionGym.asm:VermilionGymGuyScript#1	2	uncle_mild	cheerful, encouraging
 maps/VermilionGym.asm:VermilionGymGuyScript#1	3	uncle_mild	cheerful, encouraging	不过，解道馆的谜题，你已经很拿手了吧？
 maps/VermilionGym.asm:VermilionGymGuyScript#1	4	uncle_mild	cheerful, encouraging	要走到马志士面前，难不倒你的。
 maps/VermilionGym.asm:LtSurgeIntroText#1	1	surge	loud, brash	Hey，小不点！
-maps/VermilionGym.asm:LtSurgeIntroText#1	2	surge	loud, brash	我真得佩服你。来挑战我也许不太聪明，不过够胆量！
+maps/VermilionGym.asm:LtSurgeIntroText#1	2	surge	loud, brash	我真是佩服你。来挑战我也许不太聪明，不过够胆量！
 maps/VermilionGym.asm:LtSurgeIntroText#1	3	surge	loud, brash	说到电属性的宝可梦，我就是Number One！
 maps/VermilionGym.asm:LtSurgeIntroText#1	4	surge	boastful	我在战场上从没输过。
 maps/VermilionGym.asm:LtSurgeIntroText#1	5	surge	fierce	我要像对付战场上的敌人那样，把你电得动弹不得！
@@ -11716,7 +11716,7 @@ maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.IntroText#1	4	nerd	
 maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.IntroText#1	5	nerd	earnest, asking	你能收下这颗宝可梦的蛋吗？
 maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.QuestionText#1	1	nerd	polite, asking	你能收下这颗蛋吗？
 maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.GoodbyeText#1	1	nerd	earnest, explaining	我们发现，宝可梦要先在蛋里长大，才会孵化。
-maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.GoodbyeText#1	2	nerd	earnest, explaining	而且，它得跟其他有精神的宝可梦待在一起。
+maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.GoodbyeText#1	2	nerd	earnest, explaining	而且，它要跟其他有精神的宝可梦待在一起。
 maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.GoodbyeText#1	3	nerd	sincere, trusting	我们能拜托的只有你了。
 maps/VioletPokeCenter1F.asm:VioletPokeCenter1FElmsAideScript.GoodbyeText#1	4	nerd	sincere, trusting	蛋孵化以后，请给空木博士打个电话！
 maps/VioletPokeCenter1F.asm:VioletPokeCenter1FGameboyKidText#1	1	kid	informative	宝可梦的电脑寄放系统，是一个叫正辉的人做出来的。
@@ -11736,7 +11736,7 @@ maps/ViridianCity.asm:ViridianCityTutorDreamEaterScript.TeachMove#1	1	uncle_roug
 maps/ViridianCity.asm:ViridianCityTutorDreamEaterScript.TeachMove#1	2	uncle_rough	cheerful, then drowsy	……呼噜噜……
 maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	1	grandpa	hyper, chatty	喂，孩子！我刚喝了双份浓缩咖啡，
 maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	2	grandpa	hyper, chatty	精神得不得蓼！
-maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	3	grandpa	hyper, chatty	我得找个人说说话，就你了！
+maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	3	grandpa	hyper, chatty	我要找个人说说话，就你了！
 maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	4	grandpa	hyper, chatty	别看我现在这个样子，我以前可是捉宝可梦的高手。
 maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	5	grandpa	hyper, chatty	你相信吗？
 maps/ViridianCity.asm:ViridianCityCoffeeGrampsDoubtedText#1	1	grandpa	indignant, huffy	什么？你这小鬼！
@@ -11869,7 +11869,7 @@ maps/WarmBeach.asm:GenericTrainerAromaLadyHolly.BeatenText#1	1	f_lively	soft, wi
 maps/WarmBeach.asm:WarmBeachCooltrainermText#1	1	m_cool	astonished	这里有一只会说话的宝可梦！
 maps/WarmBeach.asm:WarmBeachCooltrainermText#1	2	m_cool	astonished	要不是亲眼看见，我绝对不会相信！
 maps/WarmBeach.asm:WarmBeachCooltrainerfText#1	1	f_lively	nervous, earnest	我被选为今年的祭典巫女，
-maps/WarmBeach.asm:WarmBeachCooltrainerfText#1	2	f_lively	nervous, earnest	所以得演奏天选之人的旋律。
+maps/WarmBeach.asm:WarmBeachCooltrainerfText#1	2	f_lively	nervous, earnest	所以要演奏天选之人的旋律。
 maps/WarmBeach.asm:WarmBeachCooltrainerfText#1	3	f_lively	nervous, earnest	我好紧张，就来这里练习了。
 maps/WarmBeach.asm:WarmBeachSlowkingScript#1	1	uncle_mild	wistful, deadpan	要是有条裤子穿就好了……
 maps/WarmBeach.asm:WarmBeachLassScript#1	1	girl	cheerful	给你一个贝壳之铃，请收好！

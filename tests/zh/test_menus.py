@@ -119,6 +119,19 @@ def test_options(saved):
     assert_text(saved, 2, 2, "继续游戏\n新的游戏\n设置", 14)
 
 
+@pytest.mark.parametrize("keys, asks", [("left+b", "要重设开头的游戏选项吗？"), ("up+b+select", "要清除所有记录吗？"), ("down+b", "要重设时钟吗？")])
+def test_the_title_asks_in_a_box_that_fits(new, keys, asks):
+    new.wait(600)
+    new.press("start")
+    new.wait(100)
+    new.hold(keys)
+    new.wait(60)
+    new.hold()
+    until(new, lambda: same(new, 1, 14, asks, 18))
+    new.wait(20)
+    assert_text(new, 16, 8, "否\n是", 3)  # its frame is on the rows 6 and 11
+
+
 def test_save_info(saved):
     main_menu(saved)
     saved.press("a")
@@ -502,6 +515,55 @@ def test_every_pc_owner_fits(journal):
     for _ in range(12):
         r.wait(60)
         r.press("a")
+
+
+@pytest.mark.parametrize("case, amounts, first, last, does", [
+    ("CANDY_JAR", "wCandyAmounts", "XS", None, "获得100点经验值。"), ("WING_CASE", "wWingAmounts", "体力之羽", "瞬发之羽", "提高HP。")])
+def test_candy_jar_and_wing_case(journal, case, amounts, first, last, does):
+    r = journal.r
+    journal.give(CYNDAQUIL)
+    fill_bag(r)
+    number = re.search(rf"const {case}\s*; (\w+)", (ROOT / "constants/item_constants.asm").read_text())[1]
+    r.write("wKeyItems", [int(number, 16), 0])
+    r.write(amounts, [0, 9] * 6 if last else [9] * 5)
+    r.press("start")
+    r.wait(60)
+    r.press("down", next(row for row in range(7) if same(r, 12, 2 + 2 * row, "包包", 7)))
+    r.press("a")
+    r.wait(90)
+    r.press("left")  # from the first pocket to the last
+    r.wait(60)
+    for wait in (40, 90, 90):
+        r.press("a")
+        r.wait(wait)
+    if last:
+        assert_text(r, 8, 2, first, 10)
+    assert_text(r, 1, 16, does, 17)
+    r.press("down", 6)
+    r.wait(40)
+    assert_text(r, 1, 16, "不使用。", 17)
+    if last:
+        assert_text(r, 8, 8, last, 6)
+
+
+def test_changing_the_box(journal):
+    """The menu covers the first line of the question from the ninth tile on."""
+    r = journal.r
+    journal.give(CYNDAQUIL)
+    journal.special("PokemonCenterPC")
+    r.wait(150)
+    until(r, lambda: same(r, 2, 2, "正辉的电脑", 12), "a")
+    for wait in (100, 100, 150):
+        r.press("a")
+        r.wait(wait)
+    r.press("up")
+    r.wait(40)
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    r.wait(90)
+    assert_text(r, 1, 14, "请选择", 6)
+    assert_text(r, 1, 16, "要切换的盒子。", 17)
 
 
 def test_box_menu_and_naming(journal):

@@ -957,6 +957,12 @@ def call_and_stay(talk, routine):
     talk.r.wait(200)
 
 
+def test_buena_asks_in_a_box_that_fits(talk):
+    call(talk, "AskRememberPassword")
+    until(talk.r, lambda: same(talk.r, 16, 8, "是", 3))
+    assert_text(talk.r, 16, 10, "否", 3)
+
+
 def test_link_record(talk):
     call(talk, "DisplayLinkRecord")
     talk.r.wait(200)

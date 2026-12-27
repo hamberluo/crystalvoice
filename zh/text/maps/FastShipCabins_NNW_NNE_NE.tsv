@@ -18,7 +18,7 @@ maps/FastShipCabins_NNW_NNE_NE.asm:HikerNolandSeenText#1	75fb8a390a	Are you alon
 maps/FastShipCabins_NNW_NNE_NE.asm:HikerNolandBeatenText#1	4b16e979cd	That's too much to{BR}handle!	这我可应付不来！	
 maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlySeenText#1	4e2718a59d	Yeah, I'm a sail-{BR}or, all right.{PARA}I wasn't goofing{BR}off!{PARA}This cabin was{BR}vacant, so I just{CONT}took a quick nap!{PARA}Ah, forget it!{BR}Let's battle!	没错，我就是水手。{PARA}我没有偷懒！{PARA}这间客舱空着，我只是稍微睡了一下！{PARA}啊，算了！来对战吧！	
 maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyBeatenText#1	1998e1a050	Sorry! It's all my{BR}fault!	对不起！都是我不好！	
-maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyAfterBattleText#1	67c702a59d	Being a sailor, I{BR}have to do phys-{CONT}ical labor. It's{CONT}exhausting!	当水手，就得干体力活。累死人了！	
+maps/FastShipCabins_NNW_NNE_NE.asm:SailorStanlyAfterBattleText#1	67c702a59d	Being a sailor, I{BR}have to do phys-{CONT}ical labor. It's{CONT}exhausting!	当水手，就要干体力活。累死人了！	
 maps/FastShipCabins_NNW_NNE_NE.asm:GentlemanEdwardSeenText#1	7c2930af32	Oh, no. I've lost{BR}something that's{CONT}very important.	哦，不好。我弄丢了非常重要的东西。	
 maps/FastShipCabins_NNW_NNE_NE.asm:GentlemanEdwardBeatenText#1	de6f96f3aa	I… I can't find{BR}it…	找……找不到……	
 maps/FastShipCabins_NNW_NNE_NE.asm:BurglarCoreySeenText#1	7e688b4b26	Yeehaw!{BR}Lucky!	呀呼！真走运！	

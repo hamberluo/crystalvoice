@@ -1642,6 +1642,9 @@ WingCase_MonSelected:
 	ld a, [hld]
 	or [hl]
 	jr nz, .have_wings
+if DEF(ZH)
+	call ZhClearItemText
+endc
 	hlcoord 1, 16
 	ld de, .YouDontHaveAny
 	rst PlaceString
@@ -1664,6 +1667,9 @@ WingCase_MonSelected:
 
 	push bc
 	; This doubles as a "blank previous text".
+if DEF(ZH)
+	call ZhClearItemText
+endc
 	hlcoord 1, 16
 	ld de, .UseHowManyText
 	rst PlaceString
@@ -1737,13 +1743,21 @@ WingCase_MonSelected:
 
 .WingMenu:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 7, 1, 18, 11 ; off the upper half of the text below
+else
 	menu_coords 7, 1, 18, 14
+endc
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db $20
+if DEF(ZH)
+	db 5, 7
+else
 	db 7, 7
+endc
 	db SCROLLINGMENU_ITEMS_NORMAL
 	dba .MenuItems
 	dba .DisplayWingName
@@ -1788,10 +1802,14 @@ WingCase_MonSelected:
 	jmp PrintNum
 
 .DisplayWingDesc:
+if DEF(ZH)
+	call ZhPlaceDontUse
+else
 	; This doubles as a "blank previous text".
 	hlcoord 1, 16
 	ld de, .CancelStr
 	rst PlaceString
+endc
 
 	; Check if we're hovering over cancel
 	ld a, [wMenuSelection]
@@ -1821,6 +1839,24 @@ WingCase_MonSelected:
 
 .UseHowManyText:
 	db "Use how many?     @"
+
+if DEF(ZH)
+ZhPlaceDontUse:
+; In place of the text at the bottom, if the cursor is on cancel.
+	call ZhClearItemText
+	ld a, [wMenuSelection]
+	inc a
+	ret nz
+	hlcoord 1, 16
+	ld de, WingCase_MonSelected.CancelStr
+	rst PlaceString
+	ret
+
+ZhClearItemText:
+	hlcoord 1, 15
+	lb bc, 2, SCREEN_WIDTH - 2
+	jmp ClearBox
+endc
 
 OnlyXWillBeAppliedText:
 	db "Only "
@@ -1877,6 +1913,9 @@ CandyJar_MonSelected:
 	ld a, [hl]
 	and a
 	jr nz, .have_candy
+if DEF(ZH)
+	call ZhClearItemText
+endc
 	hlcoord 1, 16
 	ld de, .YouDontHaveAny
 	rst PlaceString
@@ -1895,6 +1934,9 @@ CandyJar_MonSelected:
 
 	push bc
 	; This doubles as a "blank previous text".
+if DEF(ZH)
+	call ZhClearItemText
+endc
 	hlcoord 1, 16
 	ld de, .UseHowManyText
 	rst PlaceString
@@ -2142,10 +2184,14 @@ CandyJar_MonSelected:
 	jmp PrintNum
 
 .DisplayCandyDesc:
+if DEF(ZH)
+	call ZhPlaceDontUse
+else
 	; This doubles as a "blank previous text".
 	hlcoord 1, 16
 	ld de, .CancelStr
 	rst PlaceString
+endc
 
 	; Check if we're hovering over cancel
 	ld a, [wMenuSelection]

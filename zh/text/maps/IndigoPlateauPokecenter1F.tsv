@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText1#1	ac13a22573	Hold it.{PARA}You're going to{BR}take the #mon{PARA}League challenge{BR}now?{PARA}That's not going{BR}to happen.{PARA}My super well-{BR}trained #mon{PARA}are going to pound{BR}you.{PARA}{PLAYER}!{BR}I challenge you!	站住。{PARA}你现在要去挑战宝可梦联盟？{PARA}休想。{PARA}我的宝可梦经过了彻底的锻炼，会把你打得落花流水。{PARA}{PLAYER}！我要向你挑战！	
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalWinText#1	ce6d2a6adf	…{PARA}OK--I lost…	……{PARA}好吧，我输了……	
-maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	f01c101e14	…Darn… I still{BR}can't win…{PARA}I… I have to think{BR}more about my{CONT}#mon…{PARA}Humph! Try not to{BR}lose!	……可恶……我还是赢不了……{PARA}我……我得再好好想想我的宝可梦……{PARA}哼！你可别输了！	
+maps/IndigoPlateauPokecenter1F.asm:PlateauRivalText2#1	f01c101e14	…Darn… I still{BR}can't win…{PARA}I… I have to think{BR}more about my{CONT}#mon…{PARA}Humph! Try not to{BR}lose!	……可恶……我还是赢不了……{PARA}我……我要再好好想想我的宝可梦……{PARA}哼！你可别输了！	
 maps/IndigoPlateauPokecenter1F.asm:PlateauRivalLoseText#1	ba35993458	…{PARA}Whew…{BR}With my partners,{PARA}I'm going to be{BR}the Champion!	……{PARA}呼……我要和我的伙伴们一起，成为冠军！	
 maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText1#1	bab6152e83	{PLAYER}!{PARA}I've been travel-{BR}ing around Johto,{PARA}earning Badges and{BR}gaining strength.{PARA}You know what{BR}that's like,{CONT}{PLAYER}.{PARA}And now…{PARA}Here I am, at the{BR}Indigo Plateau.{PARA}Do you know what{BR}this means?{PARA}I get to challenge{BR}you, not only as{CONT}my friend, but	{PLAYER}！{PARA}我一直在城都到处旅行，收集徽章，不断变强。{PARA}那是什么感觉，{PLAYER}你最清楚了吧。{PARA}现在……{PARA}我终于来到石英高原啦！{PARA}你知道这意味着什么吗？{PARA}我要挑战的，不只是身为朋友的你……	
 maps/IndigoPlateauPokecenter1F.asm:PlateauLyraText2#1	82a3ac757d	as the #mon{BR}League Champion!	还有身为宝可梦联盟冠军的你！	
@@ -19,4 +19,4 @@ maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauTeleportGuyScript.Text#1	5725a8b
 maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauTeleportGuyScript.YesText#1	7bcd7589c6	OK, OK. Picture{BR}your house in your{CONT}mind…	好的，好的。在脑海里想象你家的样子……	
 maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauTeleportGuyScript.NoText#1	4981fed9d2	OK, OK. The best{BR}of luck to you!	好的，好的。祝你好运！	
 maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauAbraText#1	f3ddb0a7fd	Abra: Aabra…	凯西：凯——西……	
-maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauCooltrainermText#1	55f2ee2889	At the #mon{BR}League, you'll get{PARA}tested by the{BR}Elite Four.{PARA}You have to beat{BR}them all. If you{PARA}lose, you have to{BR}start all over!	在宝可梦联盟，你要接受四天王的考验。{PARA}你必须把他们全部打败。只要输了，就得从头再来！	
+maps/IndigoPlateauPokecenter1F.asm:IndigoPlateauCooltrainermText#1	55f2ee2889	At the #mon{BR}League, you'll get{PARA}tested by the{BR}Elite Four.{PARA}You have to beat{BR}them all. If you{PARA}lose, you have to{BR}start all over!	在宝可梦联盟，你要接受四天王的考验。{PARA}你必须把他们全部打败。只要输了，就要从头再来！	

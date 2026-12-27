@@ -1239,7 +1239,7 @@ data/text/common.asm:WonderTradePromptText#1	1	polite, asking
 data/text/common.asm:WonderTradeQuestionText#1	1	polite, professional	
 data/text/common.asm:_AreWeGeniusesText#1	1	proud, playful	我们是不是天才呀？想看看你的宝可梦吗？
 data/text/common.asm:_AskDeleteMoveText#1	1	hesitant, asking	哦，要让它忘记这一招吗？
-data/text/common.asm:_BackAlreadyText#1	1	surprised, gentle	咦？这么快就回来了？你的宝可梦还得在我们这里多待一会儿。
+data/text/common.asm:_BackAlreadyText#1	1	surprised, gentle	咦？这么快就回来了？你的宝可梦还要在我们这里多待一会儿。
 data/text/common.asm:_BackAlreadyText#1	2		要接回宝可梦的话，需要一百元。
 data/text/common.asm:_BargainShopComeAgainText#1	1	friendly	
 data/text/common.asm:_BargainShopFinalPriceText#1	1	haggling, asking	这件东西就卖这个价。要吗？
@@ -3217,7 +3217,7 @@ maps/GoldenrodGym.asm:JoWhitneyCriesText#1	1	sighing, explaining
 maps/GoldenrodGym.asm:LassCathyBeatenText#1	1	bitter, surprised	
 maps/GoldenrodGym.asm:LassCathySeenText#1	1	sweet, then threatening	
 maps/GoldenrodGym.asm:SrandjrJoandcath1BeatenText#1	1	sulky	输了就一点也不帅了！
-maps/GoldenrodGym.asm:SrandjrJoandcath1SeenText#1	1	bold, playful	想见小茜，得先过我这一关！
+maps/GoldenrodGym.asm:SrandjrJoandcath1SeenText#1	1	bold, playful	想见小茜，要先过我这一关！
 maps/GoldenrodGym.asm:SrandjrJoandcath2BeatenText#1	1	panicked wail	啊，不要不要不要！
 maps/GoldenrodGym.asm:SrandjrJoandcath2SeenText#1	1	earnest, determined	我正在努力，想要打败小茜。
 maps/GoldenrodGym.asm:TrainerLassCathy.Script#1	1	sweet, wondering	
@@ -5777,7 +5777,7 @@ maps/Route43.asm:SrandjrIvyandamy2BeatenText#1	1	disappointed	我们没能做到
 maps/Route43.asm:SrandjrIvyandamy2SeenText#1	1	excited, pleading	是训练家！学姐，帮我赢下来吧！
 maps/Route43Gate.asm:OfficerText_AvoidGrass#1	1	helpful	
 maps/Route43Gate.asm:OfficerText_FoundTM#1	1	bitter, uneasy	
-maps/Route43Gate.asm:RocketText_TollFee#1	2		要从这里过，得交1000块过路费。
+maps/Route43Gate.asm:RocketText_TollFee#1	2		要从这里过，先交1000块过路费。
 maps/Route43MahoganyGate.asm:Route43MahoganyGateOfficer#1	1	informative	
 maps/Route43MahoganyGate.asm:Route43MahoganyGateOfficerRocketsClearedText#1	1	informative, calm	
 maps/Route44.asm:BirdKeeperVance2BeatenText#1	1	frustrated, then friendly	

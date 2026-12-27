@@ -23,6 +23,9 @@ DEF GXA_LOOP EQU 2
 DEF GXA_STOP EQU 3
 
 ; gxa register, value
+; The game's volume while a voice speaks, of 256: -14.5 dB, so that the voice is some 17 dB above the music.
+DEF ZH_UNDER_VOICE EQU 48
+
 MACRO gxa
 	ld a, \1
 	ldh [rGXAINDEX], a

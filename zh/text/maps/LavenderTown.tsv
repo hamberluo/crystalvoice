@@ -7,7 +7,7 @@ maps/LavenderTown.asm:SoulHouseSignText#1	b46cbc0ffd	House of Souls{PARA}May the
 maps/LavenderTown.asm:LavenderTownPokefanMText#1	8808aea02d	That's quite some{BR}building, eh?{PARA}It's Kanto's Radio{BR}Tower.	很气派的建筑吧？{PARA}那就是关都的广播塔。	
 maps/LavenderTown.asm:LavenderTownTeacherText#1	2ec182b6d6	Kanto has many{BR}good radio shows.	关都有许多好听的电台节目。	
 maps/LavenderTown.asm:LavenderTownGrampsText#1	47bbc379bc	People come from{BR}all over to pay{PARA}their respects to{BR}the departed souls{CONT}of #mon.	各地的人都会来这里，悼念逝去的宝可梦的灵魂。	
-maps/LavenderTown.asm:LavenderTownYoungsterText#1	8ba6270250	You need a #{BR}Flute to wake{CONT}sleeping #mon.{PARA}Every trainer has{BR}to know that!	要叫醒睡着的宝可梦，得有宝可梦之笛。{PARA}这可是训练家的常识！	
+maps/LavenderTown.asm:LavenderTownYoungsterText#1	8ba6270250	You need a #{BR}Flute to wake{CONT}sleeping #mon.{PARA}Every trainer has{BR}to know that!	想叫醒睡着的宝可梦，要有宝可梦之笛。{PARA}这可是训练家的常识！	
 maps/LavenderTown.asm:LavenderTownSuperNerdText#1	d50815e26f	Go back inside the{BR}Radio Tower?{PARA}You must be{BR}crazy!	还要回广播塔里去？{PARA}你疯了吧！	
 maps/LavenderTown.asm:LavenderTownCooltrainerFText#1	857529ced8	The Tower's{BR}haunted, I just{CONT}know it!{PARA}I'm so freaked{BR}out!	塔里闹鬼，绝对没错！{PARA}吓死我了！	
 maps/LavenderTown.asm:LavenderTownRockerText#1	f59ce03e76	I thought a job at{BR}the Radio Tower{PARA}would be my big{BR}break, but I'm not{PARA}going back there{BR}until it's safe.	我还以为在广播塔工作，就能出人头地了。{PARA}可是在那里恢复安全之前，我是不会回去的。	

@@ -2,6 +2,6 @@ key	en_hash	en	zh	note
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacLeland#1	a6c48f1046	Someday I'll dis-{BR}cover a new ruin{CONT}and become famous.	总有一天，我要发现新的遗迹，一举成名。	
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacLeland.SeenText#1	24a416e73b	I'm on the trail of{BR}an ancient ruin{CONT}site!	我正在寻找一处古代遗迹！	
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacLeland.BeatenText#1	cf005bb71a	I was distracted{BR}by clues the{CONT}ancients left.	古人留下的线索，害我分心了。	
-maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry#1	9d8843c96f	Ancient history{BR}is my passion,{PARA}but to investigate{BR}it properly we use{CONT}modern technology.	我热爱古代历史。{PARA}不过要好好调查，还是得用现代科技。	
+maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry#1	9d8843c96f	Ancient history{BR}is my passion,{PARA}but to investigate{BR}it properly we use{CONT}modern technology.	我热爱古代历史。{PARA}不过想好好调查，还是要用现代科技。	
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry.SeenText#1	e874098b53	I'll go anywhere{BR}to investigate{CONT}old secrets and{CONT}legends.	为了调查古老的秘密和传说，去哪里我都愿意。	
 maps/UnionCaveB1FNorth.asm:GenericTrainerRuin_maniacPetry.BeatenText#1	4d5a781b4f	What is the secret{BR}of your power?	你为什么这么强，有什么秘密吗？	

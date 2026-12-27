@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 maps/FuchsiaCity.asm:FuchsiaCityYoungsterText#1	3abf188118	Why did the{BR}Warden leave all{CONT}of a sudden?{PARA}I heard he was{BR}running from the{CONT}police!	园长为什么突然就走了呢？{PARA}听说他是为了躲警察！	
 maps/FuchsiaCity.asm:FuchsiaCityPokefanMText#1	7d66afafda	Koga's daughter{BR}succeeded him as{PARA}the Gym Leader{BR}after he joined{CONT}the Elite Four.	阿桔加入四天王以后，他的女儿接任了道馆馆主。	
-maps/FuchsiaCity.asm:FuchsiaCityTeacherText#1	301a667cd1	The Safari Game is{BR}canceled…{PARA}At least the{BR}Safari Zone is{CONT}still open.{PARA}You'll need a{BR}strong #mon{PARA}to explore it,{BR}though.	狩猎游戏取消了……{PARA}至少狩猎地带还开放着。{PARA}不过，想在里面探险，得有强大的宝可梦才行。	
+maps/FuchsiaCity.asm:FuchsiaCityTeacherText#1	301a667cd1	The Safari Game is{BR}canceled…{PARA}At least the{BR}Safari Zone is{CONT}still open.{PARA}You'll need a{BR}strong #mon{PARA}to explore it,{BR}though.	狩猎游戏取消了……{PARA}至少狩猎地带还开放着。{PARA}不过，想在里面探险，要有强大的宝可梦才行。	
 maps/FuchsiaCity.asm:FuchsiaCityPokefanFText#1	3577857636	When the Safari{BR}Zone Warden left,{PARA}the community kept{BR}maintaining the{CONT}zoo exhibits.{PARA}We even converted{BR}his old office{CONT}into an aquarium!	狩猎地带的园长走了以后，{PARA}动物园的展览一直由居民们维持。{PARA}我们还把他以前的办公室改成了水族馆！	
 maps/FuchsiaCity.asm:FuchsiaCitySignText#1	58290c1a0c	Fuchsia City{PARA}Behold! It's{BR}Passion Pink!	浅红市{PARA}看！热情如火的粉红！	
 maps/FuchsiaCity.asm:FuchsiaGymSignText#1	4d445d5653	Fuchsia City{BR}#mon Gym{CONT}Leader: Janine{PARA}The Poisonous{BR}Ninja Master	浅红市宝可梦道馆 馆主：阿杏{PARA}使用毒的忍者大师	

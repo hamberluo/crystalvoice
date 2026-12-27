@@ -24,8 +24,10 @@ _ZhVoice::
 	ld a, d
 	ldh [rGXAHIGH], a
 	gxa GXA_CHANNEL1 + GXA_CTRL, GXA_PLAY
-	gxa GXA_GAMEVOL, 96 ; -8.5 dB
-	ld a, TRUE
+	gxa GXA_GAMEVOL, ZH_UNDER_VOICE
+	xor a
+	ld [wZhGameVolume], a
+	inc a ; TRUE
 	ld [wZhVoice], a
 .done
 	reti

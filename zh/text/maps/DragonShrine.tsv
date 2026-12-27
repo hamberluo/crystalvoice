@@ -27,7 +27,7 @@ maps/DragonShrine.asm:DragonShrineHereRisingBadgeText#1	6b056073a4	Here, this is
 maps/DragonShrine.asm:DragonShrineRisingBadgeExplanationText#1	446eb797d3	The Rising Badge{BR}will enable your{PARA}#mon to use the{BR}move for climbing{CONT}waterfalls.{PARA}Also, all #mon{BR}will recognize you{PARA}as a trainer and{BR}obey your every{PARA}command without{BR}question.	有了升龙徽章，你的宝可梦就能使用攀登瀑布的招式了。{PARA}而且，所有的宝可梦都会承认你这位训练家，{PARA}乖乖听从你的每一个命令。	
 maps/DragonShrine.asm:DragonShrineSpeechlessText#1	499fefc568	………………………………	…………	
 maps/DragonShrine.asm:KimonoGirlMinaScript.OutroText#1	bed878cca9	Coming here from{BR}Ecruteak City{PARA}was worth the{BR}trouble.{PARA}Dragon's Den is an{BR}ideal place for me{CONT}to train.	大老远从缘朱市来到这里，真是值得呢。{PARA}龙穴对我来说，是再理想不过的修行之地了。	
-maps/DragonShrine.asm:KimonoGirlMinaScript.BagFullText#1	2866d65169	…That is, once you{BR}have freed up some{CONT}space in your Bag.	……不过，得先等你的包包腾出些空位才行呢。	
+maps/DragonShrine.asm:KimonoGirlMinaScript.BagFullText#1	2866d65169	…That is, once you{BR}have freed up some{CONT}space in your Bag.	……不过，要先等你的包包腾出些空位才行呢。	
 maps/DragonShrine.asm:KimonoGirlMinaScript.IntroText#1	37b6aa39ed	I am a Kimono{BR}Girl.{PARA}Haven't you met my{BR}five dancing cou-{CONT}sins in Ecruteak?{PARA}Let me know if{BR}you do.	我是和服女孩。{PARA}你见过我在缘朱市跳舞的五位表姐妹了吗？{PARA}要是见过了，就告诉我一声哦。	
 maps/DragonShrine.asm:KimonoGirlMinaScript.SeenText#1	3c1444dcaf	She who knows the{BR}most speaks the{CONT}least!{PARA}Allow me to cha-{BR}llenge you and{CONT}your #mon!	真正懂的人，话反而最少！{PARA}请让我向你和你的宝可梦挑战吧！	
 maps/DragonShrine.asm:KimonoGirlMinaScript.BeatenText#1	3cc7665c61	Oh, you are{BR}wonderful…	哎呀，你真是太出色了……	

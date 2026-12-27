@@ -2,7 +2,7 @@ key	en_hash	en	zh	note
 maps/Route17South.asm:GenericTrainerBikerReilly#1	116096bf85	Don't get cocky,{BR}you Johto punk!	别得意，你这个城都来的小鬼！	
 maps/Route17South.asm:BikerReillySeenText#1	feb18896ac	Hey, you! You're{BR}from Johto, huh?	喂，你！你是从城都来的吧？	
 maps/Route17South.asm:BikerReillyBeatenText#1	d8b9416b73	Whoa, you kick!	哇，你真带劲！	
-maps/Route17South.asm:GenericTrainerBikerJoel#1	e9d16111ce	I look cool, but{BR}I'm weak, so I'm{CONT}not really cool.{PARA}I have to train{BR}harder…	我看起来很酷，可是很弱，{PARA}所以其实一点也不酷。{PARA}我得更努力训练才行……	
+maps/Route17South.asm:GenericTrainerBikerJoel#1	e9d16111ce	I look cool, but{BR}I'm weak, so I'm{CONT}not really cool.{PARA}I have to train{BR}harder…	我看起来很酷，可是很弱，{PARA}所以其实一点也不酷。{PARA}我要更努力训练才行……	
 maps/Route17South.asm:BikerJoelSeenText#1	09a6976824	Wow. That's a cool{BR}Bicycle!	哇，你那辆自行车真酷！	
 maps/Route17South.asm:BikerJoelBeatenText#1	32afe53f6a	But you don't just{BR}look cool…	原来你不光是看起来酷……	
 maps/Route17South.asm:GenericTrainerBikerGlenn#1	05b8576758	Hands-free riding{BR}is considered cool{CONT}on Cycling Road.	在自行车道上，松开双手骑车才叫帅。	
@@ -12,7 +12,7 @@ maps/Route17South.asm:GenericTrainerBikerDale#1	d6a6ce704d	You're so cool!{BR}Yo
 maps/Route17South.asm:BikerDaleSeenText#1	9bf0cab74e	You're gonna lose!{BR}I've got a hunch!	你会输！我有预感！	
 maps/Route17South.asm:BikerDaleBeatenText#1	a6f2228c1d	Maybe my hunch was{BR}a little off…	看来我的预感有点不准……	
 maps/Route17South.asm:GenericTrainerBikerJacob#1	ae2be91503	Chopper? Oh, I{BR}was talking about{CONT}my Bicycle!	摩托？哦，我说的是我的自行车！	
-maps/Route17South.asm:BikerJacobSeenText#1	c8ead46611	Modding my{BR}chopper costs a{PARA}bunch of money!{BR}I need a job!	改装我的爱车可费钱了！{PARA}我得去找份工作！	
+maps/Route17South.asm:BikerJacobSeenText#1	c8ead46611	Modding my{BR}chopper costs a{PARA}bunch of money!{BR}I need a job!	改装我的爱车可费钱了！{PARA}我要去找份工作！	
 maps/Route17South.asm:BikerJacobBeatenText#1	2101514e45	Argh. I failed!	啊啊，失败了！	
 maps/Route17South.asm:GenericTrainerBikerAiden#1	88aef25342	Gaon gaooon!{BR}Buwaribaribari…!{PARA}There, my engine{BR}imitation has{CONT}evolved!	轰隆轰隆——！噗哇吧哩吧哩……！{PARA}看，我模仿引擎的本事又进化了！	
 maps/Route17South.asm:BikerAidenSeenText#1	cd571d8c23	Vroom vroom!{BR}Baribaribaribari!{PARA}What do you think{BR}of my engine{CONT}imitation?	轰！轰！吧哩吧哩吧哩！{PARA}我学引擎学得怎么样？	

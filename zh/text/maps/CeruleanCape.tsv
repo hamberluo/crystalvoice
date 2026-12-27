@@ -25,7 +25,7 @@ maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan.SeenText#1	638d57c114	Liste
 maps/CeruleanCape.asm:GenericTrainerGuitaristfMorgan.BeatenText#1	5cc349bbcc	What a rockin'{BR}battle!	真是一场摇滚味十足的对战！	
 maps/CeruleanCape.asm:TrainerLadyJessica.SeenText#1	af8d27d9d5	Ah! You there!{BR}Care to battle{CONT}with me?	啊！那边的你！要不要跟我对战？	
 maps/CeruleanCape.asm:TrainerLadyJessica.BeatenText#1	ddba069df3	Oh no! I got my{BR}dress all wet!	哎呀！我的裙子全湿了！	
-maps/CeruleanCape.asm:TrainerLadyJessica.AfterText1#1	12e9301fcb	I'll have to buy a{BR}better #mon…{CONT}………………{CONT}And a new dress…	得买一只更好的宝可梦……{PARA}…… ……{PARA}还要买一条新裙子……	
+maps/CeruleanCape.asm:TrainerLadyJessica.AfterText1#1	12e9301fcb	I'll have to buy a{BR}better #mon…{CONT}………………{CONT}And a new dress…	要买一只更好的宝可梦……{PARA}…… ……{PARA}还要买一条新裙子……	
 maps/CeruleanCape.asm:TrainerLadyJessica.AfterText2#1	f41c7d20a6	Why are you still{BR}here?{PARA}Stop staring at{BR}me!{CONT}………………{CONT}Creep!	你怎么还在这里？{PARA}别一直盯着我看！{PARA}…… ……{PARA}变态！	
 maps/CeruleanCape.asm:GenericTrainerFisherLeroy#1	8af6b67ff7	All I ever catch{BR}are Magikarp…{PARA}At least they all{BR}look unique.	我钓上来的全是鲤鱼王……{PARA}不过，至少每只都长得不一样。	
 maps/CeruleanCape.asm:GenericTrainerFisherLeroy.SeenText#1	3e110fec64	I keep catching{BR}the same #mon…{PARA}Maybe a battle{BR}will turn things{CONT}around for me.	怎么钓都是同一种宝可梦……{PARA}也许打一场对战，能让我转转运。	

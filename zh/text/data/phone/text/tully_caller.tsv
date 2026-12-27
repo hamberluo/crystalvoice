@@ -5,6 +5,6 @@ data/phone/text/tully_caller.asm:TullyLostAMonText#1	f73d453791	Oh yeah, I lost 
 data/phone/text/tully_caller.asm:TullyBattleRematchText#1	9bbc049ca6	We should get a{BR}battle going!{PARA}I'll be fishing on{BR}{RAM:wStringBuffer5}.{PARA}Swing by if you{BR}have the time.	我们该来场对战了！{PARA}我会在{RAM:wStringBuffer5}钓鱼。{PARA}有时间就过来吧。	
 data/phone/text/tully_caller.asm:TullyHangUpText#1	1ef7b37d19	Well, I'll be{BR}seeing you.	那么，回头见。	
 data/phone/text/tully_caller.asm:TullyFoundItemText#1	a0c69781c4	I picked up a good{BR}little thing at{CONT}the water's edge.{PARA}Like I promised,{BR}it's yours.{PARA}I'll be waiting on{BR}{RAM:wStringBuffer5}.	我在水边捡到了一样好东西。{PARA}按照约定，送给你。{PARA}我会在{RAM:wStringBuffer5}等你。	
-data/phone/text/tully_caller.asm:TullyNoItemText#1	5234c32539	Have I found{BR}anything good?{PARA}Nope, not yet.{PARA}It's like fishing,{BR}you need patience.	有没有找到好东西？{PARA}没有，还没呢。{PARA}这跟钓鱼一样，得有耐心才行。	
+data/phone/text/tully_caller.asm:TullyNoItemText#1	5234c32539	Have I found{BR}anything good?{PARA}Nope, not yet.{PARA}It's like fishing,{BR}you need patience.	有没有找到好东西？{PARA}没有，还没呢。{PARA}这跟钓鱼一样，要有耐心才行。	
 data/phone/text/tully_caller.asm:TullyForwardText#1	182700d739	Yup, Tully here…{PARA}{PLAYER}? What?{BR}You're lost?{PARA}Our battle will be{BR}on {RAM:wStringBuffer5}.	对，我是小实……{PARA}{PLAYER}？什么？你迷路了？{PARA}我们要在{RAM:wStringBuffer5}对战哦。	
 data/phone/text/tully_caller.asm:TullyHurryText#1	99fa10bc30	I've got something{BR}good for you.{PARA}Hustle over to{BR}{RAM:wStringBuffer5}.	我有好东西要给你。{PARA}赶快到{RAM:wStringBuffer5}来。	

@@ -2,7 +2,7 @@ key	en_hash	en	zh	note
 maps/UragaChannelEast.asm:GenericTrainerSwimmerfWoda#1	fe5de68e01	The strong curr-{BR}ents here make it{CONT}a good place to{CONT}train.	这里水流湍急，很适合训练。	
 maps/UragaChannelEast.asm:GenericTrainerSwimmerfWoda.SeenText#1	3dc1b0a7c7	Did you come here{BR}to train too?	你也是来这里训练的吗？	
 maps/UragaChannelEast.asm:GenericTrainerSwimmerfWoda.BeatenText#1	f4f6b77174	You don't need{BR}more training!	你根本不用再训练了！	
-maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran#1	418f6c859a	I couldn't get my{BR}#m-on.{PARA}I need to get my{BR}head back in the{CONT}game.	我没能进入状态。{PARA}得重新把心思放回对战上才行。	
+maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran#1	418f6c859a	I couldn't get my{BR}#m-on.{PARA}I need to get my{BR}head back in the{CONT}game.	我没能进入状态。{PARA}要重新把心思放回对战上才行。	
 maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran.SeenText#1	9a66335389	It's on like{BR}#mon!	宝可梦对战，一触即发！	
 maps/UragaChannelEast.asm:GenericTrainerCooltrainermKieran.BeatenText#1	79abd9894a	Game over.	游戏结束。	
 maps/UragaChannelEast.asm:GenericTrainerBikerTyrone#1	99352b8438	I fell in the{BR}water while show-{CONT}ing off on Cycling{CONT}Road.{PARA}Then the strong{BR}currents dragged{CONT}me here.	我在自行车道上耍帅的时候，掉进了水里。{PARA}然后就被急流冲到这里来了。	

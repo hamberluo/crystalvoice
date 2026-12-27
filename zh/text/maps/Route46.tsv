@@ -14,6 +14,6 @@ maps/Route46.asm:CamperTedBeatenText#1	b4450ac492	Wha…?	什……？
 maps/Route46.asm:PicnickerErin1SeenText#1	5336d8ba85	I raise #mon{BR}too!{PARA}Will you battle{BR}with me?	我也在培育宝可梦！{PARA}要跟我对战吗？	
 maps/Route46.asm:PicnickerErin1BeatenText#1	1b4933594e	Oh, rats!	哎呀，真是的！	
 maps/Route46.asm:PicnickerErinAfterBattleText#1	73a0fc130b	I've been to many{BR}Gyms, but the Gym{PARA}in Goldenrod is my{BR}favorite.{PARA}It's filled with{BR}pretty flowers!	我去过很多道馆，最喜欢的是满金市的那座。{PARA}里面开满了漂亮的花！	
-maps/Route46.asm:PicnickerErin2BeatenText#1	6a2b2d547f	Aww… I keep losing{BR}all the time!{PARA}I'll just have to{BR}try harder!{PARA}Anyway, thanks for{BR}battling me again{PARA}and again. Here's{BR}that present from{CONT}the other time.	呜……我怎么老是输啊！{PARA}看来我得更加努力才行！{PARA}不过，谢谢你一次又一次地陪我对战。{PARA}这是上次说好的礼物。	
+maps/Route46.asm:PicnickerErin2BeatenText#1	6a2b2d547f	Aww… I keep losing{BR}all the time!{PARA}I'll just have to{BR}try harder!{PARA}Anyway, thanks for{BR}battling me again{PARA}and again. Here's{BR}that present from{CONT}the other time.	呜……我怎么老是输啊！{PARA}看来我要更加努力才行！{PARA}不过，谢谢你一次又一次地陪我对战。{PARA}这是上次说好的礼物。	
 maps/Route46.asm:Route46SignText#1	83355cb9bc	Route 46{BR}Mountain Rd. Ahead	46号道路{BR}前方是山路	break: sign, two lines
 maps/Route46.asm:Route46LassText#1	53fbac423b	A dead end…?{PARA}Did I take the{BR}wrong path?{PARA}I didn't know this{BR}was only one way.	走不通了……？{PARA}难道我走错路了吗？{PARA}我不知道这里只能单向通行啊。	

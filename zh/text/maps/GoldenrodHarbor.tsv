@@ -7,7 +7,7 @@ maps/GoldenrodHarbor.asm:TrainerSwimmerfKatie.Script#1	0b1709fb05	Why is the sea
 maps/GoldenrodHarbor.asm:GenericTrainerSwimmermJames#1	ceaef28f92	Can't a Swimmer{BR}use a rowboat{CONT}sometimes?	泳裤小伙子偶尔划划小船，不行吗？	
 maps/GoldenrodHarbor.asm:GoldenrodHarborMagikarpScript#1	80e1b8b163	This is a Fish{BR}#mon! Huh?{PARA}It's only a doll…	是鱼类宝可梦！咦？{PARA}只是个玩偶啊……	
 maps/GoldenrodHarbor.asm:GoldenrodHarborSailboatScript.show_text#1	02109f119c	It's a sailboat{BR}named SeaKing.	是一艘叫“金鱼王号”的帆船。	
-maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	941c5ef95a	If you're fishing,{BR}you have to be{PARA}quiet so you don't{BR}scare the #mon.{PARA}But to be heard{BR}over the waves,{PARA}you have to say{BR}things LOUD!	钓鱼的时候得安静，不然会吓到宝可梦。{PARA}可是要盖过海浪声，说话又得很大声！	
+maps/GoldenrodHarbor.asm:GoldenrodHarborFisherText#1	941c5ef95a	If you're fishing,{BR}you have to be{PARA}quiet so you don't{BR}scare the #mon.{PARA}But to be heard{BR}over the waves,{PARA}you have to say{BR}things LOUD!	钓鱼的时候要安静，不然会吓到宝可梦。{PARA}可是要盖过海浪声，说话又要很大声！	
 maps/GoldenrodHarbor.asm:Text_GoldenrodHarborTutorHyperVoice#1	0c197157e6	I can teach your{BR}#mon how to{PARA}use Hyper Voice{BR}for a Silver Leaf.	给我一片银色叶子，我就教你的宝可梦学巨声。	
 maps/GoldenrodHarbor.asm:Text_GoldenrodHarborTutorQuestion#1	d2bdc4edd5	Should I teach{BR}your #mon{CONT}Hyper Voice?	要让你的宝可梦学习巨声吗？	
 maps/GoldenrodHarbor.asm:FisherPatonSeenText#1	196521dab7	The fish I caught{BR}was attached to{CONT}another #mon!	我钓上来的鱼，身上还连着另一只宝可梦！	

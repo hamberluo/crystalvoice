@@ -15,7 +15,7 @@ maps/ScaryCave1F.asm:GenericTrainerRuin_maniacSmilte.SeenText#1	46ba023903	I'm o
 maps/ScaryCave1F.asm:GenericTrainerRuin_maniacSmilte.BeatenText#1	506e7eaffe	Are you after my{BR}discovery?!	你是来抢我的大发现的吗？	
 maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta#1	819365d8f4	I guess even the{BR}best-laid plans{CONT}can be ruined.	看来再周密的计划，也会被打乱啊。	
 maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.SeenText#1	bc46418435	You can't beat me!{BR}I've got the per-{CONT}fect plan!	你赢不了我的！我有完美的计划！	
-maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.BeatenText#1	077d089c7c	My plan failed?!{PARA}Back to the draw-{BR}ing board…	我的计划失败了？{PARA}得从头想过了……	
+maps/ScaryCave1F.asm:GenericTrainerSuper_nerdKouta.BeatenText#1	077d089c7c	My plan failed?!{PARA}Back to the draw-{BR}ing board…	我的计划失败了？{PARA}要从头想过了……	
 maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.Script#1	80cb53f332	Joe: We're on a{BR}ghost hunt, but{PARA}I'm not scared as{BR}long as I have my{CONT}Jo beside me!	阿乔：我们在抓幽灵。{PARA}只要有小乔陪在身边，我就不怕！	
 maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.SeenText#1	6288c6d915	Joe: A ghost!{BR}Stay close, my{CONT}dear Jo!	阿乔：有幽灵！亲爱的小乔，别离开我！	
 maps/ScaryCave1F.asm:TrainerCoupleJoeandjo1.BeatenText#1	9b6e73c079	Joe: Oh. It was{BR}just a trainer.	阿乔：哦，原来只是个训练家。	

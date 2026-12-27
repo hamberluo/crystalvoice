@@ -6,4 +6,4 @@ maps/CianwoodPokeCenter1F.asm:CianwoodGymGuyScript.StrengthText2#1	0dc94f1b03	Go
 maps/CianwoodPokeCenter1F.asm:CianwoodGymGuyScript.WinText#1	e129e56b54	{PLAYER}! You won!{BR}I could tell by{CONT}looking at you!	{PLAYER}！你赢了！我一看你的样子就知道！	
 maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FLassText#1	b029f9a95c	Did you meet the{BR}#Maniac?{PARA}He's always brag-{BR}ging about his{CONT}rare #mon.	你见过怪兽狂了吗？{PARA}他老是炫耀自己稀有的宝可梦。	
 maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FSuperNerdText#1	242c777e39	I love showing off{BR}the #mon that{PARA}I've raised.{BR}Don't you?{PARA}I'm going to get{BR}into a bunch of{PARA}battles, and show{BR}off my #mon!	我最喜欢炫耀自己养大的宝可梦了。你不也是吗？{PARA}我要到处去对战，好好炫耀我的宝可梦！	
-maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FRichBoyText#1	bcb5ea0ac4	There's no #{BR}Mart in this town,{PARA}so we have to im-{BR}port products from{CONT}across the sea.	这个城里没有友好商店，东西都得从海对面运过来。	
+maps/CianwoodPokeCenter1F.asm:CianwoodPokeCenter1FRichBoyText#1	bcb5ea0ac4	There's no #{BR}Mart in this town,{PARA}so we have to im-{BR}port products from{CONT}across the sea.	这个城里没有友好商店，东西都要从海对面运过来。	

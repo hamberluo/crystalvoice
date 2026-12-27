@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
 maps/Route41.asm:Route41MarlonScript.IntroText#1	085ac55871	Marlon: Uihaa!{PARA}Sup, so you're{BR}{PLAYER}!{PARA}The name's Marlon,{BR}man of the sea!{PARA}Me 'n' my #mon{BR}swam here from{CONT}the Unova region!	西子伊：哟哈！{PARA}嗨，你就是{PLAYER}吧！{PARA}我叫西子伊，是大海的男人！{PARA}我和我的宝可梦，是从合众地区一路游过来的！	
-maps/Route41.asm:Route41MarlonScript.ChallengeText#1	68a743f4fe	You look strong!{BR}Shoots!{PARA}We should totally{BR}have a battle!	看你挺强的嘛！不错不错！{PARA}我们一定得来一场对战！	
+maps/Route41.asm:Route41MarlonScript.ChallengeText#1	68a743f4fe	You look strong!{BR}Shoots!{PARA}We should totally{BR}have a battle!	看你挺强的嘛！不错不错！{PARA}我们一定要来一场对战！	
 maps/Route41.asm:Route41MarlonScript.RematchText#1	1fc8bc5eba	Ohoho! 'Sup,{BR}{PLAYER}!{PARA}So I'm facing{BR}you again!{PARA}You're gonna get{BR}swept away,{CONT}fo' sho'!	哦嚯嚯！嗨，{PLAYER}！{PARA}又要跟你交手啦！{PARA}这次，你绝对会被海浪卷走的！	
 maps/Route41.asm:Route41MarlonScript.RefusedText#1	b3fa2e501e	Aw, man!	哎呀，真扫兴！	
 maps/Route41.asm:Route41MarlonScript.SeenText#1	4a5e5d8b2d	Right on,{BR}let's roll!	好嘞，上吧！	
@@ -16,7 +16,7 @@ maps/Route41.asm:GenericTrainerSwimmermGeorge#1	34546d955a	It's so far to{BR}Cia
 maps/Route41.asm:GenericTrainerSwimmermBerke#1	d5ec7b53fd	It was a dark and{BR}stormy night…{PARA}I saw this giant{BR}#mon flying{CONT}from the islands.{PARA}It was scattering{BR}feathers from its{CONT}silver wings.	那是一个漆黑的暴风雨之夜……{PARA}我看见一只巨大的宝可梦，从岛上飞了出来。{PARA}它银色的翅膀，一路撒下了羽毛。	
 maps/Route41.asm:GenericTrainerSwimmermKirk#1	4e72f1f842	The currents keep{BR}me from reaching{CONT}that island.	海流太急，我到不了那座岛。	
 maps/Route41.asm:GenericTrainerSwimmermMathew#1	ee267c3ed4	A secret about{BR}Whirl Islands…{PARA}It's pitch-black{BR}inside!	告诉你漩涡岛的一个秘密……{PARA}里面一片漆黑！	
-maps/Route41.asm:GenericTrainerSwimmermLewis#1	e0711c08b5	It takes knowledge{BR}and experience{PARA}to not get lost{BR}in the water.	要想在水里不迷路，得有知识和经验才行。	
+maps/Route41.asm:GenericTrainerSwimmermLewis#1	e0711c08b5	It takes knowledge{BR}and experience{PARA}to not get lost{BR}in the water.	想在水里不迷路，要有知识和经验才行。	
 maps/Route41.asm:SwimmermCharlieSeenText#1	af9fec6b3f	The water's warm{BR}here. I'm loose{CONT}and limber.{PARA}Sure, I'll take{BR}you on!	这里的水好暖和，我浑身都舒展开了。{PARA}行，我来陪你打一场！	
 maps/Route41.asm:SwimmermCharlieBeatenText#1	9cf2a93a88	Yikes! I've got{BR}prune skin!	哎呀！皮肤都泡皱了！	
 maps/Route41.asm:SwimmermGeorgeSeenText#1	5b57a2fb67	I'm a bit tired.{BR}If I win, lend me{CONT}your #mon.	我有点累了。要是我赢了，把你的宝可梦借给我吧。	

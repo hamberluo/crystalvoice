@@ -3,4 +3,4 @@ maps/Route40BattleTowerGate.asm:Route40BattleTowerGateOfficer#1	e9ce2f0c05	Are y
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript#1	f35764408b	Did you come to{BR}see the Battle{CONT}Tower too?{PARA}But I guess you{BR}can't go in yet.	你也是来看对战塔的吗？{PARA}不过，现在好像还进不去。	
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript.OpenText#1	12e6e4233e	Battle Tower has{BR}opened.{PARA}I want to go, but{BR}I haven't thought{PARA}up a cool line for{BR}when I win.	对战塔开放了。{PARA}我很想去，可是还没想好获胜时要说的帅气台词。	
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript#1	bd624fbf46	I'm going to train{BR}my #mon so I'll{PARA}be all ready for{BR}the Battle Tower.	我要好好锻炼我的宝可梦，为去对战塔做准备。	
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	ab617d1ca4	The levels of the{BR}#mon I want to{PARA}use are all{BR}different.{PARA}I have to go train{BR}them now!	我想用的宝可梦，等级全都不一样。{PARA}我现在就得去锻炼它们！	
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	ab617d1ca4	The levels of the{BR}#mon I want to{PARA}use are all{BR}different.{PARA}I have to go train{BR}them now!	我想用的宝可梦，等级全都不一样。{PARA}我现在就要去锻炼它们！	

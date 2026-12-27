@@ -1,5 +1,9 @@
 AskRememberPassword:
+if DEF(ZH)
+	lb bc, 14, 6 ; a row more, for the first item's upper half
+else
 	lb bc, 14, 7
+endc
 	ld hl, YesNoMenuDataHeader
 	push bc
 	call CopyMenuHeader
@@ -10,7 +14,11 @@ AskRememberPassword:
 	ld [wMenuBorderRightCoord], a
 	ld a, c
 	ld [wMenuBorderTopCoord], a
+if DEF(ZH)
+	add 5
+else
 	add 4
+endc
 	ld [wMenuBorderBottomCoord], a
 	call PushWindow
 	call VerticalMenu

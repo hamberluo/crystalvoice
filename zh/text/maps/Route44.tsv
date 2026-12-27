@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
 maps/Route44.asm:Route44VeteranmScript.AfterText2#1	a265193447	You're a very{BR}quiet person.{PARA}Has anybody told{BR}you that before?	你话真少啊。有没有人这样说过你？	
-maps/Route44.asm:Route44VeteranmScript.IntroText#1	8052e3e7c0	My #mon are{BR}wearing Rocky{CONT}Helmets.{PARA}Want to challenge{BR}them?{PARA}OK, then you've{BR}got to beat every{PARA}trainer on this{BR}route first.	我的宝可梦都戴着凸凸头盔。{PARA}想挑战它们吗？{PARA}好啊，那你得先打败这条路上所有的训练家。	
+maps/Route44.asm:Route44VeteranmScript.IntroText#1	8052e3e7c0	My #mon are{BR}wearing Rocky{CONT}Helmets.{PARA}Want to challenge{BR}them?{PARA}OK, then you've{BR}got to beat every{PARA}trainer on this{BR}route first.	我的宝可梦都戴着凸凸头盔。{PARA}想挑战它们吗？{PARA}好啊，那你要先打败这条路上所有的训练家。	
 maps/Route44.asm:Route44VeteranmScript.QuestionText#1	7dabca1f54	I saw your{BR}battles.{PARA}Your #mon are{BR}really tough.{PARA}Are you ready?	你的对战我都看到了。你的宝可梦真的很强。{PARA}准备好了吗？	
 maps/Route44.asm:Route44VeteranmScript.RefusedText#1	f306200a8f	You beat Team{BR}Rocket and you're{CONT}scared of me?{PARA}Do I look that{BR}scary?	连火箭队都打败了，你还会怕我？{PARA}我看起来有那么可怕吗？	
 maps/Route44.asm:Route44VeteranmScript.SeenText#1	cb143b2927	I'll show you the{BR}power of my Rocky{CONT}Helmets!	让你见识一下，我这些凸凸头盔的威力！	

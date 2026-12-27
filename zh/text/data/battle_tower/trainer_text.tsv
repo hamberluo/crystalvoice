@@ -33,7 +33,7 @@ data/battle_tower/trainer_text.asm:_BTGreetingM11Text#1	6ca1798db8	…………�
 data/battle_tower/trainer_text.asm:_BTLossM11Text#1	6f58690028	………………{BR}…………I won?	…… ……赢了？	
 data/battle_tower/trainer_text.asm:_BTWinM11Text#1	6341b8b98d	………………{BR}…………I lost?	…… ……输了？	
 data/battle_tower/trainer_text.asm:_BTGreetingM12Text#1	0accba2db3	You want to be a{BR}leader?{PARA}Let me battle you,{BR}then!	你想当馆主吗？{PARA}那就跟我对战吧！	
-data/battle_tower/trainer_text.asm:_BTLossM12Text#1	0ff9ab4b67	You need another{BR}ten years of{PARA}training to get{BR}better, I'd say.	依我看，你还得再修炼10年，才会变强。	
+data/battle_tower/trainer_text.asm:_BTLossM12Text#1	0ff9ab4b67	You need another{BR}ten years of{PARA}training to get{BR}better, I'd say.	依我看，你还要再修炼10年，才会变强。	
 data/battle_tower/trainer_text.asm:_BTWinM12Text#1	cefefa7a1c	You're incredibly{BR}talented.{PARA}No one can touch{BR}you now!	你的天赋太惊人了。{PARA}现在，已经没有人是你的对手了！	
 data/battle_tower/trainer_text.asm:_BTGreetingM13Text#1	5447bce00b	Today, I'm going{BR}to whomp you.	今天，我要把你打得落花流水。	
 data/battle_tower/trainer_text.asm:_BTLossM13Text#1	49ecb04cd8	I knew I'd win.{BR}I'm so great!	我就知道会赢！我真了不起！	

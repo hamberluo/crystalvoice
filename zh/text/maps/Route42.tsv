@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 maps/Route42.asm:GenericTrainerHikerBenjamin#1	ac9def0510	Losing feels in-{BR}significant if you{PARA}look up at the big{BR}sky!	抬头看看辽阔的天空，输了也不算什么了！	
 maps/Route42.asm:GenericTrainerPokemaniacShane#1	ae39921dc6	You're working on{BR}a #dex?{PARA}Wow, you must know{BR}some pretty rare{CONT}#mon!{PARA}May I please see{BR}it. Please?	你在填图鉴啊？{PARA}哇，那你一定认识很多稀有的宝可梦！{PARA}能不能让我看看？求你了！	
-maps/Route42.asm:Route42LyraGreetingText#1	171337c4bd	Lyra: Hi, {PLAYER}!{PARA}What a coinci-{BR}dence. I was just{PARA}studying the eff-{BR}ects of the recent{PARA}avalanche on wild{BR}#mon.{PARA}So you're heading{BR}to Mahogany Town{PARA}for another Gym{BR}Badge?{PARA}Then I have a{BR}present for you!{PARA}But you'll have to{BR}beat me first!	琴音：嗨，{PLAYER}！{PARA}真巧啊！我正在调查，{PARA}前阵子的雪崩对野生宝可梦有什么影响。{PARA}你是要去卡吉镇拿下一枚道馆徽章吧？{PARA}那我有礼物要送你！{PARA}不过，你得先赢了我才行！	
+maps/Route42.asm:Route42LyraGreetingText#1	171337c4bd	Lyra: Hi, {PLAYER}!{PARA}What a coinci-{BR}dence. I was just{PARA}studying the eff-{BR}ects of the recent{PARA}avalanche on wild{BR}#mon.{PARA}So you're heading{BR}to Mahogany Town{PARA}for another Gym{BR}Badge?{PARA}Then I have a{BR}present for you!{PARA}But you'll have to{BR}beat me first!	琴音：嗨，{PLAYER}！{PARA}真巧啊！我正在调查，{PARA}前阵子的雪崩对野生宝可梦有什么影响。{PARA}你是要去卡吉镇拿下一枚道馆徽章吧？{PARA}那我有礼物要送你！{PARA}不过，你要先赢了我才行！	
 maps/Route42.asm:Route42LyraWinText#1	c20dd1d96c	You've earned this{BR}gift!	这份礼物，是你应得的！	
 maps/Route42.asm:Route42LyraLossText#1	8bd509d1fe	Better luck next{BR}time…	下次加油吧……	
 maps/Route42.asm:Route42LyraPresentText#1	6612fd76fe	Lyra: Wow, you're{BR}getting really{CONT}strong, {PLAYER}!{PARA}I'm sure you can{BR}beat the Mahogany{CONT}Gym Leader.{PARA}And then you can{BR}use this!	琴音：哇，{PLAYER}，你真是越来越强了！{PARA}你一定能打败卡吉道馆的馆主。{PARA}到时候，这个就能派上用场了！	

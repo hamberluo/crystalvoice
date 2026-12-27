@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 maps/Route23North.asm:VictoryRoadSignText#1	efcd0f39f2	Victory Road	冠军之路	
 maps/Route23North.asm:Route23NorthHealOfficerScript#1	468e45cacd	The #mon League{BR}awaits you!{PARA}Just don't give up,{BR}OK?	宝可梦联盟在等着你！{PARA}千万别放弃哦！	
-maps/Route23North.asm:Route23NorthHealOfficerScript.IntroText#1	fe503e4c03	You need to be{BR}ready to face{PARA}anything on{BR}Victory Road.{PARA}Let me give you a{BR}bit of encourage-{CONT}ment!	在冠军之路上，什么都可能遇到，得做好准备。{PARA}让我来给你打打气吧！	
+maps/Route23North.asm:Route23NorthHealOfficerScript.IntroText#1	fe503e4c03	You need to be{BR}ready to face{PARA}anything on{BR}Victory Road.{PARA}Let me give you a{BR}bit of encourage-{CONT}ment!	在冠军之路上，什么都可能遇到，要做好准备。{PARA}让我来给你打打气吧！	
 maps/Route23North.asm:Route23OfficerNoBadgeScript.NoBadgeText#1	10e636c66b	You don't have the{BR}{RAM:wStringBuffer3} yet!{PARA}You have to have{BR}it to get to the{CONT}#mon League!	你还没有{RAM:wStringBuffer3}！{PARA}没有它，就不能前往宝可梦联盟！	
 maps/Route23North.asm:Route23OfficerHaveBadgeScript#1	230cdbfa1f	OK then! Please,{BR}go right ahead!	那就没问题了！请往前走吧！	
 maps/Route23North.asm:Route23OfficerHaveBadgeScript.SeeBadgeText#1	aced3a8492	Oh! That is the{BR}{RAM:wStringBuffer3}!	哦！那是{RAM:wStringBuffer3}！	

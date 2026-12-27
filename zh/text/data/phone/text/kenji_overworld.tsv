@@ -1,7 +1,7 @@
 key	en_hash	en	zh	note
 data/phone/text/kenji_overworld.asm:KenjiAskNumber1Text#1	9513e12b7e	Our battle was{BR}remarkable!{PARA}I wish for some-{BR}thing to remember{CONT}you by!{PARA}Perhaps your phone{BR}number will do?{PARA}My training makes{BR}it impossible to{CONT}chat much, but…	我们的对战真是精彩！{PARA}我想留个纪念，好记住你！{PARA}就用你的电话号码，怎么样？{PARA}我忙着修炼，恐怕没什么时间聊天……	
 data/phone/text/kenji_overworld.asm:KenjiAskNumber2Text#1	64d58eac99	My training makes{BR}chatting tough,{PARA}but will you take{BR}down my number?	我忙着修炼，很难抽空聊天，{PARA}不过，你愿意记下我的号码吗？	
-data/phone/text/kenji_overworld.asm:KenjiNumberAcceptedText#1	7d65454f08	I must train{BR}harder to become{CONT}the mightiest!	为了成为最强的人，我得更努力修炼！	
+data/phone/text/kenji_overworld.asm:KenjiNumberAcceptedText#1	7d65454f08	I must train{BR}harder to become{CONT}the mightiest!	为了成为最强的人，我要更努力修炼！	
 data/phone/text/kenji_overworld.asm:KenjiNumberDeclinedText#1	114e980f24	If you decide you{BR}want my number,{CONT}come see me.	要是想要我的号码了，就来找我。	
 data/phone/text/kenji_overworld.asm:KenjiPhoneFullText#1	58f3e30438	Your phone appears{BR}to be full.{PARA}Come back later!	你的电话簿好像满了。{PARA}待会儿再来吧！	
 data/phone/text/kenji_overworld.asm:KenjiGiftText#1	ca0bc7fc6d	I wish to thank{BR}you, {PLAYER}!{PARA}I've been training{BR}all alone…{PARA}I was happy that{BR}you cared to call…{PARA}I want you to have{BR}this!	{PLAYER}，我要谢谢你！{PARA}我一直都是独自修炼……{PARA}你惦记着我，打电话来，我很高兴……{PARA}希望你收下这个！	

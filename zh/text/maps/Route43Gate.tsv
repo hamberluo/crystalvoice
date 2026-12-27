@@ -1,5 +1,5 @@
 key	en_hash	en	zh	note
-maps/Route43Gate.asm:RocketText_TollFee#1	6964e0f922	Hold it there,{BR}kiddo!{PARA}The toll is ¥{CALC:ROUTE43GATE_TOLL}{BR}to go through.	站住，小朋友！{PARA}要从这里过，得交¥{CALC:ROUTE43GATE_TOLL}过路费。	
+maps/Route43Gate.asm:RocketText_TollFee#1	6964e0f922	Hold it there,{BR}kiddo!{PARA}The toll is ¥{CALC:ROUTE43GATE_TOLL}{BR}to go through.	站住，小朋友！{PARA}要从这里过，先交¥{CALC:ROUTE43GATE_TOLL}过路费。	
 maps/Route43Gate.asm:RocketText_ThankYou#1	9d05e4ceea	Thank you very{BR}much!	多谢惠顾！	
 maps/Route43Gate.asm:RocketText_AllYouGot#1	c46391e130	Then pay what you{BR}have, please.	那就有多少交多少吧。	
 maps/Route43Gate.asm:RocketText_MakingABundle#1	8279aabf8d	He-he-he. We're{BR}making a bundle.{PARA}Everyone wants to{BR}see what's going{PARA}on up at Lake of{BR}Rage.	嘿嘿嘿，这下赚翻了。{PARA}谁都想知道愤怒之湖出了什么事。	

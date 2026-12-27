@@ -5,7 +5,7 @@ maps/Route30.asm:Text_UseTackle#1	ac549add9a	Go, Rattata!{PARA}Tackle!	上啊，
 maps/Route30.asm:Text_ThisIsABigBattle#1	1680c6a96b	What? This is a{BR}big battle!{CONT}Leave me alone!	干什么？我们正打得激烈呢！别来烦我！	
 maps/Route30.asm:YoungsterJoey1SeenText#1	1d1aba9627	I just lost, so{BR}I'm trying to find{CONT}more #mon.{PARA}Wait! You look{BR}weak! Come on,{CONT}let's battle!	我刚输了一场，正想找更多宝可梦。{PARA}等等！你看起来很弱！来，跟我对战！	
 maps/Route30.asm:YoungsterJoey1BeatenText#1	a993f10d33	Ack! I lost again!{BR}Doggone it!	啊！又输了！真可恶！	
-maps/Route30.asm:YoungsterJoey1AfterText#1	71e3c689fd	Do I have to have{BR}more #mon in{PARA}order to battle{BR}better?{PARA}No! I'm sticking{BR}with this one no{CONT}matter what!	想打得更好，就得有更多宝可梦吗？{PARA}不！不管怎样，我都只认定这一只！	
+maps/Route30.asm:YoungsterJoey1AfterText#1	71e3c689fd	Do I have to have{BR}more #mon in{PARA}order to battle{BR}better?{PARA}No! I'm sticking{BR}with this one no{CONT}matter what!	想打得更好，就要有更多宝可梦吗？{PARA}不！不管怎样，我都只认定这一只！	
 maps/Route30.asm:YoungsterMikeySeenText#1	b1774ba56e	You're a #mon{BR}trainer, right?{PARA}Then you have to{BR}battle!	你是宝可梦训练家吧？{PARA}那就非对战不可！	
 maps/Route30.asm:YoungsterMikeyBeatenText#1	3b4a7bb12c	That's strange.{BR}I won before.	奇怪了。我之前明明赢过啊。	
 maps/Route30.asm:Bug_catcherDonSeenText#1	30e8ede86d	Instead of a bug{BR}#mon, I found{CONT}a trainer!	没找到虫宝可梦，倒是找到了一个训练家！	

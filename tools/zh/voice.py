@@ -23,6 +23,10 @@ PREFIX = re.compile(r"^([^，。！？…：]{1,8})：")
 WON = re.compile(r"(?<=赢得)了(?=[我深大对])")  # "le": has won; elsewhere "liao": is able to
 
 
+# 得 that means must is dei, and the voices read de: the line has to say 要.
+MUST = re.compile(r"(?:^|[就还也都总可又我你他她它们俺非准，。！？…\s]|一定|看来|只是|还是|所以|下次|要么)得(?!到(?!处)|意|奖|了|分)")
+
+
 def spoken(page):
     """What to say for a page, "" if there is nothing, None if it holds something known only in the game."""
     s = re.sub(r"\{(BR|CONT|PAUSE)\}", "", page)
@@ -86,6 +90,9 @@ def script(root):
                 if speaker and say and say != "-":
                     rows.append(dict(zip(FIELDS, (key, str(n), speaker, tag, say))))
     unused = [cast[i] for i in range(len(cast)) if i not in used]
+    must = [r["key"] for r in rows if MUST.search(r["say"])]
+    if must:
+        raise SystemExit(f"write 要, 得 is read de: {must}")
     if left or unused:
         raise SystemExit(f"no such text: {sorted(left)} {unused}")
     return rows

@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript#1	bf2738cba6	What will I do{BR}with them all?	这么多，我该拿它们怎么办啊？	
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.NotEnoughMoney#1	856856d082	You don't have{BR}enough money.	你的钱不够。	
-maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.IntroText#1	b61e3d2b65	I used to manage{BR}the Safari Game.{PARA}Now that it's{BR}closed I need to{PARA}make money an-{BR}other way.{PARA}Want to buy some{BR}leftover Safari{CONT}Balls?{PARA}They're a collec-{BR}tor's item!	我以前是管狩猎游戏的。{PARA}现在停办了，我得另外想办法赚钱。{PARA}要不要买几个剩下的狩猎球？这可是收藏品哦！	
+maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.IntroText#1	b61e3d2b65	I used to manage{BR}the Safari Game.{PARA}Now that it's{BR}closed I need to{PARA}make money an-{BR}other way.{PARA}Want to buy some{BR}leftover Safari{CONT}Balls?{PARA}They're a collec-{BR}tor's item!	我以前是管狩猎游戏的。{PARA}现在停办了，我要另外想办法赚钱。{PARA}要不要买几个剩下的狩猎球？这可是收藏品哦！	
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.GoodbyeText#1	3becb6831c	Thanks, pal!	谢啦，朋友！	
 maps/FuchsiaSafariBallHouse.asm:FuchsiaSafariBallHouseOfficerScript.BagFullText#1	a37c62f1ef	You can't carry{BR}them!	你拿不下了！	

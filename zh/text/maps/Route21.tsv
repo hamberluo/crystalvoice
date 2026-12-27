@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
-maps/Route21.asm:GenericTrainerSwimmerfNikki#1	7045642be2	I have to watch{BR}out for blemishes{CONT}caused by the sun.	我得当心，别让太阳晒出斑来。	
-maps/Route21.asm:SwimmerfNikkiSeenText#1	adc4c905eb	If I win, you have{BR}to help me with my{CONT}suntan lotion!	我要是赢了，你得帮我涂防晒霜！	
+maps/Route21.asm:GenericTrainerSwimmerfNikki#1	7045642be2	I have to watch{BR}out for blemishes{CONT}caused by the sun.	我要当心，别让太阳晒出斑来。	
+maps/Route21.asm:SwimmerfNikkiSeenText#1	adc4c905eb	If I win, you have{BR}to help me with my{CONT}suntan lotion!	我要是赢了，你要帮我涂防晒霜！	
 maps/Route21.asm:SwimmerfNikkiBeatenText#1	41e69ee679	I'm worried about{BR}sunburn…	好担心会晒伤啊……	
 maps/Route21.asm:GenericTrainerSwimmerfChelan#1	65501eae6d	I suppose an elec-{BR}tric bikini would{CONT}give you a shock!	电热比基尼的话，大概会触电吧！	
 maps/Route21.asm:GenericTrainerSwimmerfChelan.SeenText#1	7f5c2fb17d	I love bikinis!{PARA}If I had an elec-{BR}tric bikini, I{PARA}could wear it even{BR}in winter!	我最喜欢比基尼了！{PARA}要是有电热比基尼，冬天也能穿了！	
@@ -11,11 +11,11 @@ maps/Route21.asm:GenericTrainerSwimmerfKendra.BeatenText#1	ecf8045e0a	I didn't w
 maps/Route21.asm:GenericTrainerSwimmermEsteban#1	54963c118c	We called our{BR}teacher Professor{CONT}Poliwhirl!	我们都管那位老师叫蚊香君老师！	
 maps/Route21.asm:GenericTrainerSwimmermEsteban.SeenText#1	604e20fa54	My swimming teach-{BR}er had a face just{CONT}like a Poliwhirl.	我的游泳老师，脸长得跟蚊香君一模一样。	
 maps/Route21.asm:GenericTrainerSwimmermEsteban.BeatenText#1	a9de85bb56	I'm sorry,{BR}Teacher…	对不起，老师……	
-maps/Route21.asm:GenericTrainerSwimmermDuane#1	66bf0cf658	To win more, I{BR}need to work on{CONT}my stamina!	想赢得更多，就得多练练耐力！	
+maps/Route21.asm:GenericTrainerSwimmermDuane#1	66bf0cf658	To win more, I{BR}need to work on{CONT}my stamina!	想赢得更多，就要多练练耐力！	
 maps/Route21.asm:GenericTrainerSwimmermDuane.SeenText#1	93c4de2bf4	Swimming is full-{BR}body exercise.{PARA}It really builds{BR}your strength!	游泳是全身运动。{PARA}真的很能锻炼力气！	
 maps/Route21.asm:GenericTrainerSwimmermDuane.BeatenText#1	55e15fe3fb	My #mon and I{BR}have no strength…	我和宝可梦都没力气了……	
 maps/Route21.asm:GenericTrainerSwimmermSeth#1	b3f310c3d6	This arrogant guy{BR}was at Cinnabar's{CONT}volcano.	红莲镇的火山那里，有个傲慢的家伙。	
-maps/Route21.asm:SwimmermSethSeenText#1	d3c33fc565	Land ho! Gotta{BR}keep going!	看到陆地了！得继续游！	
+maps/Route21.asm:SwimmermSethSeenText#1	d3c33fc565	Land ho! Gotta{BR}keep going!	看到陆地了！要继续游！	
 maps/Route21.asm:SwimmermSethBeatenText#1	3f3b6a7942	Glug…	咕噜噜……	
 maps/Route21.asm:GenericTrainerFisherMurphy#1	5264529b75	The #mon that{BR}escaped me was{CONT}huge.{PARA}It's the truth!	从我手里跑掉的那只宝可梦可大了。{PARA}是真的！	
 maps/Route21.asm:GenericTrainerFisherMurphy.SeenText#1	e05ec378ee	Huh? I've caught{BR}a trainer instead{CONT}of a #mon!	咦？没钓到宝可梦，倒钓到一个训练家！	
@@ -29,7 +29,7 @@ maps/Route21.asm:GenericTrainerFisherLiam.BeatenText#1	5ec2d5cdf1	If you chase t
 maps/Route21.asm:GenericTrainerFisherGideon#1	b07d7273c2	What's the reason{BR}you became a{CONT}#mon trainer?	你成为宝可梦训练家的理由是什么？	
 maps/Route21.asm:GenericTrainerFisherGideon.SeenText#1	a74559af5e	Did I become a{BR}Fisherman because{CONT}I'm patient, or{PARA}did I get more{BR}patient because{CONT}I'm a Fisherman?	我是因为有耐心，才成为垂钓者的呢？{PARA}还是因为成了垂钓者，才变得有耐心的呢？	
 maps/Route21.asm:GenericTrainerFisherGideon.BeatenText#1	1309be1ec8	Ummm… Hmmm…	嗯……唔……	
-maps/Route21.asm:GenericTrainerBird_keeperKinsley#1	0bb780ada2	I just need to{BR}practice flapping{CONT}my wings more!	我还得多练练扇翅膀！	
+maps/Route21.asm:GenericTrainerBird_keeperKinsley#1	0bb780ada2	I just need to{BR}practice flapping{CONT}my wings more!	我还要多练练扇翅膀！	
 maps/Route21.asm:GenericTrainerBird_keeperKinsley.SeenText#1	b9e1771d4f	Someday I might be{BR}able to fly like{CONT}my bird #mon!	说不定有一天，我也能像我的鸟宝可梦一样飞起来！	
 maps/Route21.asm:GenericTrainerBird_keeperKinsley.BeatenText#1	0ed8ba4411	I couldn't fly…	我飞不起来……	
 maps/Route21.asm:GenericTrainerBird_keeperEaston#1	58a1ae567c	We think we're{BR}using #mon.{PARA}But at some point,{BR}the #mon start-{CONT}ed using us…	我们以为是自己在使唤宝可梦。{PARA}可是不知从什么时候起，{PARA}变成宝可梦在使唤我们了……	

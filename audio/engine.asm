@@ -95,8 +95,25 @@ ZhUpdateMusic::
 	jr c, .no_voice
 	xor a
 	ld [wZhVoice], a
-	gxa GXA_GAMEVOL, 256
+	ld a, ZH_UNDER_VOICE
+	ld [wZhGameVolume], a
 .no_voice
+	ld a, [wZhGameVolume]
+	and a
+	jr z, .full_volume
+	; back up in under half a second
+	add 8
+	ld [wZhGameVolume], a
+	ld e, a
+	ld a, GXA_GAMEVOL
+	ldh [rGXAINDEX], a
+	ld a, e
+	ldh [rGXALOW], a
+	sub 1 ; no-optimize a++|a-- (carry)
+	sbc a
+	and 1 ; 256 came out as 0
+	ldh [rGXAHIGH], a
+.full_volume
 	ld a, [wChannel1MusicID] ; wMusicID is also the last effect or cry
 	ld e, a
 	ld hl, wZhMusic
