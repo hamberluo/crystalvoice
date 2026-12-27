@@ -5,6 +5,7 @@
 
 #include <mgba/internal/gb/gb.h>
 #include <mgba/internal/gba/gxa.h>
+#include <mgba/internal/sm83/sm83.h>
 #include <stdio.h>
 #include <unistd.h>
 
@@ -80,6 +81,24 @@ static void run(int frames) {
 	}
 }
 
+// $GBRUN_READ: a folder for the map of the ROM's bytes that the game read as data, a bit each. See tools/zh/unseen.py.
+static uint8_t rom_read[0x800000 / 8];
+static uint8_t (*load8)(struct SM83Core *, uint16_t);
+static uint8_t noting_load8(struct SM83Core *cpu, uint16_t address) {
+	if (address < 0x8000) {
+		const struct GBMemory *m = &((struct GB *)cpu->master)->memory;
+		uint32_t at = address < 0x4000 ? address : m->currentBank * 0x4000 + (address & 0x3fff);
+		if (at < sizeof rom_read * 8) rom_read[at >> 3] |= 1 << (at & 7);
+	}
+	return load8(cpu, address);
+}
+static void keep_read(void) {
+	char path[1024];
+	snprintf(path, sizeof path, "%s/%d", getenv("GBRUN_READ"), getpid());
+	FILE *f = fopen(path, "wb");
+	if (f) { fwrite(rom_read, sizeof rom_read, 1, f); fclose(f); }
+}
+
 static void reply(const void *data, size_t n) {
 	const uint8_t *p = data;
 	if (!n) fputc('-', out);
@@ -125,6 +144,11 @@ int main(int argc, char **argv) {
 	if (!retro_load_game(&game)) { fprintf(stderr, "cannot load %s\n", argv[1]); return 1; }
 	if (argc > 2 && !load_save(argv[2])) { fprintf(stderr, "cannot load save %s\n", argv[2]); return 1; }
 	struct GB *gb = core->board;
+	if (getenv("GBRUN_READ")) {
+		load8 = gb->cpu->memory.load8;
+		gb->cpu->memory.load8 = noting_load8;
+		atexit(keep_read);
+	}
 	reply(NULL, 0);
 
 	char line[16384];
@@ -173,7 +197,8 @@ int main(int argc, char **argv) {
 			for (const char *p = arg[3]; p[0] && p[1]; p += 2) {
 				unsigned v;
 				sscanf(p, "%2x", &v);
-				core->rawWrite8(core, addr++, bank, v);
+				if (addr >> 13 == 5) gb->memory.sram[bank * 0x2000 + addr++ % 0x2000] = v;   // even while it is switched off
+			else core->rawWrite8(core, addr++, bank, v);
 			}
 			reply(NULL, 0);
 		} else if (!strcmp(cmd, "rombyte")) {   // through the cartridge's bank register, as the game does it

@@ -1,5 +1,6 @@
 #!/bin/bash
 # Builds gbrun from ../libretro-mgba (or $MGBA), with the defines of that repo's own host tests.
+# usage: build.sh [link]   link: only gbrun.c, with the core built before
 set -euo pipefail
 cd "$(dirname "$0")"
 M=$(cd "${MGBA:-../../../../libretro-mgba}" && pwd)
@@ -17,8 +18,10 @@ SRC=$(cd "$M" && ls $L/test/link-libretro-stubs.c src/third-party/inih/ini.c $L/
 	$L/link.c $L/aux-core.c $L/rewind.c src/core/*.c src/gba/*.c src/gba/renderers/*.c src/gba/cheats/*.c \
 	src/gba/cart/*.c src/gba/sio/*.c src/arm/*.c src/gb/*.c src/gb/mbc/*.c src/gb/sio/*.c src/gb/renderers/*.c \
 	src/sm83/*.c src/util/*.c src/util/vfs/vfs-file.c src/util/vfs/vfs-mem.c)
+if [ "${1:-}" != link ]; then
 rm -rf obj && mkdir obj
 export M FLAGS
 echo "$SRC" | xargs -P 6 -I{} bash -c 'cc $FLAGS -c "$M/{}" -o "obj/$(echo "{}" | tr / _).o"'
+fi
 cc $FLAGS -o gbrun gbrun.c obj/*.o
 echo "built $PWD/gbrun"

@@ -1521,7 +1521,12 @@ SellMenu:
 	call ClearSpeechBox
 	ld hl, Text_Mart_ICanPayThisMuch
 	call PrintTextboxText
+if DEF(ZH)
+	lb bc, 14, 6 ; above the money
+	call PlaceYesNoBox
+else
 	call YesNoBox
+endc
 	jr c, .declined
 	ld de, wMoney
 	ld bc, hMoneyTemp

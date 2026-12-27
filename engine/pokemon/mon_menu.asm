@@ -1493,6 +1493,10 @@ endc
 	ld de, wTempMonNickname
 	hlcoord 5, 1
 	rst PlaceString
+if DEF(ZH)
+	ld a, ' '
+	ld [bc], a
+endc
 	hlcoord 15, 1
 	call PrintLevel
 	call SetDefaultBGPAndOBP

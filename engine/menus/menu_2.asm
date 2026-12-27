@@ -151,6 +151,22 @@ PlaceMoneyTopRight:
 	call CopyMenuHeader
 	jr PlaceMoneyDataHeader
 
+if DEF(ZH)
+PlaceMoneyAtTopLeftOfTextbox:
+; The list and the text leave one row between them, too little for a box.
+	ld hl, MoneyUnderListMenuHeader
+	call LoadMenuHeader
+	; fallthrough
+PlaceMoneyBottomLeft:
+	hlcoord 12, 11
+	jr PlaceMoney
+
+MoneyUnderListMenuHeader:
+	db MENU_BACKUP_TILES
+	menu_coords 12, 11, 18, 11
+	dw NULL
+	db 1 ; default option
+else
 PlaceMoneyBottomLeft:
 	ld hl, MoneyBottomLeftMenuHeader
 	call CopyMenuHeader
@@ -158,18 +174,16 @@ PlaceMoneyBottomLeft:
 
 PlaceMoneyAtTopLeftOfTextbox:
 	ld hl, MoneyTopRightMenuHeader
-if DEF(ZH)
-	lb de, 0, 10
-else
 	lb de, 0, 11
-endc
 	call OffsetMenuDataHeader
+endc
 
 PlaceMoneyDataHeader:
 	call MenuBox
 	call MenuBoxCoord2Tile
 	ld de, SCREEN_WIDTH + 1
 	add hl, de
+PlaceMoney:
 	ld de, wMoney
 	lb bc, PRINTNUM_MONEY | 3, 7
 	jmp PrintNum
@@ -180,11 +194,13 @@ MoneyTopRightMenuHeader:
 	dw NULL
 	db 1 ; default option
 
+if !DEF(ZH)
 MoneyBottomLeftMenuHeader:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 11, 9, 13
 	dw NULL
 	db 1 ; default option
+endc
 
 PlaceBlueCardPointsTopRight:
 	hlcoord 11, 0

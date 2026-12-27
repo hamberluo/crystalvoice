@@ -295,12 +295,20 @@ BT_PartySelect:
 
 .MenuHeader:
 	db $00 ; flags
+if DEF(ZH)
+	menu_coords 10, 10, 19, 17
+else
 	menu_coords 10, 11, 19, 17
+endc
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 3 ; items
 	db "Enter@"
 	db "Summary@"
@@ -308,12 +316,20 @@ BT_PartySelect:
 
 .BannedMenuHeader:
 	db $00 ; flags
+if DEF(ZH)
+	menu_coords 10, 12, 19, 17
+else
 	menu_coords 10, 13, 19, 17
+endc
 	dw .BannedMenuData
 	db 1 ; default option
 
 .BannedMenuData:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 2 ; items
 	db "Summary@"
 	db "Cancel@"
@@ -351,12 +367,20 @@ endc
 .YesNoMenuHeader:
 ; the regular yes/no prompt position is unsuitable, so make our own here
 	db $00 ; flags
+if DEF(ZH)
+	menu_coords 14, 12, 19, 17
+else
 	menu_coords 14, 13, 19, 17
+endc
 	dw .YesNoMenuData
 	db 1 ; default option
 
 .YesNoMenuData:
+if DEF(ZH)
+	db $80 ; flags
+else
 	db $c0 ; flags
+endc
 	db 2 ; items
 	db "Yes@"
 	db "No@"

@@ -145,11 +145,19 @@ Kurt_SelectQuantity:
 
 .MenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 6, 8, 19, 12
+else
 	menu_coords 6, 9, 19, 12
+endc
 
 .PlaceApricornName:
 	call MenuBoxCoord2Tile
+if DEF(ZH)
+	ld de, 2 * SCREEN_WIDTH + 1
+else
 	ld de, SCREEN_WIDTH + 1
+endc
 	add hl, de
 	ld a, [wCurItem]
 	ld [wNamedObjectIndex], a
@@ -159,7 +167,11 @@ Kurt_SelectQuantity:
 
 .PlaceApricornQuantity:
 	call MenuBoxCoord2Tile
+if DEF(ZH)
+	ld de, 3 * SCREEN_WIDTH + 10
+else
 	ld de, 2 * SCREEN_WIDTH + 10
+endc
 	add hl, de
 	ld a, '×'
 	ld [hli], a

@@ -12,9 +12,6 @@ _ReturnToBattle_UseBall:
 .continue
 	farcall GetMonFrontpic
 	farcall _LoadBattleFontsHPBar
-if DEF(ZH)
-	farcall ZhRedrawHudNames
-endc
 	call GetMemCGBLayout
 	call CloseWindow
 	call LoadStandardMenuHeader

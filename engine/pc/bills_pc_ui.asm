@@ -2663,7 +2663,11 @@ BillsPC_Item:
 
 .MailMenu:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 11, 2, 19, 11 ; over all of the item's name
+else
 	menu_coords 11, 3, 19, 12
+endc
 	dw .MailMenuData
 	db 1 ; default option
 

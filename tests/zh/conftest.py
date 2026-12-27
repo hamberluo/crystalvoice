@@ -1,3 +1,4 @@
+import os
 import sys
 from pathlib import Path
 
@@ -8,6 +9,12 @@ sys.path[:0] = [str(ROOT / "tools/zh/runner"), str(ROOT / "tools/zh")]
 
 DATA = Path(__file__).with_name("data")
 BEDROOM = (24, 5)  # PLAYERS_HOUSE_2F
+
+
+if os.environ.get("ZH_LOOK"):
+    import gbrun
+    import look
+    look.watch(gbrun.Runner, os.environ["ZH_LOOK"])
 
 
 def rom(name):

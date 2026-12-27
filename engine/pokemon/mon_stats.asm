@@ -242,6 +242,9 @@ endc
 	pop de
 	call .PrintStats
 if DEF(ZH)
+	ld a, [wBattleMode]
+	and a
+	call z, SafeCopyTilemapAtOnce ; the box is in another bank than what it covers
 	pop af
 	ldh [hBGMapMode], a
 endc

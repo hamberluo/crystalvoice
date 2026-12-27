@@ -109,7 +109,11 @@ CeladonPrizeRoom_notenoughcoins:
 
 CeladonPrizeRoom_TMMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 0, 3, 15, 12 ; below the coins
+else
 	menu_coords 0, 2, 15, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -192,7 +196,11 @@ CeladonGameCornerPokemonVendor:
 
 .MenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 0, 3, 17, 12 ; below the coins
+else
 	menu_coords 0, 2, 17, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 

@@ -136,6 +136,7 @@ ZhFinishBattleLayout::
 	ld a, [wZhHudShown] ; still there when all have fainted, and the battle is over
 	or b
 	jr z, .all
+	call .RedrawNames
 	call ZhHudAttributes
 	ld hl, wZhHudShown
 	ld a, [hl]
@@ -146,6 +147,21 @@ ZhFinishBattleLayout::
 	jr nz, ZhUploadHud
 .all
 	farjp ApplyAttrMap
+
+.RedrawNames:
+; Every way back from another screen comes through here. Had none used the tiles, all outside the names would still be marked.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wZhScreenPool)
+	ldh [rWBK], a
+	ld a, [wZhScreenPool]
+	ld b, a
+	pop af
+	ldh [rWBK], a
+	ld a, b
+	cp ZH_HUD_TAKEN
+	ret z
+	jmp ZhRedrawHudNames
 
 ZhSyncHud::
 ; A box was drawn or taken away.

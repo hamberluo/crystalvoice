@@ -1585,7 +1585,11 @@ CoinVendor_IntroScript:
 
 .MenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 0, 5, 15, 12 ; below the coins
+else
 	menu_coords 0, 4, 15, 11
+endc
 	dw .MenuData2
 	db 1 ; default option
 

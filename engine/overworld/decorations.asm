@@ -8,6 +8,11 @@ InitDecorations:
 _PlayerDecorationMenu:
 	ld a, [wWhichIndexSet]
 	push af
+if DEF(ZH)
+	; the menu would cut the question
+	call LoadStandardMenuHeader
+	call ClearSpeechBox
+endc
 	ld hl, .MenuHeader
 	call LoadMenuHeader
 	xor a
@@ -33,6 +38,9 @@ endc
 
 .exit_menu
 	call ExitMenu
+if DEF(ZH)
+	call ExitMenu
+endc
 	pop af
 	ld [wWhichIndexSet], a
 	ld a, [wChangedDecorations]
@@ -407,13 +415,21 @@ PopulateDecoCategoryMenu:
 
 .ScrollingMenuHeader:
 	db MENU_BACKUP_TILES ; flags
+if DEF(ZH)
+	menu_coords 1, 1, SCREEN_WIDTH - 2, 10
+else
 	menu_coords 1, 1, SCREEN_WIDTH - 2, SCREEN_HEIGHT - 2
+endc
 	dw .ScrollingMenuData
 	db 1 ; default option
 
 .ScrollingMenuData:
 	db SCROLLINGMENU_DISPLAY_ARROWS ; flags
+if DEF(ZH)
+	db 5, 0 ; rows, columns: what the pool can hold
+else
 	db 8, 0 ; rows, columns
+endc
 	db SCROLLINGMENU_ITEMS_NORMAL ; horizontal spacing
 	dbw 0, wDecoNameBuffer ; text pointer
 	dba DecorationMenuFunction
@@ -584,6 +600,11 @@ GetDecoName:
 	ld [wNamedObjectIndex+1], a
 	call GetPokemonName
 	pop bc
+if DEF(ZH)
+	farcall ZhFindName ; it will be a part of the name
+	jr nc, .copy
+	ld de, wZhName
+endc
 	jr .copy
 
 .getdeconame:

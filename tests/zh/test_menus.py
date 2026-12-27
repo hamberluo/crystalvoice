@@ -6,6 +6,7 @@ import text
 
 from conftest import DATA, ROOT, continue_game
 from gbrun import Runner
+from look import faults
 from oracle import assert_text, same
 from talk import CLOSETEXT, END, OPENTEXT, Talk, command
 
@@ -119,6 +120,20 @@ def test_options(saved):
     assert_text(saved, 2, 2, "继续游戏\n新的游戏\n设置", 14)
 
 
+def test_look_sees_a_box_that_is_too_low(new):
+    """The fault that the player found: the last line on the frame."""
+    bank, at = new.symbols["NoYesMenuDataHeader"]
+    new.write_at(bank, at + 1, [7])  # its top, a row too low
+    new.wait(600)
+    new.press("start")
+    new.wait(100)
+    new.hold("left+b")
+    new.wait(60)
+    new.hold()
+    new.wait(200)
+    assert faults(new)
+
+
 @pytest.mark.parametrize("keys, asks", [("left+b", "要重设开头的游戏选项吗？"), ("up+b+select", "要清除所有记录吗？"), ("down+b", "要重设时钟吗？")])
 def test_the_title_asks_in_a_box_that_fits(new, keys, asks):
     new.wait(600)
@@ -129,7 +144,8 @@ def test_the_title_asks_in_a_box_that_fits(new, keys, asks):
     new.hold()
     until(new, lambda: same(new, 1, 14, asks, 18))
     new.wait(20)
-    assert_text(new, 16, 8, "否\n是", 3)  # its frame is on the rows 6 and 11
+    assert_text(new, 16, 8, "否\n是", 3)
+    assert not faults(new)
 
 
 def test_save_info(saved):
@@ -537,7 +553,8 @@ def test_candy_jar_and_wing_case(journal, case, amounts, first, last, does):
         r.press("a")
         r.wait(wait)
     if last:
-        assert_text(r, 8, 2, first, 10)
+        assert_text(r, 8, 2, first, 6)
+        assert_text(r, 15, 2, "×  9", 4)  # beside the name
     assert_text(r, 1, 16, does, 17)
     r.press("down", 6)
     r.wait(40)

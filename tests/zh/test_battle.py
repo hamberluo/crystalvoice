@@ -1,5 +1,6 @@
 import pytest
 
+from gallery import play
 from gbrun import Runner
 from oracle import assert_text, codes, encode, render, same
 from talk import END, Talk, command
@@ -344,3 +345,24 @@ def test_the_icons_of_a_move_have_colors(battle):
         seen.append({c for _, c in r.image().convert("RGB").crop((8, 64, 56, 72)).getcolors() if max(c) - min(c) > 40})
     assert all(seen)
     assert seen[0] != seen[3]
+
+
+def test_the_names_are_right_all_the_way_back_from_the_party(battle):
+    """The party's text takes the tiles of the names."""
+    r = battle.r
+    lead(battle, 12, TACKLE)
+    battle.wild(PIDGEY, 3)
+    menu(r)
+    shown = lambda: [r.image().crop(area).tobytes() for area in ((8, 16, 72, 24), (0, 0, 48, 16))]  # the foe's bar, and name
+    bar, name = shown()
+    r.press("right")
+    r.wait(20)
+    r.press("a")
+    r.wait(150)
+    for _ in play(battle, "down:30 a:60 a", 0):
+        pass
+    seen = []
+    for _ in range(200):
+        r.wait(1)
+        seen.append(shown())
+    assert {n for b, n in seen if b == bar} == {name}

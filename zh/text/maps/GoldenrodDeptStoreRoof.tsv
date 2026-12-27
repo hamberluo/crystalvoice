@@ -14,7 +14,7 @@ maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeTe
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofPokefanMText#1	340461f603	There's something{BR}I really want, but{PARA}I don't have the{BR}necessary cash…{PARA}Maybe I'll sell{BR}off the Berries{CONT}I've collected…	我有一样特别想要的东西，可是钱不够……{PARA}要不把收集的树果卖掉吧……	
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTeacherText#1	6bc78fddae	Oh, everything is{BR}so cheap!{PARA}I bought so much,{BR}my Bag's crammed!	哎呀，什么都好便宜！{PARA}买得太多，包包都塞满了！	
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofBugCatcherText#1	7f8ab1397e	My #mon always{BR}get paralyzed or{PARA}poisoned when the{BR}chips are down…{PARA}So I came to buy{BR}some Full Heal.{PARA}I wonder if{BR}there's any left?	我的宝可梦一到紧要关头，不是麻痹就是中毒……{PARA}所以我来买万灵药。{PARA}不知道还有没有剩的？	
-maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineText#1	5c8f89d14e	A vending machine{BR}for #mon dolls!	是卖宝可梦玩偶的自动贩卖机！	
+maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineText#1	5c8f89d14e	A vending machine{BR}for #mon dolls!	是卖宝可梦玩偶的自动售货机！	
 maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineNoMoneyText#1	08533a0fa5	It costs too much!	太贵了！	
 maps/GoldenrodDeptStoreRoof.asm:PokeDollVendingMachineAlreadyBoughtText#1	959bcea0e6	It's a duplicate!	重复了！	
 maps/GoldenrodDeptStoreRoof.asm:BoughtJigglypuffDollText#1	ed9f582171	{PLAYER} bought{BR}Jigglypuff Doll.	{PLAYER}买下了胖丁玩偶。	

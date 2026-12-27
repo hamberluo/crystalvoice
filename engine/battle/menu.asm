@@ -60,7 +60,11 @@ endc
 
 ContestBattleMenuDataHeader:
 	db MENU_BACKUP_TILES
+if DEF(ZH)
+	menu_coords 4, 12, 19, 17
+else
 	menu_coords 5, 12, 19, 17
+endc
 	dw .MenuData2
 	db 1 ; default option
 
@@ -78,7 +82,11 @@ ContestBattleMenuDataHeader:
 	db "Run@"
 
 ShowParkBallsRemaining:
+if DEF(ZH)
+	hlcoord 11, 16
+else
 	hlcoord 12, 16
+endc
 	ld de, wParkBallsRemaining
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	jmp PrintNum

@@ -12,6 +12,7 @@ class Talk:
     """The bedroom's journal, made to say any text."""
 
     def __init__(self, rom):
+        self.rom = rom
         self.r = r = Runner(rom, DATA / "en-3.3.0.sav")
         continue_game(r)
         for button, symbol, target in (("right", "wXCoord", 5), ("up", "wYCoord", 2)):

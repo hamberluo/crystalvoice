@@ -447,6 +447,7 @@ def test_summary_of_an_egg(talk):
     r.write("wPartyMon1Happiness", [3])
     open_summary(r)
     assert_line(r, 8, 28, "蛋", 12)
+    assert_line(r, 8, 72, "初训家?????", 10)
     assert_line(r, 1, 108, "里面传来了声音！", 18)
     assert_line(r, 1, 124, "看来马上就要孵化了！", 18)
 

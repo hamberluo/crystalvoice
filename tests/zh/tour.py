@@ -67,6 +67,11 @@ class Tour:
                 r.write("wEnemyMonHP", [0, 1])
             if any(r.read("wBattleMonHP", 2)):
                 r.write("wBattleMonHP", r.read("wBattleMonMaxHP", 2))
+            if r.read("wBattleMonMoves")[0]:  # it may have been forgotten for a new one
+                for mon in "Battle", "Party":
+                    n = "" if mon == "Battle" else "1"
+                    r.write(f"w{mon}Mon{n}Moves", [EMBER])
+                    r.write(f"w{mon}Mon{n}PP", [25])
         elif r.read("wPartyCount")[0]:
             r.write("wPartyMon1Moves", [EMBER])  # Tackle does nothing to ghosts
             r.write("wPartyMon1PP", [25] + [30] * 3)

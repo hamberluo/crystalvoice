@@ -276,19 +276,26 @@ def tokenizer(words):
     return t
 
 
+def fill(parts, carry):
+    """Lines of whole pieces. With `carry`, no sentence leaves its first character alone at the end of a line."""
+    lines = [[]]
+    for piece in parts:
+        line = lines[-1]
+        if line and width("".join(line) + piece) > ROW:
+            lone = carry and len(line) > 1 and len(line[-1]) == 1 and line[-2][-1] in "。！？…"
+            lines.append([line.pop()] if lone else [])
+        lines[-1].append(piece)
+    return ["".join(line) for line in lines]
+
+
 def layout(zh, words):
     """The translation with every line filled. `words` (names, terms) are kept whole."""
     pages = []
     for page in zh.split("{PARA}"):
-        lines = []
-        for forced in re.split(r"\{(?:BR|CONT)\}", page):
-            line = ""
-            for piece in pieces(forced, words):
-                if line and width(line + piece) > ROW:
-                    lines.append(line)
-                    line = ""
-                line += piece
-            lines.append(line)
+        parts = [pieces(forced, words) for forced in re.split(r"\{(?:BR|CONT)\}", page)]
+        lines, loose = ([line for part in parts for line in fill(part, carry)] for carry in (True, False))
+        if len(lines) > len(loose):
+            lines = loose
         pages.append("".join(line + ("" if i == len(lines) - 1 else "{BR}" if i == 0 else "{CONT}")
                              for i, line in enumerate(lines)))
     return "{PARA}".join(pages)

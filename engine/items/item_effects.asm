@@ -1619,6 +1619,9 @@ WingCase_MonSelected:
 	call ScrollingMenu
 	push af
 	call ExitMenu
+if DEF(ZH)
+	call ApplyTilemap ; with the attributes
+endc
 	pop af
 	pop af
 	ld [wMenuScrollPosition], a
@@ -1752,10 +1755,11 @@ endc
 	db 1 ; default option
 
 .MenuData:
-	db $20
 if DEF(ZH)
+	db $20 | SCROLLINGMENU_DISPLAY_ARROWS
 	db 5, 7
 else
+	db $20
 	db 7, 7
 endc
 	db SCROLLINGMENU_ITEMS_NORMAL
@@ -1794,8 +1798,10 @@ endc
 	ld a, [wMenuSelection]
 	rst AddNTimes
 	call SwapHLDE
+if !DEF(ZH) ; the names are higher than letters
 	ld bc, SCREEN_WIDTH
 	add hl, bc
+endc
 	ld a, '×'
 	ld [hli], a
 	lb bc, 2, 3
@@ -1891,6 +1897,9 @@ CandyJar_MonSelected:
 	call ScrollingMenu
 	push af
 	call ExitMenu
+if DEF(ZH)
+	call ApplyTilemap ; with the attributes
+endc
 	pop af
 	pop af
 	ld [wMenuScrollPosition], a
@@ -2176,7 +2185,11 @@ endc
 	ld a, [wMenuSelection]
 	rst AddNTimes
 	call SwapHLDE
+if DEF(ZH)
+	ld bc, -3
+else
 	ld bc, SCREEN_WIDTH - 3
+endc
 	add hl, bc
 	ld a, '×'
 	ld [hli], a

@@ -76,6 +76,7 @@ engine/menus/intro_menu.asm	Player <PLAYER>@	主角@
 engine/menus/menu_2.asm	 Pts@	点@	
 engine/menus/menu_2.asm	Money@	金钱@	
 engine/menus/menu_2.asm	Coin@	代币@	
+engine/games/card_flip.asm	Coin@	代币@	
 engine/menus/menu_2.asm	Caught@	捉到@	
 engine/menus/menu_2.asm	Balls:@	球:@	
 engine/menus/menu_2.asm	None@	无@	
@@ -300,7 +301,7 @@ data/mon_menu.asm	Cancel	取消
 data/mon_menu.asm	Mail	邮件	
 data/mon_menu.asm	Error!	错误！	
 engine/pokemon/mon_menu.asm	No held item@	没有携带道具@	
-engine/pokemon/mon_menu.asm	Give@	给予@	
+engine/pokemon/mon_menu.asm	Give@	携带@	
 engine/pokemon/mon_menu.asm	Take@	取下@	
 engine/pokemon/mon_menu.asm	Swap@	调换@	
 engine/pokemon/mon_menu.asm	Read@	阅读@	
@@ -457,7 +458,7 @@ engine/pokemon/move_mon.asm	Attack@	攻击@
 engine/pokemon/move_mon.asm	Sp.Atk@	特攻@	
 engine/pokemon/move_mon.asm	Defense@	防御@	
 engine/pokemon/move_mon.asm	Sp.Def@	特防@	
-engine/events/halloffame.asm	New Hall of Famer!@	登上名人堂！@	
+engine/events/halloffame.asm	New Hall of Famer!@	    登上名人堂！@	
 engine/events/halloffame.asm	Play Time@	游戏时间@	
 engine/link/link.asm	Waiting…!@	等待中……@	
 maps/BattleTower1F.asm	Battle@	对战@	
@@ -584,7 +585,7 @@ engine/battle/core.asm	Total  Win Lose Draw@	总计     胜   负   平@
 engine/battle/menu.asm	Ball×  @	球  ×  @	
 engine/battle/menu.asm	Bait@	诱饵@	
 engine/battle/menu.asm	Rock@	石头@	
-engine/events/halloffame.asm	    HOF Master!@	名人堂大师！@	
+engine/events/halloffame.asm	    HOF Master!@	    名人堂大师！@	
 engine/events/halloffame.asm	    -Time Famer@	    次登上名人堂@	
 engine/events/diploma.asm	Player@	玩家@	
 engine/events/diploma.asm	This certifies<NEXT>	你已经完成了<NEXT>	
@@ -678,9 +679,9 @@ data/credits_strings.asm	  US Version Staff@	     美版制作人员@
 data/credits_strings.asm	  US Coordination@	       美版协调@	
 data/credits_strings.asm	  Text Translation@	       文本翻译@	
 data/credits_strings.asm	    PAAD Testing@	      PAAD测试@	
-data/credits_strings.asm	 Special Production	       特别制作	
-data/credits_strings.asm	      Planning	        企划	
-data/credits_strings.asm	 & Development Dept.@	        开发部@	
+data/credits_strings.asm	 Special Production	      特别制作企划	
+data/credits_strings.asm	      Planning	       开发部	
+data/credits_strings.asm	 & Development Dept.@	@	
 data/credits_strings.asm	        End@	         完@	
 maps/VermilionCity.asm	◀ S.S.Aqua<LINE>▼ Seagallop Ferry<DONE>	◀ 水流号<LINE>▼ 海鸥号渡轮<DONE>	
 engine/menus/menu_2.asm	potion	剂	长药名在商店列表里省掉的末字

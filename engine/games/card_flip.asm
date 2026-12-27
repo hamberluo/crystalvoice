@@ -431,9 +431,11 @@ CardFlip_UpdateCoinBalanceDisplay:
 	; fallthrough
 
 CardFlip_PrintCoinBalance:
+if !DEF(ZH) ; no room for a box: the texts have one line
 	hlcoord 8, 15
 	lb bc, 1, 10
 	call Textbox
+endc
 	hlcoord 9, 16
 	ld de, .CoinStr
 	rst PlaceString

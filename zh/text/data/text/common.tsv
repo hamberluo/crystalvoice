@@ -358,7 +358,7 @@ data/text/common.asm:MailPackFullText#1	b0c1ded58b	The Bag is full.	包包已经
 data/text/common.asm:MailMessageLostText#1	f79ddc3dbf	The Mail's message{BR}will be lost. OK?	邮件的内容会消失。可以吗？	
 data/text/common.asm:MailAlreadyHoldingItemText#1	b865bca3ac	It's already hold-{BR}ing an item.	它已经带着道具了。	
 data/text/common.asm:MailEggText#1	2bca69ed29	An Egg can't hold{BR}any Mail.	蛋不能带邮件。	
-data/text/common.asm:MailMovedFromBoxText#1	fa88b9a00e	The Mail was moved{BR}from the Mailbox.	从邮箱里取出了邮件。	
+data/text/common.asm:MailMovedFromBoxText#1	fa88b9a00e	The Mail was moved{BR}from the Mailbox.	从信箱里取出了邮件。	
 data/text/common.asm:_ReceivedGiftMonText#1	5c90a530ab	{PLAYER} received{BR}{RAM:wMonOrItemNameBuffer}!	{PLAYER}得到了{RAM:wMonOrItemNameBuffer}！	
 data/text/common.asm:_EggSentToPCText#1	2302a73ae8	The Egg was sent{BR}to {RAM:wStringBuffer1}.	蛋被送到了{RAM:wStringBuffer1}。	
 data/text/common.asm:_PCGottaHavePokemonText#1	d90ed430d7	You gotta have{BR}#mon to call!	要有宝可梦才能打电话！	
@@ -432,7 +432,7 @@ data/text/common.asm:_MailLoseMessageText#1	7b692dffe9	The Mail will lose{BR}its
 data/text/common.asm:_MailDetachedText#1	ca3c87827c	Mail detached from{BR}{RAM:wStringBuffer1}.	从{RAM:wStringBuffer1}那里取下了邮件。	
 data/text/common.asm:_MailNoSpaceText#1	ea1e0d31e4	There's no space{BR}for removing Mail.	没有地方放取下的邮件。	
 data/text/common.asm:_MailAskSendToPCText#1	0a28d7d0e7	Send the removed{BR}Mail to your PC?	要把取下的邮件送到电脑里吗？	
-data/text/common.asm:_MailboxFullText#1	5d0c121c0d	Your PC's Mailbox{BR}is full.	电脑里的邮箱满了。	
+data/text/common.asm:_MailboxFullText#1	5d0c121c0d	Your PC's Mailbox{BR}is full.	电脑里的信箱满了。	
 data/text/common.asm:_MailSentToPCText#1	08cfc63799	The Mail was sent{BR}to your PC.	邮件被送到了电脑里。	
 data/text/common.asm:_PokemonNotEnoughHPText#1	9fb820efb2	Not enough HP!	HP不够！	
 data/text/common.asm:_MayRegisterItemText#1	e7b4144273	An item in your{BR}Bag may be{PARA}registered for use{BR}on Select Button.	包包里的道具可以登录在Select键上，方便使用。	

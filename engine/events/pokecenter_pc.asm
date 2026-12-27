@@ -231,7 +231,11 @@ _PlayersPC:
 PlayersPCMenuData:
 	db %01000000
 	db  0,  0 ; top left corner coords (y, x)
+if DEF(ZH)
+	db 13, 15 ; as far as it is drawn, so that it can be put away
+else
 	db 12, 15 ; bottom right corner coords (y, x)
+endc
 	dw .PlayersPCMenuData2
 	db 1 ; default selected option
 
@@ -526,6 +530,9 @@ PlayerDepositItemMenu:
 .NoRoomText:
 	text_farend _PlayersPCNoRoomDepositText
 PlayerMailBoxMenu:
+if DEF(ZH)
+	farcall ZhPutMenuAway
+endc
 	farcall _PlayerMailBoxMenu
 	xor a
 	ret
