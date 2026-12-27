@@ -11,7 +11,7 @@ maps/PokeCenter2F.asm:Text_LinkTimedOut#1	39f96af6d7	The link has been{BR}closed
 maps/PokeCenter2F.asm:Text_PleaseComeAgain#1	552a483741	Please come again.	欢迎再次光临。	
 maps/PokeCenter2F.asm:Text_PleaseComeIn#1	299a9d44ba	Please come in.	请进。	
 maps/PokeCenter2F.asm:Text_CantLinkToThePast#1	f08cee96b7	You can't link to{BR}the past here.	在这里无法与过去连线。	
-maps/PokeCenter2F.asm:Text_OldVersionDetected#1	3298a0dc03	You are connected{BR}to an old{PARA}version of{BR}Polished Crystal.	对方使用的是旧版本的抛光水晶。	
+maps/PokeCenter2F.asm:Text_OldVersionDetected#1	3298a0dc03	You are connected{BR}to an old{PARA}version of{BR}Polished Crystal.	对方使用的是旧版本的水晶之声。	
 maps/PokeCenter2F.asm:Text_WrongGameID#1	5f8f2929ed	Your game is not{BR}compatible with{CONT}the other game.	你的游戏与对方的游戏无法连线。	
 maps/PokeCenter2F.asm:Text_WrongVersion#1	520a336e72	Your game versions{BR}do not match.{PARA}In order to play{BR}Link Colosseum,{PARA}your game versions{BR}must match.	双方的游戏版本不一致。{PARA}要使用连线对战场，{PARA}双方的游戏版本必须相同。	
 maps/PokeCenter2F.asm:Text_WrongMinVersion#1	12efce785e	Your game does not{BR}meet the minimum{CONT}version{PARA}requirement for{BR}the other game.	你的游戏版本，低于对方游戏要求的最低版本。	

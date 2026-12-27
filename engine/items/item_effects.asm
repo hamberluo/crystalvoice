@@ -1620,6 +1620,7 @@ WingCase_MonSelected:
 	push af
 	call ExitMenu
 if DEF(ZH)
+	call ZhClearItemText
 	call ApplyTilemap ; with the attributes
 endc
 	pop af
@@ -1645,9 +1646,6 @@ endc
 	ld a, [hld]
 	or [hl]
 	jr nz, .have_wings
-if DEF(ZH)
-	call ZhClearItemText
-endc
 	hlcoord 1, 16
 	ld de, .YouDontHaveAny
 	rst PlaceString
@@ -1670,9 +1668,6 @@ endc
 
 	push bc
 	; This doubles as a "blank previous text".
-if DEF(ZH)
-	call ZhClearItemText
-endc
 	hlcoord 1, 16
 	ld de, .UseHowManyText
 	rst PlaceString
@@ -1898,6 +1893,7 @@ CandyJar_MonSelected:
 	push af
 	call ExitMenu
 if DEF(ZH)
+	call ZhClearItemText
 	call ApplyTilemap ; with the attributes
 endc
 	pop af
@@ -1922,9 +1918,6 @@ endc
 	ld a, [hl]
 	and a
 	jr nz, .have_candy
-if DEF(ZH)
-	call ZhClearItemText
-endc
 	hlcoord 1, 16
 	ld de, .YouDontHaveAny
 	rst PlaceString
@@ -1943,9 +1936,6 @@ endc
 
 	push bc
 	; This doubles as a "blank previous text".
-if DEF(ZH)
-	call ZhClearItemText
-endc
 	hlcoord 1, 16
 	ld de, .UseHowManyText
 	rst PlaceString

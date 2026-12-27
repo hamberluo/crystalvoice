@@ -2277,6 +2277,16 @@ Pokedex_PrintAbilityWithDescription:
 	farcall PrintAbility
 	pop bc
 if DEF(ZH)
+	push bc
+	ldh a, [hPokedexStatsCurAbil]
+	add '1' ; 0/1/2 -> 1/2/H
+	cp '3'
+	jr nz, .got_number
+	ld a, 'H'
+	farcall ZhLetterTile
+.got_number
+	ldcoord_a 4, DEX_ABILITY_Y
+	pop bc
 	farcall ZhDex_UseBank1
 endc
 	ld a, [wTextboxFlags]

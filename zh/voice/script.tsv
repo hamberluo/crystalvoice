@@ -2237,7 +2237,7 @@ data/text/common.asm:_FoundAnEggText#1	4	grandpa	surprised, excited	不知道是
 data/text/common.asm:_TakeGoodCareOfEggText#1	1	grandpa	warm, caring	好好照顾它吧。
 data/text/common.asm:_IllKeepItThanksText#1	1	grandpa	calm, content	那么，我就留下它了。谢谢！
 data/text/common.asm:_NoRoomForEggText#1	1	grandpa	gentle, regretful	你的队伍和盒子都满了。以后再来吧。
-data/text/common.asm:_NameRaterHelloText#1	1	uncle_mild	cheerful, polite	你好，你好！我是取名鉴定师。
+data/text/common.asm:_NameRaterHelloText#1	1	uncle_mild	cheerful, polite	你好！我是取名鉴定师。
 data/text/common.asm:_NameRaterHelloText#1	2	uncle_mild	cheerful, polite	专门鉴定宝可梦的名字。
 data/text/common.asm:_NameRaterHelloText#1	3	uncle_mild	cheerful, polite	要我帮你鉴定名字吗？
 data/text/common.asm:_NameRaterWhichMonText#1	1	uncle_mild	polite, asking	要我鉴定哪只宝可梦的昵称？
@@ -6741,9 +6741,9 @@ maps/MrFujisHouse.asm:MrFujisHouseSuperNerdText#1	1	nerd	polite, informative	富
 maps/MrFujisHouse.asm:MrFujisHouseSuperNerdText#1	2	nerd	polite, informative	他可能在灵魂之家。
 maps/MrFujisHouse.asm:MrFujisHouseLassText#1	1	girl	sad, indignant	有些狠心的人，说不管就不管自己的宝可梦了。
 maps/MrFujisHouse.asm:MrFujisHouseLassText#1	2	girl	warm, admiring	爷爷会收留那些无家可归的可怜宝可梦，照顾它们。
-maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	1	uncle_mild	warm, welcoming	你好，你好！你就是那位训练家吧。
+maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	1	uncle_mild	warm, welcoming	你好！你就是那位训练家吧。
 maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	2	uncle_mild	warm, welcoming	空木博士说过你会来。
-maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	1	uncle_mild	earnest	想请空木博士调查的，就是这个。
+maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	1	uncle_mild	earnest	我想请空木博士调查的，是这个。
 maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	1	uncle_mild	friendly, explaining	我认识一对开宝可梦培育屋的夫妇。
 maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	2	uncle_mild	friendly, explaining	这颗蛋就是他们给我的。
 maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	3	uncle_mild	friendly, explaining	我觉得很有意思，就给空木博士发了邮件。

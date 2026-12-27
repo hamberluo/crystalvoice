@@ -1,6 +1,6 @@
 key	en_hash	en	zh	note
-maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	d9af739cf0	Hello, hello! You{BR}must be {PLAYER}.{PARA}Prof.Elm said that{BR}you would visit.	你好，你好！你就是{PLAYER}吧。{PARA}空木博士说过你会来。	
-maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	ee2f84170d	This is what I{BR}want Prof.Elm to{CONT}examine.	想请空木博士调查的，就是这个。	
+maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	d9af739cf0	Hello, hello! You{BR}must be {PLAYER}.{PARA}Prof.Elm said that{BR}you would visit.	你好！你就是{PLAYER}吧。{PARA}空木博士说过你会来。	
+maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	ee2f84170d	This is what I{BR}want Prof.Elm to{CONT}examine.	我想请空木博士调查的，是这个。	
 maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	2497335424	I know a couple{BR}who run a #mon{CONT}Day-Care service.{PARA}They gave me that{BR}Egg.{PARA}I was intrigued,{BR}so I sent mail to{CONT}Prof.Elm.{PARA}For #mon evolu-{BR}tion, Prof.Elm is{CONT}the authority.	我认识一对开宝可梦培育屋的夫妇。{PARA}这颗蛋就是他们给我的。{PARA}我觉得很有意思，就给空木博士发了邮件。{PARA}说到宝可梦的进化，空木博士可是权威啊。	
 maps/MrPokemonsHouse.asm:MrPokemonIntroText4#1	d5730e323a	Even Prof.Oak here{BR}recognizes that.	就连这位大木博士也这么认为。	
 maps/MrPokemonsHouse.asm:MrPokemonIntroText5#1	4fcfa05d91	If my assumption{BR}is correct, Prof.{CONT}Elm will know it.	要是我猜得没错，空木博士一定会明白的。	

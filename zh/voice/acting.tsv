@@ -3854,7 +3854,7 @@ maps/MoveManiacsHouse.asm:MoveReminderWhichMonText#1	1	delighted
 maps/MrFujisHouse.asm:MrFujisHouseLassText#1	1	sad, indignant	
 maps/MrFujisHouse.asm:MrFujisHouseLassText#1	2	warm, admiring	
 maps/MrFujisHouse.asm:MrFujisHouseSuperNerdText#1	1	polite, informative	
-maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	1	warm, welcoming	你好，你好！你就是那位训练家吧。
+maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	1	warm, welcoming	你好！你就是那位训练家吧。
 maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	1	earnest	
 maps/MrPokemonsHouse.asm:MrPokemonIntroText3#1	1	friendly, explaining	
 maps/MrPokemonsHouse.asm:MrPokemonIntroText4#1	1	pleased	

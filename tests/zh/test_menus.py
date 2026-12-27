@@ -563,6 +563,22 @@ def test_candy_jar_and_wing_case(journal, case, amounts, first, last, does):
         assert_text(r, 8, 8, last, 6)
 
 
+def test_hm_numbers(journal):
+    r = journal.r
+    journal.give(CYNDAQUIL)
+    r.write("wTMsHMs", [0] * 9 + [0xF8, 1])
+    r.press("start")
+    r.wait(60)
+    r.press("down", next(row for row in range(7) if same(r, 12, 2 + 2 * row, "包包", 7)))
+    r.press("a")
+    r.wait(90)
+    for _ in range(3):
+        r.press("right")
+        r.wait(60)
+    for row in range(2, 11, 2):
+        assert_text(r, 7, row, f"H{row // 2}", 2)
+
+
 def test_changing_the_box(journal):
     """The menu covers the first line of the question from the ninth tile on."""
     r = journal.r

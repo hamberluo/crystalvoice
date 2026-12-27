@@ -416,7 +416,7 @@ PopulateDecoCategoryMenu:
 .ScrollingMenuHeader:
 	db MENU_BACKUP_TILES ; flags
 if DEF(ZH)
-	menu_coords 1, 1, SCREEN_WIDTH - 2, 10
+	menu_coords 1, 1, SCREEN_WIDTH - 2, 8
 else
 	menu_coords 1, 1, SCREEN_WIDTH - 2, SCREEN_HEIGHT - 2
 endc
@@ -426,7 +426,7 @@ endc
 .ScrollingMenuData:
 	db SCROLLINGMENU_DISPLAY_ARROWS ; flags
 if DEF(ZH)
-	db 5, 0 ; rows, columns: what the pool can hold
+	db 4, 0 ; rows, columns: what the pool can hold, with the row that scrolls away
 else
 	db 8, 0 ; rows, columns
 endc

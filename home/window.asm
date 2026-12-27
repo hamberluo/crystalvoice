@@ -21,7 +21,7 @@ RefreshScreenFast::
 
 CloseText::
 if DEF(ZH)
-	call ZhStopVoice
+	call ZhFinishVoice
 endc
 	ldh a, [hOAMUpdate]
 	push af

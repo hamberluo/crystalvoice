@@ -51,6 +51,10 @@ endc
 	add hl, de
 	ld a, [hl]
 if DEF(ZH)
+	cp 'H'
+	jr nz, .digit
+	farcall ZhLetterTile
+.digit
 	hlcoord 18, 14
 else
 	hlcoord 18, 13
@@ -145,7 +149,11 @@ INCLUDE "gfx/stats/blue_hp_bars.pal"
 	db "HP@"
 
 .AbilityTiles:
+if DEF(ZH)
+	db 'H', '1', '2', 'H' ; a character may have the tile of <BOLDH>
+else
 	db '<BOLDH>', '1', '2', '<BOLDH>'
+endc
 
 SummaryScreen_ColorNatures:
 	ld c, STAT_ATK

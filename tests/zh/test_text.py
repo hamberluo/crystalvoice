@@ -108,6 +108,7 @@ def test_each_mistake_is_found(tree, row, zh, problem):
      "听说有人觉得，只要放电，{BR}就能击落飞行属性宝可梦的{CONT}翅膀……"),
     ("一二三四五六七八九十甲，乙", None),  # the comma may not start a line
     ("你应该去那些地方试试自己的身手。", "你应该去那些地方试试{BR}自己的身手。"),  # nor may a particle
+    ("性格会让一项能力提高10%。", "性格会让一项能力提高{BR}10%。"),  # nor a percent sign
     ("你好。{PARA}你好。", "你好。{PARA}你好。"),
     ("你好。{BR}你好。", "你好。{BR}你好。"),
     ("{PLAYER}得到了{RAM:wStringBuffer1}！", "{PLAYER}得到了{BR}{RAM:wStringBuffer1}！"),

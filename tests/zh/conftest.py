@@ -31,7 +31,7 @@ def rom_en():
 
 @pytest.fixture(scope="session")
 def rom_zh():
-    return rom("polishedcrystal-zh-3.3.0.gbc")
+    return rom("crystalvoice-3.3.0.gbc")
 
 
 def picking(r):

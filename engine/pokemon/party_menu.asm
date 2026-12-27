@@ -628,8 +628,7 @@ endc
 	call IndirectHL
 
 if DEF(ZH)
-	ld a, CGB_PARTY_MENU
-	call GetCGBLayout
+	farcall LoadPartyMenuPalettes ; the attributes go with the text, or it shows from the wrong bank
 else
 	call PlacePartyMonLevel
 	call PlacePartyMonGender
@@ -1670,6 +1669,9 @@ PlacePartyMenuText:
 	rst PlaceString
 	pop af
 	ld [wOptions1], a
+if DEF(ZH)
+	call ApplyTilemap
+endc
 	ret
 
 PartyMenuStrings:

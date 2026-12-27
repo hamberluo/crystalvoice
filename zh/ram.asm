@@ -36,7 +36,7 @@ wZhSummaryRow:: ds SCREEN_WIDTH ; the row below the screen, which SCY brings int
 ; See zh/voice.asm. Up to wOptions3, so that a new game does not clear it.
 SECTION "Zh Sound", WRAM0[$cff0 - 5]
 
-wZhVoice:: db ; whether a voice is playing
+wZhVoice:: db ; 1 while a voice is playing, 2 while it fades out
 wZhGameVolume:: db ; the game's own volume on its way back after a voice, or 0
 wZhMusic:: db ; the song ZhUpdateMusic saw last
 wZhMusicOn:: db ; whether a pack plays it, and the game must not

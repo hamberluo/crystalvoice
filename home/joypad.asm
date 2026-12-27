@@ -268,7 +268,11 @@ CheckIfAOrBPressed::
 	ldh a, [hJoyLast]
 _Autoscroll:
 	and PAD_A | PAD_B
+if DEF(ZH)
+	jr nz, .pressed
+else
 	ret nz
+endc
 
 	ld a, [wOptions1]
 	and AUTOSCROLL_MASK
@@ -307,6 +311,13 @@ endc
 	bit B_PAD_B, [hl]
 	ret
 
+if DEF(ZH)
+.pressed
+	call ZhStopVoice
+	or TRUE
+	ret
+endc
+
 Script_waitbutton::
 WaitButton::
 	ldh a, [hOAMUpdate]
@@ -323,6 +334,14 @@ JoyTextDelay_AllowRepeat::
 	call GetJoypad
 	jr _JoyTextDelay
 JoyTextDelay::
+if DEF(ZH)
+	call .read
+	ldh a, [hJoyLast]
+	and PAD_A | PAD_B
+	ret z
+	jmp ZhStopVoice
+.read
+endc
 	call GetJoypad
 	ldh a, [hInMenu]
 	and a
@@ -351,6 +370,33 @@ _JoyTextDelay_ok:
 	ld a, 5
 	ld [wTextDelayFrames], a
 	ret
+
+if DEF(ZH)
+ZhFinishVoice::
+; Only a button cuts a voice. A script that goes on by itself lets it finish.
+	ld a, [wZhVoice]
+	rra
+	jr nc, .done
+	call DelayFrame
+	call JoyTextDelay
+	jr ZhFinishVoice
+.done
+	xor a
+	ld [wZhFlow], a
+	ret
+
+ZhStopVoice::
+	xor a
+	ld [wZhFlow], a
+	ld a, [wZhVoice]
+	rra
+	ret nc
+	push hl
+	push de
+	push bc
+	farcall _ZhStopVoice
+	jmp PopBCDEHL
+endc
 
 WaitPressAorB_BlinkCursor::
 	ldh a, [hMapObjectIndexBuffer]

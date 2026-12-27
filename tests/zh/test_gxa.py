@@ -10,7 +10,7 @@ import voice_pack
 from conftest import DATA, ROOT
 from gbrun import Runner
 from oracle import DONE, assert_text, encode
-from talk import END, Talk, command
+from talk import CLOSETEXT, END, OPENTEXT, WRITETEXT, Talk, command
 from test_menus import main_menu
 
 GAMEVOL, MUSIC_TRACK, MUSIC_STATE, VOICE_TRACK, VOICE_STATE = 0x0A, 0x10, 0x18, 0x20, 0x28
@@ -129,6 +129,37 @@ def test_a_sentence_waits_for_the_voice_in_fast_forward(packed):
     t.r.wait(400)
     t.r.speed(1)
     assert_text(t.r, 1, 14, "再见。")
+
+
+def two_texts(t, track):
+    """The nurse's way: a text, another one and the end, with nothing that waits for a button."""
+    t.prepare("", 3)
+    t.r.write_at(0xFF, 0x4100, cue(track) + encode("你好") + bytes([DONE]))
+    t.script(OPENTEXT, WRITETEXT, "TEXT", WRITETEXT, "TEXT", CLOSETEXT, END)
+    t.r.press("a")
+
+
+def test_a_script_lets_the_voice_finish(packed):
+    t = Talk(packed("voice"))
+    two_texts(t, SHORT)
+    spoken = 0
+    for _ in range(300):
+        t.r.wait(1)
+        spoken += t.r.gxa(VOICE_STATE) & PLAYING
+    assert 100 < spoken < 130, "both, one second each"
+    assert not t.r.read("wScriptRunning")[0]
+
+
+def test_a_button_cuts_the_voice_a_script_waits_for(packed):
+    t = Talk(packed("voice"))
+    two_texts(t, LONG)
+    t.r.wait(100)
+    for _ in range(2):
+        assert t.r.gxa(VOICE_STATE) & PLAYING
+        t.r.press("a")
+        t.r.wait(40)
+    assert not t.r.gxa(VOICE_STATE) & PLAYING
+    assert not t.r.read("wScriptRunning")[0]
 
 
 def test_closing_the_text_stops_the_voice(packed):

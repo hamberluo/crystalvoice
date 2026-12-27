@@ -216,7 +216,14 @@ endc
 	push af
 	sub NUM_TMS
 	ld [wTempTMHM], a
+if DEF(ZH)
+	push hl
+	ld a, 'H' ; a character may have the tile of <BOLDH>
+	farcall ZhLetterTile
+	pop hl
+else
 	ld a, '<BOLDH>'
+endc
 	ld [hli], a
 	ld de, wTextDecimalByte
 	lb bc, PRINTNUM_LEFTALIGN | 1, 2

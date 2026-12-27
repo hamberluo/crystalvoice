@@ -411,7 +411,7 @@ engine/menus/trainer_card.asm	Battle Pts<NEXT>	对战点数<NEXT>
 engine/menus/trainer_card.asm	          Badges@	             徽章@	
 data/phone/non_trainer_names.asm	Mom:@	妈妈@	
 data/phone/non_trainer_names.asm	Bill: #maniac@	正辉    怪兽狂@	
-data/phone/non_trainer_names.asm	Prof.Elm: #mon Prof.@	空木博士 宝可梦博士@	
+data/phone/non_trainer_names.asm	Prof.Elm: #mon Prof.@	空木博士@	
 data/phone/non_trainer_names.asm	Miracle Cycle:@	自行车店@	no official name found
 data/phone/non_trainer_names.asm	Lyra: <PK><MN> Trainer@	琴音    宝可梦训练家@	
 data/phone/non_trainer_names.asm	Buena: Disc Jockey@	葵妍    电台主持人@	
@@ -592,7 +592,7 @@ engine/events/diploma.asm	This certifies<NEXT>	你已经完成了<NEXT>
 engine/events/diploma.asm	National #dex.<NEXT>	全国图鉴！<NEXT>	
 engine/events/diploma.asm	Congratulations!@	恭喜恭喜！@	
 engine/events/diploma.asm	Play Time@	游戏时间@	
-engine/events/diploma.asm	Polished Crystal@	抛光水晶@	
+engine/events/diploma.asm	Polished Crystal@	水晶之声@	
 engine/link/link.asm	Please wait!@	请稍候……@	
 engine/link/link.asm	Cancel@	取消@	
 engine/link/link.asm	Summary   Trade@	能力      交换@	

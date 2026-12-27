@@ -1,6 +1,6 @@
 ClearSpeechBox::
 if DEF(ZH)
-	call ZhStopVoice
+	call ZhFinishVoice
 	; the first line's characters start a row higher
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
@@ -59,6 +59,9 @@ BlackOutScreen::
 
 SpeechTextbox::
 ; Standard textbox.
+if DEF(ZH)
+	call ZhFinishVoice
+endc
 	hlcoord TEXTBOX_X, TEXTBOX_Y
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 Textbox::
@@ -253,14 +256,6 @@ ZhPlaceChar:
 	farcall _ZhVoice
 	pop de
 	jr NextChar
-
-ZhStopVoice::
-	xor a
-	ld [wZhFlow], a
-	ld a, [wZhVoice]
-	and a
-	ret z
-	farjp _ZhStopVoice
 endc
 
 SpaceChar::

@@ -10,7 +10,7 @@ from conftest import ROOT
 from look import faults
 from talk import CLOSETEXT, END, OPENTEXT, Talk, command
 
-ZH, EN = (ROOT / f"polishedcrystal-{v}3.3.0.gbc" for v in ("zh-", ""))
+ZH, EN = (ROOT / f"{name}-3.3.0.gbc" for name in ("crystalvoice", "polishedcrystal"))
 
 
 def script_menus():

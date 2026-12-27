@@ -91,19 +91,33 @@ INCLUDE "gfx/splash/bsod.pal"
 
 BSODMessage:
 	text  "      #mon"
+if DEF(ZH)
+	next1 "  Crystal Voice"
+else
 	next1 " Polished Crystal"
+endc
 	next  "       ERROR"
 	next1 "------------------"
 	next  "Please report this"
+if DEF(ZH)
+	next1 "crash on GitHub:"
+	next1 "hamberluo/"
+	next1 "crystalvoice"
+else
 	next1 "crash to the deve-"
 	next1 "loper, Rangi42, at"
 	next1 "tinyurl.com/pkpc3."
+endc
 	next  "Error:"
 	done
 
 VBABSODMessage:
 	text  "      #mon"
+if DEF(ZH)
+	next1 "  Crystal Voice"
+else
 	next1 " Polished Crystal"
+endc
 	next  "       ERROR"
 	next1 "------------------"
 	next  "Please use a more"

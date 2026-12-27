@@ -502,14 +502,10 @@ Pokedex_RefreshOAM:
 	cp DEXDISP_STATS
 	jr nz, .not_stats
 
+if !DEF(ZH)
 	; Ability display
-if DEF(ZH)
-	lb bc, 36, 100
-	lb de, 1, 15
-else
 	lb bc, 76, 100
 	lb de, 1, 15
-endc
 	lb hl, 0, '<BOLDH>'
 
 	ldh a, [hPokedexStatsCurAbil]
@@ -519,14 +515,16 @@ endc
 	ld l, a
 .got_ability
 	call Pokedex_WriteOAM
+endc
 
 	; (A) button for ability display
 if DEF(ZH)
-	ld b, 48
+	lb bc, 48, 100
+	lb de, 2, 16
 else
 	ld b, 92
-endc
 	ld d, 2
+endc
 	lb hl, OAM_BANK1 | 1, $3d
 	jr Pokedex_WriteOAM
 

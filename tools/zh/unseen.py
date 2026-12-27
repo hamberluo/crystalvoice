@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-ROM = ROOT / "polishedcrystal-zh-3.3.0.gbc"
+ROM = ROOT / "crystalvoice-3.3.0.gbc"
 sys.path[:0] = [str(ROOT / "tools/zh"), str(ROOT / "tools/zh/runner"), str(ROOT / "tests/zh")]
 
 

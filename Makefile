@@ -78,7 +78,7 @@ endif
 endif
 # Run by the zh target inside build/zh
 ifeq ($(filter zh-rom,$(MAKECMDGOALS)),zh-rom)
-MODIFIERS := $(MODIFIERS)-zh
+NAME := crystalvoice
 RGBASMFLAGS += -DZH -DZH_VERSION=$(ZH_VERSION)
 LAYOUT := zh/layout.link
 BANKS := 256
@@ -131,7 +131,7 @@ zh-rom: crystal
 zh:
 	.venv/bin/python tools/zh/overlay.py --out build/zh
 	$(MAKE) -C build/zh zh-rom YEAR=$(YEAR)
-	cp $(foreach ext,gbc sym map,build/zh/$(NAME)-zh-$(VERSION).$(ext)) .
+	cp $(foreach ext,gbc sym map,build/zh/crystalvoice-$(VERSION).$(ext)) .
 
 tools:
 	$(MAKE) -C tools/

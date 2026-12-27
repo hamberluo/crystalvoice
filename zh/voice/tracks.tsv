@@ -12167,3 +12167,6 @@ track	key	page	line
 13165	maps/ViridianCity.asm:ViridianCityCoffeeGrampsQuestionText#1	3	b8da30e00b
 13166	maps/WarmBeach.asm:WarmBeachCooltrainerfText#1	2	321934d8a9
 13167	data/phone/text/buena.asm:BuenaPhoneStressedFromWorkText#1	5	e99887b753
+13168	data/text/common.asm:_NameRaterHelloText#1	1	6b0bb5bacb
+13169	maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	1	a8eb40a49c
+13170	maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	1	1438f835bf

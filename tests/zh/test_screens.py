@@ -315,6 +315,16 @@ def potion():
     return names.index("POTION")
 
 
+def test_summary_hidden_ability(talk):
+    r = talk.r
+    talk.give(CYNDAQUIL, 12)
+    r.write("wPartyMon1Personality", [r.read("wPartyMon1Personality")[0] | 0x60])
+    open_summary(r)
+    next_page(r)
+    assert_line(r, 1, 108, "引火", 12)
+    assert_line(r, 18, 108, "H", 1)
+
+
 def test_summary(talk):
     r = talk.r
     talk.give(CYNDAQUIL, 12)
@@ -603,9 +613,10 @@ def test_pokedex_other_pages(talk):
     dex_line(r, 4, 2, "菊草叶", 9)
     for col, row, label in ((1, 7, "攻击"), (1, 9, "防御"), (11, 5, "特攻"), (11, 7, "特防"), (11, 9, "速度"), (1, 11, "特性")):
         dex_line(r, col, row, label, 3)
-    dex_line(r, 8, 11, "茂盛", 11)
-    dex_press(r, "a", "a", "a")
-    dex_line(r, 8, 11, "茂盛", 11)
+    for number, name in (("1", "茂盛"), ("2", "自然回复"), ("H", "叶子防守"), ("1", "茂盛")):
+        dex_line(r, 8, 11, name, 11)
+        dex_line(r, 1, 11, "特性" + number, 4)
+        dex_press(r, "a")
     dex_press(r, "right")
     dex_line(r, 4, 2, "菊草叶", 9)
     assert r.read("wZhPoolFail")[0] == 0
@@ -766,7 +777,7 @@ def test_pokegear(talk):
     for i, line in enumerate(("妈妈", "自行车店", "正辉", "空木博士")):
         assert_line(r, 2, 28 + 16 * i, line, 7)  # the arrow above reaches into the empty rows
     assert_text(r, 9, 8, "怪兽狂", 9)
-    assert_text(r, 9, 10, "宝可梦博士", 9)
+    assert_text(r, 9, 10, "", 9)  # his name says it
     dex_press(r, "down", "a")
     for i, line in enumerate(("打电话", "删除", "取消")):
         assert_text(r, 11, 6 + 2 * i, line, 7)
@@ -856,6 +867,23 @@ def call(talk, routine):
     talk.r.press("a")
 
 
+def test_the_question_stays_whole(talk):
+    """The party is drawn again under it: its tiles and attributes change together, or it shows from the wrong bank."""
+    r = talk.r
+    talk.give(CYNDAQUIL)
+    r.write("wWingAmounts", [9, 0] * 7)
+    call(talk, "WingCase")
+    for wait, button in ((150, "a"), (120, "a"), (60, "up"), (60, "a")):
+        r.wait(wait)
+        r.press(button)
+    r.wait(120)
+    r.hold("a")
+    for _ in range(80):
+        r.wait(1)
+        colors = r.image().convert("RGB").crop((8, 104, 152, 136)).getcolors()
+        assert all(max(c) - min(c) < 16 for _, c in colors)
+
+
 def test_fly_map(talk):
     r = talk.r
     r.write("wVisitedSpawns", [0xFF] * 4)
@@ -867,7 +895,7 @@ def test_fly_map(talk):
     assert_line(r, 6, 4, "吉花市", 11)
 
 
-@pytest.mark.parametrize("caller, name, job", [(4, "空木博士", "宝可梦博士"), (15, "五郎", "短裤小子")])
+@pytest.mark.parametrize("caller, name, job", [(4, "空木博士", ""), (15, "五郎", "短裤小子")])
 def test_incoming_call(talk, caller, name, job):
     r = talk.r
     r.write("wCurCaller", [caller])
@@ -1026,7 +1054,7 @@ def test_print_the_diploma(talk):
     talk.special("PrintDiploma")
     until(r, lambda: r.printed().height == 288, tries=200)
     paper = r.printed()
-    for x, y, line in ((2, 5, "玩家"), (2, 8, "你已经完成了"), (2, 10, "全国图鉴！"), (2, 19, "抛光水晶"), (3, 33, "游戏时间")):
+    for x, y, line in ((2, 5, "玩家"), (2, 8, "你已经完成了"), (2, 10, "全国图鉴！"), (2, 19, "水晶之声"), (3, 33, "游戏时间")):
         cols = -(-len(line) * 3 // 2)
         ink = paper.crop((x * 8, y * 8 - 8, (x + cols) * 8, y * 8 + 8)).point(lambda v: 255 * (v < 100), "1")
         assert ImageChops.logical_xor(ink, render(line, cols)).getbbox() is None, line

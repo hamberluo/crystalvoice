@@ -45,7 +45,7 @@ CLOSED = re.compile(r"[。！？…”」』♪～~—♥!?.](\{\w+\})*$")  # a 
 BREAK_BYTES = {"BR": 0x57, "CONT": 0x58, "PARA": 0x59, "NEXT": 0x56, "NEXT1": 0x55}
 # Columns a marker can take. A string in RAM: a Pokemon's nickname has 10.
 COLUMNS = {"PLAYER": 7, "RIVAL": 7, "TRENDY": 11, "TARGET": 13, "USER": 13, "ENEMY": 18, "DAY": 5, "RAM": 10, "CALC": 3}
-NOT_FIRST, NOT_LAST = "，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『(¥"
+NOT_FIRST, NOT_LAST = "%，。！？、：；…—～·”’）》」』,.!?:)", "“‘（《「『(¥"
 # one page of two lines
 DESCRIPTIONS = ("data/abilities/descriptions.asm:", "data/items/descriptions.asm:", "data/moves/descriptions.asm:")
 # trainers' names that are also words, which `check` cannot tell apart

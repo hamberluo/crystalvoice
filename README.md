@@ -1,123 +1,46 @@
-# Pokémon Polished Crystal
+# 水晶之声 · Crystal Voice
 
-This is a custom Pokémon game based on [the Pokémon Crystal disassembly](https://github.com/pret/pokecrystal).
+**《宝可梦 水晶版》改版 [Polished Crystal](https://github.com/Rangi42/polishedcrystal) 3.3.0 的非官方中文配音版。**
 
-My goal is to create what the title says: an improved, polished version of Pokémon Crystal. It fixes bugs, takes into account the official game changes since 2001, and adds some new ideas of my own. Many features restore what was removed from R/B/Y, or original to HG/SS.
+> **English:** Crystal Voice is an unofficial Chinese translation and voice-over of [Polished Crystal](https://github.com/Rangi42/polishedcrystal) v3.3.0 by Rangi42 and its contributors. It is a fork, not the original and not a new game; it has its own name because the original project asks forks not to use the word "Polished". The credit stays with them: the story, maps, Pokémon and rules are theirs. It is not made, reviewed or supported by the Polished Crystal developers. Please report its problems [here](https://github.com/hamberluo/crystalvoice/issues), not to them.
 
-I've had vague plans to make a Pokémon game for years. I'm very impressed by the effort that's gone into disassembling Pokémon Crystal and making the code so well-organized. Thanks to making it open-source (and to the ROM hackers that inspired me), I'm finally making this game a reality.
+**为什么改了名字？** Polished Crystal 的作者希望改版不要用“Polished”这个词，以免和原版混淆。所以这个版本另取了名字，并注明来源；名字之外，游戏还是那个游戏。
 
-> There are many ways to create games but the way we work at Game Freak may be a little different from other companies. That is, we constantly change and tweak what we have come up with. To make a fun game even more fun and polish it up, we take what we have made and start thinking about it from scratch. And to make the game the most fun to play we make endless changes and tweaks no matter how long it takes. It may not be the best way, but I think these tweaks are important to make our games fun and better.
->
-> — Junichi Masuda, "[HIDDEN POWER of masuda No. 7](https://www.gamefreak.co.jp/blog/dir_english/?p=21)"
+游戏的剧情、地图、宝可梦、玩法和美术都来自 Polished Crystal，想玩英文原版或了解它的全部内容，请去[原项目](https://github.com/Rangi42/polishedcrystal)。
 
-## Download and Play
+## 这个版本改了什么
 
-**[Download the latest official release](https://github.com/Rangi42/polishedcrystal/releases/latest)**
+- **中文**：剧情、菜单、图鉴、招式和道具说明。宝可梦、招式等名称优先用官方简体译名，来源记在 [docs/zh/style.md](docs/zh/style.md)。HP、PP、Lv 和图片里的文字保留英文。
+- **中文配音**：剧情里说话的人都有声音，由 AI 合成。语音是单独的文件，不装也能玩。
+- **没改玩法**：数值、地图和剧情与 Polished Crystal 3.3.0 相同。
 
-For v3.3.0, download `polishedcrystal-3.3.0.gbc` or `polishedcrystal-faithful-3.3.0.gbc`. See the [FAQ](FAQ.md#which-file-do-i-need-to-play) for help choosing a file.
+版本号有两个：`3.3.0` 是所基于的 Polished Crystal 版本，`1.0.0` 是中文版自己的版本。
 
-**Upgrading to v3.3.0?** Even [v3.2.3](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3) saves need to be patched. Save near the stairs on the second floor of a Pokémon Center in your old game, back up your save, and use the [Polished Crystal Save Patcher](https://fellowship-of-the-roms.github.io/polished-save-patcher/) on a copy.
+## 怎么玩
 
-## What’s New in v3.3.0
+- 游戏是 4 MB 的 GBC ROM，各模拟器的测试结果见 [docs/zh/emulators.md](docs/zh/emulators.md)。
+- 听语音需要支持 GXA 语音包的模拟器：GoGBA 7.18.0 以上。
+- 存档格式与 Polished Crystal 3.3.0 相同。换版本前请先备份存档。
 
-Here are some highlights since [v3.2.3](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3) (December 12, 2025).
+## 自己编译
 
-- **A fourth player character**, Krys, based on the prototype design for Kris.
-- **New places to visit**, including a cable car from Route 3 to Mt. Moon Square and a zoo and aquarium in Fuchsia City.
-- **Daily weather changes** in parts of Johto and Kanto, and drifting cherry blossoms in Cherrygrove City and Cherrygrove Bay.
-- **Fossil revival in Johto** at the Ruins of Alph Research Center.
-- **New menu options** for nicknaming Pokémon and fishing again when nothing bites. Hidden Power’s type now appears on the summary screen and in battle.
+先按 [INSTALL.md](INSTALL.md) 装好 rgbds 等工具，把 [Fusion Pixel](https://github.com/TakWolf/fusion-pixel-font) 字体放在 `tools/zh/font.py` 写的位置，然后：
 
-See the [full changelog](CHANGELOG.md) for more additions, changes, and bug fixes. It contains spoilers.
+```
+python3 -m venv .venv && .venv/bin/pip install -r tools/zh/requirements.txt
+make zh
+```
 
-## Features
+得到 `crystalvoice-3.3.0.gbc`。直接运行 `make` 编出来的是未改动的英文原版 `polishedcrystal-3.3.0.gbc`。
 
-A full list of features is in [FEATURES.md](FEATURES.md). Some highlights:
+## 有问题找谁
 
-- **289 Pokémon species**, including some new evolutions, plus **56 cosmetic forms** (e.g., Magikarp patterns, Pikachu Fly/Surf, Arbok patterns, Unown Forms) and **46 variants** (Alolan, Galarian, Hisuian, etc.)—for a total of **391 unique Pokémon**.
-- **73 new moves** (72 on faithful builds), **75 TMs**, and **31 move tutors**.
-- Modern mechanics, such as the **Fairy type**, **Physical/Special split**, **Natures**, **Abilities**, and more.
-- **Unlimited TMs** and quality-of-life features like **Running Shoes** and continuous **Repel**.
-- **New/Revamped Maps**: Some from R/B/Y, some devamped from HG/SS, plus original locations.
-- **New Characters** including Lorelei and Agatha (R/B/Y), Lyra and the Team Rocket Executives (HG/SS), and others.
-- **More Post-Game Content**: Gym Leader rematches, a new event after battling Red, and more.
-- **Improved Level Curve** with steadily increasing challenges.
-- **Music and Graphics** devamped from newer generations.
+中文版的错字、误译、读音、花屏和死机，请提到[本仓库的 Issues](https://github.com/hamberluo/crystalvoice/issues)。**请不要去找 Polished Crystal 的作者**，除非英文原版也有同样的问题。
 
-## Discussion
+## 致谢
 
-If you have questions or comments, please check or post on any of these sites. (Read the [FAQ](FAQ.md) first if you have general questions!)
+感谢 Rangi42、vulcandth 和所有 Polished Crystal 的贡献者，以及 [pret/pokecrystal](https://github.com/pret/pokecrystal)。完整名单和中文版用到的字体、工具、资料见 [CREDITS.md](CREDITS.md)。
 
-- [Discord](https://discord.gg/ZK5pqK8)
-- [Skeetendo](https://hax.iimarckus.org/topic/6874/)
-- [PokéCommunity](http://www.pokecommunity.com/showthread.php?t=373172)
-- [Romhack.me](http://www.romhack.me/polishedcrystal/wall/)
-- [/r/PokemonROMHacks](https://www.reddit.com/r/PokemonROMhacks/comments/51kbcn/pok%C3%A9mon_polished_crystal_200/)
-- [Nuzlocke Forums](http://s7.zetaboards.com/Nuzlocke_Forum/topic/11003710/)
-- [Pokémon Hackers Online](http://www.pokemonhackersonline.com/showthread.php?t=15811)
+`FEATURES.md`、`FAQ.md`、`CHANGELOG.md` 和 `CONTRIBUTING.md` 是 Polished Crystal 的文档，原样保留。
 
-Additional resource:
-
-- [PolishedDex](https://www.polisheddex.app/) — An online companion for Polished Crystal. PolishedDex provides a searchable Pokédex, move list, item list, locations, abilities, special events, and a team builder. It also includes a FAQ and links to the official ROM releases, making it a convenient reference while playing.
-
-## Screenshots
-
-![title-screen](screenshots/title-screen.png)
-![which-photo](screenshots/which-photo.png)
-![running-shoes](screenshots/running-shoes.png)
-![town-map](screenshots/town-map.png)
-  
-![lyra](screenshots/lyra.png)
-![cherrygrove-city](screenshots/cherrygrove-city.png)
-![pokemon-center](screenshots/pokemon-center.png)
-![bag](screenshots/bag.png)
-  
-![oaks-aide](screenshots/oaks-aide.png)
-![move-tutor](screenshots/move-tutor.png)
-![moss-rock](screenshots/moss-rock.png)
-![rich-boy](screenshots/rich-boy.png)
-  
-![tm43](screenshots/tm43.png)
-![game-corner-prizes](screenshots/game-corner-prizes.png)
-![goldenrod-move-tutor](screenshots/goldenrod-move-tutor.png)
-![eviolite](screenshots/eviolite.png)
-  
-![wonder-trade](screenshots/wonder-trade.png)
-![ecruteak-shrine](screenshots/ecruteak-shrine.png)
-![cowgirl](screenshots/cowgirl.png)
-![olivine-city](screenshots/olivine-city.png)
-  
-![remoraid](screenshots/remoraid.png)
-![team-rocket](screenshots/team-rocket.png)
-![steelix](screenshots/steelix.png)
-![custom-map](screenshots/custom-map.png)
-  
-![ice-rock](screenshots/ice-rock.png)
-![hex-maniac](screenshots/hex-maniac.png)
-![route-45](screenshots/route-45.png)
-![summary](screenshots/summary.png)
-
-![leppa-berry](screenshots/leppa-berry.png)
-![regional-forms](screenshots/regional-forms.png)
-![move-reminder](screenshots/move-reminder.png)
-![moves](screenshots/moves.png)
-  
-![sylveon-moonblast](screenshots/sylveon-moonblast.png)
-![togetic-fairy-wind](screenshots/togetic-fairy-wind.png)
-![aerodactyl-fossil](screenshots/aerodactyl-fossil.png)
-![cerulean-city](screenshots/cerulean-city.png)
-  
-![celadon-city](screenshots/celadon-city.png)
-![weather](screenshots/weather.png)
-![viridian-forest](screenshots/viridian-forest.png)
-![mismagius](screenshots/mismagius.png)
-  
-![fighting-dojo](screenshots/fighting-dojo.png)
-![silph-co](screenshots/silph-co.png)
-![stormy-beach](screenshots/stormy-beach.png)
-![rock-tunnel](screenshots/rock-tunnel.png)
-  
-![safari-zone](screenshots/safari-zone.png)
-![soul-house](screenshots/soul-house.png)
-![cinnabar-island](screenshots/cinnabar-island.png)
-![seafoam-islands](screenshots/seafoam-islands.png)
+爱好者作品，非官方，不得用于商业用途。宝可梦的名称、角色和原游戏归任天堂、Creatures、GAME FREAK 所有。

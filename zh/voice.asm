@@ -12,6 +12,7 @@ _ZhVoice::
 	ret
 
 .say
+	call GetJoypad ; the press that led here is not one that cuts this voice
 	di
 	gxa_has
 	jr z, .done
@@ -37,6 +38,8 @@ _ZhStopVoice::
 	di
 	gxa GXA_CHANNEL1 + GXA_FADE, 60
 	gxa GXA_CHANNEL1 + GXA_VOL, 0
+	ld a, 2
+	ld [wZhVoice], a
 	reti
 
 _ZhResetSound::

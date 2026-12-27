@@ -4,7 +4,7 @@ zh/voice/tracks.tsv gives every page its track number, by its words too: a numbe
 
 Whether a music pack may be given to others depends on the rights to its recording.
 
-Named for the game's version and the translation's own: build/voice/polishedcrystal_3.3.0_zh_1.0.0_<voice|music>.gxa.
+Named for the game's version and the translation's own: build/voice/crystalvoice_3.3.0_zh_1.0.0_<voice|music>.gxa.
 
 usage: voice_pack.py number | pack ROM | title AUDIO ROM
 """
@@ -77,13 +77,13 @@ def build(folder, title, rom, tracks, kind):
              {"title": data[0x134:0x13F].rstrip(b"\0 ").decode(), "code": data[0x13F:0x143].decode(), "version": [data[0x14C]] * 2}]
     manifest = {"spec": 1, "title": title, "version": ZH_VERSION, "match": match, "tracks": tracks}
     (Path(folder) / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
-    subprocess.run([PYTHON, GXA, folder, voice.ROOT / f"build/voice/polishedcrystal_{VERSION}_zh_{ZH_VERSION}_{kind}.gxa"], check=True)
+    subprocess.run([PYTHON, GXA, folder, voice.ROOT / f"build/voice/crystalvoice_{VERSION}_zh_{ZH_VERSION}_{kind}.gxa"], check=True)
 
 
 def title(audio, rom):
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-vn", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", f"{tmp}/title.wav"], check=True)
-        build(tmp, "Polished Crystal 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, "music")
+        build(tmp, "水晶之声 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, "music")
 
 
 def pack(rom):
@@ -114,7 +114,7 @@ def pack(rom):
                     tracks[str(n)] = {"file": file.name, "gain": db}
         for job in jobs:
             job.result()
-        build(tmp, "Polished Crystal 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), "voice")
+        build(tmp, "水晶之声 中文语音", rom, dict(sorted(tracks.items(), key=lambda t: int(t[0]))), "voice")
 
 
 if __name__ == "__main__":

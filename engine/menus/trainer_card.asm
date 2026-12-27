@@ -99,7 +99,16 @@ TrainerCard_Page1_LoadGFX:
 	ld de, CardStatusGFX
 	call TrainerCard_LoadHeaderGFX
 
+if DEF(ZH)
+	; the characters take some frames, and lines without a number go again
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
 	call TrainerCard_Page1_PrintDexCaught_GameTime
+	call ApplyTilemapInVBlank
+else
+	call TrainerCard_Page1_PrintDexCaught_GameTime
+endc
 	; fallthrough
 
 TrainerCard_IncrementJumptable:

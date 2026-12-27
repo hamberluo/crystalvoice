@@ -1,5 +1,15 @@
 # Credits
 
+## Crystal Voice
+
+Crystal Voice (水晶之声) is an unofficial Chinese translation and voice-over of [Polished Crystal](https://github.com/Rangi42/polishedcrystal), by [hamberluo](https://github.com/hamberluo), made with Claude Code. Everything else in the game is the work of the people credited below for Polished Crystal.
+
+* TakWolf for the [Fusion Pixel](https://github.com/TakWolf/fusion-pixel-font) font, used under the [SIL Open Font License](zh/font/LICENSE-OFL).
+* [ElevenLabs](https://elevenlabs.io) for the synthesized voices.
+* [PokéAPI](https://github.com/PokeAPI/pokeapi), [PKHeX](https://github.com/kwsch/PKHeX), 52poke and 萌娘百科 for the Chinese names.
+
+## Polished Crystal
+
 Pokémon Polished Crystal would never have been finished without the help of many more people than just me. Please let me know if I've failed to credit anyone or if you don't want your work being used.
 
 > **Morimoto:** Actually, at that time we had very few programmers. That wasn't just the case for Gold and Silver but for Red and Green as well. There were only about four programmers.
