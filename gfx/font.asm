@@ -1,21 +1,32 @@
+MACRO font_tiles
+if DEF(ZH) ; the same Lv in every font, as the texts write it with letters
+	DEF x = ('<LV>' - 'A') * TILE_1BPP_SIZE
+	INCBIN \1, 0, x
+	INCBIN "gfx/font/narrow.1bpp", x, TILE_1BPP_SIZE
+	INCBIN \1, x + TILE_1BPP_SIZE
+else
+	INCBIN \1
+endc
+ENDM
+
 FontTiles::
 	table_width 114 * TILE_1BPP_SIZE
 FontNormal:
-INCBIN "gfx/font/normal.1bpp"
+	font_tiles "gfx/font/normal.1bpp"
 FontNarrow:
-INCBIN "gfx/font/narrow.1bpp"
+	font_tiles "gfx/font/narrow.1bpp"
 FontBold:
-INCBIN "gfx/font/bold.1bpp"
+	font_tiles "gfx/font/bold.1bpp"
 FontItalic:
-INCBIN "gfx/font/italic.1bpp"
+	font_tiles "gfx/font/italic.1bpp"
 FontSerif:
-INCBIN "gfx/font/serif.1bpp"
+	font_tiles "gfx/font/serif.1bpp"
 FontMICR:
-INCBIN "gfx/font/micr.1bpp"
+	font_tiles "gfx/font/micr.1bpp"
 FontChicago:
-INCBIN "gfx/font/chicago.1bpp"
+	font_tiles "gfx/font/chicago.1bpp"
 FontUnown:
-INCBIN "gfx/font/unown.1bpp"
+	font_tiles "gfx/font/unown.1bpp"
 	assert_table_length NUM_FONTS
 
 FontCommon:

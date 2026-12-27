@@ -50,6 +50,21 @@ def assert_party(r, names, but=()):
             assert_text(r, 3, 2 * i + 1, name, 8 if len(name) == 5 else 6)
 
 
+def test_levels_look_the_same_in_every_font(talk):
+    """As in the texts, where they are the letters Lv."""
+    r = talk.r
+    glyph = (ROOT / "build/zh/gfx/font/narrow.1bpp").read_bytes()[(0xD6 - 0x80) * 8:][:8]
+    talk.give(CYNDAQUIL, 12)
+    for font in range(8):
+        r.write("wOptions2", [r.read("wOptions2")[0] & 0xF8 | font])
+        open_party(r)
+        assert r.read_at(0, 0x8D60, 16)[::2] == glyph, font
+        r.press("b")
+        r.wait(100)
+        r.press("b")
+        r.wait(60)
+
+
 def test_party(talk):
     r = talk.r
     give_six(talk)
