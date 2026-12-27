@@ -378,7 +378,7 @@ data/text/common.asm:_LuckyNumberMatchPCText#1	033b8f6b49	Congratulations!{PARA}
 data/text/common.asm:_CaughtAskNicknameText#1	a3b008a10a	Give a nickname to{BR}the {RAM:wStringBuffer1} you{CONT}received?	要给刚得到的{RAM:wStringBuffer1}取昵称吗？	
 data/text/common.asm:_PokecenterPCCantUseText#1	12c4821629	Bzzzzt! You must{BR}have a #mon to{CONT}use this!	哔——！没有宝可梦就不能使用！	
 data/text/common.asm:_PlayersPCTurnOnText#1	6d79ac4600	{PLAYER} turned on{BR}the PC.	{PLAYER}打开了电脑。	
-data/text/common.asm:_PlayersPCAskWhatDoText#1	9186a167ab	What do you want{BR}to do?	{BR}要做什么？	
+data/text/common.asm:_PlayersPCAskWhatDoText#1	9186a167ab	What do you want{BR}to do?	{BR}要做什么？	break: the menu covers the row above
 data/text/common.asm:_PlayersPCHowManyWithdrawText#1	f55394995a	How many do you{BR}want to withdraw?	要取出几个？	
 data/text/common.asm:_PlayersPCWithdrewItemsText#1	a6d2a3ede8	Withdrew {NUM:wItemQuantityChangeBuffer,1,2}{BR}{RAM:wStringBuffer2}{PLURAL}.	取出了{NUM:wItemQuantityChangeBuffer,1,2}个{RAM:wStringBuffer2}。	
 data/text/common.asm:_PlayersPCNoRoomWithdrawText#1	16b126336b	There's no room{BR}for more items.	放不下更多道具了。	

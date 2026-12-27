@@ -250,7 +250,7 @@ data/items/descriptions.asm:SquirtBottleDesc#1	b1741c1227	A bottle used for{NEXT
 data/items/descriptions.asm:GoGogglesDesc#1	8210552e94	Nifty goggles for{NEXT}sand or hail.	在沙暴或冰雹中很好用的护目镜。	
 data/items/descriptions.asm:SecretPotionDesc#1	294b4dbed1	Fully heals any{NEXT}#mon.	能让任何宝可梦完全恢复。	
 data/items/descriptions.asm:RedScaleDesc#1	d023470127	A scale from the{NEXT}red Gyarados.	从红色暴鲤龙身上掉下的鳞片。	
-data/items/descriptions.asm:CardKeyDesc#1	00ccf2ec1b	Opens shutters in{NEXT}the Radio Tower.	用来打开电台卷帘门的卡片。	
+data/items/descriptions.asm:CardKeyDesc#1	00ccf2ec1b	Opens shutters in{NEXT}the Radio Tower.	用来打开广播塔卷帘门的卡片。	
 data/items/descriptions.asm:BasementKeyDesc#1	8b7f34dd70	Opens doors.	用来打开门的钥匙。	
 data/items/descriptions.asm:SSTicketDesc#1	c0985a6507	A ticket for the{NEXT}S.S.Aqua.	水流号的船票。	
 data/items/descriptions.asm:PassDesc#1	a8edf4fd4c	A ticket for the{NEXT}Magnet Train.	磁浮列车的车票。	

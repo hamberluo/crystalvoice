@@ -596,8 +596,8 @@ data/phone/text/buena.asm:BuenaPhoneStarterPokemonText#1	8	buena	curious, chatty
 data/phone/text/buena.asm:BuenaPhoneStarterPokemonText#1	9	buena	curious, chatty	下次再聊聊宝可梦吧！
 data/phone/text/buena.asm:BuenaPhoneStarterPokemonText#1	10	buena	curious, chatty	拜拜！
 data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	1	buena	cheerful complaining	你猜怎么着？我们电台全体员工要去旅游了，
-data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	2	buena	cheerful complaining	去的是紫苑的播音塔。
-data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	3	buena	cheerful complaining	难得放假，居然要去参观别的播音塔？
+data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	2	buena	cheerful complaining	去的是紫苑的广播塔。
+data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	3	buena	cheerful complaining	难得放假，居然要去参观别的广播塔？
 data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	4	buena	cheerful complaining	我更想去海边啊！
 data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	5	buena	cheerful complaining	你在旅途中，要连我的份一起玩个够哦！
 data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	6	buena	cheerful complaining	拜拜！
@@ -8298,7 +8298,7 @@ maps/Route15.asm:SchoolboyKippSeenText#1	1	boy	polite, hurried	等一下，我�
 maps/Route15.asm:SchoolboyKippBeatenText#1	1	boy	apologetic, upset	对不起，妈妈！我输了！
 maps/Route15.asm:SchoolboyTommySeenText#1	1	m_cool	confident	来对战吧。我不会输的！
 maps/Route15.asm:SchoolboyTommyBeatenText#1	1	m_cool	panicked	我忘记写作业了！
-maps/Route15.asm:SchoolgirlFaithSeenText#1	1	f_lively	cheerful	我们正在校外学习，要去参观紫苑播音塔。
+maps/Route15.asm:SchoolgirlFaithSeenText#1	1	f_lively	cheerful	我们正在校外学习，要去参观紫苑广播塔。
 maps/Route15.asm:SchoolgirlFaithBeatenText#1	1	f_lively	astonished	你强得离谱！
 maps/Route15.asm:SchoolboyBillySeenText#1	1	m_bright	enthusiastic	我最喜欢的课是体育！
 maps/Route15.asm:SchoolboyBillyBeatenText#1	1	m_bright	shocked	哎呀，不会吧！我怎么会输呢？

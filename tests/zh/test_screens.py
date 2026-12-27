@@ -996,7 +996,7 @@ def test_pokedex_area_labels(talk):
         r.write("wDexAreaRegionLocations", [0xFF] * 11)  # else only those where it lives
         dex_press(r, "a")
         kind = r.read("hPokedexAreaMode")[0] & 15
-        label = ("早晨", "白天", "夜晚", "冲浪", "破旧钓竿", "好钓竿", "厉害钓竿", "头锤", "劈瓦", "捕虫大赛", "游走")[kind]
+        label = ("早上", "白天", "夜晚", "冲浪", "破旧钓竿", "好钓竿", "厉害钓竿", "头锤", "劈瓦", "捕虫大赛", "游走")[kind]
         cols = -(-len(label) * 3 // 2)
         dex_line(r, 17 - cols, 2, label, cols)
         seen.add(kind)

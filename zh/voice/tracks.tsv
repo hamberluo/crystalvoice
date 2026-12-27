@@ -12018,3 +12018,6 @@ track	key	page	line
 13016	maps/YellowForestGate.asm:YellowForestGateOfficerText#1	3	4afb75dae8
 13017	maps/YellowForestGate.asm:YellowForestGateNurseText#1	1	865a62bd54
 13018	maps/YellowForestGate.asm:YellowForestGateNurseText#1	2	9ea4e62233
+13019	data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	2	46a2d0b90f
+13020	data/phone/text/buena.asm:BuenaPhoneCompanyVacationText#1	3	48b670a295
+13021	maps/Route15.asm:SchoolgirlFaithSeenText#1	1	751b9f0f58

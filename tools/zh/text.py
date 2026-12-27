@@ -330,7 +330,7 @@ def problems(text, row, terms, words, has_glyph):
     if row["en_hash"] != text.hash:
         yield f"stale, the English is now {text.en!r} ({text.hash})"
     missing, added = markers(text.en) - markers(zh), markers(zh) - markers(text.en)
-    for written_out in ("PK", "MN", "BOLDP"):
+    for written_out in ("PK", "MN", "BOLDP", "LV"):
         del missing[written_out]
     if missing or added:
         yield f"markers differ: {sorted(missing.elements())} missing, {sorted(added.elements())} added"

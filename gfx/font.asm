@@ -1,32 +1,55 @@
-MACRO font_tiles
-if DEF(ZH) ; the same Lv in every font, as the texts write it with letters
-	DEF x = ('<LV>' - 'A') * TILE_1BPP_SIZE
-	INCBIN \1, 0, x
-	INCBIN "gfx/font/narrow.1bpp", x, TILE_1BPP_SIZE
-	INCBIN \1, x + TILE_1BPP_SIZE
-else
-	INCBIN \1
-endc
-ENDM
-
 FontTiles::
 	table_width 114 * TILE_1BPP_SIZE
+if DEF(ZH) ; the same Lv in every font, as the texts write it with letters
+DEF LV_TILE EQU ('<LV>' - 'A') * TILE_1BPP_SIZE
 FontNormal:
-	font_tiles "gfx/font/normal.1bpp"
+INCBIN "gfx/font/normal.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/normal.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontNarrow:
-	font_tiles "gfx/font/narrow.1bpp"
+INCBIN "gfx/font/narrow.1bpp"
 FontBold:
-	font_tiles "gfx/font/bold.1bpp"
+INCBIN "gfx/font/bold.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/bold.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontItalic:
-	font_tiles "gfx/font/italic.1bpp"
+INCBIN "gfx/font/italic.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/italic.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontSerif:
-	font_tiles "gfx/font/serif.1bpp"
+INCBIN "gfx/font/serif.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/serif.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontMICR:
-	font_tiles "gfx/font/micr.1bpp"
+INCBIN "gfx/font/micr.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/micr.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontChicago:
-	font_tiles "gfx/font/chicago.1bpp"
+INCBIN "gfx/font/chicago.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/chicago.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontUnown:
-	font_tiles "gfx/font/unown.1bpp"
+INCBIN "gfx/font/unown.1bpp", 0, LV_TILE
+INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+INCBIN "gfx/font/unown.1bpp", LV_TILE + TILE_1BPP_SIZE
+else
+FontNormal:
+INCBIN "gfx/font/normal.1bpp"
+FontNarrow:
+INCBIN "gfx/font/narrow.1bpp"
+FontBold:
+INCBIN "gfx/font/bold.1bpp"
+FontItalic:
+INCBIN "gfx/font/italic.1bpp"
+FontSerif:
+INCBIN "gfx/font/serif.1bpp"
+FontMICR:
+INCBIN "gfx/font/micr.1bpp"
+FontChicago:
+INCBIN "gfx/font/chicago.1bpp"
+FontUnown:
+INCBIN "gfx/font/unown.1bpp"
+endc
 	assert_table_length NUM_FONTS
 
 FontCommon:
