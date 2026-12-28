@@ -220,6 +220,9 @@ endc
 	ld [hl], a
 	hlcoord 10, 11
 	ld [hl], a
+if DEF(ZH)
+	farcall ZhHudUnderAbility
+endc
 	ret
 
 RunBattleAnimCommand:

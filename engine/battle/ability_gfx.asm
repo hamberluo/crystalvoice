@@ -340,6 +340,10 @@ DismissAbilityOverlays:
 	ldh [rWBK], a
 
 if DEF(ZH)
+	; our status icon is among these cells
+	ld a, PAL_BATTLE_BG_STATUS
+	ldcoord_a 9, 9, wAttrmap
+	ldcoord_a 10, 9, wAttrmap
 	farcall ZhHudAttributes
 endc
 

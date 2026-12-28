@@ -4008,6 +4008,9 @@ endc
 	ld a, $55
 	ld [hli], a
 	ld [hl], $56
+if DEF(ZH)
+	farcall ZhHudUnderAbility
+endc
 	jmp FinishBattleAnim
 
 CheckDanger:

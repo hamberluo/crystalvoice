@@ -1,6 +1,7 @@
 import pytest
+from PIL import Image
 
-from gallery import play
+from gallery import number, play
 from gbrun import Runner
 from oracle import assert_text, codes, encode, render, same
 from talk import END, Talk, command
@@ -180,6 +181,63 @@ def test_ability(battle):
                for x in range(80 - name.width) for y in range(16 - name.height))
     menu(r)
     names(r, foe="阿柏蛇")
+
+
+def with_ability(t, name, ours):
+    """One side has the ability, and one that works when touched always does. Yields each frame until the next turn."""
+    r = t.r
+    lead(t, 12, TACKLE)
+    r.write("wPartyMon1Attack", [0, 5])
+    bank, addr = r.symbols["_AfflictStatusAbility.enemy_ability"]
+    r.write_at(bank, addr + bytes(r.read_at(bank, addr, 12)).index(b"\xfe\x03\xd0") + 1, [11])  # cp 3, ret nc: of 10
+    t.wild(RATTATA, 4)
+    menu(r)
+    ability = number("constants/ability_constants.asm", name)
+    r.write("wPlayerAbility", [ability if ours else 0])
+    r.write("wEnemyAbility", [0 if ours else ability])
+    r.write("wEnemyMonMoves", [TACKLE, 0, 0, 0])
+    r.write("wEnemyMonHP", [0, 200, 0, 200])
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    for i in range(1000):
+        r.wait(1)
+        yield r.image()
+        if i % 60 == 59:
+            r.press("b")
+
+
+@pytest.mark.parametrize("ability, shown", (("FLAME_BODY", "火焰之躯"), ("SPEED_BOOST", "加速")))
+def test_the_hud_leaves_the_ability_alone(battle, ability, shown):
+    """While our ability is on the screen the HUD, which shares cells with it, is drawn again with the foe's new status, or
+    goes for an animation of ours and comes back."""
+    r = battle.r
+    bands = []
+    for image in with_ability(battle, ability, True):
+        band = image.crop((0, 64, 88, 80)).tobytes()
+        if r.read("wInAbility")[0] and band not in bands[-1:]:
+            bands.append(band)
+    assert len(bands) > 10  # it slid in
+    assert len(set(bands)) == len(bands)  # and never came back to an earlier state
+    last = Image.frombytes("RGB", (88, 16), bands[-1])
+    name = render(shown, 6)
+    name = name.crop(name.getbbox())
+    white = last.convert("L").point(lambda v: 255 * (v > 240), "1")
+    assert any(white.crop((x, y, x + name.width, y + name.height)).tobytes() == name.tobytes()
+               for x in range(88 - name.width) for y in range(16 - name.height))
+    assert last.crop((72, 7, 84, 9)).convert("L").getextrema()[1] < 40  # black up to its point
+
+
+def test_our_new_status_keeps_its_colors_when_the_ability_goes(battle):
+    r = battle.r
+    icons = []
+    for image in with_ability(battle, "STATIC", False):
+        icon = image.crop((72, 72, 88, 80)).tobytes()
+        if r.read("wBattleMonStatus")[0] and icon not in icons[-1:]:
+            icons.append(icon)
+    assert r.read("wInAbility")[0] == 0
+    assert len(set(icons[-1])) > 2  # it is there
+    assert icons.count(icons[-1]) == 1  # and kept its colors
 
 
 def test_trainer(battle):

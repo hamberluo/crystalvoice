@@ -123,6 +123,13 @@ ZhHudAttributes::
 	lb bc, 1, 8
 	farjp ZhBank1Area
 
+ZhHudUnderAbility::
+; Our HUD was drawn or cleared, and shares cells with our ability: put that back on top.
+	ld a, [wInAbility]
+	and a
+	ret z
+	farjp ResetAbilityTilemap
+
 ZhFinishBattleLayout::
 ; The end of a layout for battles, which has filled wAttrmap.
 	ldh a, [rWBK]

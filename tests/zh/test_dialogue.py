@@ -126,6 +126,9 @@ def test_every_text(rom_zh, chunk):
         r.write("wPlayerName", encode(LETTERS[:7]) + b"\x53")
         r.write("wRivalName", encode(LETTERS[:7]) + b"\x53")
         r.write("wTrendyPhrase", encode(LETTERS) + b"\x53")
+        r.write("wOtherTrainerClass", [33])  # <ENEMY> needs one that exists: a Youngster
+        r.write("wOtherTrainerID", [1])
+        r.write("wOTClassName", b"\x53")
         found = [show(talk, text.label(key), zh) for key, zh in list(translated())[chunk::CHUNKS]]
         assert not any(found), "\n".join(filter(None, found))
         assert r.read("wZhPoolFail")[0] == 0
