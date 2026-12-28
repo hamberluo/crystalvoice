@@ -728,6 +728,40 @@ def test_sign_with_the_place(talk, place, x, y, name):
     assert_text(r, 12, 2, "包包\nAa\n记录\n设置\n关闭", 7)
 
 
+def test_sign_while_people_come_into_view(talk):
+    """The steps of whoever comes into view were drawn over its borders."""
+    r = talk.r
+    talk.script(WARP, *map_ids()["CHERRYGROVE_CITY"], 30, 8, END)
+    r.press("a")
+    until(r, lambda: r.read("hWY")[0] == 120)
+
+    def people():
+        return sum(sprite > 0 for sprite in r.read("wObjectStructs", 13 * 34)[::34])
+
+    def whole_sign():
+        return r.image().crop((0, 120, 160, 144)).tobytes()
+
+    before, expected = people(), whole_sign()
+    r.hold("left")
+    while r.read("hWY")[0] == 120:
+        assert whole_sign() == expected
+        most = people()
+        r.wait(1)
+    r.hold()
+    assert most > before
+
+
+def test_signs_fit_their_tiles():
+    limit = int(re.search(r"ZH_SIGN_MAX_COLUMNS EQU (\d+)", (ROOT / "constants/text_constants.asm").read_text())[1])
+    names = [row.split("\t")[2] for row in (ROOT / "zh/text/names.tsv").read_text().split("\n") if row.startswith("place\t")]
+    assert len(names) > 100
+    for name in names:
+        width = sum(8 * len(encode(c)) if len(encode(c)) == 1 else 12 for c in name)
+        left = (144 - width) // 2
+        assert (left + width - 1) // 8 - left // 8 < limit, name
+        assert render(name, 18).crop((0, 15, 144, 16)).getbbox() is None, name  # the row that is not drawn
+
+
 def test_all_have_fainted(talk):
     r = talk.r
     lead(talk, 5, TACKLE)

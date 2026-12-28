@@ -39,10 +39,9 @@ DEF ZH_HUD_ENEMY EQU $b3
 DEF ZH_HUD_PLAYER EQU $c4
 DEF ZH_BATTLE_FRAMES EQU ZH_HUD_ENEMY - $80 ; the tiles from $80 on for the foe's animation
 
-; the tiles of a place's sign: its text and the borders above and below. See zh/sign.asm
-DEF ZH_SIGN_MIDDLE EQU $e0
-DEF ZH_SIGN_TOP EQU $a0
-DEF ZH_SIGN_BOTTOM EQU ZH_SIGN_TOP + SCREEN_WIDTH - 2
+; the tiles of a place's sign that show its name. Below $e0 are the steps of people on the map. See zh/sign.asm
+DEF ZH_SIGN_TILES EQU $e0
+DEF ZH_SIGN_MAX_COLUMNS EQU 11 ; of two tiles
 
 ; in wZhSummary: screens that take all the tiles, whatever is below them
 DEF ZH_SCREEN_POKEDEX EQU 3

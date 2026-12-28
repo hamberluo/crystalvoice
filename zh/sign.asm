@@ -1,12 +1,14 @@
-; The sign with a place's name. Its row between the borders is 8 pixels high; characters need 12, so the borders of
-; that part get tiles of their own, with two pixel rows of the text in them.
+; The sign with a place's name. Its row between the borders is 8 pixels high; characters need 11, so the border above
+; the text gets tiles of its own, with three pixel rows of the text in them.
+; Only the columns with text have such tiles: below $e0 are the steps of people, who may come into view meanwhile.
 
 DEF ZH_SIGN_WIDTH EQU SCREEN_WIDTH - 2
-DEF ZH_SIGN_TEXT_Y EQU 6
+DEF ZH_SIGN_TEXT_Y EQU 5
+DEF ZH_SIGN_TEXT_HEIGHT EQU 11 ; the last of the 12 rows is empty
 DEF ZH_SIGN_ROWS EQUS "wZhMark" ; what is drawn next: 12 rows of 2 bytes
 DEF ZH_SIGN_NAME EQUS "(wZhMark + 24)"
 DEF ZH_SIGN_LETTER EQUS "(wZhMark + 48)"
-DEF ZH_SIGN_STRIP EQUS "(wDecompressScratch + 8 tiles)" ; the three rows of tiles
+DEF ZH_SIGN_STRIP EQUS "(wDecompressScratch + 8 tiles)" ; the two rows of tiles
 
 SECTION "Zh Sign", ROMX
 
@@ -39,9 +41,22 @@ ZhLoadSign::
 	ld b, a
 	jr .width_loop
 .got_width
+	ld a, ZH_SIGN_WIDTH * TILE_WIDTH - 1
 	srl b
+	sbc b ; an odd pixel is left over on the right
+	ld c, a ; the last pixel with text
 	ld a, b
 	ld [wZhKey], a
+rept 3
+	srl b
+	srl c
+endr
+	ld a, b
+	ld [wZhSignLeft], a
+	ld a, c
+	sub b
+	inc a
+	ld [wZhSignColumns], a
 
 	ld hl, ZH_SIGN_NAME
 .loop
@@ -86,27 +101,43 @@ ZhLoadSign::
 	jr .loop
 
 .drawn
-	ld de, ZH_SIGN_STRIP
-	ld hl, vTiles0 tile ZH_SIGN_TOP
-	ld c, ZH_SIGN_WIDTH
+	ld hl, ZH_SIGN_STRIP
+	call .GetNameTiles
+	ld hl, vTiles0 tile ZH_SIGN_TILES
 	call Request2bppInWRA6
-	ld de, ZH_SIGN_STRIP + ZH_SIGN_WIDTH tiles
-	ld hl, vTiles0 tile ZH_SIGN_MIDDLE
-	ld c, ZH_SIGN_WIDTH
+	ld hl, ZH_SIGN_STRIP + ZH_SIGN_WIDTH tiles
+	call .GetNameTiles
+	; right behind the others
+	ld l, c
+	ld h, 0
+rept 4
+	add hl, hl
+endr
+	ld a, h
+	add HIGH(vTiles0 tile ZH_SIGN_TILES)
+	ld h, a
+	assert LOW(vTiles0 tile ZH_SIGN_TILES) == 0
 	call Request2bppInWRA6
-	ld de, ZH_SIGN_STRIP + 2 * ZH_SIGN_WIDTH tiles
-	ld hl, vTiles0 tile ZH_SIGN_BOTTOM
-	ld c, ZH_SIGN_WIDTH
-	call Request2bppInWRA6
-	; the borders are where text usually is
-	ld a, BANK(wZhPool0)
-	ldh [rWBK], a
-	ld hl, wZhPool0 + ZH_SIGN_TOP
-	ld bc, 2 * ZH_SIGN_WIDTH
-	xor a
-	rst ByteFill
 	pop af
 	ldh [rWBK], a
+	ret
+
+.GetNameTiles:
+; in: hl = a row of the strip
+; out: de = its first tile with text, c = how many there are
+	ld a, [wZhSignLeft]
+	swap a ; times the size of a tile
+	ld c, a
+	and $f
+	ld b, a
+	ld a, c
+	and $f0
+	ld c, a
+	add hl, bc
+	ld d, h
+	ld e, l
+	ld a, [wZhSignColumns]
+	ld c, a
 	ret
 
 .DrawFrame:
@@ -121,8 +152,7 @@ ZhLoadSign::
 	ld [hli], a
 	dec b
 	jr nz, .middle_loop
-	ld c, 7
-	; fallthrough
+	ret
 
 .Border:
 ; Tiles c, c, c - 1, c - 1 of the frame, over and over.
@@ -196,9 +226,6 @@ endr
 	cp 8
 	jr c, .got_row
 	add hl, bc
-	cp 16
-	jr c, .got_row
-	add hl, bc
 .got_row
 	and 7
 	add a
@@ -238,7 +265,7 @@ endr
 	pop de
 	ld a, [wZhKey + 1]
 	inc a
-	cp ZH_SIGN_TEXT_Y + 12
+	cp ZH_SIGN_TEXT_Y + ZH_SIGN_TEXT_HEIGHT
 	jr nz, .row
 	ret
 

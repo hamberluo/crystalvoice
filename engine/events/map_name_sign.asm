@@ -1,7 +1,13 @@
 DEF POPUP_MAP_NAME_START  EQU $e0
 DEF POPUP_MAP_NAME_SIZE   EQU 18
+if DEF(ZH)
+DEF POPUP_MAP_FRAME_START EQU $f8
+DEF POPUP_MAP_FRAME_SPACE EQU $f7
+	assert ZH_SIGN_TILES + 2 * ZH_SIGN_MAX_COLUMNS <= POPUP_MAP_FRAME_SPACE
+else
 DEF POPUP_MAP_FRAME_START EQU $f3
 DEF POPUP_MAP_FRAME_SPACE EQU $fb
+endc
 
 ; wLandmarkSignTimer
 DEF MAPSIGNSTAGE_1_SLIDEOLD EQU $74
@@ -383,27 +389,26 @@ InitMapNameFrame:
 	ld a, POPUP_MAP_FRAME_START ; $f3
 	ld [hli], a
 	; top row
-if DEF(ZH)
-	assert POPUP_MAP_NAME_START == ZH_SIGN_MIDDLE
-	ld a, ZH_SIGN_TOP
-	call .FillWithName
-	ld a, POPUP_MAP_FRAME_START
-else
 	inc a ; $f4
 	call .FillTopBottom
 	; top right
 	dec a ; $f3
-endc
 	ld [hli], a
 	; middle left
 	ld a, POPUP_MAP_FRAME_START + 3 ; $f6
 	ld [hli], a
 	; middle row
+if DEF(ZH)
+	ld a, POPUP_MAP_FRAME_SPACE
+else
 	ld a, POPUP_MAP_NAME_START
+endc
 	ld c, SCREEN_WIDTH - 2
 .middleloop
 	ld [hli], a
+if !DEF(ZH)
 	inc a
+endc
 	dec c
 	jr nz, .middleloop
 	; middle right
@@ -413,29 +418,33 @@ endc
 	inc a ; $f8
 	ld [hli], a
 	; bottom
-if DEF(ZH)
-	ld a, ZH_SIGN_BOTTOM
-	call .FillWithName
-	ld a, POPUP_MAP_FRAME_START + 5
-else
 	inc a ; $f9
 	call .FillTopBottom
 	; bottom right
 	dec a ; $f8
-endc
 	ld [hl], a
-	ret
-
 if DEF(ZH)
-.FillWithName:
-	ld c, SCREEN_WIDTH - 2
+	; the name, over the top border and the middle
+	ld a, [wZhSignLeft]
+	ld c, a
+	ld b, 0
+	hlcoord 1, 0
+	add hl, bc
+	ld a, [wZhSignColumns]
+	ld d, a
+	ld a, ZH_SIGN_TILES
+	call .PlaceName
+	hlcoord 1, 1
+	add hl, bc
+.PlaceName:
+	ld e, d
 .name_loop
 	ld [hli], a
 	inc a
-	dec c
+	dec e
 	jr nz, .name_loop
-	ret
 endc
+	ret
 
 .FillTopBottom:
 	ld c, 5

@@ -1,7 +1,7 @@
 NAME := polishedcrystal
 MODIFIERS :=
 VERSION := 3.3.0
-ZH_VERSION := 1.0.1
+ZH_VERSION := 1.0.2
 AUTHOR := RANGI42
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
@@ -184,6 +184,8 @@ ifeq (,$(filter clean tidy tools zh,$(MAKECMDGOALS)))
 $(foreach obj, $(crystal_obj), $(eval $(call DEP,$(obj),$(obj:.o=.asm))))
 $(foreach obj, $(crystal_vc_obj), $(eval $(call VCDEP,$(obj),$(obj:_vc.o=.asm))))
 endif
+
+zh/zh.o: Makefile # for ZH_VERSION
 
 $(ROM_NAME).patch: $(ROM_NAME)_vc.gbc $(ROM_NAME).$(EXTENSION) vc.patch.template
 	tools/make_patch $(ROM_NAME)_vc.sym $^ $@

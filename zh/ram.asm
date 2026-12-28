@@ -20,6 +20,8 @@ wZhPoolFail:: db ; how often the pool had no tile left
 wZhKeepShown:: db ; whether ZhCollect leaves the tiles alone that the LCD still shows
 wZhLateHalf:: db ; whether a half-empty column is left undrawn until its other half is there
 wZhFlow:: db ; whether the page turns by itself after its voice
+wZhSignLeft:: db ; the first column with text on a place's sign, and how many there are
+wZhSignColumns:: db
 
 ; See ZhEnterBank1.
 wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3
