@@ -442,6 +442,26 @@ def test_evolving_from_the_bag(talk, species, form, into, tool, name, new):
     assert r.read("wPartyMon1Species")[0] == into
 
 
+def test_level_up_from_the_bag(talk):
+    """The box with the stats goes over the icons of the party, which are sprites and stayed in front of it."""
+    r = talk.r
+    for species in (CYNDAQUIL, PIDGEY, RATTATA, GEODUDE, PIDGEY, RATTATA):
+        talk.give(species, 10)
+    use_on_first(r, "RARE_CANDY")
+    shown = lambda: [y for y in r.oam()[::4] if 0 < y < 160]
+    until(r, box(r, "火球鼠的等级"))
+    assert max(shown()) > 100  # all six
+    until(r, lambda: same(r, 1, 6, "HP", 2) and same(r, 10, 6, "特攻", 3), "a")
+    for _ in range(2):  # what is gained, then what it has
+        r.wait(20)
+        assert_text(r, 1, 8, "攻击\n防御", 3)
+        assert_text(r, 10, 6, "特攻\n特防\n速度", 3)
+        assert shown() and max(shown()) < 48
+        r.press("a")
+    until(r, lambda: same(r, 1, 14, "让宝可梦升1级。", 18), "b")
+    assert r.read("wZhPoolFail")[0] == 0
+
+
 @pytest.mark.parametrize("button, then", [(None, ("恭喜！你的火球鼠",)), ("b", ("咦？火球鼠停止了", "进化！"))])
 def test_evolving_after_a_battle(talk, button, then):
     r = talk.r
