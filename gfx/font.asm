@@ -1,36 +1,48 @@
 FontTiles::
 	table_width 114 * TILE_1BPP_SIZE
-if DEF(ZH) ; the same Lv in every font, as the texts write it with letters
+if DEF(ZH) ; the same Lv in every font, with a gap before the number, which some fonts begin at the very left
 DEF LV_TILE EQU ('<LV>' - 'A') * TILE_1BPP_SIZE
+MACRO lv_tile
+	db %10000000
+	db %10000000
+	db %10001010
+	db %10001010
+	db %10001010
+	db %10001010
+	db %11100100
+	db %00000000
+ENDM
 FontNormal:
 INCBIN "gfx/font/normal.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/normal.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontNarrow:
-INCBIN "gfx/font/narrow.1bpp"
+INCBIN "gfx/font/narrow.1bpp", 0, LV_TILE
+	lv_tile
+INCBIN "gfx/font/narrow.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontBold:
 INCBIN "gfx/font/bold.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/bold.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontItalic:
 INCBIN "gfx/font/italic.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/italic.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontSerif:
 INCBIN "gfx/font/serif.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/serif.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontMICR:
 INCBIN "gfx/font/micr.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/micr.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontChicago:
 INCBIN "gfx/font/chicago.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/chicago.1bpp", LV_TILE + TILE_1BPP_SIZE
 FontUnown:
 INCBIN "gfx/font/unown.1bpp", 0, LV_TILE
-INCBIN "gfx/font/narrow.1bpp", LV_TILE, TILE_1BPP_SIZE
+	lv_tile
 INCBIN "gfx/font/unown.1bpp", LV_TILE + TILE_1BPP_SIZE
 else
 FontNormal:

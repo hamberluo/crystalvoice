@@ -67,6 +67,7 @@ wZhPool3:: ds $100
 
 wZhScreenPool:: ds 4 * $100 ; the same for bank 1. See also ZhSetPoolAside
 wZhScreenMark:: ds $100
+wZhIndex:: ds $100 ; where ZhFindTile looks first: by ZhHash, 0, the only tile with it, or ZH_SEVERAL
 
 wZhTile:: ds TILE_1BPP_SIZE
 wZhGlyphs:: ; the two characters read last
@@ -76,6 +77,8 @@ wZhGlyphs:: ; the two characters read last
 	ds 24
 wZhGlyphSlot:: db ; which of them was used last
 wZhPoolNext:: db
+wZhIndexed:: db ; 1 + wZhBank1 of the pool that wZhIndex is about, or 0 if it has to be made anew
 wZhHudNext:: db ; wZhPoolNext while a name in battle is drawn
+wZhCells:: ds 2 * 32 ; a row of the map that the LCD shows: tiles, then attributes. See ZhMarkShown
 
 endc

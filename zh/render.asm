@@ -10,6 +10,8 @@ DEF ZH_POOL_SIZE EQU ZH_POOL_END - ZH_POOL_START
 DEF ZH_LETTER EQU 1
 DEF ZH_HALF_EMPTY EQU $ff
 DEF ZH_LOWER_F EQU 7
+DEF ZH_CELLS EQU 32 ; the most cells of a row that ZhMarkShown reads, in eights
+DEF ZH_SEVERAL EQU $ff
 
 SECTION "Zh Render", ROMX
 
@@ -251,6 +253,10 @@ rept 4
 	ld [hl], a
 	inc h
 endr
+	ld a, h
+	sub 4
+	ld h, a
+	call ZhIndexTile
 	ld a, l
 	call ZhWriteTile
 .later
@@ -275,29 +281,61 @@ ZhFindTile:
 ; in: bc = the first half of wZhKey
 ; out: z and a = the tile that shows wZhKey, or nz
 	ld a, [wZhBank1]
+	inc a
+	ld hl, wZhIndexed
+	cp [hl]
+	call nz, ZhMakeIndex
+	ld hl, wZhKey
+	ld a, [hli]
+	swap a
+	xor [hl]
+	inc hl
+	xor [hl]
+	inc hl
+	xor [hl]
+	ld l, a
+	ld h, HIGH(wZhIndex)
+	ld a, [hl]
+	and a
+	jr z, .none
+	cp ZH_SEVERAL
+	jr z, .all
+	ld l, a
+	ld e, a ; past no end
+	inc e
+	ld a, [wZhBank1]
+	add HIGH(wZhPool1)
+	ld h, a
+	ld a, [hli]
+	cp c
+	jr z, .check
+	jr .none
+
+.all
+	ld a, [wZhBank1]
 	add HIGH(wZhPool1)
 	ld h, a
 	ld l, ZH_POOL_START
-	ld d, ZH_POOL_SIZE
+	ld e, ZH_POOL_END
 	call .Search
 	ret z
 	ld a, [wZhLowEnd]
 	and a
 	jr z, .none
-	ld hl, wZhLowStart
-	sub [hl]
-	ld d, a
-	ld l, [hl]
-	ld a, [wZhBank1]
-	add HIGH(wZhPool1)
-	ld h, a
+	ld e, a
+	ld a, [wZhLowStart]
+	ld l, a
 .Search:
+; from l up to e. Most of the time of drawing goes here, so it looks at the end only every few tiles.
+rept 8
 	ld a, [hli]
 	cp c
 	jr z, .check
+endr
 .next
-	dec d
-	jr nz, .Search
+	ld a, l
+	cp e
+	jr c, .Search
 .none
 	or 1
 	ret
@@ -305,6 +343,9 @@ ZhFindTile:
 .check
 	push hl
 	dec l
+	ld a, l
+	cp e
+	jr nc, .different
 	dec h
 	ld a, [hl]
 	cp b
@@ -325,6 +366,92 @@ ZhFindTile:
 .different
 	pop hl
 	jr .next
+
+ZhHash:
+; in: hl = a tile in wZhPool0
+; out: a = the place in wZhIndex for what it shows, hl = the tile in wZhPool3
+	ld a, [hl]
+	swap a
+	inc h
+	xor [hl]
+	inc h
+	xor [hl]
+	inc h
+	xor [hl]
+	ret
+
+ZhIndexTile:
+; Enter the tile hl in wZhPool0. Preserves bc and l.
+	push bc
+	ld b, h
+	ld c, l
+	call ZhHash
+	ld d, HIGH(wZhIndex)
+	ld e, a
+	ld a, [de]
+	and a
+	jr z, .only
+	cp ZH_SEVERAL
+	jr z, .done
+	cp l
+	jr z, .done
+	; is the one there still what it was?
+	ld h, b
+	ld l, a
+	ld a, [hl]
+	and a
+	jr z, .only
+	call ZhHash
+	cp e
+	jr nz, .only
+	ld a, ZH_SEVERAL
+	jr .put
+.only
+	ld a, c
+.put
+	ld [de], a
+.done
+	ld l, c
+	pop bc
+	ret
+
+ZhMakeIndex:
+; Preserves bc.
+	push bc
+	ld [hl], a
+	ld hl, wZhIndex
+	ld bc, $100
+	xor a
+	rst ByteFill
+	ld a, [wZhBank1]
+	add HIGH(wZhPool0)
+	ld b, a
+	ld l, ZH_POOL_START
+	ld c, ZH_POOL_END
+	call .Tiles
+	ld a, [wZhLowEnd]
+	and a
+	jr z, .done
+	ld c, a
+	ld a, [wZhLowStart]
+	ld l, a
+	call .Tiles
+.done
+	pop bc
+	ret
+
+.Tiles:
+	ld h, b
+	ld a, [hl]
+	and a
+	jr z, .next
+	call ZhIndexTile
+.next
+	inc l
+	ld a, l
+	cp c
+	jr c, .Tiles
+	ret
 
 ZhTakeTile:
 ; Find a free tile, going round the pool so that a tile rests as long as it can before it changes.
@@ -521,25 +648,13 @@ ZhMarkShown:
 	rrca
 	ld h, a
 	and -TILEMAP_WIDTH
+	or e
 	ld l, a
 	ld a, h
 	and %111
 	or HIGH(vBGMap0)
 	ld h, a
-.cell
-	ld a, l
-	and -TILEMAP_WIDTH
-	or e
-	ld l, a
-	inc e
-	res 5, e
-	push de
-	push hl
-	call .Mark
-	pop hl
-	pop de
-	dec c
-	jr nz, .cell
+	call .Row
 	pop de
 	ld a, d
 	inc a
@@ -559,41 +674,107 @@ ZhMarkShown:
 	and TILEMAP_WIDTH - 1
 	ret
 
-.Mark:
+.Row:
+; Mark the c cells from hl on.
+	ld a, l
+	and 7
+	ld b, a
+	push bc
+	xor l
+	ld l, a ; whole eights, which end where the row goes round
+	ld a, b
+	add c
+	add 7
+	rrca
+	rrca
+	rrca
+	and $1f
+	ld b, a ; how many
+	push bc
+	push hl
+	ld c, 0
+	ld de, wZhCells
+	call .Read
+	pop hl
+	pop bc
+	ld c, 1
+	ld de, wZhCells + ZH_CELLS
+	call .Read
+	pop bc
+	ld de, wZhCells
+	ld a, b
+	add e
+	ld e, a
+	adc d
+	sub e
+	ld d, a
+	ld a, [wZhBank1]
+	and a
+	ld b, a ; 0: mark bank 0's tiles
+	jr z, .cell
+	ld b, BG_BANK1
+.cell
+	ld hl, ZH_CELLS
+	add hl, de
+	ld a, [hl]
+	and BG_BANK1
+	cp b
+	ld a, [de]
+	jr nz, .next
+	ld l, a
+	inc b
+	dec b
+	ld h, HIGH(wZhScreenMark)
+	jr nz, .got_mark
+	sub $80
+	jr c, .next
+	ld l, a
+	ld h, HIGH(wZhMark)
+.got_mark
+	ld [hl], h ; not 0
+.next
+	inc de
+	dec c
+	jr nz, .cell
+	ret
+
+.Read:
+; Copy b times eight cells from hl on, in a row that goes round, from VRAM bank c to de.
 	call ZhAvoidLine
 	ldh a, [rVBK]
 	push af
+.sync
+	ei
+	nop
 	di
-	xor a
+	ldh a, [rSTAT]
+	cpl
+	and %11
+	jr nz, .sync ; not mode 3
+	ld a, c
 	ldh [rVBK], a
 .wait
 	ldh a, [rSTAT]
-	and %10 ; as in ZhWriteTile
+	and %11
 	jr nz, .wait
-	ld d, [hl]
-	inc a
-	ldh [rVBK], a
-	ld e, [hl]
+rept 8 ; there is time for these when mode 0 has just begun
+	ld a, [hli]
+	ld [de], a
+	inc de
+endr
 	pop af
 	ldh [rVBK], a
 	ei
-	ld a, [wZhBank1]
-	and a
-	ld a, d
-	jr nz, .bank_1
-	bit B_BG_BANK1, e
-	ret nz
-	sub $80
-	ret c
-	ld h, HIGH(wZhMark)
-	jr .got_mark
-.bank_1
-	bit B_BG_BANK1, e
-	ret z
-	ld h, HIGH(wZhScreenMark)
-.got_mark
+	ld a, l
+	and TILEMAP_WIDTH - 1
+	jr nz, .same_row
+	dec hl
+	ld a, l
+	and -TILEMAP_WIDTH
 	ld l, a
-	ld [hl], h ; not 0
+.same_row
+	dec b
+	jr nz, .Read
 	ret
 
 ZhHideBank1Text::
@@ -653,6 +834,8 @@ ZhAvoidLine:
 
 ZhCollect:
 ; Free the pool tiles that neither the screen nor anything it will be restored from shows.
+	xor a
+	ld [wZhIndexed], a
 	ld a, [wZhBank1]
 	and a
 	jmp nz, .bank_1
@@ -1025,6 +1208,8 @@ ZhBringPoolBack::
 	jmp ZhRedrawPool
 
 ZhCopyPool:
+	xor a
+	ld [wZhIndexed], a
 	ld a, 4
 .plane
 	push af
@@ -1449,7 +1634,6 @@ ZhWriteTile::
 	dec c
 .got_plane
 	ld de, wZhTile
-	ld b, TILE_1BPP_SIZE
 .loop
 	call ZhAvoidLine
 	; VBlank copies the screen to whichever bank it finds, so it must not find this one
@@ -1464,17 +1648,21 @@ ZhWriteTile::
 	ldh a, [rSTAT]
 	and %10 ; modes 2 and 3; mode 2 starting now leaves time enough
 	jr nz, .wait
+rept 2
 	ld a, [de]
+	inc de
+	ld b, a
 	or c
 	ld [hli], a
-	ld a, [de]
+	ld a, b
 	ld [hli], a
+endr
 	pop af
 	ldh [rVBK], a
 	ei
 	push af
-	inc de
-	dec b
+	ld a, e
+	cp LOW(wZhTile + TILE_1BPP_SIZE)
 	jr nz, .loop
 	pop af
 	ret

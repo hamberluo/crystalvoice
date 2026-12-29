@@ -17,7 +17,7 @@ if DEF(ZH)
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	jmp PrintTextboxText
+	jmp PrintDescriptionText
 else
 	push de
 	ld a, [hli]

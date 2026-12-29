@@ -369,7 +369,7 @@ PrintMoveDesc:
 ; In the box at the bottom, as speech.
 	ld a, [wCurSpecies]
 	call GetMoveDesc
-	jmp PrintTextboxText
+	jmp PrintDescriptionText
 else
 PrintMoveDesc:
 	push hl

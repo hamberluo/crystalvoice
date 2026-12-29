@@ -174,6 +174,19 @@ PrintTextNoBox::
 	push hl
 	call ClearSpeechBox
 	pop hl
+if DEF(ZH)
+PrintDescriptionText::
+; A description that changes with the cursor: whatever the text speed, the next button must not wait for it.
+	ld a, [wOptions1]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions1], a
+	call PrintTextboxText
+	pop af
+	ld [wOptions1], a
+	ret
+endc
+
 PrintTextboxText::
 	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY
 PlaceWholeStringInBoxAtOnce::

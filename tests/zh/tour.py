@@ -54,6 +54,14 @@ class Tour:
     def naming(self):
         return any(word == "Shift" for word, _, _ in scan_latin.words(self.r.image(), ()))
 
+    def still(self):
+        """Waits for the text to end, or A would answer a question that opens just then, uncounted."""
+        for _ in range(40):
+            before = self.r.image().tobytes()
+            self.r.wait(10)
+            if self.r.image().tobytes() == before:
+                return
+
     def asking(self):
         """Whether the box with yes and no is open, with the arrow at yes."""
         r = self.r
@@ -87,6 +95,8 @@ class Tour:
                     self.look()
                 if self.naming():
                     self.r.press("start")  # on to End
+                if self.no:
+                    self.still()
                 if self.asking():
                     if self.asked in self.no:
                         self.r.press("down")

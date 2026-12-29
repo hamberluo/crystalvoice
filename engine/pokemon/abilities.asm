@@ -45,7 +45,7 @@ PrintAbilityDescription:
 if DEF(ZH)
 	ld h, [hl]
 	ld l, a
-	jmp PrintTextboxText
+	jmp PrintDescriptionText
 else
 	ld d, [hl]
 	ld e, a

@@ -118,6 +118,14 @@ INCLUDE "gfx/stats/green_page.pal"
 
 .PrintMoves
 	; Clear move names
+if DEF(ZH) ; the lower halves too
+for y, NUM_MOVES * 2
+	hlbgcoord 0, y, wSummaryScreenWindowBuffer
+	ld bc, 12
+	ld a, ' '
+	rst ByteFill
+endr
+else
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
 	ld de, 64 - 12
 	ld a, ' '
@@ -132,6 +140,7 @@ INCLUDE "gfx/stats/green_page.pal"
 	ld c, 12
 	add hl, de
 	rst ByteFill
+endc
 
 	ld hl, wTempMonMoves
 	ld de, wListMoves_MoveIndicesBuffer

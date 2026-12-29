@@ -11,7 +11,7 @@ from gbrun import load_symbols
 from oracle import assert_line, assert_text, encode, line_at, render, same
 from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WARP, WRITETEXT, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
-from test_menus import constant, fill_bag, item, until
+from test_menus import constant, fill_bag, item, open_mart, until
 from tour import map_ids
 
 HERACROSS, MAGNETON, BULBASAUR, MOLTRES, WEEDLE, ABRA = 214, 82, 1, 146, 13, 63
@@ -51,9 +51,11 @@ def assert_party(r, names, but=()):
 
 
 def test_levels_look_the_same_in_every_font(talk):
-    """As in the texts, where they are the letters Lv."""
+    """And leave a gap before the number: some fonts begin theirs at the very left."""
     r = talk.r
-    glyph = (ROOT / "build/zh/gfx/font/narrow.1bpp").read_bytes()[(0xD6 - 0x80) * 8:][:8]
+    font = r.symbols["FontNarrow"]
+    glyph = bytes(r.rom_byte(font[0], font[1] + (0xD6 - 0x80) * 8 + y) for y in range(8))
+    assert any(glyph) and not any(row & 1 for row in glyph)
     talk.give(CYNDAQUIL, 12)
     for font in range(8):
         r.write("wOptions2", [r.read("wOptions2")[0] & 0xF8 | font])
@@ -382,6 +384,72 @@ def covered_text(r):
         top = end
     vram = r.vram()
     return {tile: vram[tile * 16:tile * 16 + 16] for tile in used}
+
+
+WATER_GUN, LEER, SCRATCH, RAGE = 55, 43, 10, 99
+
+
+def open_moves(t):
+    """The summary's moves, with the cursor on the first."""
+    r = t.r
+    t.give(CYNDAQUIL, 12)
+    r.write("wPartyMon1Moves", [WATER_GUN, LEER, SCRATCH, RAGE])
+    r.write("wPartyMon1PP", [25, 30, 35, 20])
+    open_summary(r)
+    next_page(r)
+    next_page(r)
+    r.press("a")
+    r.wait(60)
+
+
+def test_moves_that_change_places_leave_nothing_behind(talk):
+    """The lower half of the longer name stayed beside the shorter one."""
+    r = talk.r
+    open_moves(talk)
+    names = ["水枪", "瞪眼", "抓", "愤怒"]
+    for i in range(3):
+        r.press("a")
+        r.wait(20)
+        r.press("down")
+        r.wait(60)
+        r.press("a")
+        r.wait(100)
+        names[i], names[i + 1] = names[i + 1], names[i]
+        for y, name in enumerate(names):
+            assert_line(r, 8, 20 + 20 * y, name, 5)
+
+
+def taps(r, place, buttons):
+    """How many of the quick taps moved the cursor."""
+    moved, last = 0, place()
+    for button in buttons:
+        r.hold(button)
+        for frame in range(12):
+            r.wait(1)
+            if frame == 6:
+                r.hold()
+            now = place()
+            moved += now != last
+            last = now
+    return moved
+
+
+@pytest.mark.parametrize("speed", [0, 3])
+def test_descriptions_do_not_hold_up_the_cursor(talk, speed):
+    """They came letter by letter, at the speed of the texts, and buttons were lost meanwhile."""
+    r = talk.r
+    talk.prepare("好。", speed)
+    open_mart(talk, "MARTTYPE_STANDARD", "MART_VIOLET")
+    r.wait(150)
+    r.press("a")
+    r.wait(200)
+    assert taps(r, lambda: r.read("wMenuCursorY") + r.read("wMenuScrollPosition"), ["down", "down", "down", "up"] * 2) == 8
+    r.wait(60)
+    for _ in range(3):
+        r.press("b")
+        r.wait(150)
+    open_moves(talk)
+    assert taps(r, lambda: r.read("wSummaryScreenPage"), ["down"] * 8) == 8
 
 
 def test_summary_gives_the_tiles_back(talk):
