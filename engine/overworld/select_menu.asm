@@ -138,10 +138,27 @@ GetRegisteredItem:
 	rst ByteFill
 
 	; Insert registered items
+if DEF(ZH)
+	; two by two: characters are two tiles high, and there is no room for more than four rows
+	hlcoord 0, 1
+	ld de, .UpText
+	rst PlaceString
+	hlcoord 0, 3
+	ld de, .LeftText
+	rst PlaceString
+	hlcoord 10, 1
+	ld de, .RightText
+	rst PlaceString
+	hlcoord 10, 3
+	ld de, .DownText
+	rst PlaceString
+	hlcoord 1, 1
+else
 	hlcoord 0, 0
 	ld de, .RegisteredItemText
 	rst PlaceString
 	hlcoord 2, 0
+endc
 	ld de, wRegisteredItems
 	ld b, 4
 .loop
@@ -163,7 +180,18 @@ GetRegisteredItem:
 	pop de
 .next
 	inc de
+if DEF(ZH)
+	pop bc
+	push bc
+	ld a, b
+	cp 3
+	ld bc, 2 * SCREEN_WIDTH
+	jr nz, .got_step
+	ld bc, 10 - 2 * SCREEN_WIDTH ; from the second to the top of the other column
+.got_step
+else
 	ld bc, SCREEN_WIDTH
+endc
 	add hl, bc
 	pop bc
 	dec b
@@ -233,11 +261,22 @@ endr
 	jr nz, .got_item_a
 	jr .joy_loop
 
+if DEF(ZH)
+.UpText:
+	db "▲-@"
+.LeftText:
+	db "◀-@"
+.RightText:
+	db "▶-@"
+.DownText:
+	db "▼-@"
+else
 .RegisteredItemText:
 	db "▲ -<LNBRK>"
 	db "◀ -<LNBRK>"
 	db "▶ -<LNBRK>"
 	db "▼ -@"
+endc
 
 InvertedTextPalette:
 INCLUDE "gfx/overworld/register_item.pal"

@@ -394,6 +394,17 @@ endr
 	jmp .loop
 
 TryToEvolve:
+if DEF(ZH)
+	; The pictures need the tiles that the bag and the party menu have their text in.
+	ld a, [wZhBank1]
+	ld [wZhEvolvedInBank1], a
+	and a
+	jr z, .left_bank_1
+	farcall ZhLeaveBank1
+	call SpeechTextbox
+	call ApplyAttrAndTilemapInVBlank
+.left_bank_1
+endc
 	ld hl, Text_WhatEvolving
 	call PrintText
 
@@ -446,6 +457,16 @@ TryToEvolve:
 
 	call ClearScreen
 	call ApplyAttrAndTilemapInVBlank
+if DEF(ZH)
+	; Back for the new moves: the menus below keep too many of the usual tiles.
+	ld a, [wZhEvolvedInBank1]
+	and a
+	jr z, .usual_tiles
+	lb bc, $01, ' '
+	ld d, 'A'
+	farcall ZhEnterBank1
+.usual_tiles
+endc
 	call UpdateSpeciesNameIfNotNicknamed
 	call GetBaseData
 

@@ -10,7 +10,7 @@ from conftest import ROOT
 from gbrun import load_symbols
 from oracle import assert_line, assert_text, encode, line_at, render, same
 from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WARP, WRITETEXT, Talk, command
-from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, box, lead, menu
+from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, almost_next_level, box, lead, menu
 from test_menus import constant, fill_bag, item, open_mart, until
 from tour import map_ids
 
@@ -384,6 +384,96 @@ def covered_text(r):
         top = end
     vram = r.vram()
     return {tile: vram[tile * 16:tile * 16 + 16] for tile in used}
+
+
+GROWLITHE, ARCANINE, GEODUDE, GRAVELER = 0x3A, 0x3B, 0x4A, 0x4B
+
+
+def use_on_first(r, name):
+    """Uses the bag's first item, made to be this one, on the first Pokémon."""
+    r.write("wNumItems", bytes([2, item(name), 3, item("REPEL"), 2, 0xFF]))
+    r.press("start")
+    r.wait(60)
+    r.press("down")
+    r.wait(20)
+    for _ in range(3):
+        r.press("a")
+        r.wait(120)
+    r.press("a")
+
+
+def evolving(r, name, then, button=None, asked=False):
+    """The words stay whole under the pictures, from the first to the last."""
+    asks = box(r, f"什么？{name}要", "进化了！")
+    until(r, asks, None if asked else "a")
+    for frame in range(400):
+        r.wait(4)
+        if button and frame == 60:
+            r.hold(button)
+        if not asks():
+            break
+    else:
+        raise AssertionError("never ends")
+    r.hold()
+    until(r, then)
+
+
+@pytest.mark.parametrize("species, form, into, tool, name, new", [
+    (GROWLITHE, 1, ARCANINE, "FIRE_STONE", "卡蒂狗", "风速狗"),
+    (GEODUDE, 2, GRAVELER, "RARE_CANDY", "小拳石", "隆隆石"),  # the longest animation
+])
+def test_evolving_from_the_bag(talk, species, form, into, tool, name, new):
+    """The pictures went into the tiles that the bag and the party have their text in, and the words were pieces of them."""
+    r = talk.r
+    talk.give(species, 24)
+    r.write("wPartyMon1Form", [form])
+    use_on_first(r, tool)
+    evolving(r, name, box(r, f"恭喜！你的{name}"), asked=tool == "FIRE_STONE")
+    until(r, box(r, f"进化成了{new}！"), "a")
+    if species == GROWLITHE:  # has four moves
+        until(r, box(r, "风速狗想学习", "神速！"))
+        until(r, lambda: same(r, 1, 14, "要忘记一个旧招式，来学习", 18) and same(r, 16, 10, "否", 2), "a")
+        assert_text(r, 16, 8, "是", 2)
+        r.press("b")
+    for _ in range(12):
+        r.press("b")
+        r.wait(60)
+        assert r.read("wZhPoolFail")[0] == 0
+    assert r.read("wPartyMon1Species")[0] == into
+
+
+@pytest.mark.parametrize("button, then", [(None, ("恭喜！你的火球鼠",)), ("b", ("咦？火球鼠停止了", "进化！"))])
+def test_evolving_after_a_battle(talk, button, then):
+    r = talk.r
+    lead(talk, 13, TACKLE)
+    almost_next_level(r, 13)
+    talk.wild(PIDGEY, 6)
+    menu(r)
+    r.write("wEnemyMonHP", [0, 1])
+    evolving(r, "火球鼠", box(r, *then), button)
+    if not button:
+        until(r, box(r, "进化成了火岩鼠！"), "a")
+
+
+def test_registered_items(talk):
+    """Four names in four rows were written over each other, the first above the screen."""
+    r = talk.r
+    keys = [item(n) for n in ("BICYCLE", "OLD_ROD", "SILPHSCOPE2", "SQUIRTBOTTLE")]
+    places = [(1, 15), (1, 17), (11, 15), (11, 17)]
+
+    def shown(*names):
+        r.press("select")
+        r.wait(90)
+        for place, name in zip(places, names):
+            assert_text(r, *place, name, 9, white=True)
+        r.press("b")
+        r.wait(60)
+
+    r.write("wKeyItems", bytes(keys + [0]))
+    r.write("wRegisteredItems", bytes(keys))
+    shown("自行车", "破旧钓竿", "西尔佛检视镜", "杰尼龟喷壶")
+    r.write("wRegisteredItems", bytes([keys[0], 0, 0, keys[3]]))
+    shown("自行车", "-", "-", "杰尼龟喷壶")
 
 
 WATER_GUN, LEER, SCRATCH, RAGE = 55, 43, 10, 99

@@ -16,6 +16,7 @@ wZhOpaque:: db ; as hRequestOpaque1bpp when the font was loaded
 wZhName:: ds 2 * 5 + 1 ; what ZhFindName found
 wZhHudShown:: db ; on the battle screen: 1 + the cells of the names that no box covers. See zh/battle.asm
 wZhLongAnim:: db ; whether the last picture's animation needs the tiles of the names in battle
+wZhEvolvedInBank1:: db ; whether the evolution began on a screen with its text in bank 1. See TryToEvolve
 wZhPoolFail:: db ; how often the pool had no tile left
 wZhKeepShown:: db ; whether ZhCollect leaves the tiles alone that the LCD still shows
 wZhLateHalf:: db ; whether a half-empty column is left undrawn until its other half is there
