@@ -537,8 +537,9 @@ def dex_line(r, col, row, text, cols, scy=4):
 
 
 def open_dex(r, caught=True):
-    r.write("wPokedexCaught", [0xFF if caught else 0] * 32)
-    r.write("wPokedexSeen", [0xFF] * 36)
+    size = r.symbols["wEndPokedexSeen"][1] - r.symbols["wPokedexSeen"][1]
+    r.write("wPokedexCaught", [0xFF if caught else 0] * size)
+    r.write("wPokedexSeen", [0xFF] * size)
     r.write("wStatusFlags", [r.read("wStatusFlags")[0] | 1])
     r.write("wDexCacheValid", [0])
     r.press("start")
@@ -587,6 +588,32 @@ def test_pokedex_entry(talk):
                 dex_press(r, "a")
         dex_press(r, "down")
     assert r.read("wZhPoolFail")[0] == 0
+
+
+def test_every_pokedex_entry_is_drawn_where_it_belongs(talk):
+    """Digits were missing, and an entry that began with one was a line too high and cut."""
+    r = talk.r
+    lead(talk, 5, TACKLE)
+    open_dex(r)
+    dex_press(r, "a")
+    rows = {row["key"].lower(): row["zh"] for row in dex.read(ROOT)}
+    order = re.findall(r"^\tdp (\w+)", (ROOT / "data/pokemon/dex_order_new.asm").read_text(), re.M)
+    words, wrong, seen = text.glossary_words(ROOT), [], 0
+    for mon in order:
+        key = mon.lower().replace("_", "")
+        zh = rows.get(key) or rows.get(key + "plain")
+        if zh:
+            seen += 1
+            for page in text.layout(zh, words).split("{PARA}"):
+                lines = [*page.split("{BR}"), ""][:2]
+                if not all(line_at(r, 0.5, (13 + 2 * i) * 8 - 12, line, 18) for i, line in enumerate(lines)):
+                    wrong.append((mon, page))
+                r.press("a")
+                r.wait(40)
+        r.press("down")
+        r.wait(60)
+    assert wrong == []
+    assert seen > 240
 
 
 def test_pokedex_unseen_details(talk):

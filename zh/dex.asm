@@ -185,6 +185,24 @@ ZhDex_BlankEntry::
 	lb bc, 5, 19
 	jmp ClearBox
 
+ZhDex_EntryDigits::
+; Bank 1 has no digits: draw those of the entry's page like its characters.
+	hlcoord 1, 13
+	ld c, SCREEN_WIDTH * 2 + 18 ; its two lines
+.loop
+	ld a, [hl]
+	cp '0'
+	jr c, .next
+	cp '9' + 1
+	jr nc, .next
+	farcall ZhLetterTile
+	ld [hl], a
+.next
+	inc hl
+	dec c
+	jr nz, .loop
+	ret
+
 ZhDex_BioFrame::
 	call ZhDex_Strip
 	hlcoord 0, 4

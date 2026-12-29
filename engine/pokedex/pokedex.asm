@@ -1198,18 +1198,14 @@ Pokedex_ShowEntryFrame:
 Pokedex_PlaceEntryPage:
 ; Place the page of an entry at a:de.
 	push af
-	ld h, d
-	ld l, e
-	call GetFarByte
-	cp NGRAMS_START ; the first byte of a character?
-	hlcoord 1, 13
-	jr c, .got_line
-	hlcoord 1, 12 ; three lines in English
-.got_line
 	ld a, HIGH(wZhScreenPool) - HIGH(wZhPool0)
 	ld [wZhBank1], a
 	pop af
+	hlcoord 1, 13
 	call FarString
+	push de
+	farcall ZhDex_EntryDigits
+	pop de
 	xor a
 	ld [wZhBank1], a
 	ret
