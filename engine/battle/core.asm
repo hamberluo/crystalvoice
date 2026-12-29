@@ -5136,6 +5136,9 @@ MoveSelectionScreen:
 	call SetPlayerTurn
 	call CheckUsableMoves
 	jmp nz, .struggle
+if DEF(ZH)
+	call .RaiseWeatherIcon
+endc
 	ld hl, wBattleMonMoves
 	jr .got_menu_type
 
@@ -5419,6 +5422,24 @@ endc
 	jmp MoveSelectionScreen
 
 if DEF(ZH)
+.RaiseWeatherIcon:
+; The moves need the whole box: the icon goes below the foe's HP bar until BattleMenu puts it back.
+	ld a, [wBattleWeather]
+	and a ; WEATHER_NONE?
+	ret z
+	ld hl, wShadowOAM
+	ld de, OBJ_SIZE
+	ld a, $30 + 8
+	ld [hl], a
+	add hl, de
+	ld [hl], a
+	add hl, de
+	ld a, $30
+	ld [hl], a
+	add hl, de
+	ld [hl], a
+	ret
+
 .GridJoypad:
 ; wMenuCursorY is the move's number outside of this, and the row inside.
 ; out: a = as DoMenuJoypadLoop

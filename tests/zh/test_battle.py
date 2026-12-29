@@ -95,6 +95,46 @@ def test_wild(battle):
     names(r, foe="波波")
 
 
+@pytest.mark.parametrize("weather", [1, 2, 3, 4])
+def test_the_weather_leaves_the_moves_alone(battle, weather):
+    """The icon's place beside the menu is where the moves are."""
+    r = battle.r
+
+    def icon():
+        """The rows of the screen its four sprites are on."""
+        return sorted(r.oam()[i * 4] - 16 for i in range(4))
+
+    def moves():
+        assert_text(r, 2, LINE_1, "撞击\n烟幕", 7)
+        assert_text(r, 11, LINE_1, "瞪眼\n火花", 7)
+        assert icon() == [32, 32, 40, 40]
+
+    lead(battle, 14, TACKLE, LEER, SMOKESCREEN, EMBER)
+    battle.wild(PIDGEY, 6)
+    menu(r)
+    r.write("wBattleWeather", [weather])
+    r.write("wWeatherCount", [5])
+    for _ in range(2):
+        r.press("a")
+        r.wait(90)
+        r.press("b")
+        r.wait(90)
+        assert icon() == [112, 112, 120, 120]
+    r.press("a")
+    r.wait(90)
+    moves()
+    r.press("start")  # what the move does
+    r.wait(60)
+    assert all(y < 0 or y >= 144 for y in icon())
+    r.press("b")
+    r.wait(60)
+    moves()
+    for button in "select", "right", "select":
+        r.press(button)
+        r.wait(40)
+    assert icon() == [32, 32, 40, 40]
+
+
 def test_few_moves(battle):
     r = battle.r
     lead(battle, 12, TACKLE)
