@@ -1,5 +1,7 @@
 import array
+import json
 import wave
+import zipfile
 
 import pytest
 import voice_pack
@@ -37,3 +39,11 @@ def test_a_quiet_take_is_raised_without_clipping(tmp_path):
 
 def test_every_page_of_the_script_has_a_number():
     voice_pack.check()
+
+
+def test_an_old_packs_tracks_are_taken_as_they_are(tmp_path):
+    with zipfile.ZipFile(tmp_path / "old.gxa", "w") as z:
+        z.writestr("manifest.json", json.dumps({"tracks": {"1000": {"file": "1000.ogg", "gain": 3}}}))
+        z.writestr("1000.ogg", b"sound")
+    assert voice_pack.kept(tmp_path / "old.gxa", tmp_path) == {"1000": {"file": "1000.ogg", "gain": 3}}
+    assert (tmp_path / "1000.ogg").read_bytes() == b"sound"

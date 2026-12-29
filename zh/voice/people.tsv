@@ -3870,7 +3870,7 @@ maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	1	uncle_rough
 maps/GoldenrodPokecomCenterOffice.asm:SourComputerScript#1	1	-	narration
 maps/GoldenrodPokecomCenterOffice.asm:AdminEldredScript#1	1	-	narration
 maps/GoldenrodPokecomCenterOffice.asm:AdminMeowthText#1	1	-	cry
-maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	1	-	not recorded yet
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	1	m_cool	
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdEric#1	1	m_cool	
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdTeru#1	1	nerd	
 maps/GoldenrodUnderground.asm:GenericTrainerPokemaniacIssac#1	1	m_bright	

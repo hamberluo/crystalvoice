@@ -6,7 +6,8 @@ Whether a music pack may be given to others depends on the rights to its recordi
 
 Named for the game's version and the translation's own: build/voice/crystalvoice_3.3.0_zh_1.0.0_<voice|music>.gxa.
 
-usage: voice_pack.py number | pack ROM | title AUDIO ROM
+usage: voice_pack.py number | pack ROM [OLD] | title AUDIO ROM
+OLD: a pack whose tracks are taken as they are, not encoded again; leave it out after recording a line anew.
 """
 import array
 import hashlib
@@ -17,6 +18,7 @@ import subprocess
 import sys
 import tempfile
 import wave
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -75,7 +77,7 @@ def build(folder, title, rom, tracks, kind):
     data = Path(rom).read_bytes()
     match = [{"sha1": hashlib.sha1(data).hexdigest()},
              {"title": data[0x134:0x13F].rstrip(b"\0 ").decode(), "code": data[0x13F:0x143].decode(), "version": [data[0x14C]] * 2}]
-    manifest = {"spec": 1, "title": title, "version": ZH_VERSION, "match": match, "tracks": tracks}
+    manifest = {"spec": 1, "title": title, "author": "Hamber", "version": ZH_VERSION, "match": match, "tracks": tracks}
     (Path(folder) / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
     subprocess.run([PYTHON, GXA, folder, voice.ROOT / f"build/voice/crystalvoice_{VERSION}_zh_{ZH_VERSION}_{kind}.gxa"], check=True)
 
@@ -86,7 +88,16 @@ def title(audio, rom):
         build(tmp, "水晶之声 开场音乐", rom, {str(n): {"file": "title.wav"} for n in TITLE}, "music")
 
 
-def pack(rom):
+def kept(old, folder):
+    """The tracks of a pack, with their files put into the folder."""
+    with zipfile.ZipFile(old) as z:
+        tracks = json.loads(z.read("manifest.json"))["tracks"]
+        for t in tracks.values():
+            (Path(folder) / t["file"]).write_bytes(z.read(t["file"]))
+    return tracks
+
+
+def pack(rom, old=None):
     check()
     track, texts = known(), {}
     ids = json.loads((voice.ROOT / "build/voice-sample/voices.json").read_text())
@@ -94,8 +105,12 @@ def pack(rom):
         texts.setdefault((r["key"], r["speaker"]), []).append(r)
     tracks = {}
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(6) as pool:
-        jobs = []
+        jobs, have = [], kept(old, tmp) if old else {}
         for (key, who), rows in texts.items():
+            numbered = {str(track[text.spoken(r)]) for r in rows}
+            if numbered <= have.keys():
+                tracks.update((n, have[n]) for n in numbered)
+                continue
             take = record.name(record.compose(rows)[0], ids[who])
             clips = [record.OUT / "takes" / f"{take}_{n}.wav" for n in range(len(rows))]
             whole = array.array("h")
@@ -122,7 +137,7 @@ if __name__ == "__main__":
         table = numbers(known(), [text.spoken(r) for r in voice.script(voice.ROOT)])
         lines = [FIELDS] + [(str(n), *page) for page, n in sorted(table.items(), key=lambda t: t[1])]
         TRACKS.write_text("".join("\t".join(x) + "\n" for x in lines), encoding="utf-8")
-    elif len(sys.argv) == 3 and sys.argv[1] == "pack":
+    elif len(sys.argv) in (3, 4) and sys.argv[1] == "pack":
         pack(*sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "title":
         title(*sys.argv[2:])

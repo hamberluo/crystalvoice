@@ -5809,6 +5809,10 @@ maps/GoldenrodPokecomCenterOffice.asm:AdminVulcanText#1	3	uncle_mild	sly, proud	
 maps/GoldenrodPokecomCenterOffice.asm:AdminVulcanText#1	4	uncle_mild	sly, proud	结果我推翻了自己的想法！
 maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	1	uncle_rough	jolly, enthusiastic	对战时的招式动画，你觉得怎么样？
 maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	2	uncle_rough	jolly, enthusiastic	我最喜欢让每个招式用起来都很过瘾了！
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	1	m_cool	warm, nostalgic	小时候玩这个游戏，看不懂字，
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	2	m_cool	warm, nostalgic	全靠乱按。
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	3	m_cool	proud, delighted	所以我让城都的每个人，都开口说中文了！
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	4	m_cool	playful, friendly	小倩哭的那段，你听了吗？
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdEric#1	1	m_cool	resigned, muttering	看来我还是要堂堂正正地来……
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdTeru#1	1	nerd	confident, nerdy	宝可梦的属性相克，我一清二楚。
 maps/GoldenrodUnderground.asm:GenericTrainerSupernerdTeru#1	2	nerd	confident, nerdy	可是我只用一种属性的宝可梦。

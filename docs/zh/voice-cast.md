@@ -82,5 +82,5 @@
 
 - `tools/zh/record.py LIMIT [REGEX]`：录音，每段一版，按页切开存到 `build/voice/takes`（不进 git）。已录的不会重录；要重录的写进 `build/voice/redo.txt`。`LIMIT` 是所有运行加起来最多能发送的字符数。
 - `tools/zh/voice_pack.py number`：给新的页编号，写进 `tracks.tsv`。编号用过就不再给别的句子。
-- `tools/zh/voice_pack.py pack ROM OUT`：打语音包，按段统一响度。包只认这一个 ROM，重新构建 ROM 后要重打。
+- `tools/zh/voice_pack.py pack ROM [旧包]`：打语音包，按段统一响度。给了旧包，已有的音轨原样照搬，不再压缩一遍；重录过旧台词时不要给。包只认这一个 ROM，重新构建 ROM 后要重打。
 - 录完要听写比对。常见毛病是开头的词念两遍（约 1.5%）：接口给的字时间从第二遍算起，把第一个字之前的声音切掉即可；切不干净的换成一个词的简单语气重录。

@@ -3329,6 +3329,9 @@ maps/GoldenrodPokecomCenter1F.asm:WonderTradeReceptionistScript.done#1	1	polite,
 maps/GoldenrodPokecomCenterOffice.asm:AdminAizawaText#1	1	weary, envious	对话、地图设计、角色图、训练家的队伍……
 maps/GoldenrodPokecomCenterOffice.asm:AdminEmiText#1	1	bright, friendly	宝可梦的能力画面，你看过了吗？
 maps/GoldenrodPokecomCenterOffice.asm:AdminFredrikText#1	1	enthusiastic, nerdy	正辉的电脑寄放系统是开源的，
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	1	warm, nostalgic	小时候玩这个游戏，看不懂字，
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	3	proud, delighted	
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	4	playful, friendly	
 maps/GoldenrodPokecomCenterOffice.asm:AdminLunaText#1	1	proud, friendly	第一次跟其他地区的人进行奇迹交换的时候，
 maps/GoldenrodPokecomCenterOffice.asm:AdminRangiText#1	1	cheerful, friendly	希望你在这个游戏里旅途愉快！
 maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	1	jolly, enthusiastic	对战时的招式动画，你觉得怎么样？

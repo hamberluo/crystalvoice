@@ -12170,3 +12170,7 @@ track	key	page	line
 13168	data/text/common.asm:_NameRaterHelloText#1	1	6b0bb5bacb
 13169	maps/MrPokemonsHouse.asm:MrPokemonIntroText1#1	1	a8eb40a49c
 13170	maps/MrPokemonsHouse.asm:MrPokemonIntroText2#1	1	1438f835bf
+13171	maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	1	80498d4057
+13172	maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	2	b1703a2a2f
+13173	maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	3	9bbcb757ba
+13174	maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	4	d275fcbd26
