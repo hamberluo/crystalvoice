@@ -104,6 +104,10 @@ CreditsStringsPointers:
 	dw .UsCoordination
 	dw .TextTranslation
 	dw .PaadTesting
+if DEF(ZH)
+	dw .ChineseVersion
+	dw .Hamber
+endc
 	assert_table_length NUM_CREDITS_STRINGS
 
 .SatoshiTajiri:       text "   Satoshi Tajiri@"
@@ -212,6 +216,10 @@ CreditsStringsPointers:
 .UsCoordination:      text "  US Coordination@"
 .TextTranslation:     text "  Text Translation@"
 .PaadTesting:         text "    PAAD Testing@"
+if DEF(ZH)
+.ChineseVersion:      text "  Chinese Version@"
+.Hamber:              text "       Hamber@"
+endc
 
 .Copyright:
 INCLUDE "data/copyright.asm"

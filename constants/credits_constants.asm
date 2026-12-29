@@ -103,6 +103,10 @@
 	const US_COORDINATION
 	const TEXT_TRANSLATION
 	const PAAD_TESTING
+if DEF(ZH)
+	const CHINESE_VERSION
+	const HAMBER
+endc
 DEF NUM_CREDITS_STRINGS EQU const_value
 
 ; CreditsScript indexes (see data/credits_script.asm)

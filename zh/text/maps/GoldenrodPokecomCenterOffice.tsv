@@ -15,3 +15,4 @@ maps/GoldenrodPokecomCenterOffice.asm:AdminSourText#1	2d68c9a2ca	Sour: How do yo
 maps/GoldenrodPokecomCenterOffice.asm:SourComputerScript#1	195d519532	There's a goofy{BR}image of an egg-{CONT}shaped man with{CONT}a moustache.	有一张滑稽的图片，画着一个留胡子的蛋形男人。	
 maps/GoldenrodPokecomCenterOffice.asm:AdminEldredScript#1	66e4f18c80	A mischievous{BR}Meowth is pawing{CONT}at the keyboard.	一只调皮的喵喵，正用爪子拍打键盘。	
 maps/GoldenrodPokecomCenterOffice.asm:AdminMeowthText#1	d20f410630	Eldred: Miaou!	埃尔德雷德：喵呜！	
+maps/GoldenrodPokecomCenterOffice.asm:AdminHamberText#1	19b74ebd71	Hamber: As a kid,{BR}I couldn't read{CONT}a word of this{CONT}game. I just{CONT}mashed buttons!{PARA}So I gave everyone{BR}in Johto a Chinese{CONT}voice!{PARA}Have you heard{BR}Whitney cry yet?	Hamber：小时候玩这个游戏，看不懂字，{PARA}全靠乱按。{PARA}所以我让城都的每个人，{BR}都开口说中文了！{PARA}小茜哭的那段，你听了吗？	break: 都开口 stays together

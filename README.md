@@ -14,7 +14,7 @@
 - **中文配音**：剧情里说话的人都有声音，由 AI 合成。语音是单独的文件，不装也能玩。
 - **没改玩法**：数值、地图和剧情与 Polished Crystal 3.3.0 相同。
 
-版本号有两个：`3.3.0` 是所基于的 Polished Crystal 版本，`1.0.2` 是中文版自己的版本。
+版本号有两个：`3.3.0` 是所基于的 Polished Crystal 版本，`1.0.3` 是中文版自己的版本。
 
 ## 怎么玩
 
@@ -37,7 +37,9 @@ make zh
 
 中文版的错字、误译、读音、花屏和死机，请提到[本仓库的 Issues](https://github.com/hamberluo/crystalvoice/issues)。**请不要去找 Polished Crystal 的作者**，除非英文原版也有同样的问题。
 
-## 致谢
+## 制作与致谢
+
+中文配音版制作：Hamber（[hamberluo](https://github.com/hamberluo)）。
 
 感谢 Rangi42、vulcandth 和所有 Polished Crystal 的贡献者，以及 [pret/pokecrystal](https://github.com/pret/pokecrystal)。完整名单和中文版用到的字体、工具、资料见 [CREDITS.md](CREDITS.md)。
 

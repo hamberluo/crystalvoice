@@ -27,6 +27,9 @@ GoldenrodPokecomCenterOffice_MapScriptHeader:
 	object_event 10,  6, SPRITE_PI, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_AZURE, OBJECTTYPE_COMMAND, jumptextfaceplayer, AdminVulcanText, -1
 	object_event 13,  6, SPRITE_FAT_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_COMMAND, jumptextfaceplayer, AdminSourText, -1
 	object_event  4,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, MEOWTH, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, AdminEldredScript, -1
+if DEF(ZH) ; last, so that the others keep their numbers
+	object_event  3,  6, SPRITE_GAMEBOY_KID, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, AdminHamberText, -1
+endc
 
 AdminRangiText:
 	text "Rangi: I hope"
@@ -216,3 +219,20 @@ AdminEldredScript:
 AdminMeowthText:
 	text "Eldred: Miaou!"
 	done
+
+if DEF(ZH)
+AdminHamberText:
+	text "Hamber: As a kid,"
+	line "I couldn't read"
+	cont "a word of this"
+	cont "game. I just"
+	cont "mashed buttons!"
+
+	para "So I gave everyone"
+	line "in Johto a Chinese"
+	cont "voice!"
+
+	para "Have you heard"
+	line "Whitney cry yet?"
+	done
+endc

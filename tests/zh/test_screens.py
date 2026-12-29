@@ -1143,6 +1143,39 @@ def test_credits(talk):
     assert_text(talk.r, 0, 10, "   Satoshi Tajiri", 20, white=True)
 
 
+def test_credits_name_who_made_the_chinese_version(talk):
+    r = talk.r
+    call(talk, "Credits")
+    until(r, lambda: same(r, 0, 8, "        总监", 20, white=True), tries=200)
+    names = (ROOT / "constants/credits_constants.asm").read_text().split("; CreditsScript")[0]
+    names = re.findall(r"const ([A-Z_]+)", names)
+    page = bytes([names.index("CHINESE_VERSION"), 1, names.index("HAMBER"), 2])
+    bank, address = r.symbols["CreditsScript"]
+    script = bytes(r.rom_byte(bank, address + i) for i in range(500))
+    assert script.count(page) == 1
+    r.write("wCreditsPos", script.index(page).to_bytes(2, "little"))
+    until(r, lambda: same(r, 0, 8, "      中文配音版", 20, white=True), tries=200)
+    assert_text(r, 0, 10, "       Hamber", 20, white=True)
+    r.shot("build/shots/credits_zh.png")
+
+
+def test_hamber_is_in_the_office(talk):
+    r = talk.r
+    talk.script(WARP, *map_ids()["GOLDENROD_POKECOM_CENTER_OFFICE"], 3, 7, END)
+    r.press("a")
+    r.wait(240)
+    r.press("up")
+    assert (r.read("wXCoord")[0], r.read("wYCoord")[0]) == (3, 7), "nobody in the way"
+    for page in ("Hamber：小时候玩这个\n游戏，看不懂字，", "全靠乱按。", "所以我让城都的每个人，\n都开口说中文了！", "小茜哭的那段，你听了吗？"):
+        r.press("a")
+        r.wait(200)
+        assert_text(r, 1, 14, page)
+    r.shot("build/shots/office.png")
+    r.press("a")
+    r.wait(60)
+    assert not r.read("wScriptRunning")[0]
+
+
 def test_choose_three_for_the_battle_tower(talk):
     r = talk.r
     give_six(talk)

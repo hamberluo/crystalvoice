@@ -2,8 +2,9 @@
 
 ## Crystal Voice
 
-Crystal Voice (水晶之声) is an unofficial Chinese translation and voice-over of [Polished Crystal](https://github.com/Rangi42/polishedcrystal), by [hamberluo](https://github.com/hamberluo), made with Claude Code. Everything else in the game is the work of the people credited below for Polished Crystal.
+Crystal Voice (水晶之声) is an unofficial Chinese translation and voice-over of [Polished Crystal](https://github.com/Rangi42/polishedcrystal), by Hamber ([hamberluo](https://github.com/hamberluo)). Everything else in the game is the work of the people credited below for Polished Crystal.
 
+* Hamber for planning the project, and for casting and approving its 58 voices: who each character is and how they speak. The translation and the code were made together with Claude Code.
 * TakWolf for the [Fusion Pixel](https://github.com/TakWolf/fusion-pixel-font) font, used under the [SIL Open Font License](zh/font/LICENSE-OFL).
 * [ElevenLabs](https://elevenlabs.io) for the synthesized voices.
 * [PokéAPI](https://github.com/PokeAPI/pokeapi), [PKHeX](https://github.com/kwsch/PKHeX), 52poke and 萌娘百科 for the Chinese names.

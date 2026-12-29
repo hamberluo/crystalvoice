@@ -9,7 +9,7 @@ from test_menus import fill_bag, item, tile, until
 from test_pool import CHARS
 
 CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON = 155, 19, 16, 23, 214, 82
-TACKLE, LEER, SMOKESCREEN, EMBER = 33, 43, 108, 52
+TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH = 33, 43, 108, 52, 150
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
 LINE_1, LINE_2 = 14, 16  # of the box at the bottom
@@ -184,7 +184,8 @@ def test_ability(battle):
 
 
 def with_ability(t, name, ours):
-    """One side has the ability, and one that works when touched always does. Yields each frame until the next turn."""
+    """One side has the ability, and one that works when touched always does. Yields each frame until the next turn.
+    The foe's move is given, not left to chance: one that touches our ability, or one that leaves the screen still."""
     r = t.r
     lead(t, 12, TACKLE)
     r.write("wPartyMon1Attack", [0, 5])
@@ -195,7 +196,10 @@ def with_ability(t, name, ours):
     ability = number("constants/ability_constants.asm", name)
     r.write("wPlayerAbility", [ability if ours else 0])
     r.write("wEnemyAbility", [0 if ours else ability])
-    r.write("wEnemyMonMoves", [TACKLE, 0, 0, 0])
+    move = TACKLE if ours else SPLASH
+    r.write("wEnemyMonMoves", [move, 0, 0, 0])
+    r.write("wCurEnemyMove", [move])  # chosen before the menu
+    r.write("wCurEnemyMoveNum", [0])
     r.write("wEnemyMonHP", [0, 200, 0, 200])
     r.press("a")
     r.wait(60)
@@ -203,8 +207,8 @@ def with_ability(t, name, ours):
     for i in range(1000):
         r.wait(1)
         yield r.image()
-        if i % 60 == 59:
-            r.press("b")
+        if i % 60 in (55, 59):
+            r.hold("b" if i % 60 == 55 else "")  # not press(), whose frames nobody sees
 
 
 @pytest.mark.parametrize("ability, shown", (("FLAME_BODY", "火焰之躯"), ("SPEED_BOOST", "加速")))

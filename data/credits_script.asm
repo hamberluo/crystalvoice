@@ -274,6 +274,13 @@ CreditsScript:
 
 	db CREDITS_WAIT, 12
 
+if DEF(ZH)
+	db      CHINESE_VERSION, 1
+	db               HAMBER, 2
+
+	db CREDITS_WAIT, 12
+
+endc
 	db            COPYRIGHT, 1
 
 	db CREDITS_WAIT, 9
