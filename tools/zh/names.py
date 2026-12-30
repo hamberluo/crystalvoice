@@ -1,7 +1,7 @@
 """Names: zh/text/names.tsv (kind, en, zh, source, note), put into the game in one of two ways.
 
 Moves, items, places and the like are replaced in their own tables. Names that can end up in a save (species, for
-nicknames; people; the player's presets) stay English in memory and are looked up when drawn, see zh/names.asm.
+nicknames; people; the player's own) stay English in memory and are looked up when drawn, see zh/names.asm.
 An English name that needs two Chinese ones has its comment in the table added: "Swimmer (SWIMMERF)".
 """
 import csv
@@ -20,8 +20,6 @@ KINDS = {  # kind: (files, the longest a name may be)
 }
 DRAWN = {"mon": 10, "person": 10, "player": 6}
 SPECIES = "data/pokemon/names.asm"
-LOOKS = ["male", "female", "enby", "beta"]  # in the order of the PLAYER_* constants
-PRESETS = 4  # for each, as zh/names.asm expects
 PLAYER_EN = 7  # letters a save has room for
 STRING = re.compile(r'"([^"]*)"')
 ENTRY = re.compile(r'^(\s*|\S+:\s*)(li|db|rawchar) "([^"]*)"')
@@ -94,7 +92,7 @@ OTHER_FIRST = ["b", "&"]  # as in ZhFindName
 
 
 def drawn(root, glyphs):
-    """The assembly of the names looked up when drawn, by first letter, and of the player's presets."""
+    """The assembly of the names looked up when drawn, by first letter."""
     rows = read(root)
     asm = ["\tsetcharmap no_ngrams", "ZhNames:"] + [f"\tdw .{chr(65 + i)}" for i in range(26)] + ["\tdw .other"]
     found = {}
@@ -109,14 +107,6 @@ def drawn(root, glyphs):
         asm += [f'\tdb "{en}@", {encode(zh, glyphs)}, "@"' for en, zh in sorted(found.items())
                 if en[0] == letter or letter == "other" and en[0] in OTHER_FIRST]
         asm.append('\tdb "@"')
-    asm.append("ZhPresetMenus::")
-    asm += [f"\tdw .{look}" for look in LOOKS]
-    presets = {look: [r for r in rows if r["kind"] == "player" and r["note"] == look] for look in LOOKS}
-    for look in LOOKS:
-        asm += [f".{look}:", "\tdb STATICMENU_CURSOR | STATICMENU_DISABLE_B", f"\tdb {len(presets[look])}"]
-        asm += [f'\tdb {encode(r["zh"], glyphs)}, "@"' for r in presets[look]]
-    asm.append("ZhPresets::")
-    asm += [f'\tdb "{r["en"].ljust(PLAYER_EN + 1, "@")}"' for look in LOOKS for r in presets[look]]
     asm.append("\tsetcharmap default")
     return "\n".join(asm) + "\n"
 
@@ -157,6 +147,3 @@ def problems(root, has_glyph):
             for _, m in entries((root / path).read_text(encoding="utf-8")):
                 if (kind, plain(m[3])) not in seen:
                     yield f"names: {kind} {plain(m[3])}: missing"
-    counts = [sum(r["kind"] == "player" and r["note"] == look for r in rows) for look in LOOKS]
-    if set(counts) != {PRESETS}:
-        yield f"names: player: every look needs {PRESETS} presets, there are {counts}"

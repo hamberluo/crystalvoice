@@ -69,6 +69,11 @@ endc
 	call ApplyTilemapInVBlank
 	call WaitTop
 	call SetDefaultBGPAndOBP
+if DEF(ZH)
+	ld a, [wNamingScreenType]
+	cp NAME_PLAYER
+	ret z
+endc
 	jmp NamingScreen_InitNameEntry
 
 .GetNamingScreenSetup:
@@ -214,6 +219,13 @@ INCLUDE "data/player/sprite_anims.asm"
 NamingScreen_InitText:
 	call WaitTop
 	call NamingScreen_DrawBorders
+if DEF(ZH)
+	ld a, [wNamingScreenType]
+	cp NAME_PLAYER
+	jr nz, .letters
+	farjp ZhOpenKeyboard
+.letters
+endc
 	ld a, [wOptions3]
 	bit QWERTY_KEYBOARD_F, a
 	ld de, NameInputUpper
@@ -254,7 +266,13 @@ NamingScreenJoypadLoop:
 	jr nz, .quit
 	call .RunJumptable
 	farcall PlaySpriteAnimationsAndDelayFrame
+if DEF(ZH)
+	ld a, [wNamingScreenType]
+	cp NAME_PLAYER
+	call nz, .UpdateStringEntry
+else
 	call .UpdateStringEntry
+endc
 	call DelayFrame
 	and a
 	ret
@@ -330,6 +348,13 @@ NamingScreenJoypadLoop:
 	ret
 
 .ReadButtons:
+if DEF(ZH)
+	ld a, [wNamingScreenType]
+	cp NAME_PLAYER
+	jr nz, .letters
+	farjp ZhKeyboardButtons
+.letters
+endc
 	ld hl, hJoyPressed
 	ld a, [hl]
 	and PAD_A
@@ -450,6 +475,13 @@ NamingScreen_GetCursorPosition:
 	ret
 
 NamingScreen_AnimateCursor:
+if DEF(ZH)
+	ld a, [wNamingScreenType]
+	cp NAME_PLAYER
+	jr nz, .letters
+	farjp ZhKeyboardCursor
+.letters
+endc
 	ld a, $8
 	call NamingScreen_GetDPad
 	ld hl, .LetterEntries

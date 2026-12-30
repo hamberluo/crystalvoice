@@ -7,6 +7,8 @@ ZhFindName::
 ; out: carry and wZhName = its Chinese name, if it has one
 ; keeps de, hl
 	ld a, [de]
+	cp ZH_SAVED
+	jr z, .typed
 	sub 'A'
 	cp 'Z' - 'A' + 1
 	jr c, .capital
@@ -17,6 +19,9 @@ ZhFindName::
 	jr z, .other
 	and a
 	ret
+
+.typed
+	farjp ZhReadSaved
 
 .other
 	ld a, 'Z' - 'A' + 1
@@ -86,57 +91,5 @@ ZhPlaceLetters::
 .place
 	rst PlaceString
 	ret
-
-ZhNamePlayer::
-; Lets the player pick one of the names for their look.
-	call LoadStandardMenuHeader
-	ld hl, .MenuHeader
-	call CopyMenuHeader
-	call .Offset
-	ld hl, ZhPresetMenus
-	add hl, bc
-	add hl, bc
-	ld a, [hli]
-	ld [wMenuDataPointer], a
-	ld a, [hl]
-	ld [wMenuDataPointer + 1], a
-	call VerticalMenu
-	call CloseWindow
-
-	; wPlayerName = ZhPresets[look * 4 + pick]
-	call .Offset
-	ld a, c
-	add a
-	add a
-	ld hl, wMenuCursorY
-	add [hl]
-	dec a
-	add a
-	add a
-	add a
-	ld c, a
-	ld hl, ZhPresets
-	add hl, bc
-	ld de, wPlayerName
-	ld bc, PLAYER_NAME_LENGTH
-	rst CopyBytes
-	xor a ; not '@': a caught Pokémon takes these too, as its Hyper Training
-rept NAME_LENGTH - PLAYER_NAME_LENGTH
-	ld [de], a
-	inc de
-endr
-	ret
-
-.Offset:
-	ld a, [wPlayerGender]
-	ld c, a
-	ld b, 0
-	ret
-
-.MenuHeader:
-	db MENU_BACKUP_TILES
-	menu_coords 0, 2, 7, 11 ; below the gradient
-	dw 0
-	db 1 ; default option
 
 INCLUDE "zh/zh_names.asm"

@@ -111,6 +111,10 @@ SpriteAnimOAMData:
 	spriteanimoam $04, .OAMData_FlyMon2                ; SPRITE_ANIM_OAMSET_FLY_MON_3
 	spriteanimoam $00, .OAMData_PurpleWalk             ; SPRITE_ANIM_OAMSET_PURPLE_WALK_1
 	spriteanimoam $04, .OAMData_PurpleWalk             ; SPRITE_ANIM_OAMSET_PURPLE_WALK_2
+if DEF(ZH)
+	spriteanimoam $00, .OAMData_ZhCharacterCursor      ; SPRITE_ANIM_OAMSET_ZH_CHARACTER_CURSOR
+	spriteanimoam $00, .OAMData_ZhWordCursor           ; SPRITE_ANIM_OAMSET_ZH_WORD_CURSOR
+endc
 	assert_table_length NUM_SPRITE_ANIM_OAMSETS
 
 .OAMData_1x1_Palette0:
@@ -285,6 +289,26 @@ SpriteAnimOAMData:
 	dsprite -1,  7,  0,  0, $00, $0 | OAM_XFLIP
 	dsprite  0,  0, -1,  7, $00, $0 | OAM_YFLIP
 	dsprite  0,  0,  0,  0, $00, $0 | OAM_XFLIP | OAM_YFLIP
+
+if DEF(ZH)
+.OAMData_ZhCharacterCursor:
+	db 4
+	dsprite -1,  2, -1,  6, $00, $0
+	dsprite -1,  2,  0,  6, $00, $0 | OAM_XFLIP
+	dsprite  0,  2, -1,  6, $00, $0 | OAM_YFLIP
+	dsprite  0,  2,  0,  6, $00, $0 | OAM_XFLIP | OAM_YFLIP
+
+.OAMData_ZhWordCursor:
+	db 8
+	dsprite -1,  2, -1,  6, $00, $0
+	dsprite -1,  2,  0,  6, $01, $0
+	dsprite -1,  2,  1,  6, $01, $0
+	dsprite -1,  2,  2,  2, $00, $0 | OAM_XFLIP
+	dsprite  0,  2, -1,  6, $00, $0 | OAM_YFLIP
+	dsprite  0,  2,  0,  6, $01, $0 | OAM_YFLIP
+	dsprite  0,  2,  1,  6, $01, $0 | OAM_YFLIP
+	dsprite  0,  2,  2,  2, $00, $0 | OAM_XFLIP | OAM_YFLIP
+endc
 
 .OAMData_TextEntryCursorBig:
 	db 10

@@ -5,7 +5,7 @@ from PIL import Image
 
 def test_boots_to_bedroom(rom_en, tmp_path):
     with Runner(rom_en) as r:
-        to_bedroom(r, preset=None)
+        to_bedroom(r)
         r.shot(tmp_path / "a.png")
         image = Image.open(tmp_path / "a.png")
         assert image.size == (160, 144)
@@ -31,5 +31,5 @@ def test_save_file_is_not_written(rom_en, tmp_path):
     sav.write_bytes(b"\xff" * 0x8000)
     with Runner(rom_en, sav) as r:
         assert r.save()[:0x100] == b"\xff" * 0x100
-        to_bedroom(r, preset=None)
+        to_bedroom(r)
     assert sav.read_bytes() == b"\xff" * 0x8000

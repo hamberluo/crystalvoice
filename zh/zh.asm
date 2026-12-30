@@ -26,6 +26,7 @@ ENDR
 
 INCLUDE "zh/voice.asm"
 INCLUDE "zh/render.asm"
+INCLUDE "zh/keyboard.asm"
 INCLUDE "zh/names.asm"
 INCLUDE "zh/battle.asm"
 INCLUDE "zh/dex.asm"

@@ -64,6 +64,10 @@ SpriteAnimFrameData:
 	dw .Frameset_GreenWalk
 	dw .Frameset_FlyMon
 	dw .Frameset_PurpleWalk
+if DEF(ZH)
+	dw .Frameset_ZhCharacterCursor
+	dw .Frameset_ZhWordCursor
+endc
 	assert_table_length NUM_SPRITE_ANIM_FRAMESETS
 
 .Frameset_00:
@@ -127,6 +131,18 @@ SpriteAnimFrameData:
 	oamframe SPRITE_ANIM_OAMSET_TEXT_ENTRY_CURSOR,  1
 	oamwait 1
 	oamrestart
+
+if DEF(ZH)
+.Frameset_ZhCharacterCursor:
+	oamframe SPRITE_ANIM_OAMSET_ZH_CHARACTER_CURSOR,  1
+	oamwait 1
+	oamrestart
+
+.Frameset_ZhWordCursor:
+	oamframe SPRITE_ANIM_OAMSET_ZH_WORD_CURSOR,  1
+	oamwait 1
+	oamrestart
+endc
 
 .Frameset_TextEntryCursorBig:
 	oamframe SPRITE_ANIM_OAMSET_TEXT_ENTRY_CURSOR_BIG,  1

@@ -56,7 +56,7 @@ def pages(zh, speaker, names, turns=None):
 
 def tables(root):
     for path in sorted((root / "zh/text").rglob("*.tsv")):
-        if path.name not in ("names.tsv", "ui.tsv", "dex.tsv", "descriptions.tsv"):
+        if path.name not in ("names.tsv", "ui.tsv", "dex.tsv", "descriptions.tsv", "keyboard.tsv"):
             yield path
 
 

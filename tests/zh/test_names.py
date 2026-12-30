@@ -59,7 +59,6 @@ def tree(tmp_path):
     ("player\tChris\t", "player\tChristos\t", "names: player Christos: more than 7 letters"),
     ("player\tChris\t", "player\tFalkner\t", "names: player Falkner: also a name shown as 阿速"),
     ("player\tChris\t", "player\tQuill\t", None),
-    ("player\tChris\t克里斯\t自译\tmale\n", "", "names: player: every look needs 4 presets, there are [3, 4, 4, 4]"),
 ])
 def test_problems(tree, old, new, problem):
     path = tree / "zh/text/names.tsv"
@@ -120,16 +119,30 @@ def test_rival_is_not_asked_for(rom_zh):
         assert_text(r, 1, 14, "你好。")
 
 
-def test_player_picks_a_name(rom_zh, rom_en, tmp_path):
-    """The third preset of the look the game starts on; the save holds letters, so the English game reads it too."""
+def test_names_of_older_saves_stay():
+    """Up to 1.0.10 the player picked one of these. The first four are the game's own."""
+    assert {r["en"] for r in names.read(ROOT) if r["kind"] == "player"} == {
+        "Chris", "Kris", "Crys", "Krys", "Mat", "Allan", "Jon", "Amanda", "Juana", "Jodi", "Gold", "Hiro", "Taylor",
+        "Mina", "Momo", "Paula"}
+
+
+def test_player_without_a_name(rom_zh, rom_en, tmp_path):
+    """They get the look's own, as in the English game, which reads the save too."""
+    with Runner(rom_en) as r:
+        assert to_bedroom(r) == encode("Kris") + b"\x53"
+        whole = r.read("wPlayerName", 11)
     with Runner(rom_zh) as r:
-        picked = to_bedroom(r, preset=3)
-        assert picked == encode("Juana") + b"\x53"
-        assert r.read("wPlayerName", 11)[8:] == bytes(3)  # every Pokémon caught gets these as its Hyper Training
+        to_bedroom(r)
+        assert r.read("wPlayerName", 11) == whole
+        r.press("start")
+        r.wait(60)
+        assert_text(r, 12, 4, "克丽丝", 7)
+        r.press("b")
+        r.wait(60)
         save_in_game(r)
         sav = tmp_path / "zh.sav"
         sav.write_bytes(r.save())
     for rom in (rom_zh, rom_en):
         with Runner(rom, sav) as r:
             continue_game(r)
-            assert r.read("wPlayerName", 6) == encode("Juana") + b"\x53"
+            assert r.read("wPlayerName", 11) == whole

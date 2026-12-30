@@ -1015,9 +1015,6 @@ InitGenderGraphics:
 	jmp Request2bppInWRA6
 
 NamePlayer:
-if DEF(ZH)
-	farjp ZhNamePlayer
-else
 	ld b, $1 ; player
 	ld de, wPlayerName
 	farcall NamingScreen
@@ -1037,7 +1034,6 @@ else
 	ld d, a
 	ld hl, wPlayerName
 	jmp InitName
-endc
 
 INCLUDE "data/player/default_names.asm"
 

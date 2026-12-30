@@ -17,6 +17,7 @@ from pathlib import Path
 
 import dex
 import font
+import keyboard
 import names
 import text
 import ui
@@ -66,6 +67,7 @@ def main():
     changed.update(ui.replace(root, changed, glyphs))
     font.write(out / "zh/zh_text.asm", translations.encode())
     font.write(out / "zh/zh_names.asm", names.drawn(root, glyphs).encode())
+    font.write(out / "zh/zh_keyboard.asm", keyboard.asm(root, glyphs).encode())
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(lambda name: mirror(root / name, out / name, changed.get(name)), sorted(files)))
     manifest.write_text("".join(f"{name}\n" for name in sorted(files)))

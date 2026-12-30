@@ -24,6 +24,17 @@ wZhFlow:: db ; whether the page turns by itself after its voice
 wZhSignLeft:: db ; the first column with text on a place's sign, and how many there are
 wZhSignColumns:: db
 
+; See zh/keyboard.asm.
+wZhTyped:: ds 6 + 1 ; the pinyin typed so far
+wZhTypedLength:: db
+wZhFirst:: dw ; the first character it may stand for, and how many there are
+wZhFound:: dw
+wZhPage:: dw ; how many of them come before those shown
+wZhKeyRow:: db ; where the cursor was when the last letter was typed
+wZhKeyColumn:: db
+wZhRedraw:: db
+wZhShown:: ds 1 + 2 + 1 ; one of them as a name
+
 ; See ZhEnterBank1.
 wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3
 wZhLowStart:: db ; the tiles below $80 that text may use, none if the end is 0
