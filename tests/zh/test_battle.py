@@ -1,5 +1,5 @@
 import pytest
-from PIL import Image
+from PIL import Image, ImageChops
 
 from gallery import number, play
 from gbrun import Runner
@@ -8,7 +8,7 @@ from talk import END, Talk, command
 from test_menus import fill_bag, item, tile, until
 from test_pool import CHARS
 
-CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON = 155, 19, 16, 23, 214, 82
+CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON, POLITOED = 155, 19, 16, 23, 214, 82, 186
 TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH = 33, 43, 108, 52, 150
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
@@ -270,6 +270,39 @@ def test_the_hud_leaves_the_ability_alone(battle, ability, shown):
     assert any(white.crop((x, y, x + name.width, y + name.height)).tobytes() == name.tobytes()
                for x in range(88 - name.width) for y in range(16 - name.height))
     assert last.crop((72, 7, 84, 9)).convert("L").getextrema()[1] < 40  # black up to its point
+
+
+def test_the_point_of_our_ability_keeps_nothing_of_a_long_name(battle):
+    """Four characters begin in the cell where our ability ends, whose corners show what was there."""
+    r = battle.r
+    battle.give(POLITOED, 30)
+    bank, addr = r.symbols["BaseData"]
+    drizzle = number("constants/ability_constants.asm", "DRIZZLE")
+    r.write_at(bank, addr + BASE_DATA_SIZE * (POLITOED - 1) + BASE_ABILITIES, [drizzle] * 3)
+    battle.wild(PIDGEY, 6)
+    until(r, box(r, "上吧！蚊香蛙皇！"), "a")
+    sliding, alone = [], []
+    for i in range(500):
+        r.wait(1)
+        if i % 60 in (55, 59):
+            r.hold("b" if i % 60 == 55 else "")
+        if not r.read("wInAbility")[0]:
+            continue
+        image = r.image().convert("L")
+        point = image.crop((80, 64, 88, 80))
+        away = image.crop((88, 64, 128, 72)).getextrema()[0] > 240  # the HUD
+        there = image.getpixel((79, 71)) < 40  # the ability, all the way
+        if away and there:
+            alone.append(point)
+        elif not away and not there:
+            sliding.append(point.crop((0, 0, 8, 8)).tobytes())
+    menu(r)
+    assert set(sliding) == {r.image().convert("L").crop((80, 64, 88, 72)).tobytes()}  # the name is whole until then
+    seen = alone[0]
+    for point in alone:  # rain falls over it
+        seen = ImageChops.lighter(seen, point)
+    assert len(alone) > 10
+    assert all((seen.getpixel((x, y)) < 40) == (x <= min(y, 15 - y)) for x in range(8) for y in range(16))
 
 
 def test_our_new_status_keeps_its_colors_when_the_ability_goes(battle):

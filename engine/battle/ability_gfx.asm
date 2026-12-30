@@ -69,6 +69,9 @@ PerformAbilityGFX:
 .handle_slide_loop
 	push bc
 	push de
+if DEF(ZH)
+	call .BlankPoint
+endc
 	call .do_slide
 	pop de
 	pop bc
@@ -77,6 +80,29 @@ PerformAbilityGFX:
 	jr nz, .slide_loop
 	pop bc
 	ret
+
+if DEF(ZH)
+.BlankPoint:
+; The point of ours comes to rest on the HUD, which can go while the ability stays: keep nothing of it in the corners.
+	dec d
+	ret nz
+	ldh a, [hBattleTurn]
+	and a
+	ret nz
+	push hl
+	ld hl, wAbilityTiles + (SLIDEOUT_WIDTH - 1) tiles
+	call .blank_tile
+	ld hl, wAbilityTiles + (SLIDEOUT_WIDTH * 2 - 1) tiles
+	call .blank_tile
+	pop hl
+	ret
+
+.blank_tile
+	xor a
+	ld bc, 1 tiles
+	rst ByteFill
+	ret
+endc
 
 .do_slide
 	lb bc, -1, 8
@@ -147,6 +173,19 @@ PerformAbilityGFX:
 	ld c, SLIDEOUT_WIDTH
 .inner_loop
 	push bc
+if DEF(ZH)
+	; our name's tiles are in bank 1
+	push hl
+	ld hl, wAttrmap - wTilemap
+	add hl, de
+	bit B_BG_BANK1, [hl]
+	pop hl
+	ld a, 0 ; no-optimize a = 0
+	jr z, .got_bank
+	inc a
+.got_bank
+	ldh [rVBK], a
+endc
 	ld a, [de]
 	xor $80
 	inc de
@@ -182,6 +221,10 @@ PerformAbilityGFX:
 	pop hl
 	dec b
 	jr nz, .outer_loop
+if DEF(ZH)
+	xor a
+	ldh [rVBK], a
+endc
 	ret
 
 GetAbilityNameAndPkmn:
