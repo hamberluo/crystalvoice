@@ -608,7 +608,6 @@ if DEF(ZH)
 	hlcoord 0, 14, wAttrmap
 	lb bc, 4, 20
 	farcall ZhBank1Area
-	call ZhPlacePartyMons
 else
 	call PlacePartyNicknames
 	call PlacePartyMonStatus
@@ -628,6 +627,7 @@ endc
 	call IndirectHL
 
 if DEF(ZH)
+	call ZhPlacePartyMons
 	farcall LoadPartyMenuPalettes ; the attributes go with the text, or it shows from the wrong bank
 else
 	call PlacePartyMonLevel
@@ -654,18 +654,17 @@ PartyMenuActionQualities:
 	assert_table_length NUM_PARTYMENUACTIONS
 
 if DEF(ZH)
-; A Pokémon has two rows. Its name takes both, and what stands beside it depends on the name's length.
+; A Pokémon has two rows. A Chinese name takes both, with the rest beside it.
 	rsreset
 DEF ZHPARTY_LEVEL  rb
 DEF ZHPARTY_GENDER rb
 DEF ZHPARTY_STATUS rb
+DEF ZHPARTY_STATUS_NO_BAR rb
 
-ZhPartyShortName: ; up to four characters
-	db 9, 12, SCREEN_WIDTH + 9
-ZhPartyLongName: ; five, in the place of the HP's digits
-	db 11, 14, 15
+ZhPartyName: ; up to five characters; a status takes the gender's place if the HP bar is below
+	db 11, 14, 14, SCREEN_WIDTH + 11
 ZhPartyLetters: ; in the upper row, with the rest below
-	db SCREEN_WIDTH + 7, SCREEN_WIDTH + 10, SCREEN_WIDTH + 4
+	db SCREEN_WIDTH + 7, SCREEN_WIDTH + 10, SCREEN_WIDTH + 4, SCREEN_WIDTH + 4
 
 ZhPlacePartyMons:
 	hlcoord 0, 0
@@ -715,24 +714,9 @@ ZhPlacePartyMons:
 	inc hl
 	farcall ZhFindName
 	jr nc, .letters
-	push hl
-	ld hl, wZhName
-	ld c, -1
-.length
-	inc c
-	ld a, [hli]
-	cp '@'
-	jr nz, .length
-	pop hl
-	ld a, c ; two bytes a character
-	cp 4 * 2 + 1
-	lb bc, 2, 6
 	push de
-	ld de, ZhPartyShortName
-	jr c, .got_length
 	lb bc, 2, 8
-	ld de, ZhPartyLongName
-.got_length
+	ld de, ZhPartyName
 	call ZhPartyTextArea
 	ld bc, SCREEN_WIDTH
 	add hl, bc
@@ -807,12 +791,25 @@ ZhPlacePartyMons:
 
 	; status
 	inc de
+	push hl
+	push bc
+	ld bc, SCREEN_WIDTH + 11
+	add hl, bc
+	ld a, [hl]
+	pop bc
+	pop hl
+	cp ' '
+	jr nz, .got_place
+	inc de
+.got_place
 	call .Column
 	ld a, MON_STATUS
 	call .Param
 	push hl
 	call GetStatusConditionOrFaintIndex
 	pop hl
+	and a
+	ret z
 	push af
 	add a
 	ld [hli], a
@@ -976,14 +973,6 @@ endc
 	push hl
 	call PartyMenuCheckEgg
 	jr nz, .skip2
-if DEF(ZH)
-	call ZhHasLongName
-	jr z, .wide
-	call ZhMoveStatus
-	call ZhPlaceNarrowHP
-	jr .skip2
-.wide
-endc
 	push hl
 	ld a, b
 	ld bc, PARTYMON_STRUCT_LENGTH
@@ -992,6 +981,15 @@ endc
 	ld e, l
 	ld d, h
 	pop hl
+if DEF(ZH)
+	push de
+	inc de
+	inc de
+	ld b, d
+	ld c, e
+	pop de
+	call ZhPlaceNarrowHP
+else
 	push de
 	lb bc, 2, 3
 	call PrintNum
@@ -1002,6 +1000,7 @@ endc
 	inc de
 	lb bc, 2, 3
 	call PrintNum
+endc
 .skip2
 	pop hl
 	ld de, 2 * SCREEN_WIDTH
@@ -1013,67 +1012,19 @@ endc
 	ret
 
 if DEF(ZH)
-ZhHasLongName:
-; in: hl = column 13 of a Pokémon's upper row
-; out: nz if its name is a long one
-	push hl
-	ld de, wAttrmap - wTilemap + SCREEN_WIDTH - 3
-	add hl, de
-	bit B_BG_BANK1, [hl]
-	pop hl
-	ret
-
-ZhMoveStatus:
-; The digits begin where the status ends: it takes the gender's place.
-	push hl
-	inc hl
-	inc hl
-	ld a, [hld]
-	and a ; no status?
-	jr z, .done
-	call .Move
-	ld de, wAttrmap - wTilemap
-	add hl, de
-	call .Move
-.done
-	pop hl
-	ret
-
-.Move:
-	inc hl
-	ld a, [hli]
-	ld e, a
-	ld a, [hld]
-	ld [hld], a
-	ld [hl], e
-	ret
-
-ZhUpdateNarrowHP:
-; in: b = index, hl = column 13 of its upper row
-	call ZhHasLongName
-	ret z
-	; fallthrough
 ZhPlaceNarrowHP:
-; Beside a long name there are four cells for the HP: two digits go into each.
-; in: b = index, hl = column 13 of its upper row
+; The HP has four cells, for beside a name of five characters there is no room for more: two digits go into each.
+; in: de = HP, bc = max HP, hl = column 13 of a Pokémon's upper row
 	push hl
-	ld a, b
-	ld bc, PARTYMON_STRUCT_LENGTH
-	ld hl, wPartyMon1HP
-	rst AddNTimes
-	ld d, h
-	ld e, l
+	push bc
 	ld hl, wZhName
 	ld a, ' '
 	ld [hli], a
-	push de
 	lb bc, 2, 3
 	call PrintNum
-	pop de
 	ld a, '/'
 	ld [hli], a
-	inc de
-	inc de
+	pop de
 	lb bc, 2, 3
 	call PrintNum
 	pop hl

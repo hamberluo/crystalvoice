@@ -207,13 +207,26 @@ endc
 if DEF(ZH)
 	jr .update_hp_number
 .party_number
-	; beside a long name it is drawn at the end, see HealHP_SFX_GFX
 	push hl
-	ld bc, wAttrmap - wTilemap + 2 * SCREEN_WIDTH - 1
-	add hl, bc
-	bit B_BG_BANK1, [hl]
+	add hl, de
+	ld de, wStringBuffer2
+	ld a, [wCurHPAnimOldHP + 1]
+	ld [de], a
+	inc de
+	ld a, [wCurHPAnimOldHP]
+	ld [de], a
+	dec de
+	ld bc, wStringBuffer2 + 2
+	ld a, [wCurHPAnimMaxHP + 1]
+	ld [bc], a
+	inc bc
+	ld a, [wCurHPAnimMaxHP]
+	ld [bc], a
+	dec bc
+	farcall ZhPlaceNarrowHP
 	pop hl
-	ret nz
+	ret
+
 endc
 .update_hp_number
 	push hl

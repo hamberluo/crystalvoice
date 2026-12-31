@@ -106,6 +106,8 @@ def test_a_long_name_leaves_room_for_the_hp(talk):
     assert rows(2)[0].count("#") == 3 + 1 + 1 + 3 + 3  # 0/108
     status = r.image().crop((112, 16, 128, 24)).getcolors()
     assert len(status) > 1
+    # and a short name has it in the same place
+    assert rows(3)[0] == "........###.###...#.....###.###."  # 25/25
 
 
 def painted_over(r, button, frames=150):
@@ -272,8 +274,13 @@ def test_potion_in_the_party(talk):
     r.press("a", 2)
     r.wait(150)
     assert_text(r, 1, 16, "要对哪只宝可梦使用？", 17)
-    r.press("a")
-    r.wait(200)
+    r.press("a", 2)
+    bar = lambda: sum(r.image().convert("L").getpixel((x, 12)) < 200 for x in range(104, 152))
+    seen = set()
+    for _ in range(200):
+        seen.add(bar())
+        r.wait(1)
+    assert len(seen) > 8  # it grows by the pixel, with the digits
     assert_party(r, ["火球鼠", "小拉达"])
     assert_text(r, 3, 5, "取消", 6)
     assert r.read("wPartyMon1HP", 2)[1] == 23
