@@ -1,7 +1,7 @@
 NAME := polishedcrystal
 MODIFIERS :=
 VERSION := 3.3.0
-ZH_VERSION := 1.0.14
+ZH_VERSION := 1.0.15
 AUTHOR := RANGI42
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
@@ -278,6 +278,7 @@ gfx/overworld/overworld.2bpp: \
 
 gfx/pack/pack_left.2bpp: tools/gfx += --trim-whitespace
 gfx/pack/pack_top_left.2bpp: gfx/pack/pack_top.2bpp gfx/pack/pack_left.2bpp ; $Qcat $^ > $@
+gfx/pack/pack_top_left_zh.2bpp: gfx/pack/pack_top_zh.2bpp gfx/pack/pack_left.2bpp ; $Qcat $^ > $@
 
 gfx/paintings/%.2bpp: RGBGFXFLAGS += -Z
 
@@ -287,9 +288,10 @@ gfx/player/crys_back.2bpp: RGBGFXFLAGS += -Z
 gfx/player/beta_back.2bpp: RGBGFXFLAGS += -Z
 
 gfx/pokedex/%.bin: gfx/pokedex/%.tilemap gfx/pokedex/%.attrmap ; $Qcat $^ > $@
-gfx/pokedex/oam.2bpp: tools/gfx += --trim-whitespace
+gfx/pokedex/oam.2bpp gfx/pokedex/oam_zh.2bpp: tools/gfx += --trim-whitespace
 gfx/pokedex/pokedex.2bpp: gfx/pokedex/pokedex0.2bpp gfx/pokedex/pokedex1.2bpp gfx/pokedex/area.2bpp ; $Qcat $^ > $@
-gfx/pokedex/question_mark.2bpp: RGBGFXFLAGS += -Z
+gfx/pokedex/pokedex_zh.2bpp: gfx/pokedex/pokedex0_zh.2bpp gfx/pokedex/pokedex1_zh.2bpp gfx/pokedex/area_zh.2bpp ; $Qcat $^ > $@
+gfx/pokedex/question_mark.2bpp gfx/pokedex/question_mark_zh.2bpp: RGBGFXFLAGS += -Z
 
 gfx/pokegear/pokegear.2bpp: tools/gfx += --trim-whitespace
 gfx/pokegear/pokegear_sprites.2bpp: tools/gfx += --trim-whitespace
@@ -297,6 +299,7 @@ gfx/pokegear/pokegear_sprites.2bpp: tools/gfx += --trim-whitespace
 gfx/pokemon/%/back.2bpp: RGBGFXFLAGS += -Z
 
 gfx/pc/obj.2bpp: gfx/pc/modes.2bpp gfx/pc/bags.2bpp ; $Qcat $^ > $@
+gfx/pc/obj_zh.2bpp: gfx/pc/modes_zh.2bpp gfx/pc/bags.2bpp ; $Qcat $^ > $@
 
 gfx/slots/slots_1.2bpp: tools/gfx += --trim-whitespace
 gfx/slots/slots_2.2bpp: tools/gfx += --interleave --png=$<
@@ -333,9 +336,10 @@ gfx/trainer_card/beta_card.2bpp: RGBGFXFLAGS += -Z
 
 gfx/trainers/%.2bpp: RGBGFXFLAGS += -Z
 
-gfx/type_chart/bg.2bpp: tools/gfx += --remove-duplicates --remove-xflip --remove-yflip
+gfx/type_chart/bg.2bpp gfx/type_chart/bg_zh.2bpp: tools/gfx += --remove-duplicates --remove-xflip --remove-yflip
 gfx/type_chart/bg0.2bpp: gfx/type_chart/bg.2bpp.vram1p gfx/type_chart/bg.2bpp.vram0p ; $Qcat $^ > $@
-gfx/type_chart/ob.2bpp: tools/gfx += --interleave --png=$<
+gfx/type_chart/bg0_zh.2bpp: gfx/type_chart/bg_zh.2bpp.vram1p gfx/type_chart/bg_zh.2bpp.vram0p ; $Qcat $^ > $@
+gfx/type_chart/ob.2bpp gfx/type_chart/ob_zh.2bpp: tools/gfx += --interleave --png=$<
 
 
 gfx/pokemon/%/front.animated.2bpp: gfx/pokemon/%/front.2bpp gfx/pokemon/%/front.dimensions

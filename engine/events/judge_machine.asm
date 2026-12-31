@@ -152,6 +152,11 @@ JudgeSystem::
 	ld hl, JudgeSystemTilemap
 	ld de, wTilemap
 	call Decompress
+if DEF(ZH)
+	; the left edge of the D of "Defense"
+	ld a, $7f
+	ldcoord_a 15, 15
+endc
 
 ; Place the nickname
 	ld hl, wPartyMonNicknames
@@ -1072,7 +1077,11 @@ JudgeSystemGFX:
 INCBIN "gfx/stats/judge.2bpp.lzp"
 
 JudgeSystemStatGFX:
+if DEF(ZH)
+INCBIN "gfx/stats/judge_stats_zh.2bpp.lzp"
+else
 INCBIN "gfx/stats/judge_stats.2bpp.lzp"
+endc
 
 JudgeSystemTilemap:
 INCBIN "gfx/stats/judge.bin.lzp"

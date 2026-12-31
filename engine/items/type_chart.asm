@@ -30,7 +30,11 @@ _TypeChart:
 
 	ld hl, TypeChartBG1GFX
 	ld de, vTiles2
+if DEF(ZH)
+	lb bc, BANK(TypeChartBG1GFX), 24
+else
 	lb bc, BANK(TypeChartBG1GFX), 30
+endc
 	call DecompressRequest2bpp
 
 	ld hl, TypeChartOBGFX
@@ -97,19 +101,39 @@ TypeChartPalettes:
 INCLUDE "gfx/type_chart/type_chart.pal"
 
 TypeChartBG0GFX:
+if DEF(ZH)
+INCBIN "gfx/type_chart/bg0_zh.2bpp.lzp"
+else
 INCBIN "gfx/type_chart/bg0.2bpp.lzp"
+endc
 
 TypeChartBG1GFX:
+if DEF(ZH)
+INCBIN "gfx/type_chart/bg_zh.2bpp.vram2p.lzp"
+else
 INCBIN "gfx/type_chart/bg.2bpp.vram2p.lzp"
+endc
 
 TypeChartOBGFX:
+if DEF(ZH)
+INCBIN "gfx/type_chart/ob_zh.2bpp.lzp"
+else
 INCBIN "gfx/type_chart/ob.2bpp.lzp"
+endc
 
 TypeChartTilemap:
+if DEF(ZH)
+INCBIN "gfx/type_chart/type_chart_zh.tilemap.lzp"
+else
 INCBIN "gfx/type_chart/type_chart.tilemap.lzp"
+endc
 
 TypeChartAttrmap:
+if DEF(ZH)
+INCBIN "gfx/type_chart/type_chart_zh.attrmap.lzp"
+else
 INCBIN "gfx/type_chart/type_chart.attrmap.lzp"
+endc
 
 TypeChartOAMData:
 MACRO oamdata

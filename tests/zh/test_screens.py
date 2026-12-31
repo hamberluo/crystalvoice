@@ -361,7 +361,7 @@ def test_summary(talk):
     assert_line(r, 9, 36, "固执", 11)
     assert_line(r, 8, 58, "个性／", 12)
     assert_line(r, 8, 74, "喜欢胡闹", 12)
-    assert_line(r, 5, 108, "在Lv12时相遇", 14)
+    assert_line(r, 4, 108, "在Lv12时相遇", 14)
     assert_line(r, 1, 124, "若叶镇", 18)
     r.press("b")
     r.wait(200)

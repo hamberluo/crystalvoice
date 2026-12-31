@@ -884,6 +884,21 @@ _CGB_PackPals:
 
 	hlcoord 0, 0, wAttrmap
 	ld a, $2
+if DEF(ZH)
+rept 7
+	ld [hli], a
+endr
+rept 3
+	inc a
+rept 3
+	ld [hli], a
+endr
+endr
+	inc a
+rept 4
+	ld [hli], a
+endr
+else
 rept 6
 	ld [hli], a
 endr
@@ -902,6 +917,7 @@ endr
 	inc a
 	ld [hli], a
 	ld [hl], a
+endc
 
 if DEF(ZH)
 DEF PACK_CURSOR_X EQU 6

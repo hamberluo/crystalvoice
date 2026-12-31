@@ -1003,12 +1003,20 @@ DrawPackGFX:
 	ld c, a
 	add a
 	add c
+if DEF(ZH)
+	; A blank tile before each name takes the arrow. The third name has three
+	; tiles, the others two.
+	cp 3 * 3
+	ccf
+	adc 0
+else
 	cp 10
 	jr c, .got_pocket
 	inc a
 	cp 14
 	sbc -1 ; jr c, .got_pocket / inc a
 .got_pocket
+endc
 	ld b, a
 	inc b
 	ld a, 2
@@ -1019,6 +1027,9 @@ DrawPackGFX:
 	jr nz, .normal_insert
 	ld [hl], $1 ; no-optimize *hl++|*hl-- = N
 	inc hl
+if DEF(ZH)
+	inc a
+endc
 	jr .insert_ok
 .normal_insert
 	ld [hli], a
@@ -1026,6 +1037,11 @@ DrawPackGFX:
 .insert_ok
 	dec c
 	jr nz, .loop
+if DEF(ZH)
+	; the last column is as blank as the first
+	dec hl
+	ld [hl], 2
+endc
 
 	; place pack gfx
 	ld a, [wBattleType]
@@ -1535,7 +1551,11 @@ Text_MoveItemWhere:
 	; Where should this be moved to?
 	text_farend _AskItemMoveText
 PackInterfaceGFX:
+if DEF(ZH)
+INCBIN "gfx/pack/pack_top_left_zh.2bpp.lzp"
+else
 INCBIN "gfx/pack/pack_top_left.2bpp.lzp"
+endc
 
 Special_ChooseItem::
 	call DisableSpriteUpdates

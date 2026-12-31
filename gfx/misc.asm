@@ -92,7 +92,11 @@ EggHatchGFX::     INCBIN "gfx/evo/egg_hatch.2bpp"
 SECTION "Stats Graphics", ROMX
 
 GFX_Summary::         INCBIN "gfx/stats/summary.2bpp.lzp"
+if DEF(ZH)
+GFX_Summary_Sprites:: INCBIN "gfx/stats/summary_sprites_zh.2bpp.lzp"
+else
 GFX_Summary_Sprites:: INCBIN "gfx/stats/summary_sprites.2bpp.lzp"
+endc
 GFX_Balls::           INCBIN "gfx/stats/balls.2bpp.lzp"
 if DEF(ZH)
 GFX_StatusIcons::     INCBIN "gfx/stats/status-party_zh.2bpp.lzp"
@@ -108,6 +112,32 @@ TownMapGFX:: INCBIN "gfx/town_map/town_map.2bpp.lzp"
 
 SECTION "Pack Graphics", ROMX
 
+if DEF(ZH)
+PackM0GFX:: INCBIN "gfx/pack/pack_m0_zh.2bpp.lzp"
+PackM1GFX:: INCBIN "gfx/pack/pack_m1_zh.2bpp.lzp"
+PackM2GFX:: INCBIN "gfx/pack/pack_m2_zh.2bpp.lzp"
+PackM3GFX:: INCBIN "gfx/pack/pack_m3_zh.2bpp.lzp"
+PackM4GFX:: INCBIN "gfx/pack/pack_m4_zh.2bpp.lzp"
+PackM5GFX:: INCBIN "gfx/pack/pack_m5_zh.2bpp.lzp"
+PackF0GFX:: INCBIN "gfx/pack/pack_f0_zh.2bpp.lzp"
+PackF1GFX:: INCBIN "gfx/pack/pack_f1_zh.2bpp.lzp"
+PackF2GFX:: INCBIN "gfx/pack/pack_f2_zh.2bpp.lzp"
+PackF3GFX:: INCBIN "gfx/pack/pack_f3_zh.2bpp.lzp"
+PackF4GFX:: INCBIN "gfx/pack/pack_f4_zh.2bpp.lzp"
+PackF5GFX:: INCBIN "gfx/pack/pack_f5_zh.2bpp.lzp"
+PackX0GFX:: INCBIN "gfx/pack/pack_x0_zh.2bpp.lzp"
+PackX1GFX:: INCBIN "gfx/pack/pack_x1_zh.2bpp.lzp"
+PackX2GFX:: INCBIN "gfx/pack/pack_x2_zh.2bpp.lzp"
+PackX3GFX:: INCBIN "gfx/pack/pack_x3_zh.2bpp.lzp"
+PackX4GFX:: INCBIN "gfx/pack/pack_x4_zh.2bpp.lzp"
+PackX5GFX:: INCBIN "gfx/pack/pack_x5_zh.2bpp.lzp"
+PackB0GFX:: INCBIN "gfx/pack/pack_b0_zh.2bpp.lzp"
+PackB1GFX:: INCBIN "gfx/pack/pack_b1_zh.2bpp.lzp"
+PackB2GFX:: INCBIN "gfx/pack/pack_b2_zh.2bpp.lzp"
+PackB3GFX:: INCBIN "gfx/pack/pack_b3_zh.2bpp.lzp"
+PackB4GFX:: INCBIN "gfx/pack/pack_b4_zh.2bpp.lzp"
+PackB5GFX:: INCBIN "gfx/pack/pack_b5_zh.2bpp.lzp"
+else
 PackM0GFX:: INCBIN "gfx/pack/pack_m0.2bpp.lzp"
 PackM1GFX:: INCBIN "gfx/pack/pack_m1.2bpp.lzp"
 PackM2GFX:: INCBIN "gfx/pack/pack_m2.2bpp.lzp"
@@ -132,6 +162,7 @@ PackB2GFX:: INCBIN "gfx/pack/pack_b2.2bpp.lzp"
 PackB3GFX:: INCBIN "gfx/pack/pack_b3.2bpp.lzp"
 PackB4GFX:: INCBIN "gfx/pack/pack_b4.2bpp.lzp"
 PackB5GFX:: INCBIN "gfx/pack/pack_b5.2bpp.lzp"
+endc
 
 
 SECTION "Trainer Backpics", ROMX
@@ -296,16 +327,36 @@ HoOhPuzzlePic::        INCBIN "gfx/paintings/ho_oh_puzzle.2bpp.lzp"
 SECTION "Bill's PC Graphics", ROMX
 
 BillsPC_CursorGFX:: INCBIN "gfx/pc/cursor.2bpp"
+if DEF(ZH)
+BillsPC_TileGFX::   INCBIN "gfx/pc/pc_zh.2bpp.lzp"
+else
 BillsPC_TileGFX::   INCBIN "gfx/pc/pc.2bpp.lzp"
+endc
+if DEF(ZH)
+BillsPC_ObjGFX::    INCBIN "gfx/pc/obj_zh.2bpp.lzp"
+else
 BillsPC_ObjGFX::    INCBIN "gfx/pc/obj.2bpp.lzp"
+endc
 
 
 SECTION "Pokedex Graphics", ROMX
 
+if DEF(ZH)
+PokedexTileLZ::     INCBIN "gfx/pokedex/pokedex_zh.2bpp.lzp"
+else
 PokedexTileLZ::     INCBIN "gfx/pokedex/pokedex.2bpp.lzp"
+endc
 PokedexSlowpokeLZ:: INCBIN "gfx/pokedex/slowpoke.2bpp.lzp"
+if DEF(ZH)
+QuestionMarkLZ::    INCBIN "gfx/pokedex/question_mark_zh.2bpp.lzp"
+else
 QuestionMarkLZ::    INCBIN "gfx/pokedex/question_mark.2bpp.lzp"
+endc
+if DEF(ZH)
+PokedexObjLZ::      INCBIN "gfx/pokedex/oam_zh.2bpp.lzp"
+else
 PokedexObjLZ::      INCBIN "gfx/pokedex/oam.2bpp.lzp"
+endc
 
 
 SECTION "Pokedex Tilemaps", ROMX

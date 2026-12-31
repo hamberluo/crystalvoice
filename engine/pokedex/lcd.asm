@@ -453,13 +453,22 @@ Pokedex_RefreshOAM:
 	jr z, .pop_hl_indicator_oam
 
 	; Bio
+if DEF(ZH)
+	ld b, $44
+else
 	ld b, $42
+endc
 	ld d, 2
 	call Pokedex_WriteOAM
 
 	; Stats
+if DEF(ZH)
+	ld b, $64
+	ld d, 2
+else
 	ld b, $5b
 	ld d, 3
+endc
 	call Pokedex_WriteOAM
 
 .pop_hl_indicator_oam
@@ -1250,8 +1259,16 @@ PVB_UpdateDexMap::
 
 DexDisplayOAMData:
 ; botmenu cursor x, indicator y, indicator x, indicator offset, indicator length
+if DEF(ZH)
+	db   0, 145, 102, $0b, 5 ; DEXDISP_SEARCH
+	db  30,  93,  31, $05, 6 ; DEXDISP_DESC
+	db  62,  52, 132, $12, 4 ; DEXDISP_BIO
+	db  94,   0,   0,   0, 0 ; DEXDISP_STATS
+	db 126,   0              ; DEXDISP_AREA (last index can be < 6 bytes)
+else
 	db   0, 145, 100, $0b, 6 ; DEXDISP_SEARCH
 	db  32,  93,  31, $05, 6 ; DEXDISP_DESC
 	db  62,  52, 132, $12, 4 ; DEXDISP_BIO
 	db  87,   0,   0,   0, 0 ; DEXDISP_STATS
 	db 122,   0              ; DEXDISP_AREA (last index can be < 6 bytes)
+endc

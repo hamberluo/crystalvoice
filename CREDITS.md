@@ -6,6 +6,7 @@ Crystal Voice (水晶之声) is an unofficial Chinese translation and voice-over
 
 * Hamber for planning the project, and for casting and approving its 58 voices: who each character is and how they speak. The translation and the code were made together with Claude Code.
 * TakWolf for the [Fusion Pixel](https://github.com/TakWolf/fusion-pixel-font) font, used under the [SIL Open Font License](zh/font/LICENSE-OFL).
+* Luke Liu for the [BoutiqueBitmap7x7](https://github.com/scott0107000/BoutiqueBitmap7x7) font, used for most of the small Chinese words in pictures.
 * [ElevenLabs](https://elevenlabs.io) for the synthesized voices.
 * [PokéAPI](https://github.com/PokeAPI/pokeapi), [PKHeX](https://github.com/kwsch/PKHeX), 52poke and 萌娘百科 for the Chinese names.
 

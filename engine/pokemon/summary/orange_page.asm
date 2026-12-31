@@ -98,7 +98,9 @@ INCLUDE "gfx/stats/orange_page.pal"
 ; inherit coordinate from TN_PrintToD
 	ld h, b
 	ld l, c
+if !DEF(ZH)
 	inc hl
+endc
 ;	hlcoord = 11, 9
 	inc a
 	jr z, .hatched

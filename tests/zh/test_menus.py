@@ -681,3 +681,18 @@ def test_moms_bank(journal):
     assert_text(r, 1, 6, "存入", 6)
     r.press("b")
     r.wait(60)
+
+
+def test_the_arrow_stands_before_the_pocket(rom_zh):
+    """In the blank tile there, so that no name moves."""
+    talk = Talk(rom_zh)
+    with talk.r as r:
+        bank, address = r.symbols["Pack"]
+        talk.script(command("reanchormap"), command("callasm"), bank, address & 0xFF, address >> 8, END)
+        r.press("a")
+        r.wait(150)
+        names = [2, *range(3, 21), 2]
+        for col in (0, 3, 6, 10, 13, 16):
+            assert list(r.read("wTilemap", 20)) == names[:col] + [1] + names[col + 1:]
+            r.press("right")
+            r.wait(60)
