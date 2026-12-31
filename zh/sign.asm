@@ -1,19 +1,18 @@
-; The sign with a place's name. Its row between the borders is 8 pixels high; characters need 11, so the border above
-; the text gets tiles of its own, with three pixel rows of the text in them.
-; Only the columns with text have such tiles: below $e0 are the steps of people, who may come into view meanwhile.
+; The sign with a place's name. Characters need 11 pixels, so it has two rows between the borders, not one.
+; Only the columns with text have tiles of their own: below $e0 are the steps of people, who may come into view meanwhile.
 
 DEF ZH_SIGN_WIDTH EQU SCREEN_WIDTH - 2
-DEF ZH_SIGN_TEXT_Y EQU 5
+DEF ZH_SIGN_TEXT_Y EQU 2
 DEF ZH_SIGN_TEXT_HEIGHT EQU 11 ; the last of the 12 rows is empty
 DEF ZH_SIGN_ROWS EQUS "wZhMark" ; what is drawn next: 12 rows of 2 bytes
 DEF ZH_SIGN_NAME EQUS "(wZhMark + 24)"
 DEF ZH_SIGN_LETTER EQUS "(wZhMark + 48)"
-DEF ZH_SIGN_STRIP EQUS "(wDecompressScratch + 8 tiles)" ; the two rows of tiles
+DEF ZH_SIGN_STRIP EQUS "wDecompressScratch" ; the two rows of tiles
 
 SECTION "Zh Sign", ROMX
 
 ZhLoadSign::
-; in: wStringBuffer1 = the name, wDecompressScratch = the sign's frame
+; in: wStringBuffer1 = the name
 	ld hl, wStringBuffer1
 	ld de, ZH_SIGN_NAME
 	ld bc, 24
@@ -22,7 +21,17 @@ ZhLoadSign::
 	push af
 	ld a, BANK(wDecompressScratch)
 	ldh [rWBK], a
-	call .DrawFrame
+	ld hl, ZH_SIGN_STRIP
+	ld bc, 2 * ZH_SIGN_WIDTH tiles / 2
+.background_loop
+	ld a, $ff ; the font's opaque background
+	ld [hli], a
+	xor a
+	ld [hli], a
+	dec bc
+	ld a, b
+	or c
+	jr nz, .background_loop
 
 	; from half of what the text leaves
 	ld hl, ZH_SIGN_NAME
@@ -138,48 +147,6 @@ endr
 	ld e, l
 	ld a, [wZhSignColumns]
 	ld c, a
-	ret
-
-.DrawFrame:
-	ld hl, ZH_SIGN_STRIP
-	ld c, 2
-	call .Border
-	ld b, ZH_SIGN_WIDTH * TILE_HEIGHT
-.middle_loop
-	ld a, $ff ; the font's opaque background
-	ld [hli], a
-	xor a
-	ld [hli], a
-	dec b
-	jr nz, .middle_loop
-	ret
-
-.Border:
-; Tiles c, c, c - 1, c - 1 of the frame, over and over.
-	ld b, 0
-.border_loop
-	ld a, b
-	and 2
-	ld a, c
-	jr z, .got_tile
-	dec a
-.got_tile
-	swap a
-	ld e, a
-	ld d, HIGH(wDecompressScratch)
-	push bc
-	ld b, TILE_SIZE
-.copy
-	ld a, [de]
-	inc de
-	ld [hli], a
-	dec b
-	jr nz, .copy
-	pop bc
-	inc b
-	ld a, b
-	cp ZH_SIGN_WIDTH
-	jr nz, .border_loop
 	ret
 
 .ReadLetter:

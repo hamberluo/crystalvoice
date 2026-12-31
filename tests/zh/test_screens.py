@@ -945,7 +945,7 @@ def open_menu(r, down):
 
 def sign(r):
     """The ink on the sign with the place's name, cut out."""
-    ink = r.image().crop((8, 125, 152, 139)).convert("L").point(lambda v: 255 * (v < 60), "1")
+    ink = r.image().crop((8, 120, 152, 136)).convert("L").point(lambda v: 255 * (v < 60), "1")
     return ink.crop(ink.getbbox())
 
 
@@ -958,7 +958,7 @@ def test_sign_with_the_place(talk, place, x, y, name):
     r.press("a")
     expected = render(name, 18)
     expected = expected.crop(expected.getbbox())
-    until(r, lambda: r.read("hWY")[0] == 120)
+    until(r, lambda: r.read("hWY")[0] == 112)
     r.wait(10)
     r.shot("build/shots/sign.png")
     assert ImageChops.logical_xor(sign(r), expected).getbbox() is None
@@ -973,17 +973,17 @@ def test_sign_while_people_come_into_view(talk):
     r = talk.r
     talk.script(WARP, *map_ids()["CHERRYGROVE_CITY"], 30, 8, END)
     r.press("a")
-    until(r, lambda: r.read("hWY")[0] == 120)
+    until(r, lambda: r.read("hWY")[0] == 112)
 
     def people():
         return sum(sprite > 0 for sprite in r.read("wObjectStructs", 13 * 34)[::34])
 
     def whole_sign():
-        return r.image().crop((0, 120, 160, 144)).tobytes()
+        return r.image().crop((0, 112, 160, 144)).tobytes()
 
     before, expected = people(), whole_sign()
     r.hold("left")
-    while r.read("hWY")[0] == 120:
+    while r.read("hWY")[0] == 112:
         assert whole_sign() == expected
         most = people()
         r.wait(1)
@@ -1202,6 +1202,26 @@ def test_fly_map(talk):
     r.write("wTownMapPlayerIconLandmark", [POKEMON_LEAGUE - 1])
     dex_press(r, "up")
     assert_line(r, 6, 4, "联盟大门", 11)
+
+
+def test_fly_map_shows_the_icon_of_the_party(talk):
+    r = talk.r
+    give_six(talk)
+    colors = lambda palette: r.read_at(5, r.symbols["wOBPals2"][1] + 8 * palette + 2, 6)
+    open_party(r)
+    expected = colors(2 + 2)
+    for _ in range(2):
+        r.press("b")
+        r.wait(60)
+    r.write("wVisitedSpawns", [0xFF] * 4)
+    r.write("wCurPartyMon", [2])
+    call(talk, "_FlyMap")
+    r.wait(200)
+    dex_press(r, "up")
+    assert colors(3) == expected
+    icon, white = (r.read("wShadowOAM", 40)[start : start + 20] for start in (0, 20))
+    assert [white[i : i + 2] for i in range(0, 20, 4)] == [icon[i : i + 2] for i in range(0, 20, 4)]  # they move together
+    assert {icon[i] & 7 for i in range(3, 20, 4)} == {3} and {white[i] & 7 for i in range(3, 20, 4)} == {4}
 
 
 @pytest.mark.parametrize("caller, name, job", [(4, "空木博士", ""), (15, "五郎", "短裤小子")])

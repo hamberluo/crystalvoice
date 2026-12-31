@@ -1739,6 +1739,14 @@ GetMapCursorCoordinates:
 	ld a, e
 	ld [hli], a
 	ld [hl], d
+if DEF(ZH)
+	; and the object behind it, which came right after
+	ld bc, SPRITEANIMSTRUCT_LENGTH
+	add hl, bc
+	ld a, d
+	ld [hld], a
+	ld [hl], e
+endc
 	ret
 
 CheckIfVisitedFlypoint:
@@ -2056,13 +2064,33 @@ TownMapMon:
 ; Get FlyMon icon
 	ld e, 8 ; starting tile in VRAM
 	farcall FlyFunction_GetMonIcon
+if DEF(ZH)
+	ld a, 8
+	farcall ZhLoadFlyMapMini
+	; two objects: the icon, and behind it what is white in it
+	ld a, 8
+	call .Init
+	push bc
+	ld a, ZH_FLY_MASK_TILE
+	call .Init
+	pop bc
+	ret
+
+.Init:
+	push af
+endc
 ; Animation/palette
 	depixel 0, 0
 	ld a, SPRITE_ANIM_INDEX_PARTY_MON
 	call InitSpriteAnimStruct
 	ld hl, SPRITEANIMSTRUCT_TILE_ID
 	add hl, bc
+if DEF(ZH)
+	pop af
+	ld [hl], a
+else
 	ld [hl], $8
+endc
 	ld hl, SPRITEANIMSTRUCT_ANIM_SEQ_ID
 	add hl, bc
 	ld [hl], SPRITE_ANIM_SEQ_NULL

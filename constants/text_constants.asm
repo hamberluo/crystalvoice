@@ -41,6 +41,7 @@ DEF ZH_BATTLE_FRAMES EQU ZH_HUD_ENEMY - $80 ; the tiles from $80 on for the foe'
 
 ; the tiles of a place's sign that show its name. Below $e0 are the steps of people on the map. See zh/sign.asm
 DEF ZH_SIGN_TILES EQU $e0
+DEF ZH_FLY_MASK_TILE EQU $18 ; behind the icon on the fly map
 DEF ZH_SIGN_MAX_COLUMNS EQU 11 ; of two tiles
 
 ; in wZhSummary: screens that take all the tiles, whatever is below them

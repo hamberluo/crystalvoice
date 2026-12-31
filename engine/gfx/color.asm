@@ -507,6 +507,17 @@ InitPartyMenuOBPals:
 	ld de, wOBPals1 palette 2 + 2
 .loop
 	push af
+if DEF(ZH)
+	call .LoadOne
+	pop af
+	dec a
+	jr nz, .loop
+	ret
+
+.LoadOne:
+; in: hl = a party Pokémon, de = the two colors
+; out: both for the next one
+endc
 	push hl
 	push de
 	; a = species
@@ -553,9 +564,11 @@ endr
 	pop hl
 	ld bc, PARTYMON_STRUCT_LENGTH
 	add hl, bc
+if !DEF(ZH)
 	pop af
 	dec a
 	jr nz, .loop
+endc
 	ret
 
 PartyMenuOBPals:

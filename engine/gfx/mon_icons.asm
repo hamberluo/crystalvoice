@@ -122,6 +122,13 @@ SetFlyMonColor:
 	farcall CopySpritePalHandler
 	pop hl
 	res USE_DAYTIME_PAL_F, [hl]
+if DEF(ZH)
+	; the same colors as in the party
+	ld a, MON_SPECIES
+	call GetPartyParamLocationAndValue
+	ld de, wOBPals1 palette 3 + 2
+	farcall InitPartyMenuOBPals.LoadOne
+endc
 	ld a, 3 ; OBJ 3
 	jr _SetMonColor
 
@@ -548,6 +555,56 @@ endr
 	call DecompressRequest2bpp
 	pop hl
 	ret
+
+if DEF(ZH)
+ZhLoadFlyMapMini:
+; The party's icon instead of the overworld's, at tile a, whose shades fit the party's colors,
+; and at tile ZH_FLY_MASK_TILE what is white in it.
+	call GetMini_a
+	ld a, [wCurIconSpecies]
+	ld c, a
+	ld a, [wCurIconForm]
+	ld b, a
+	call GetCosmeticSpeciesAndFormIndex
+	ld hl, MiniIconPointers
+rept 7
+	add hl, bc
+endr
+	ld a, [hli]
+	ld b, a
+	inc hl
+	inc hl
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wDecompressScratch)
+	ldh [rWBK], a
+	call FarDecompressInB
+	ld hl, vTiles0 tile ZH_FLY_MASK_TILE
+	ld de, wDecompressScratch
+	lb bc, BANK(wDecompressScratch), 8
+	call Request1bpp
+	ld a, BANK(wOBPals1)
+	ldh [rWBK], a
+	ld hl, wOBPals1 palette 4
+	ld a, $ff
+	ld bc, 1 palettes
+	rst ByteFill
+	pop af
+	ldh [rWBK], a
+	; the mask's sprites are behind the icon's
+	ld hl, wShadowOAMSprite00Attributes + MINI_OAM_COUNT * OBJ_SIZE
+	ld de, OBJ_SIZE
+	ld c, MINI_OAM_COUNT
+.loop
+	ld [hl], 4 ; OBJ 4
+	add hl, de
+	dec c
+	jr nz, .loop
+	ret
+endc
 
 LoadTradeAnimationMonMiniAndMask:
 	call SetTradeMiniIconColor

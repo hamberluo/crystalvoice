@@ -9,12 +9,18 @@ DEF POPUP_MAP_FRAME_START EQU $f3
 DEF POPUP_MAP_FRAME_SPACE EQU $fb
 endc
 
+if DEF(ZH)
+DEF MAPSIGN_ROWS EQU 4 ; characters need two between the borders
+else
+DEF MAPSIGN_ROWS EQU 3
+endc
+
 ; wLandmarkSignTimer
-DEF MAPSIGNSTAGE_1_SLIDEOLD EQU $74
-DEF MAPSIGNSTAGE_2_LOADGFX  EQU $68
-DEF MAPSIGNSTAGE_3_SLIDEIN  EQU $65
-DEF MAPSIGNSTAGE_4_VISIBLE  EQU $59
-DEF MAPSIGNSTAGE_5_SLIDEOUT EQU $0c
+DEF MAPSIGNSTAGE_5_SLIDEOUT EQU MAPSIGN_ROWS * TILE_HEIGHT / 2 ; two pixels at a time
+DEF MAPSIGNSTAGE_4_VISIBLE  EQU MAPSIGNSTAGE_5_SLIDEOUT + $4d
+DEF MAPSIGNSTAGE_3_SLIDEIN  EQU MAPSIGNSTAGE_4_VISIBLE + MAPSIGNSTAGE_5_SLIDEOUT
+DEF MAPSIGNSTAGE_2_LOADGFX  EQU MAPSIGNSTAGE_3_SLIDEIN + 3
+DEF MAPSIGNSTAGE_1_SLIDEOLD EQU MAPSIGNSTAGE_2_LOADGFX + MAPSIGNSTAGE_5_SLIDEOUT
 
 InitMapNameSign::
 	ld a, [wMapGroup]
@@ -193,13 +199,13 @@ PlaceMapNameSign::
 	jr nc, .stage_3_sliding_in
 	cp MAPSIGNSTAGE_5_SLIDEOUT
 	jr c, .stage_5_sliding_out
-	ld a, SCREEN_HEIGHT_PX - 3 * TILE_WIDTH
+	ld a, SCREEN_HEIGHT_PX - MAPSIGN_ROWS * TILE_HEIGHT
 	jr .got_value
 
 .stage_3_sliding_in
 	sub MAPSIGNSTAGE_4_VISIBLE
 	add a
-	add SCREEN_HEIGHT_PX - 3 * TILE_WIDTH
+	add SCREEN_HEIGHT_PX - MAPSIGN_ROWS * TILE_HEIGHT
 	jr .got_value
 
 .stage_5_sliding_out
@@ -371,12 +377,14 @@ InitMapNameFrame:
 	or OAM_XFLIP
 	ld [hli], a
 	; middle row
+rept MAPSIGN_ROWS - 2
 	and ~OAM_XFLIP
 	ld [hli], a
 	ld bc, SCREEN_WIDTH - 2
 	rst ByteFill
 	or OAM_XFLIP
 	ld [hli], a
+endr
 	; bottom row
 	and ~OAM_XFLIP
 	ld bc, SCREEN_WIDTH - 1
@@ -394,26 +402,25 @@ InitMapNameFrame:
 	; top right
 	dec a ; $f3
 	ld [hli], a
+if DEF(ZH)
+	call .FillMiddle
+	call .FillMiddle
+else
 	; middle left
 	ld a, POPUP_MAP_FRAME_START + 3 ; $f6
 	ld [hli], a
 	; middle row
-if DEF(ZH)
-	ld a, POPUP_MAP_FRAME_SPACE
-else
 	ld a, POPUP_MAP_NAME_START
-endc
 	ld c, SCREEN_WIDTH - 2
 .middleloop
 	ld [hli], a
-if !DEF(ZH)
 	inc a
-endc
 	dec c
 	jr nz, .middleloop
 	; middle right
 	ld a, POPUP_MAP_FRAME_START + 4 ; $f7
 	ld [hli], a
+endc
 	; bottom left
 	inc a ; $f8
 	ld [hli], a
@@ -424,17 +431,17 @@ endc
 	dec a ; $f8
 	ld [hl], a
 if DEF(ZH)
-	; the name, over the top border and the middle
+	; the name, between the borders
 	ld a, [wZhSignLeft]
 	ld c, a
 	ld b, 0
-	hlcoord 1, 0
+	hlcoord 1, 1
 	add hl, bc
 	ld a, [wZhSignColumns]
 	ld d, a
 	ld a, ZH_SIGN_TILES
 	call .PlaceName
-	hlcoord 1, 1
+	hlcoord 1, 2
 	add hl, bc
 .PlaceName:
 	ld e, d
@@ -443,6 +450,16 @@ if DEF(ZH)
 	inc a
 	dec e
 	jr nz, .name_loop
+	ret
+
+.FillMiddle:
+	ld a, POPUP_MAP_FRAME_START + 3
+	ld [hli], a
+	ld a, POPUP_MAP_FRAME_SPACE
+	ld bc, SCREEN_WIDTH - 2
+	rst ByteFill
+	ld a, POPUP_MAP_FRAME_START + 4
+	ld [hli], a
 endc
 	ret
 
