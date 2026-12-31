@@ -5172,6 +5172,12 @@ if DEF(ZH)
 
 	ld a, [wMoveSelectionMenuType]
 	dec a
+	jr nz, .shown
+	ld c, 6 * TILE_WIDTH + OAM_Y_OFS
+	farcall ZhShowOverParty
+.shown
+	ld a, [wMoveSelectionMenuType]
+	dec a
 	ld a, 14
 	jr nz, .got_default_coord
 	ld a, 8

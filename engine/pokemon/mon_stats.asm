@@ -244,29 +244,12 @@ endc
 if DEF(ZH)
 	ld a, [wBattleMode]
 	and a
-	call z, .ShowOverParty
+	ld c, 4 * TILE_WIDTH + OAM_Y_OFS
+	call z, ZhShowOverParty
 	pop af
 	ldh [hBGMapMode], a
 endc
 	jmp WaitPressAorB_BlinkCursor
-
-if DEF(ZH)
-.ShowOverParty:
-; the box is as wide as the screen, so the icons of the third Pokemon and on would be over it
-	ld hl, wShadowOAM
-	ld de, OBJ_SIZE
-	ld b, OAM_COUNT
-.icon_loop
-	ld a, [hl]
-	cp 4 * TILE_WIDTH + OAM_Y_OFS
-	jr c, .next_icon
-	ld [hl], OAM_YCOORD_HIDDEN
-.next_icon
-	add hl, de
-	dec b
-	jr nz, .icon_loop
-	jmp SafeCopyTilemapAtOnce ; the box is in another bank than what it covers
-endc
 
 .PrintStatNames:
 if DEF(ZH)
@@ -1061,6 +1044,22 @@ GetStatusConditionIndex:
 	ret
 
 if DEF(ZH)
+ZhShowOverParty:
+; Show a box as wide as the screen over the party, without the icons from OAM y coordinate c on.
+	ld hl, wShadowOAM
+	ld de, OBJ_SIZE
+	ld b, OAM_COUNT
+.icon_loop
+	ld a, [hl]
+	cp c
+	jr c, .next_icon
+	ld [hl], OAM_YCOORD_HIDDEN
+.next_icon
+	add hl, de
+	dec b
+	jr nz, .icon_loop
+	jmp SafeCopyTilemapAtOnce ; the box is in another bank than what it covers
+
 ZhListMoves:
 ; List moves two by two from hl on, nine tiles apart, and count them in wNumMoves as ListMoves does.
 	ld de, wListMoves_MoveIndicesBuffer

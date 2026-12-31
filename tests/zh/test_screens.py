@@ -672,6 +672,26 @@ def moves(*names):
     return [consts.index(name) for name in names]
 
 
+@pytest.mark.parametrize("name", ("PP_MAX", "ETHER"))
+def test_choosing_a_move_over_the_party(talk, name):
+    """The names are in another bank than the party's, and the icons would hide the arrow."""
+    r = talk.r
+    give_six(talk)
+    r.write("wPartyMon1Moves", moves("THUNDERBOLT", "THUNDER", "SMOKESCREEN", "EMBER"))
+    r.write("wPartyMon1PP", [1] * 4)
+    use_on_first(r, name)
+    r.wait(150)
+    assert_text(r, 2, 8, "十万伏特", 7)
+    assert_text(r, 11, 8, "打雷", 7)
+    assert_text(r, 2, 10, "烟幕", 7)
+    assert_text(r, 11, 10, "火花", 7)
+    arrow = lambda: r.image().crop((8, 64, 16, 80)).convert("L").getextrema()[0] < 40
+    assert arrow()
+    r.press("down")
+    r.wait(20)
+    assert not arrow()
+
+
 def test_forget_a_move(talk):
     r = talk.r
     talk.give(CYNDAQUIL, 12)
