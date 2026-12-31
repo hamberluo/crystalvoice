@@ -99,6 +99,7 @@ def test_a_long_name_leaves_room_for_the_hp(talk):
     r.write("wPartyMon3HP", [0, 0, 0, 108])
     r.write("wPartyMon2HP", [0, 103, 1, 17])
     r.write("wPartyMon2Status", [1 << 3])
+    r.write("wPartyMon4HP", [0, 25, 0, 25])
     open_party(r)
     digits = lambda i: r.image().crop((128, 16 * i, 160, 16 * i + 7)).convert("L").point(lambda v: 255 * (v < 60), "1")
     rows = lambda i: ["".join(".#"[digits(i).getpixel((x, y)) > 0] for x in range(32)) for y in range(7)]

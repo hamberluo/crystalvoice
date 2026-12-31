@@ -13,6 +13,7 @@ TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH = 33, 43, 108, 52, 150
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 SCHOOLGIRL, IMOGEN = 58, 6
 CAMPER, GRANT = 35, 17
+XATU, HIDDEN_ABILITY = 178, 0x60
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
 LINE_1, LINE_2 = 14, 16  # of the box at the bottom
 OUR_NAME, FOE_NAME = (11, 8), (1, 1)  # three characters, right-aligned; left-aligned
@@ -326,6 +327,25 @@ def test_text_does_not_wait_for_the_screen_before(battle):
     r.write("wTempTileMap", [0x80 + i % 0x54 for i in range(12 * 20)])
     battle.trainer(CAMPER, GRANT)
     until(r, box(r, "露营少年 格兰特", "派出了向日花怪！"), "a")
+
+
+def test_magic_bounce(battle):
+    r = battle.r
+    battle.give(XATU, 26)
+    r.write("wPartyMon1Personality", [r.read("wPartyMon1Personality")[0] | HIDDEN_ABILITY])
+    r.write("wPartyMon1Moves", [SPLASH, 0, 0, 0])
+    r.write("wPartyMon1PP", [30, 0, 0, 0])
+    battle.wild(RATTATA, 26)
+    menu(r)
+    r.write("wEnemyMonMoves", [LEER, 0, 0, 0])
+    r.write("wEnemyMonPP", [30, 0, 0, 0])
+    r.write("wEnemyMonSpeed", [1, 0])
+    r.write("wCurEnemyMove", [LEER])
+    r.press("a")
+    r.wait(60)
+    menu(r)
+    assert (r.read("wEnemyMonPP")[0], r.read("wBattleMonPP")[0]) == (29, 29)
+    assert (r.read("wEnemyDefLevel")[0], r.read("wPlayerDefLevel")[0]) == (6, 7)
 
 
 def test_trainer(battle):

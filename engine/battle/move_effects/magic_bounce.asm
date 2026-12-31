@@ -66,6 +66,18 @@ BattleCommand_bounceback:
 	call UpdateMoveData
 	call BattleCommand_lowersub
 	call ResetTurn
+if DEF(ZH)
+	; ResetTurn only goes back to the start of the script
+	call RunMoveScript
+	; the bounced move was called, the user's own is not
+	ldh a, [hBattleTurn]
+	and a
+	ld hl, wPlayerCharging
+	jr z, .got_charging
+	ld hl, wEnemyCharging
+.got_charging
+	ld [hl], 0
+endc
 
 	; Restore old data
 	call InvertMoveUser
@@ -79,7 +91,12 @@ BattleCommand_bounceback:
 	pop af
 	ld [hl], a
 	call UpdateMoveData
+if DEF(ZH)
+	call SwitchTurn
+	jmp EndMoveEffect
+else
 	jmp SwitchTurn
+endc
 
 InvertMoveUser:
 	ld a, [wEnemyGoesFirst]

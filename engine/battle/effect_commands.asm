@@ -126,6 +126,7 @@ DoMove:
 	; such as with items like Power Herb, or moves like Metronome.
 	; Otherwise, they would nest move execution, which caused problems.
 	call InitializeMove
+RunMoveScript:
 .ReadMoveEffectCommand:
 	call ReadMoveScriptByte
 
