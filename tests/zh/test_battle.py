@@ -12,6 +12,7 @@ CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON, POLITOED = 155, 19, 16, 
 TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH = 33, 43, 108, 52, 150
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 SCHOOLGIRL, IMOGEN = 58, 6
+CAMPER, GRANT = 35, 17
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
 LINE_1, LINE_2 = 14, 16  # of the box at the bottom
 OUR_NAME, FOE_NAME = (11, 8), (1, 1)  # three characters, right-aligned; left-aligned
@@ -316,6 +317,15 @@ def test_our_new_status_keeps_its_colors_when_the_ability_goes(battle):
     assert r.read("wInAbility")[0] == 0
     assert len(set(icons[-1])) > 2  # it is there
     assert icons.count(icons[-1]) == 1  # and kept its colors
+
+
+def test_text_does_not_wait_for_the_screen_before(battle):
+    """The copy of the screen from before the battle, such as the party when a move was learned, had taken the tiles."""
+    r = battle.r
+    lead(battle, 5, TACKLE)
+    r.write("wTempTileMap", [0x80 + i % 0x54 for i in range(12 * 20)])
+    battle.trainer(CAMPER, GRANT)
+    until(r, box(r, "露营少年 格兰特", "派出了向日花怪！"), "a")
 
 
 def test_trainer(battle):

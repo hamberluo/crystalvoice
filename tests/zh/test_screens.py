@@ -1231,6 +1231,24 @@ def test_fly_map_shows_the_icon_of_the_party(talk):
     assert {icon[i] & 7 for i in range(3, 20, 4)} == {3} and {white[i] & 7 for i in range(3, 20, 4)} == {4}
 
 
+def test_flying_looks_as_in_the_party(talk):
+    r = talk.r
+    give_six(talk)
+    color = lambda palette, n: r.read_at(5, r.symbols["wOBPals2"][1] + 8 * palette + 2 * n, 2)
+    open_party(r)
+    expected = [color(2 + 2, n) for n in (1, 2, 3)]
+    for _ in range(2):
+        r.press("b")
+        r.wait(60)
+    r.write("wCurPartyMon", [2])
+    bank, address = r.symbols["FlyFunction.FlyScript"]
+    talk.script(command("farsjump"), bank, address & 0xFF, address >> 8)
+    r.press("a")
+    palettes = lambda tile: {r.oam()[4 * i + 3] & 7 for i in range(40) if r.oam()[4 * i + 2] == tile}
+    until(r, lambda: any([color(p, n) for n in (1, 2, 3)] == expected for p in palettes(0x64))
+          and any(color(p, 3) == b"\xff\xff" for p in palettes(0x04)))
+
+
 @pytest.mark.parametrize("caller, name, job", [(4, "空木博士", ""), (15, "五郎", "短裤小子")])
 def test_incoming_call(talk, caller, name, job):
     r = talk.r

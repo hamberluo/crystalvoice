@@ -81,8 +81,13 @@ DEF VWF_OPAQUE EQU 1 << VWF_OPAQUE_F
 
 DEF DEXTILE_FROM_DEXMAP EQU 1 << DEXTILE_FROM_DEXMAP_F
 
-DEF NUM_FLYFROM_ANIM_OAMS EQU 4 + 9 ; 4 for flymon, 9 for leaves
-DEF NUM_FLYTO_ANIM_OAMS   EQU 4 + 8 ; 4 for flymon, 8 for leaves
+if DEF(ZH)
+DEF NUM_FLYMON_OAMS EQU 4 + 4 ; the icon, and the white behind it
+else
+DEF NUM_FLYMON_OAMS EQU 4
+endc
+DEF NUM_FLYFROM_ANIM_OAMS EQU NUM_FLYMON_OAMS + 9 ; 9 for leaves
+DEF NUM_FLYTO_ANIM_OAMS   EQU NUM_FLYMON_OAMS + 8 ; 8 for leaves
 
 ; Dynamic overworld object palette glow types (see data/collision/glow_adjustments.asm)
 	const_def

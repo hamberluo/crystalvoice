@@ -2062,11 +2062,13 @@ TownMapMon:
 
 	farcall SetFlyMonColor
 ; Get FlyMon icon
+if DEF(ZH)
+	lb de, ZH_FLY_MASK_TILE, 8
+else
 	ld e, 8 ; starting tile in VRAM
+endc
 	farcall FlyFunction_GetMonIcon
 if DEF(ZH)
-	ld a, 8
-	farcall ZhLoadFlyMapMini
 	; two objects: the icon, and behind it what is white in it
 	ld a, 8
 	call .Init

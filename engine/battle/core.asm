@@ -8273,6 +8273,10 @@ BattleIntro:
 	ld hl, rLCDC
 	res B_LCDC_WIN_MAP, [hl]
 	call InitBattleDisplay
+if DEF(ZH)
+	; what the copy still has from before the battle would keep the text from the tiles
+	call LoadTileMapToTempTileMap
+endc
 	call BattleStartMessage
 	ld a, [wBattleType]
 	cp BATTLETYPE_GHOST

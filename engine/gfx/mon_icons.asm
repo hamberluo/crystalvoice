@@ -99,6 +99,136 @@ _ShiftedSetMonColor:
 	jr nz, .loop
 	jmp PopAFBCDEHL
 
+if DEF(ZH)
+SetFlyMonColor:
+	push hl
+	push de
+	push bc
+	push af
+	lb de, 3, 4
+	call ZhLoadFlyPals
+	ld hl, wShadowOAMSprite00Attributes
+	ld c, MINI_OAM_COUNT
+	jr ZhSetFlyAttributes
+
+SetOWFlyMonColor:
+	push hl
+	push de
+	push bc
+	push af
+	; d, e = the first two free palettes
+	ld a, [wUsedObjectPals]
+	set 7, a ; the leaves have this one
+	cpl
+	ld b, a
+	dec a
+	and b
+	jr nz, .two_free
+	call ClearSprites
+	ld b, ~(1 << 7 | 1 << PAL_OW_WEATHER) & $ff
+.two_free
+	ld c, -1
+.first
+	inc c
+	srl b
+	jr nc, .first
+	ld d, c
+.second
+	inc c
+	srl b
+	jr nc, .second
+	ld e, c
+	call ZhLoadFlyPals
+	ldh a, [hUsedOAMIndex]
+	cp (OAM_COUNT - NUM_FLYFROM_ANIM_OAMS - 1) * OBJ_SIZE
+	ld a, (OAM_COUNT - NUM_FLYFROM_ANIM_OAMS) * OBJ_SIZE
+	jr nc, .got_oam_addr
+	ldh a, [hUsedOAMIndex]
+	cpl
+	add (OAM_COUNT - NUM_FLYFROM_ANIM_OAMS) * OBJ_SIZE + 1
+.got_oam_addr
+	add LOW(wShadowOAM) + OAMA_FLAGS
+	ld l, a
+	ld h, HIGH(wShadowOAM)
+	ld c, 4
+	; fallthrough
+ZhSetFlyAttributes:
+; in: hl = attributes of the icon's c objects, before those of the white; d, e = their palettes
+	ld b, c
+	ld a, d
+	call .Set
+	ld c, b
+	ld a, e
+	call .Set
+	jmp PopAFBCDEHL
+
+.Set:
+	ld [hli], a
+	inc hl
+	inc hl
+	inc hl
+	dec c
+	jr nz, .Set
+	ret
+
+ZhLoadFlyPals:
+; The colors that the Pokémon has in the party. White is transparent there, so it has a palette for objects behind.
+; in: d = palette for the colors, e = for the white
+	push de
+	ld a, d
+	call .Palette
+	push hl
+	inc hl
+	inc hl
+	push hl
+	ld a, MON_SPECIES
+	call GetPartyParamLocationAndValue
+	pop de
+	farcall InitPartyMenuOBPals.LoadOne
+	pop hl
+	ld bc, 6
+	add hl, bc
+	xor a
+	ld c, 2
+	call .Fill
+	pop de
+	push de
+	ld a, e
+	call .Palette
+	ld a, $ff
+	ld c, 1 palettes
+	call .Fill
+	farcall ApplyOBPals
+	ld a, TRUE
+	ldh [hCGBPalUpdate], a
+	pop de
+	ret
+
+.Palette:
+; out: hl = OBJ palette a, which no longer has the colors it had for the map's objects
+	ld c, a
+	ld b, 0
+	ld hl, wLoadedObjPal0
+	add hl, bc
+	ld [hl], NO_PAL_LOADED
+	ld hl, wOBPals1
+	ld a, 1 palettes
+	rst AddNTimes
+	ret
+
+.Fill:
+	ld b, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wOBPals1)
+	ldh [rWBK], a
+	ld a, b
+	ld b, 0
+	rst ByteFill
+	pop af
+	ldh [rWBK], a
+	ret
+else
 _GetFlyMonColor:
 	ld a, MON_SPECIES
 	call GetPartyParamLocationAndValue
@@ -122,13 +252,6 @@ SetFlyMonColor:
 	farcall CopySpritePalHandler
 	pop hl
 	res USE_DAYTIME_PAL_F, [hl]
-if DEF(ZH)
-	; the same colors as in the party
-	ld a, MON_SPECIES
-	call GetPartyParamLocationAndValue
-	ld de, wOBPals1 palette 3 + 2
-	farcall InitPartyMenuOBPals.LoadOne
-endc
 	ld a, 3 ; OBJ 3
 	jr _SetMonColor
 
@@ -186,6 +309,7 @@ SetOWFlyMonColor:
 	ld l, a
 	ld a, c
 	jmp _ShiftedSetMonColor
+endc
 
 SetPartyMenuMonMiniColors:
 	push hl
@@ -537,29 +661,9 @@ FlyFunction_GetMonIcon:
 	ld [wCurIcon], a
 	pop de
 	ld a, e
-; Load icon graphics into VRAM starting from tile a
-	ld l, a ; no-optimize hl|bc|de = a * 16 (rept)
-	ld h, 0
-rept 4
-	add hl, hl
-endr
-	ld de, vTiles0
-	add hl, de
-	push hl
-	push hl
-	call LoadOverworldMonIcon
-	ld h, d
-	ld l, e
-	pop de
-	ld c, 8
-	call DecompressRequest2bpp
-	pop hl
-	ret
-
 if DEF(ZH)
-ZhLoadFlyMapMini:
-; The party's icon instead of the overworld's, at tile a, whose shades fit the party's colors,
-; and at tile ZH_FLY_MASK_TILE what is white in it.
+	; the party's icon instead, and at tile d what is white in it
+	push de
 	call GetMini_a
 	ld a, [wCurIconSpecies]
 	ld c, a
@@ -578,31 +682,47 @@ endr
 	ld h, [hl]
 	ld l, a
 	ldh a, [rWBK]
-	push af
+	ld c, a
 	ld a, BANK(wDecompressScratch)
 	ldh [rWBK], a
+	push bc
 	call FarDecompressInB
-	ld hl, vTiles0 tile ZH_FLY_MASK_TILE
+	pop bc
+	pop hl
+	ld l, 0
+rept 4
+	srl h
+	rr l
+endr
+	ld a, h
+	add HIGH(vTiles0)
+	ld h, a
+	push bc
 	ld de, wDecompressScratch
 	lb bc, BANK(wDecompressScratch), 8
 	call Request1bpp
-	ld a, BANK(wOBPals1)
+	pop bc
+	ld a, c
 	ldh [rWBK], a
-	ld hl, wOBPals1 palette 4
-	ld a, $ff
-	ld bc, 1 palettes
-	rst ByteFill
-	pop af
-	ldh [rWBK], a
-	; the mask's sprites are behind the icon's
-	ld hl, wShadowOAMSprite00Attributes + MINI_OAM_COUNT * OBJ_SIZE
-	ld de, OBJ_SIZE
-	ld c, MINI_OAM_COUNT
-.loop
-	ld [hl], 4 ; OBJ 4
+	ret
+else
+; Load icon graphics into VRAM starting from tile a
+	ld l, a ; no-optimize hl|bc|de = a * 16 (rept)
+	ld h, 0
+rept 4
+	add hl, hl
+endr
+	ld de, vTiles0
 	add hl, de
-	dec c
-	jr nz, .loop
+	push hl
+	push hl
+	call LoadOverworldMonIcon
+	ld h, d
+	ld l, e
+	pop de
+	ld c, 8
+	call DecompressRequest2bpp
+	pop hl
 	ret
 endc
 

@@ -169,18 +169,30 @@ endc
 	dsprite  0,  0,  0,  0, $03, $0
 
 .OAMData_FlyMon:
-	db 4
+	db NUM_FLYMON_OAMS
 	dsprite -1,  0, -1,  0, $00, SPRITEOAM_SKIP_PAL_APPLY
 	dsprite -1,  0,  0,  0, $01, SPRITEOAM_SKIP_PAL_APPLY
 	dsprite  0,  0, -1,  0, $02, SPRITEOAM_SKIP_PAL_APPLY
 	dsprite  0,  0,  0,  0, $03, SPRITEOAM_SKIP_PAL_APPLY
+if DEF(ZH)
+	dsprite -1,  0, -1,  0, ($04 - $64 + 0) & $ff, SPRITEOAM_SKIP_PAL_APPLY
+	dsprite -1,  0,  0,  0, ($04 - $64 + 1) & $ff, SPRITEOAM_SKIP_PAL_APPLY
+	dsprite  0,  0, -1,  0, ($04 - $64 + 2) & $ff, SPRITEOAM_SKIP_PAL_APPLY
+	dsprite  0,  0,  0,  0, ($04 - $64 + 3) & $ff, SPRITEOAM_SKIP_PAL_APPLY
+endc
 
 .OAMData_FlyMon2:
-	db 4
+	db NUM_FLYMON_OAMS
 	dsprite -1,  0, -1,  0, $00, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
 	dsprite -1,  0,  0,  0, $01, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
 	dsprite  0,  0, -1,  0, $02, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
 	dsprite  0,  0,  0,  0, $03, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
+if DEF(ZH)
+	dsprite -1,  0, -1,  0, ($04 - $64 + 0) & $ff, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
+	dsprite -1,  0,  0,  0, ($04 - $64 + 1) & $ff, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
+	dsprite  0,  0, -1,  0, ($04 - $64 + 2) & $ff, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
+	dsprite  0,  0,  0,  0, ($04 - $64 + 3) & $ff, SPRITEOAM_SKIP_PAL_APPLY_XFLIP
+endc
 
 .OAMData_TradeMonIcon:
 	db 8

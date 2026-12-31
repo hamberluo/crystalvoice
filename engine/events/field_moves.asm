@@ -503,7 +503,12 @@ FlyToAnim:
 FlyFunction_InitGFX:
 	call ClearSpriteAnims
 	call SetOWFlyMonColor
+if DEF(ZH)
+	; the white goes over the hidden player's tiles, which .ReturnFromFly loads again
+	lb de, $04, $64
+else
 	ld e, $64
+endc
 	call FlyFunction_GetMonIcon
 	xor a
 	ld [wJumptableIndex], a
