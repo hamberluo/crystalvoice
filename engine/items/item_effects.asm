@@ -1064,7 +1064,19 @@ endc
 	rst AddNTimes
 	ld a, $2
 	ld [wWhichHPBar], a
+if DEF(ZH)
+	push hl
+	call AnimateHPBar
+	pop hl
+	ld de, SCREEN_WIDTH + 2
+	add hl, de
+	ld a, [wCurPartyMon]
+	ld b, a
+	farcall ZhUpdateNarrowHP
+	jmp ApplyTilemapInVBlank
+else
 	jmp AnimateHPBar
+endc
 
 UseItem_SelectMon2:
 ; Used on something already: don't reload the graphics

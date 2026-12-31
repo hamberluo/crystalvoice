@@ -207,7 +207,7 @@ endc
 if DEF(ZH)
 	jr .update_hp_number
 .party_number
-	; a long name leaves no room for it
+	; beside a long name it is drawn at the end, see HealHP_SFX_GFX
 	push hl
 	ld bc, wAttrmap - wTilemap + 2 * SCREEN_WIDTH - 1
 	add hl, bc

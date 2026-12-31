@@ -796,7 +796,11 @@ UnownPuzzleCursorGFX:
 INCBIN "gfx/unown_puzzle/cursor.1bpp"
 
 UnownPuzzleStartCancelLZ:
+if DEF(ZH)
+INCBIN "gfx/unown_puzzle/start_cancel_zh.2bpp.lzp"
+else
 INCBIN "gfx/unown_puzzle/start_cancel.2bpp.lzp"
+endc
 
 HoOhPuzzleLZ:
 INCBIN "gfx/unown_puzzle/hooh.2bpp.lzp"

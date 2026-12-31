@@ -93,6 +93,21 @@ def test_party(talk):
     assert_text(r, 12, 2, "宝可梦\n包包", 6)
 
 
+def test_a_long_name_leaves_room_for_the_hp(talk):
+    r = talk.r
+    give_six(talk)
+    r.write("wPartyMon3HP", [0, 0, 0, 108])
+    r.write("wPartyMon2HP", [0, 103, 1, 17])
+    r.write("wPartyMon2Status", [1 << 3])
+    open_party(r)
+    digits = lambda i: r.image().crop((128, 16 * i, 160, 16 * i + 7)).convert("L").point(lambda v: 255 * (v < 60), "1")
+    rows = lambda i: ["".join(".#"[digits(i).getpixel((x, y)) > 0] for x in range(32)) for y in range(7)]
+    assert rows(1)[0] == ".....#..###.###...#.###.###.###."  # 103/273
+    assert rows(2)[0].count("#") == 3 + 1 + 1 + 3 + 3  # 0/108
+    status = r.image().crop((112, 16, 128, 24)).getcolors()
+    assert len(status) > 1
+
+
 def painted_over(r, button, frames=150):
     """Presses a button; the cells of text that lost ink while they were still on the screen: {(x, y): frame}."""
     def shown():
@@ -1107,6 +1122,35 @@ def test_call_from_the_pokegear(talk):
     assert_line(r, 2, 28, "妈妈", 16)
     dex_press(r, "a", "a")
     until(r, lambda: same(r, 1, 14, "要打给谁？", 18), "a", 60)
+
+
+def test_moving_in_the_pc_leaves_the_icons_alone(talk):
+    """Their colors change at certain lines, and drawing the names must not hold that up."""
+    r = talk.r
+    give_six(talk)
+    for species in (EKANS, WEEDLE, ABRA, PIDGEY, MOLTRES, RATTATA):
+        talk.script(OPENTEXT, command("givepoke"), species, 1, 20, 0, 1, 0, 0, CLOSETEXT, END)
+        r.press("a")
+        for _ in range(14):
+            r.wait(30)
+            r.press("b")
+    r.wait(60)
+    talk.special("PokemonCenterPC")
+    for wait in (200, 100, 100, 150):
+        r.wait(wait)
+        r.press("a")
+    r.wait(200)
+    icons = lambda: [r.image().crop(box).tobytes() for box in ((64, 56, 160, 136), (0, 80, 56, 136))]
+    seen = [icons()]
+    for button in "right right right down down left up up right right down left left left left".split():
+        r.hold(button)
+        for i in range(50):
+            r.wait(1)
+            seen.append(icons())
+            if i == 3:
+                r.hold()
+    # What changes must not be back in a moment.
+    assert not [i for i in range(1, len(seen) - 5) if seen[i] != seen[i - 1] and seen[i - 1] in seen[i + 1 : i + 5]]
 
 
 def test_town_map(talk):

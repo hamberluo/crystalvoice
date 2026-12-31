@@ -977,13 +977,12 @@ endc
 	call PartyMenuCheckEgg
 	jr nz, .skip2
 if DEF(ZH)
-	; a long name leaves no room for them
-	push hl
-	ld de, wAttrmap - wTilemap + SCREEN_WIDTH - 3
-	add hl, de
-	bit B_BG_BANK1, [hl]
-	pop hl
-	jr nz, .skip2
+	call ZhHasLongName
+	jr z, .wide
+	call ZhMoveStatus
+	call ZhPlaceNarrowHP
+	jr .skip2
+.wide
 endc
 	push hl
 	ld a, b
@@ -1012,6 +1011,94 @@ endc
 	dec c
 	jr nz, .loop2
 	ret
+
+if DEF(ZH)
+ZhHasLongName:
+; in: hl = column 13 of a Pokémon's upper row
+; out: nz if its name is a long one
+	push hl
+	ld de, wAttrmap - wTilemap + SCREEN_WIDTH - 3
+	add hl, de
+	bit B_BG_BANK1, [hl]
+	pop hl
+	ret
+
+ZhMoveStatus:
+; The digits begin where the status ends: it takes the gender's place.
+	push hl
+	inc hl
+	inc hl
+	ld a, [hld]
+	and a ; no status?
+	jr z, .done
+	call .Move
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	call .Move
+.done
+	pop hl
+	ret
+
+.Move:
+	inc hl
+	ld a, [hli]
+	ld e, a
+	ld a, [hld]
+	ld [hld], a
+	ld [hl], e
+	ret
+
+ZhUpdateNarrowHP:
+; in: b = index, hl = column 13 of its upper row
+	call ZhHasLongName
+	ret z
+	; fallthrough
+ZhPlaceNarrowHP:
+; Beside a long name there are four cells for the HP: two digits go into each.
+; in: b = index, hl = column 13 of its upper row
+	push hl
+	ld a, b
+	ld bc, PARTYMON_STRUCT_LENGTH
+	ld hl, wPartyMon1HP
+	rst AddNTimes
+	ld d, h
+	ld e, l
+	ld hl, wZhName
+	ld a, ' '
+	ld [hli], a
+	push de
+	lb bc, 2, 3
+	call PrintNum
+	pop de
+	ld a, '/'
+	ld [hli], a
+	inc de
+	inc de
+	lb bc, 2, 3
+	call PrintNum
+	pop hl
+	inc hl
+	inc hl
+	inc hl
+	lb bc, 1, 4
+	call ZhPartyTextArea
+	ld de, wZhName
+	ld b, 4
+.loop
+	ld a, [de]
+	inc de
+	ld c, a
+	ld a, [de]
+	inc de
+	push de
+	ld d, a
+	farcall ZhNarrowTile
+	pop de
+	ld [hli], a
+	dec b
+	jr nz, .loop
+	ret
+endc
 
 PlacePartymonHPBar:
 	ld a, b

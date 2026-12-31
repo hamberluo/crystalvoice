@@ -10,6 +10,7 @@ DEF ZH_POOL_SIZE EQU ZH_POOL_END - ZH_POOL_START
 DEF ZH_LETTER EQU 1
 DEF ZH_HALF_EMPTY EQU $ff
 DEF ZH_LOWER_F EQU 7
+	assert ZH_FIRST_CODE + ZH_GLYPHS / 128 < ' ' ; see ZhDraw
 DEF ZH_CELLS EQU 32 ; the most cells of a row that ZhMarkShown reads, in eights
 DEF ZH_SEVERAL EQU $ff
 
@@ -172,6 +173,20 @@ ZhLetterTile::
 	ld b, ZH_LETTER
 	ld c, a
 	ld de, 0
+	xor a
+	ld [wZhReuse], a
+	call ZhGetTile
+	pop de
+	pop bc
+	ret
+
+ZhNarrowTile::
+; in: c, d = two digits, '/' or ' '
+; out: a = a tile that shows both
+	push bc
+	push de
+	ld b, ZH_LETTER
+	ld e, 0
 	xor a
 	ld [wZhReuse], a
 	call ZhGetTile
@@ -815,12 +830,18 @@ ZhHideBank1Text::
 	jr nz, .loop
 	ret
 
+	assert HIGH(wLCDBillsPC1) <= HIGH(wLCDBillsPC3) && HIGH(wLCDPokedex) < HIGH(wLCDBillsPC1)
+	assert LOW(wLCDPokedex) != LOW(wLCDBillsPC2) && LOW(wLCDPokedex) != LOW(wLCDBillsPC3)
 ZhAvoidLine:
-; The Pokédex changes palettes and scrolling at certain lines, which must not wait for this.
+; The Pokédex and the PC change palettes and scrolling at certain lines, which must not wait for this.
+	push hl
+.check
+	ldh a, [hLCDInterruptFunctionTargetHi]
+	cp HIGH(wLCDBillsPC1)
+	jr nc, .busy_line
 	ld a, [wZhSummary]
 	cp ZH_SCREEN_POKEDEX
-	ret nz
-	push hl
+	jr nz, .free
 .busy_line
 	ldh a, [rLYC]
 	ld l, a
@@ -828,7 +849,18 @@ ZhAvoidLine:
 	sub l
 	inc a
 	cp 2 ; the line before, and the line itself
-	jr c, .busy_line
+	jr c, .wait
+	; The PC goes on in the two lines after that one. Look at this last: the line may have come just now.
+	ldh a, [hLCDInterruptFunctionTargetLo]
+	cp LOW(wLCDBillsPC2)
+	jr z, .wait
+	cp LOW(wLCDBillsPC3)
+	jr nz, .free
+.wait
+	ldh a, [rLCDC]
+	add a
+	jr c, .check
+.free
 	pop hl
 	ret
 
@@ -1241,10 +1273,18 @@ ZhDraw:
 	ld d, a
 	ld e, [hl]
 	and a
-	jr nz, .character
+	jr nz, .two
 	ld a, b
 	cp ZH_LETTER
 	jr z, .letter
+	jr .character
+
+.two
+	; a digit, or what a character's code begins with?
+	cp ' '
+	jr c, .character
+	inc a ; ZH_HALF_EMPTY?
+	jr nz, .narrow
 .character
 	call ZhGlyphRows ; hl = the character's rows for this tile, a = how many
 	ld b, a
@@ -1326,6 +1366,30 @@ ZhDraw:
 .letter
 	ld de, wZhTile
 	call ZhCopyLetter
+	jr .finish
+
+.narrow
+	push de
+	call .Digit
+.left_digit_loop
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .left_digit_loop
+	pop bc
+	ld c, b
+	call .Digit
+.right_digit_loop
+	ld a, [hli]
+	swap a
+	ld c, a
+	ld a, [de]
+	or c
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .right_digit_loop
 .finish
 	ld hl, wZhTile
 	xor a
@@ -1335,6 +1399,44 @@ rept TILE_1BPP_SIZE
 endr
 	and a
 	ret
+
+.Digit:
+; in: c = digit, '/' or ' '
+; out: hl = its rows, b = how many, de = wZhTile
+	ld a, c
+	sub '0'
+	jr nc, .got_digit
+	cp '/' - '0'
+	ld a, 10
+	jr z, .got_digit
+	inc a
+.got_digit
+	add a
+	add a
+	add a
+	add LOW(.Digits)
+	ld l, a
+	adc HIGH(.Digits)
+	sub l
+	ld h, a
+	ld de, wZhTile
+	ld b, TILE_1BPP_SIZE
+	ret
+
+.Digits:
+; three pixels wide
+	db $e0, $a0, $a0, $a0, $a0, $a0, $e0, $00 ; 0
+	db $40, $c0, $40, $40, $40, $40, $e0, $00 ; 1
+	db $e0, $20, $20, $e0, $80, $80, $e0, $00 ; 2
+	db $e0, $20, $20, $e0, $20, $20, $e0, $00 ; 3
+	db $a0, $a0, $a0, $e0, $20, $20, $20, $00 ; 4
+	db $e0, $80, $80, $e0, $20, $20, $e0, $00 ; 5
+	db $e0, $80, $80, $e0, $a0, $a0, $e0, $00 ; 6
+	db $e0, $20, $20, $40, $40, $40, $40, $00 ; 7
+	db $e0, $a0, $a0, $e0, $a0, $a0, $e0, $00 ; 8
+	db $e0, $a0, $a0, $e0, $20, $20, $e0, $00 ; 9
+	db $20, $20, $40, $40, $40, $80, $80, $00 ; /
+	db $00, $00, $00, $00, $00, $00, $00, $00 ; space
 
 .Start:
 ; de = where the first of b rows goes in wZhTile. An upper tile's 4 rows leave its first 4 empty.
