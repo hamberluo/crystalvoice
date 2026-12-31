@@ -33,6 +33,22 @@ def test_every_trainer_has_a_chinese_name():
     assert trainers - {r["en"] for r in names.read(ROOT) if r["kind"] in names.DRAWN} == {"<RIVAL>"}
 
 
+def test_every_name_the_game_gives_is_in_the_table():
+    """Nicknames of trainers' Pokémon, of gifts and trades, and the people these come from."""
+    def found(path, pattern):
+        return {n.rstrip("@") for n in re.findall(pattern, (ROOT / path).read_text(encoding="utf-8"))}
+    given = {
+        "nicknames": found("data/trainers/parties.asm", r'tr_mon [^,"]+, "([^"]+)"'),
+        "Wonder Trade": found("data/events/wonder_trade/ot_names.asm", r'rawchar "([^"]+)"'),
+        "trades": found("data/events/npc_trades.asm", r'rawchar "([^"]+)"'),
+        "Shuckie": found("maps/ManiasHouse.asm", r'rawchar "([^"]+)"'),
+        "Kenya": found("maps/Route35GoldenrodGate.asm", r'rawchar "([^"]+)"'),
+    }
+    known = {r["en"] for r in names.read(ROOT) if r["kind"] in names.DRAWN}
+    assert all(given.values())
+    assert {place: found - known for place, found in given.items() if found - known} == {}
+
+
 def test_radio_leaves_out_classes_without_trainers():
     parties = (ROOT / "data/trainers/parties.asm").read_text(encoding="utf-8")
     hidden = (ROOT / "data/radio/pnp_hidden_people.asm").read_text(encoding="utf-8")

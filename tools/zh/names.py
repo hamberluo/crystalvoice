@@ -18,7 +18,7 @@ KINDS = {  # kind: (files, the longest a name may be)
     "class": (["data/trainers/class_names.asm"], 12),
     "place": (["data/maps/landmarks.asm"], 14),
 }
-DRAWN = {"mon": 10, "person": 10, "player": 6}
+DRAWN = {"mon": 10, "person": 10, "player": 6, "given": 10, "ot": 8}  # given: nicknames, the trendy phrase
 SPECIES = "data/pokemon/names.asm"
 PLAYER_EN = 7  # letters a save has room for
 STRING = re.compile(r'"([^"]*)"')
@@ -89,24 +89,28 @@ def tables(root, glyphs):
 
 
 OTHER_FIRST = ["b", "&"]  # as in ZhFindName
+LATE = "K"  # the first letter in the second bank: one has no room for all
 
 
 def drawn(root, glyphs):
     """The assembly of the names looked up when drawn, by first letter."""
-    rows = read(root)
-    asm = ["\tsetcharmap no_ngrams", "ZhNames:"] + [f"\tdw .{chr(65 + i)}" for i in range(26)] + ["\tdw .other"]
     found = {}
-    for r in rows:
+    for r in read(root):
         if r["kind"] in DRAWN and r["en"][:1].isascii() and r["zh"] != r["en"]:
             found.setdefault(r["en"], r["zh"])
     capitals = [chr(65 + i) for i in range(26)]
     lost = [en for en in found if en[0] not in capitals + OTHER_FIRST]
     assert not lost, f"ZhFindName does not look for {lost}"
-    for letter in capitals + ["other"]:
-        asm.append(f".{letter}:")
-        asm += [f'\tdb "{en}@", {encode(zh, glyphs)}, "@"' for en, zh in sorted(found.items())
-                if en[0] == letter or letter == "other" and en[0] in OTHER_FIRST]
-        asm.append('\tdb "@"')
+    late = capitals.index(LATE)
+    asm = [f"DEF ZH_LATE_NAMES EQU {late}", "\tsetcharmap no_ngrams"]
+    for bank, letters in ("Early", capitals[:late]), ("Late", capitals[late:] + ["other"]):
+        asm += [f'SECTION "Zh {bank} Names", ROMX', f"ZhFind{bank}Name:", "\tzh_find_name", ".names:"]
+        asm += [f"\tdw .{letter}" for letter in letters]
+        for letter in letters:
+            asm.append(f".{letter}:")
+            asm += [f'\tdb "{en}@", {encode(zh, glyphs)}, "@"' for en, zh in sorted(found.items())
+                    if en[0] == letter or letter == "other" and en[0] in OTHER_FIRST]
+            asm.append('\tdb "@"')
     asm.append("\tsetcharmap default")
     return "\n".join(asm) + "\n"
 

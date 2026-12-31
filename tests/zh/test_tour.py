@@ -183,7 +183,7 @@ def test_tour(rom_zh, tmp_path):
             tour.settle()
             sav = tmp_path / f"{part.__name__}.sav"
             sav.write_bytes(tour.save())
-            assert not tour.english.keys() - {"Milky"}  # nicknames keep their letters
+            assert not tour.english
 
 
 def test_the_scanner_sees_english(rom_en):

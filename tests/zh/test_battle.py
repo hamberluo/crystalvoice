@@ -11,6 +11,7 @@ from test_pool import CHARS
 CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON, POLITOED = 155, 19, 16, 23, 214, 82, 186
 TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH = 33, 43, 108, 52, 150
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
+SCHOOLGIRL, IMOGEN = 58, 6
 INTIMIDATE, BASE_ABILITIES, BASE_DATA_SIZE = 0x15, 13, 34
 LINE_1, LINE_2 = 14, 16  # of the box at the bottom
 OUR_NAME, FOE_NAME = (11, 8), (1, 1)  # three characters, right-aligned; left-aligned
@@ -398,6 +399,14 @@ def test_two_long_names_and_a_full_box(battle):
     until(r, lambda: same(r, 1, LINE_1, lines[0], 18) and same(r, 1, LINE_2, lines[1], 18), "a")
     assert_text(r, 8, 8, "赫拉克罗斯", 8)
     assert_text(r, 0, 1, "三合一磁怪", 8)
+
+
+def test_a_trainers_nickname(battle):
+    r = battle.r
+    lead(battle, 14, TACKLE)
+    battle.trainer(SCHOOLGIRL, IMOGEN)
+    menu(r)
+    names(r, foe="蒜头")
 
 
 def test_words_before_the_last_pokemon(battle):

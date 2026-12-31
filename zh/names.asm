@@ -1,37 +1,14 @@
 ; Names that a save can hold stay English in memory, and are looked up when they are drawn.
 
-SECTION "Zh Names", ROMX
-
-ZhFindName::
-; in: de = string
-; out: carry and wZhName = its Chinese name, if it has one
-; keeps de, hl
-	ld a, [de]
-	cp ZH_SAVED
-	jr z, .typed
-	sub 'A'
-	cp 'Z' - 'A' + 1
-	jr c, .capital
-	; the few names without one: "boy", "& James"
-	cp ('b' - 'A') & $ff
-	jr z, .other
-	cp ('&' - 'A') & $ff
-	jr z, .other
-	and a
-	ret
-
-.typed
-	farjp ZhReadSaved
-
-.other
-	ld a, 'Z' - 'A' + 1
-.capital
+MACRO zh_find_name
+; in: a = which of the lists at .names to look in, de = string
+; out and kept: as in ZhFindName
 	push hl
 	push bc
 	add a
 	ld c, a
 	ld b, 0
-	ld hl, ZhNames
+	ld hl, .names
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
@@ -77,6 +54,41 @@ ZhFindName::
 	pop bc
 	pop hl
 	ret
+ENDM
+
+SECTION "Zh Names", ROMX
+
+ZhFindName::
+; in: de = string
+; out: carry and wZhName = its Chinese name, if it has one
+; keeps de, hl
+	ld a, [de]
+	cp ZH_SAVED
+	jr z, .typed
+	sub 'A'
+	cp 'Z' - 'A' + 1
+	jr c, .capital
+	; the few names without one: "boy", "& James"
+	cp ('b' - 'A') & $ff
+	jr z, .other
+	cp ('&' - 'A') & $ff
+	jr z, .other
+	and a
+	ret
+
+.typed
+	farjp ZhReadSaved
+
+.other
+	ld a, 'Z' - 'A' + 1
+.capital
+	cp ZH_LATE_NAMES
+	jr nc, .late
+	farjp ZhFindEarlyName
+
+.late
+	sub ZH_LATE_NAMES
+	farjp ZhFindLateName
 
 ZhPlaceLetters::
 ; Place the string de at hl as it is, where one row has to do. A name without its first letter is not looked up.

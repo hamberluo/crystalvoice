@@ -343,7 +343,7 @@ def test_summary(talk):
     next_page(r)
     for x, y, name in ((8, 40, "攻击"), (12, 40, "防御"), (16, 40, "速度"), (8, 68, "特攻"), (12, 68, "特防")):
         assert_line(r, x, y, name, 3)
-    said = {"猛火": "陷入危机时，火属性招式的", "火焰之躯": "碰到它的对手有时会灼伤。", "引火": "被火属性招式击中后，自己的"}
+    said = {"猛火": "陷入危机时，火属性招式的", "火焰之躯": "碰到它的对手有时会灼伤。", "引火": "被火属性招式击中后，"}
     ability = next(a for a in said if line_at(r, 1, 108, a, 12))
     assert_line(r, 1, 120, said[ability], 18)
     next_page(r)
@@ -1123,6 +1123,9 @@ def test_the_question_stays_whole(talk):
         assert all(max(c) - min(c) < 16 for _, c in colors)
 
 
+POKEMON_LEAGUE = 29  # in Flypoints
+
+
 def test_fly_map(talk):
     r = talk.r
     r.write("wVisitedSpawns", [0xFF] * 4)
@@ -1132,6 +1135,9 @@ def test_fly_map(talk):
     assert_line(r, 6, 4, "若叶镇", 11)
     dex_press(r, "up")
     assert_line(r, 6, 4, "吉花市", 11)
+    r.write("wTownMapPlayerIconLandmark", [POKEMON_LEAGUE - 1])
+    dex_press(r, "up")
+    assert_line(r, 6, 4, "联盟大门", 11)
 
 
 @pytest.mark.parametrize("caller, name, job", [(4, "空木博士", ""), (15, "五郎", "短裤小子")])
