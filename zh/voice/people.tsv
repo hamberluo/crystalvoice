@@ -1925,8 +1925,8 @@ maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.SeenText#1	1	m_bright
 maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.BeatenText#1	1	m_bright	
 maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi1#1	1	kid	
 maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi1.SeenText#1	1	kid	
-maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	1	girl	
-maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2.SeenText#1	1	girl	
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	1	kid	
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2.SeenText#1	1	kid	
 maps/AzaleaGym.asm:TrainerTwinsAmyandmimiBeatenText#1	1	kid	
 maps/AzaleaMart.asm:AzaleaMartCooltrainermText#1	1	m_bright	
 maps/AzaleaMart.asm:AzaleaMartBugCatcherText#1	1	boy	
@@ -2038,7 +2038,7 @@ maps/BattleTower2F.asm:BattleTower2FAnabelScript.BeatenText#1	1	f_calm
 maps/BattleTower2F.asm:BattleTower2FAnabelScript.RefuseText#1	1	f_calm	
 maps/BattleTower2F.asm:BattleTower2FCooltrainermText#1	1	m_bright	
 maps/BattleTower2F.asm:BattleTower2FLadyText#1	1	f_lively	
-maps/BattleTower2F.asm:BattleTower2FTwinText#1	1	f_lively	
+maps/BattleTower2F.asm:BattleTower2FTwinText#1	1	kid	
 maps/BattleTower2F.asm:BattleTower2FSuperNerdText#1	1	nerd	
 maps/BattleTower2F.asm:BattleTower2FPikachuText#1	1	-	cry
 maps/BattleTower2F.asm:BattleTower2FYoungsterText#1	1	m_cool	
@@ -2153,7 +2153,7 @@ maps/BlackthornPokeCenter1F.asm:ProfOaksAide4Script.HiText#1	1	nerd
 maps/BlackthornPokeCenter1F.asm:ProfOaksAide4Script.HereYouGoText#1	1	nerd	
 maps/BlackthornPokeCenter1F.asm:ProfOaksAide4Script.NoRoomText#1	1	nerd	
 maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FGentlemanText#1	1	uncle_mild	
-maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	1	girl	
+maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	1	kid	
 maps/BluesHouse1F.asm:DaisyScript#1	1	daisy	
 maps/BluesHouse1F.asm:DaisyScript.Massage#1	1	daisy	
 maps/BluesHouse1F.asm:DaisyScript.IntroText#1	1	daisy	
@@ -2609,8 +2609,8 @@ maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodSc
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.RefusedText#1	1	nerd	
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.AlreadyTookText#1	1	nerd	
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomScientistText#1	1	uncle_mild	
-maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin1Text#1	1	f_lively	
-maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin2Text#1	1	girl	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin1Text#1	1	kid	
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin2Text#1	1	kid	
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomMagikarpSign#1	1	-	sign
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomBookshelf1Text#1	1	-	sign
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomBookshelf2Text#1	1	-	sign
@@ -3144,9 +3144,9 @@ maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara2.BeatenText#1	1	f_calm
 maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1#1	1	kid	
 maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1.SeenText#1	1	kid	
 maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1.BeatenText#1	1	kid	
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	1	girl	
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.SeenText#1	1	girl	
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.BeatenText#1	1	girl	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	1	kid	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.SeenText#1	1	kid	
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.BeatenText#1	1	kid	
 maps/EarlsPokemonAcademy.asm:AcademyEarl.Part1#1	1	uncle_rough	
 maps/EarlsPokemonAcademy.asm:PokemonJournalWalkerScript#1	1	-	sign
 maps/EarlsPokemonAcademy.asm:AcademyEarlIntroText#1	1	uncle_rough	
@@ -3253,7 +3253,7 @@ maps/EcruteakShrineInside.asm:EcruteakShrineInsideSageText#1	1	grandpa
 maps/EcruteakShrineInside.asm:EcruteakShrineInsideFurretText#1	1	-	cry
 maps/EcruteakShrineInside.asm:EcruteakShrineInsideAltarText#1	1	-	narration
 maps/EcruteakShrineInside.asm:EcruteakShrineInsideSignText#1	1	-	sign
-maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideTwinText#1	1	girl	
+maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideTwinText#1	1	kid	
 maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideHoothootText#1	1	-	cry
 maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideSageText#1	1	grandpa	
 maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideStatueText#1	1	-	narration
@@ -3386,7 +3386,7 @@ maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaCaptain#1	1	m_cool
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaMachoBraceAndDocking.NoRoomForMachoBrace#1	1	uncle_mild	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmColin#1	1	uncle_mild	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg1#1	1	kid	
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg2#1	1	girl	
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg2#1	1	kid	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPsychicRodney#1	1	m_bright	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmJeremy#1	1	uncle_rough	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanfGeorgia#1	1	aunt	
@@ -3399,13 +3399,13 @@ maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGrandpaTravellingText#1	1	unc
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterCaptainPlayWithMeText#1	1	kid	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	1	kid	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterWasPlayingText#1	1	kid	
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHadFunText#1	1	girl	
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHadFunText#1	1	kid	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PokefanmColinSeenText#1	1	uncle_mild	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PokefanmColinBeatenText#1	1	uncle_mild	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg1SeenText#1	1	kid	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg1BeatenText#1	1	kid	
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2SeenText#1	1	girl	
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2BeatenText#1	1	girl	
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2SeenText#1	1	kid	
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2BeatenText#1	1	kid	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PsychicRodneySeenText#1	1	m_bright	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PsychicRodneyBeatenText#1	1	m_bright	
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PokefanmJeremySeenText#1	1	uncle_rough	
@@ -3556,8 +3556,8 @@ maps/GoldenrodBikeShop.asm:GoldenrodBikeShopBicycleText#1	1	-	narration
 maps/GoldenrodBikeShop.asm:GoldenrodBikeShopJustReleasedCompactBikeText#1	1	-	sign
 maps/GoldenrodBillsHouse.asm:BillsGrandpa.WrongPokemon#1	1	grandpa	
 maps/GoldenrodBillsHouse.asm:BillsMom#1	1	aunt	
-maps/GoldenrodBillsHouse.asm:BillsSister.GotBillsNumber#1	1	girl	
-maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	1	girl	
+maps/GoldenrodBillsHouse.asm:BillsSister.GotBillsNumber#1	1	kid	
+maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	1	kid	
 maps/GoldenrodBillsHouse.asm:BillsGrandpaIntroText#1	1	grandpa	
 maps/GoldenrodBillsHouse.asm:BillsGrandpaAskToSeeMonText#1	1	grandpa	
 maps/GoldenrodBillsHouse.asm:BillsGrandpaExcitedToSeeText#1	1	grandpa	
@@ -3576,7 +3576,7 @@ maps/GoldenrodBillsHouse.asm:BillsGrandpaStaryuText#1	1	grandpa
 maps/GoldenrodBillsHouse.asm:BillsGrandpaGrowlitheText#1	1	grandpa	
 maps/GoldenrodBillsHouse.asm:BillsGrandpaPichuText#1	1	grandpa	
 maps/GoldenrodBillsHouse.asm:BillsMomText_AfterEcruteak#1	1	aunt	
-maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	1	girl	
+maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	1	kid	
 maps/GoldenrodBillsHouse.asm:RecordedBillsNumberText#1	1	-	system
 maps/GoldenrodBillsHouse.asm:BillsSisterPhoneFullText#1	1	-	system
 maps/GoldenrodCity.asm:MoveTutor.TeachMove#1	1	uncle_mild	
@@ -3654,7 +3654,7 @@ maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherDuplicateText#1	1	un
 maps/GoldenrodDeptStoreRoof.asm:GotVoltorbDollText#1	1	-	system
 maps/GoldenrodDeptStoreRoof.asm:VoltorbDollSentText#1	1	-	system
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherCatchEmAllText#1	1	uncle_rough	
-maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTwinText#1	1	girl	
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTwinText#1	1	kid	
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdOhWowText#1	1	nerd	
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText#1	1	nerd	
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofPokefanMText#1	1	uncle_mild	
@@ -3739,7 +3739,7 @@ maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherScript.RefusedTex
 maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterAskCheckText#1	1	aunt	
 maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherText#1	1	aunt	
 maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterPokefanMText#1	1	uncle_mild	
-maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTwinText#1	1	girl	
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTwinText#1	1	kid	
 maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.TutorRefused#1	1	uncle_rough	
 maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.NoSilverLeaf#1	1	uncle_rough	
 maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.TeachMove#1	1	uncle_rough	
@@ -4041,7 +4041,7 @@ maps/IvysLab.asm:IvysLabNidorinoText#1	1	-	cry
 maps/IvysLab.asm:IvysLabWindowText#1	1	-	narration
 maps/IvysLab.asm:IvysLabHealingMachine.Text#1	1	-	system
 maps/IvysLab.asm:PokemonJournalProfIvyScript#1	1	-	book
-maps/KurtsHouse.asm:KurtsGranddaughter1#1	1	girl	
+maps/KurtsHouse.asm:KurtsGranddaughter1#1	1	kid	
 maps/KurtsHouse.asm:PokemonJournalProfWestwoodScript#1	1	-	sign
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	1	kurt	
 maps/KurtsHouse.asm:KurtsHouseKurtHonoredToMakeBallsText#1	1	kurt	
@@ -4058,12 +4058,12 @@ maps/KurtsHouse.asm:KurtsHouseKurtWhatIsThatText#1	1	kurt
 maps/KurtsHouse.asm:KurtsHouseKurtImCheckingItNowText#1	1	kurt	
 maps/KurtsHouse.asm:KurtsHouseKurtAhHaISeeText#1	1	kurt	
 maps/KurtsHouse.asm:KurtsHouseKurtThisBallStartedToShakeText#1	1	kurt	
-maps/KurtsHouse.asm:KurtsGranddaughterLonelyText#1	1	girl	
-maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	1	girl	
-maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	1	girl	
-maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	1	girl	
-maps/KurtsHouse.asm:KurtsGranddaughterFunText#1	1	girl	
-maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	1	girl	
+maps/KurtsHouse.asm:KurtsGranddaughterLonelyText#1	1	kid	
+maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	1	kid	
+maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	1	kid	
+maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	1	kid	
+maps/KurtsHouse.asm:KurtsGranddaughterFunText#1	1	kid	
+maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	1	kid	
 maps/KurtsHouse.asm:KurtsHouseSlowpokeText#1	1	-	cry
 maps/KurtsHouse.asm:KurtsHouseOakPhotoText#1	1	-	sign
 maps/KurtsHouse.asm:KurtsHouseCelebiStatueText#1	1	-	sign
@@ -4406,7 +4406,7 @@ maps/MystriStage.asm:MystriStageCynthiaFinalText#1	1	cynthia
 maps/MystriStage.asm:MystriStageEggText#1	1	-	system
 maps/MystriStage.asm:MystriStageNoRoomText#1	1	-	system
 maps/NationalPark.asm:GenericTrainerBugManiacLou#1	1	nerd	
-maps/NationalPark.asm:GenericTrainerSchoolgirlEliza#1	1	girl	
+maps/NationalPark.asm:GenericTrainerSchoolgirlEliza#1	1	kid	
 maps/NationalPark.asm:GenericTrainerSchoolboyJohnny#1	1	m_bright	
 maps/NationalPark.asm:GenericTrainerPokefanmWilliam#1	1	uncle_rough	
 maps/NationalPark.asm:PokefanfBeverly1Script.NoMarill#1	1	aunt	
@@ -4415,8 +4415,8 @@ maps/NationalPark.asm:NationalParkLassText#1	1	f_lively
 maps/NationalPark.asm:NationalParkPokefanFText#1	1	aunt	
 maps/NationalPark.asm:NationalParkTeacher1Text#1	1	f_calm	
 maps/NationalPark.asm:NationalParkTeacher1Text_GotQuickClaw#1	1	f_calm	
-maps/NationalPark.asm:SchoolgirlElizaSeenText#1	1	girl	
-maps/NationalPark.asm:SchoolgirlElizaBeatenText#1	1	girl	
+maps/NationalPark.asm:SchoolgirlElizaSeenText#1	1	kid	
+maps/NationalPark.asm:SchoolgirlElizaBeatenText#1	1	kid	
 maps/NationalPark.asm:SchoolboyJohnnySeenText#1	1	m_bright	
 maps/NationalPark.asm:SchoolboyJohnnyBeatenText#1	1	m_bright	
 maps/NationalPark.asm:NationalParkTeacher2Text#1	1	f_lively	
@@ -5189,10 +5189,10 @@ maps/Route15.asm:TrainerTeacherHillary.Script#1	1	aunt
 maps/Route15.asm:GenericTrainerSchoolboyKipp#1	1	boy	
 maps/Route15.asm:GenericTrainerSchoolboyTommy#1	1	m_cool	
 maps/Route15.asm:GenericTrainerSchoolboyBilly#1	1	m_bright	
-maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	1	f_lively	
+maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	1	kid	
 maps/Route15.asm:GenericTrainerPokefanfBoone#1	1	f_calm	
 maps/Route15.asm:GenericTrainerPokefanfEleanor#1	1	aunt	
-maps/Route15.asm:GenericTrainerTwinsKayandtia1#1	1	girl	
+maps/Route15.asm:GenericTrainerTwinsKayandtia1#1	1	kid	
 maps/Route15.asm:GenericTrainerTwinsKayandtia2#1	1	kid	
 maps/Route15.asm:TeacherColetteSeenText#1	1	f_calm	
 maps/Route15.asm:TeacherColetteBeatenText#1	1	f_calm	
@@ -5202,16 +5202,16 @@ maps/Route15.asm:SchoolboyKippSeenText#1	1	boy
 maps/Route15.asm:SchoolboyKippBeatenText#1	1	boy	
 maps/Route15.asm:SchoolboyTommySeenText#1	1	m_cool	
 maps/Route15.asm:SchoolboyTommyBeatenText#1	1	m_cool	
-maps/Route15.asm:SchoolgirlFaithSeenText#1	1	f_lively	
-maps/Route15.asm:SchoolgirlFaithBeatenText#1	1	f_lively	
+maps/Route15.asm:SchoolgirlFaithSeenText#1	1	kid	
+maps/Route15.asm:SchoolgirlFaithBeatenText#1	1	kid	
 maps/Route15.asm:SchoolboyBillySeenText#1	1	m_bright	
 maps/Route15.asm:SchoolboyBillyBeatenText#1	1	m_bright	
 maps/Route15.asm:PokefanfBooneSeenText#1	1	f_calm	
 maps/Route15.asm:PokefanfBooneBeatenText#1	1	f_calm	
 maps/Route15.asm:PokefanfEleanorSeenText#1	1	aunt	
 maps/Route15.asm:PokefanfEleanorBeatenText#1	1	aunt	
-maps/Route15.asm:TwinsKayandtia1SeenText#1	1	girl	
-maps/Route15.asm:TwinsKayandtia1BeatenText#1	1	girl	
+maps/Route15.asm:TwinsKayandtia1SeenText#1	1	kid	
+maps/Route15.asm:TwinsKayandtia1BeatenText#1	1	kid	
 maps/Route15.asm:TwinsKayandtia2SeenText#1	1	kid	
 maps/Route15.asm:TwinsKayandtia2BeatenText#1	1	kid	
 maps/Route15.asm:Route15SignText#1	1	-	sign
@@ -5753,13 +5753,13 @@ maps/Route32PokeCenter1F.asm:Route32Pokecenter1FCooltrainerFText#1	1	f_calm
 maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGateOfficerText#1	1	uncle_mild	
 maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGatePokefanMText#1	1	uncle_rough	
 maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGateYoungsterText#1	1	boy	
-maps/Route33.asm:TrainerSchoolgirlImogen.Script#1	1	girl	
+maps/Route33.asm:TrainerSchoolgirlImogen.Script#1	1	kid	
 maps/Route33.asm:HikerAnthony1SeenText#1	1	uncle_rough	
 maps/Route33.asm:HikerAnthony1BeatenText#1	1	uncle_rough	
 maps/Route33.asm:HikerAnthony1AfterText#1	1	uncle_rough	
 maps/Route33.asm:HikerAnthonyDunsparceText#1	1	uncle_rough	
-maps/Route33.asm:SchoolgirlImogenSeenText#1	1	girl	
-maps/Route33.asm:SchoolgirlImogenBeatenText#1	1	girl	
+maps/Route33.asm:SchoolgirlImogenSeenText#1	1	kid	
+maps/Route33.asm:SchoolgirlImogenBeatenText#1	1	kid	
 maps/Route33.asm:Route33SignText#1	1	-	sign
 maps/Route34.asm:GenericTrainerBreederJulie#1	1	f_lively	
 maps/Route34.asm:Route34RichBoyIrvingScript.AfterText2#1	1	boy	
@@ -5931,7 +5931,7 @@ maps/Route36.asm:Route36CooltrainerfChiaraScript.SeenText#1	1	f_calm
 maps/Route36.asm:Route36CooltrainerfChiaraScript.BeatenText#1	1	f_calm	
 maps/Route36.asm:Route36CooltrainerfChiaraScript.AfterText1#1	1	f_calm	
 maps/Route36.asm:GenericTrainerPsychicMark#1	1	m_cool	
-maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	1	girl	
+maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	1	kid	
 maps/Route36.asm:ArthurScript.MetArthur#1	1	boy	
 maps/Route36.asm:ArthurNotThursdayScript#1	1	boy	
 maps/Route36.asm:UseSquirtbottleText#1	1	-	system
@@ -5943,8 +5943,8 @@ maps/Route36.asm:RockSmashGuyText2#1	1	uncle_rough
 maps/Route36.asm:Route36LassText_ClearedSudowoodo#1	1	f_lively	
 maps/Route36.asm:PsychicMarkSeenText#1	1	m_cool	
 maps/Route36.asm:PsychicMarkBeatenText#1	1	m_cool	
-maps/Route36.asm:SchoolgirlMollySeenText#1	1	girl	
-maps/Route36.asm:SchoolgirlMollyBeatenText#1	1	girl	
+maps/Route36.asm:SchoolgirlMollySeenText#1	1	kid	
+maps/Route36.asm:SchoolgirlMollyBeatenText#1	1	kid	
 maps/Route36.asm:SchoolboyAlan1SeenText#1	1	m_bright	
 maps/Route36.asm:SchoolboyAlan1BeatenText#1	1	m_bright	
 maps/Route36.asm:SchoolboyAlanBooksText#1	1	m_bright	
@@ -5986,14 +5986,14 @@ maps/Route36RuinsOfAlphGate.asm:Route36RuinsOfAlphGateGrampsText#1	1	grandpa
 maps/Route36VioletGate.asm:Route36VioletGateOfficerScript#1	1	uncle_mild	
 maps/Route36VioletGate.asm:Route36VioletGateOfficerScript.ClearedSudowoodo#1	1	uncle_mild	
 maps/Route36VioletGate.asm:Route36VioletGateYoungsterText#1	1	boy	
-maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	1	girl	
+maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	1	kid	
 maps/Route37.asm:GenericTrainerTwinsToriandtil2#1	1	kid	
 maps/Route37.asm:GenericTrainerPsychicGreg#1	1	m_cool	
 maps/Route37.asm:SunnyScript.MetSunny#1	1	boy	
 maps/Route37.asm:SunnyNotSundayScript#1	1	boy	
 maps/Route37.asm:GenericTrainerBeautyCallie#1	1	f_calm	
 maps/Route37.asm:TrainerBeautyCassandra.Script#1	1	f_lively	
-maps/Route37.asm:TwinsToriandtil1SeenText#1	1	girl	
+maps/Route37.asm:TwinsToriandtil1SeenText#1	1	kid	
 maps/Route37.asm:TwinsToriandtil2BeatenText#1	1	kid	
 maps/Route37.asm:TwinsToriandtil2SeenText#1	1	kid	
 maps/Route37.asm:PsychicGregSeenText#1	1	m_cool	
@@ -6164,8 +6164,8 @@ maps/Route40.asm:Route40SignText#1	1	-	sign
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateOfficer#1	1	uncle_mild	
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript#1	1	m_cool	
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript.OpenText#1	1	m_cool	
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript#1	1	girl	
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	1	girl	
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript#1	1	kid	
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	1	kid	
 maps/Route41.asm:Route41MarlonScript.IntroText#1	1	m_bright	
 maps/Route41.asm:Route41MarlonScript.ChallengeText#1	1	m_bright	
 maps/Route41.asm:Route41MarlonScript.RematchText#1	1	m_bright	
@@ -6415,9 +6415,9 @@ maps/Route6.asm:PokefanmRexBeatenText#1	1	uncle_mild
 maps/Route6.asm:GenericTrainerPokefanmAllan#1	1	uncle_rough	
 maps/Route6.asm:PokefanmAllanSeenText#1	1	uncle_rough	
 maps/Route6.asm:PokefanmAllanBeatenText#1	1	uncle_rough	
-maps/Route6.asm:GenericTrainerTwinsDayanddani1#1	1	girl	
-maps/Route6.asm:TwinsDayanddani1SeenText#1	1	girl	
-maps/Route6.asm:TwinsDayanddani1BeatenText#1	1	girl	
+maps/Route6.asm:GenericTrainerTwinsDayanddani1#1	1	kid	
+maps/Route6.asm:TwinsDayanddani1SeenText#1	1	kid	
+maps/Route6.asm:TwinsDayanddani1BeatenText#1	1	kid	
 maps/Route6.asm:GenericTrainerTwinsDayanddani2#1	1	kid	
 maps/Route6.asm:TwinsDayanddani2SeenText#1	1	kid	
 maps/Route6.asm:TwinsDayanddani2BeatenText#1	1	kid	
@@ -6808,7 +6808,7 @@ maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiWhichIslandText#1	1	un
 maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiToVermilionQuestionText#1	1	uncle_rough	
 maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiDepartureText#1	1	uncle_rough	
 maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiIslandRefusedText#1	1	uncle_rough	
-maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	1	girl	
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	1	kid	
 maps/SeagallopFerryVermilionGate.asm:SeagallopFerryVermilionGateSailorScript.got_orangeticket#1	1	uncle_rough	
 maps/SeagallopFerryVermilionGate.asm:SeagallopFerryWelcomeText#1	1	uncle_rough	
 maps/SeagallopFerryVermilionGate.asm:SeagallopFerryGiveOrangeTicketText#1	1	uncle_rough	
@@ -7434,18 +7434,18 @@ maps/WiseTriosRoom.asm:ElderKojiBeatenText#1	1	grandpa
 maps/WiseTriosRoom.asm:SageKojiAfterBattleQuestionText#1	1	grandpa	
 maps/WiseTriosRoom.asm:SageKojiAfterBattleSpeechText#1	1	grandpa	
 maps/WiseTriosRoom.asm:SageKojiAfterBattleFinalText#1	1	grandpa	
-maps/YellowForest.asm:GenericTrainerSchoolgirlSarah#1	1	f_lively	
-maps/YellowForest.asm:GenericTrainerSchoolgirlIsabel#1	1	girl	
+maps/YellowForest.asm:GenericTrainerSchoolgirlSarah#1	1	kid	
+maps/YellowForest.asm:GenericTrainerSchoolgirlIsabel#1	1	kid	
 maps/YellowForest.asm:GenericTrainerTeacherKathryn#1	1	aunt	
 maps/YellowForest.asm:GenericTrainerBreederSophie#1	1	f_calm	
 maps/YellowForest.asm:YellowForestTutorSeedBombScript.TutorRefused#1	1	m_bright	
 maps/YellowForest.asm:YellowForestTutorSeedBombScript.NoSilverLeaf#1	1	m_bright	
 maps/YellowForest.asm:YellowForestTutorSeedBombScript.TeachMove#1	1	m_bright	
 maps/YellowForest.asm:YellowForestSurfPikachuDoll#1	1	-	system
-maps/YellowForest.asm:SchoolgirlSarahSeenText#1	1	f_lively	
-maps/YellowForest.asm:SchoolgirlSarahBeatenText#1	1	f_lively	
-maps/YellowForest.asm:SchoolgirlIsabelSeenText#1	1	girl	
-maps/YellowForest.asm:SchoolgirlIsabelBeatenText#1	1	girl	
+maps/YellowForest.asm:SchoolgirlSarahSeenText#1	1	kid	
+maps/YellowForest.asm:SchoolgirlSarahBeatenText#1	1	kid	
+maps/YellowForest.asm:SchoolgirlIsabelSeenText#1	1	kid	
+maps/YellowForest.asm:SchoolgirlIsabelBeatenText#1	1	kid	
 maps/YellowForest.asm:TeacherKathrynSeenText#1	1	aunt	
 maps/YellowForest.asm:TeacherKathrynBeatenText#1	1	aunt	
 maps/YellowForest.asm:BreederSophieSeenText#1	1	f_calm	

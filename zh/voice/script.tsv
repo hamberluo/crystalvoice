@@ -2527,9 +2527,9 @@ maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.SeenText#1	2	m_bright	admiring,
 maps/AzaleaGym.asm:GenericTrainerBug_catcherJosh.BeatenText#1	1	m_bright	groaning, defeated	呜呃呃！
 maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi1#1	1	kid	admiring	你真的好强啊！
 maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi1.SeenText#1	1	kid	bold, teasing	嗨！你要挑战馆主？没门！
-maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	1	girl	disappointed	我们的虫宝可梦输了！
-maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	2	girl	disappointed	唉，好可惜。
-maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2.SeenText#1	1	girl	bold, playful	你想见馆主？先过我们这一关！
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	1	kid	disappointed	我们的虫宝可梦输了！
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2#1	2	kid	disappointed	唉，好可惜。
+maps/AzaleaGym.asm:GenericTrainerTwinsAmyandmimi2.SeenText#1	1	kid	bold, playful	你想见馆主？先过我们这一关！
 maps/AzaleaGym.asm:TrainerTwinsAmyandmimiBeatenText#1	1	kid	dismayed	啊，两个都输了！
 maps/AzaleaMart.asm:AzaleaMartCooltrainermText#1	1	m_bright	wishful	这里没有卖超级球，只好用精灵球凑合了。
 maps/AzaleaMart.asm:AzaleaMartCooltrainermText#1	2	m_bright	wishful	要是钢铁师傅肯给我做几个特制的球就好了。
@@ -2710,8 +2710,8 @@ maps/BattleTower2F.asm:BattleTower2FAnabelScript.RefuseText#1	1	f_calm	soft, dis
 maps/BattleTower2F.asm:BattleTower2FCooltrainermText#1	1	m_bright	excited, hurried	我该走了，可是这场对战实在让人移不开眼睛！
 maps/BattleTower2F.asm:BattleTower2FLadyText#1	1	f_lively	cheerful	当训练家，什么最让我开心？
 maps/BattleTower2F.asm:BattleTower2FLadyText#1	2	f_lively	cheerful	就是宝可梦会带给我好多好多朋友！
-maps/BattleTower2F.asm:BattleTower2FTwinText#1	1	f_lively	matter-of-fact, cheeky	有些人在对战塔看到我这样的小女孩，会很惊讶。
-maps/BattleTower2F.asm:BattleTower2FTwinText#1	2	f_lively	matter-of-fact, cheeky	又不是要我自己上场打，对吧？
+maps/BattleTower2F.asm:BattleTower2FTwinText#1	1	kid	matter-of-fact, cheeky	有些人在对战塔看到我这样的小女孩，会很惊讶。
+maps/BattleTower2F.asm:BattleTower2FTwinText#1	2	kid	matter-of-fact, cheeky	又不是要我自己上场打，对吧？
 maps/BattleTower2F.asm:BattleTower2FSuperNerdText#1	1	nerd	cocky, then warning	嘿嘿！周围的训练家，看起来都弱得很！
 maps/BattleTower2F.asm:BattleTower2FSuperNerdText#1	2	nerd	cocky, then warning	……其实，这么想的人，一招就会输掉！
 maps/BattleTower2F.asm:BattleTower2FSuperNerdText#1	3	nerd	cocky, then warning	别大意啊，皮卡丘！
@@ -2929,9 +2929,9 @@ maps/BlackthornPokeCenter1F.asm:ProfOaksAide4Script.HereYouGoText#1	2	nerd	impre
 maps/BlackthornPokeCenter1F.asm:ProfOaksAide4Script.NoRoomText#1	1	nerd	apologetic	哦！你好像没有地方放这个了。
 maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FGentlemanText#1	1	uncle_mild	calm, informative	宝可梦联盟，就在遥远的石英高原深处。
 maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FGentlemanText#1	2	uncle_mild	calm, informative	听说全国各地最厉害的训练家，都聚集在那里。
-maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	1	girl	chatty	我有个招式，说什么都想教给我的宝可梦。
-maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	2	girl	chatty	所以就请招式遗忘师帮忙，
-maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	3	girl	chatty	让它忘掉了一个用秘传学习器学会的招式。
+maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	1	kid	chatty	我有个招式，说什么都想教给我的宝可梦。
+maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	2	kid	chatty	所以就请招式遗忘师帮忙，
+maps/BlackthornPokeCenter1F.asm:BlackthornPokeCenter1FTwinText#1	3	kid	chatty	让它忘掉了一个用秘传学习器学会的招式。
 maps/BluesHouse1F.asm:DaisyScript#1	1	daisy	warm, worried	你好！我弟弟是常青市的道馆馆主。
 maps/BluesHouse1F.asm:DaisyScript#1	2	daisy	warm, worried	不过他老是往外跑，训练家们都很头疼呢。
 maps/BluesHouse1F.asm:DaisyScript.Massage#1	1	daisy	pleased, sweet	来，梳理好了。
@@ -3576,8 +3576,8 @@ maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodSc
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomWestwoodScript.AlreadyTookText#1	2	nerd	firm, polite	明天可以再来挑战。
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomScientistText#1	1	uncle_mild	serious, explaining	每个玉虹大学的毕业生，都要过极限测试这一关。
 maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomScientistText#1	2	uncle_mild	serious, explaining	它会把所有的能力都考验到极致！
-maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin1Text#1	1	f_lively	competitive, teasing	我会比你先通过极限测试的！
-maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin2Text#1	1	girl	retorting, competitive	不对，我才会比你先通过极限测试！
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin1Text#1	1	kid	competitive, teasing	我会比你先通过极限测试的！
+maps/CeladonUniversityHyperTestRoom.asm:CeladonUniversityHyperTestRoomTwin2Text#1	1	kid	retorting, competitive	不对，我才会比你先通过极限测试！
 maps/CeladonUniversityLibrary1F.asm:CeladonUniversityLibrary1FLadyText#1	1	f_calm	warm, friendly	这座图书馆虽然在大学里，不过谁都可以来用。
 maps/CeladonUniversityLibrary1F.asm:CeladonUniversityLibrary1FLadyText#1	2	f_calm	warm, friendly	很棒吧？
 maps/CeladonUniversityLibrary1F.asm:CeladonUniversityLibrary1FGentlemanText#1	1	uncle_mild	shushing, irritated	嘘！没看见我在看书吗？
@@ -4487,10 +4487,10 @@ maps/DragonsDenB1F.asm:GenericTrainerAceDuoDanandcara2.BeatenText#1	1	f_calm	dis
 maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1#1	1	kid	flat, childlike	就像跟阿渡对战一样。
 maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1.SeenText#1	1	kid	wary, childlike	来了个不认识的陌生人。
 maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia1.BeatenText#1	1	kid	hurt, childlike	好痛。
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	1	girl	pouting, childlike	我们要去告状。
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	2	girl	pouting, childlike	师父会生你的气的。
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.SeenText#1	1	girl	suspicious, childlike	你是谁？
-maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.BeatenText#1	1	girl	sulking	讨厌鬼。
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	1	kid	pouting, childlike	我们要去告状。
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2#1	2	kid	pouting, childlike	师父会生你的气的。
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.SeenText#1	1	kid	suspicious, childlike	你是谁？
+maps/DragonsDenB1F.asm:GenericTrainerTwinsLeaandpia2.BeatenText#1	1	kid	sulking	讨厌鬼。
 maps/EarlsPokemonAcademy.asm:AcademyEarl.Part1#1	1	uncle_rough	eccentric, emphatic teaching	很好！教你，我来！
 maps/EarlsPokemonAcademy.asm:AcademyEarl.Part1#1	2	uncle_rough	eccentric, emphatic teaching	对战中，宝可梦哪怕只出场一下，经验值，也能得到！
 maps/EarlsPokemonAcademy.asm:AcademyEarl.Part1#1	3	uncle_rough	eccentric, emphatic teaching	弱的宝可梦，排在最前面。
@@ -4693,7 +4693,7 @@ maps/EcruteakShrineInside.asm:EcruteakShrineInsideGrannyText#1	1	granny	relieved
 maps/EcruteakShrineInside.asm:EcruteakShrineInsideGrannyText#1	2	granny	relieved, traditional	不然，我们的传统风貌就全毁了。
 maps/EcruteakShrineInside.asm:EcruteakShrineInsideSageText#1	1	grandpa	explaining, thoughtful	神社里的人，大多会训练咕咕和尾立来对付幽灵。
 maps/EcruteakShrineInside.asm:EcruteakShrineInsideSageText#1	2	grandpa	explaining, thoughtful	丽却与众不同，她用的是火属性和超能力属性。
-maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideTwinText#1	1	girl	cheerful, proud	我的咕咕会用识破，能帮忙赶走幽灵。
+maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideTwinText#1	1	kid	cheerful, proud	我的咕咕会用识破，能帮忙赶走幽灵。
 maps/EcruteakShrineOutside.asm:EcruteakShrineOutsideSageText#1	1	grandpa	calm, informative	每到除夕，人们都会来这座神社，许下对未来的心愿。
 maps/ElmsHouse.asm:ElmsWifeText#1	1	aunt	warm, worried	你好！我先生总是忙个不停，真叫人担心。
 maps/ElmsHouse.asm:ElmsWifeText#1	2	aunt	warm, worried	他一研究起宝可梦来，连饭都会忘了吃。
@@ -5047,7 +5047,7 @@ maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaMachoBraceAndDocking.NoRoomFo
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmColin#1	1	uncle_mild	concerned	你一个人旅行？
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmColin#1	2	uncle_mild	concerned	你妈妈不担心吗？
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg1#1	1	kid	indignant, childish	管我们女孩子叫小宝宝，太没礼貌了！
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg2#1	1	girl	cheeky, proud	有时候，小孩比大人还聪明！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerTwinsMegandpeg2#1	1	kid	cheeky, proud	有时候，小孩比大人还聪明！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPsychicRodney#1	1	m_bright	realizing	我懂了。在高速船上，能听到城都的电台。
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanmJeremy#1	1	uncle_rough	cheerful, determined	我要去宝可梦美容院，把它们打扮得漂漂亮亮！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:GenericTrainerPokefanfGeorgia#1	1	aunt	suddenly remembering	哦，对了！我要去培育屋，把我的宝可梦接回来！
@@ -5072,14 +5072,14 @@ maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpa
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHasToFindGrandpaText#1	5	kid	surprised, hurried	我要去找爷爷！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterWasPlayingText#1	1	kid	excited, childish	爷爷，我在这里！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterWasPlayingText#1	2	kid	excited, childish	我刚才跟船长，还有这个大孩子玩呢！
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHadFunText#1	1	girl	happy, childish	玩得好开心！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:SSAquaGranddaughterHadFunText#1	1	kid	happy, childish	玩得好开心！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PokefanmColinSeenText#1	1	uncle_mild	hearty, friendly	嘿，小朋友！要跟我对战吗？
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PokefanmColinBeatenText#1	1	uncle_mild	impressed	你好强！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg1SeenText#1	1	kid	indignant, childish	你觉得我是小宝宝？太过分了！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg1BeatenText#1	1	kid	disappointed, childish	哦！我们输了！
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2SeenText#1	1	girl	huffy, prim	我才不是小宝宝！
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2SeenText#1	2	girl	huffy, prim	对淑女说这种话，真没礼貌！
-maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2BeatenText#1	1	girl	disappointed, childish	哦！我们输了！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2SeenText#1	1	kid	huffy, prim	我才不是小宝宝！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2SeenText#1	2	kid	huffy, prim	对淑女说这种话，真没礼貌！
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:TwinsMegandpeg2BeatenText#1	1	kid	disappointed, childish	哦！我们输了！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PsychicRodneySeenText#1	1	m_bright	hushed, intense	嘘！我的脑袋正在接收电波！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PsychicRodneyBeatenText#1	1	m_bright	startled, intrigued	……我听到了什么！
 maps/FastShipCabins_SE_SSE_CaptainsCabin.asm:PokefanmJeremySeenText#1	1	uncle_rough	proud, showing off	你觉得怎么样？我的宝可梦很漂亮，对吧？
@@ -5337,9 +5337,9 @@ maps/GoldenrodBillsHouse.asm:BillsGrandpa.WrongPokemon#1	2	grandpa	puzzled	这�
 maps/GoldenrodBillsHouse.asm:BillsMom#1	1	aunt	chatty, proud	哦，你在收集宝可梦啊？我儿子正辉可是专家。
 maps/GoldenrodBillsHouse.asm:BillsMom#1	2	aunt	chatty, proud	他刚被叫去缘朱市的宝可梦中心了。
 maps/GoldenrodBillsHouse.asm:BillsMom#1	3	aunt	exasperated	我丈夫呢，没人叫他，自己就跑去游戏城了……
-maps/GoldenrodBillsHouse.asm:BillsSister.GotBillsNumber#1	1	girl	proud, cheerful	宝可梦的电脑寄放系统，是我哥哥正辉做的。
-maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	1	girl	teasing, regretful	宝可梦的电脑寄放系统，是我哥哥做的。
-maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	2	girl	teasing, regretful	本来想把正辉的电话号码给你呢……
+maps/GoldenrodBillsHouse.asm:BillsSister.GotBillsNumber#1	1	kid	proud, cheerful	宝可梦的电脑寄放系统，是我哥哥正辉做的。
+maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	1	kid	teasing, regretful	宝可梦的电脑寄放系统，是我哥哥做的。
+maps/GoldenrodBillsHouse.asm:BillsSister.Refused#1	2	kid	teasing, regretful	本来想把正辉的电话号码给你呢……
 maps/GoldenrodBillsHouse.asm:BillsGrandpaIntroText#1	1	grandpa	friendly, curious	嗯？你认识正辉？他是我孙子。
 maps/GoldenrodBillsHouse.asm:BillsGrandpaIntroText#1	2	grandpa	friendly, curious	他在关都，好像在做跟电脑有关的事情，
 maps/GoldenrodBillsHouse.asm:BillsGrandpaIntroText#1	3	grandpa	friendly, curious	所以我替他看家。
@@ -5380,8 +5380,8 @@ maps/GoldenrodBillsHouse.asm:BillsGrandpaPichuText#1	3	grandpa	curious, hopeful	
 maps/GoldenrodBillsHouse.asm:BillsMomText_AfterEcruteak#1	1	aunt	exasperated, complaining	我丈夫以前是出了名的怪兽狂。
 maps/GoldenrodBillsHouse.asm:BillsMomText_AfterEcruteak#1	2	aunt	exasperated, complaining	正辉一定是像他爸爸。
 maps/GoldenrodBillsHouse.asm:BillsMomText_AfterEcruteak#1	3	aunt	exasperated, complaining	可是现在，我丈夫也不工作，一天到晚就知道玩。
-maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	1	girl	friendly, chirpy	你是训练家吗？
-maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	2	girl	friendly, chirpy	我告诉你一个很有用的电话号码。
+maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	1	kid	friendly, chirpy	你是训练家吗？
+maps/GoldenrodBillsHouse.asm:BillsSisterUsefulNumberText#1	2	kid	friendly, chirpy	我告诉你一个很有用的电话号码。
 maps/GoldenrodCity.asm:MoveTutor.TeachMove#1	1	uncle_mild	jolly farewell	哇哈哈！再见啦，孩子！
 maps/GoldenrodCity.asm:MoveTutor.NotEnoughMoney#1	1	uncle_mild	disappointed	……你的代币不够啊……
 maps/GoldenrodCity.asm:GoldenrodCityCooltrainerF1Script#1	1	f_calm	scornful	那个穿黑衣服的人，是在扮火箭队吗？真傻！
@@ -5487,7 +5487,7 @@ maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherText#1	1	uncle_rough
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherText#1	2	uncle_rough	defensive, enthusiastic	我要每天都来，把玩偶全部集齐！
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherDuplicateText#1	1	uncle_rough	friendly, generous	这个重复了。来，送给你吧。
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofFisherCatchEmAllText#1	1	uncle_rough	informative, eager	听说一共有30种玩偶。
-maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTwinText#1	1	girl	chirpy	这里时不时会有大减价哦。
+maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofTwinText#1	1	kid	chirpy	这里时不时会有大减价哦。
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdOhWowText#1	1	nerd	amazed	哦，哇！
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText#1	1	nerd	irritated	别来烦我，行不行？
 maps/GoldenrodDeptStoreRoof.asm:GoldenrodDeptStoreRoofPokefanMText#1	1	uncle_mild	wistful, muttering	我有一样特别想要的东西，可是钱不够……
@@ -5629,7 +5629,7 @@ maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterAskCheckText#1	2	aunt	wa
 maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTeacherText#1	1	aunt	curious, friendly	哦？让我看看你的宝可梦……
 maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterPokefanMText#1	1	uncle_mild	dejected	我老是输，宝可梦也总是倒下……
 maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterPokefanMText#1	2	uncle_mild	dejected	说不定就是因为这样，它们才不太喜欢我……
-maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTwinText#1	1	girl	happy, childish	我给宝可梦用道具，它就会好高兴哦！
+maps/GoldenrodHappinessRater.asm:GoldenrodHappinessRaterTwinText#1	1	kid	happy, childish	我给宝可梦用道具，它就会好高兴哦！
 maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.TutorRefused#1	1	uncle_rough	easygoing	那好吧。
 maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.NoSilverLeaf#1	1	uncle_rough	blunt, surprised	你没有银色叶子啊！
 maps/GoldenrodHarbor.asm:GoldenrodHarborTutorHyperVoiceScript.TeachMove#1	1	uncle_rough	hearty, satisfied	好了，你的宝可梦学会巨声了！
@@ -6224,7 +6224,7 @@ maps/KogasRoom.asm:KogaScript.SeenRematchText#1	3	koga	sinister chuckle	我的�
 maps/KogasRoom.asm:KogaScript.SeenRematchText#1	4	koga	sinister chuckle	让你见识见识！
 maps/KogasRoom.asm:KogaScript.AfterRematchText#1	1	koga	low, secretive	像你这样的对手，我还是第一次遇到。
 maps/KogasRoom.asm:KogaScript.AfterRematchText#1	2	koga	low, secretive	我必须潜心修行才行。
-maps/KurtsHouse.asm:KurtsGranddaughter1#1	1	girl	worried, sad	呆呆兽都不见了……是被坏人带走了吗？
+maps/KurtsHouse.asm:KurtsGranddaughter1#1	1	kid	worried, sad	呆呆兽都不见了……是被坏人带走了吗？
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	1	kurt	gruff, suspicious	嗯？你是谁？
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	2	kurt	gruff, suspicious	想让我给你做球？
 maps/KurtsHouse.asm:KurtsHouseKurtMakingBallsMustWaitText#1	3	kurt	gruff, suspicious	抱歉，要先等一等。
@@ -6262,16 +6262,16 @@ maps/KurtsHouse.asm:KurtsHouseKurtImCheckingItNowText#1	1	kurt	focused, brief	�
 maps/KurtsHouse.asm:KurtsHouseKurtAhHaISeeText#1	1	kurt	sudden realization	哦哦！原来如此！所以说……
 maps/KurtsHouse.asm:KurtsHouseKurtThisBallStartedToShakeText#1	2	kurt	startled, serious	我查着查着，这颗球突然晃动起来了。
 maps/KurtsHouse.asm:KurtsHouseKurtThisBallStartedToShakeText#1	3	kurt	startled, serious	其中必有缘故！
-maps/KurtsHouse.asm:KurtsGranddaughterLonelyText#1	1	girl	lonely, sad	爷爷不在家……我好寂寞……
-maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	1	girl	joyful, excited	爸爸送给我的呆呆兽回来了！
-maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	2	girl	joyful, excited	它的尾巴也开始长出来了！
-maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	1	girl	calm, explaining	爸爸在西尔佛公司研究精灵球。
-maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	2	girl	calm, explaining	所以我和爷爷、呆呆兽一起看家。
-maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	1	girl	cheerful, proud	现在我可以帮爷爷的忙了！
-maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	2	girl	cheerful, proud	我们会给你做出好球，请等一等哦！
-maps/KurtsHouse.asm:KurtsGranddaughterFunText#1	1	girl	happy, excited	做球真好玩！
-maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	1	girl	patient, plain	爷爷正在查看一颗球。
-maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	2	girl	patient, plain	所以我在等他弄完。
+maps/KurtsHouse.asm:KurtsGranddaughterLonelyText#1	1	kid	lonely, sad	爷爷不在家……我好寂寞……
+maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	1	kid	joyful, excited	爸爸送给我的呆呆兽回来了！
+maps/KurtsHouse.asm:KurtsGranddaughterSlowpokeBackText#1	2	kid	joyful, excited	它的尾巴也开始长出来了！
+maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	1	kid	calm, explaining	爸爸在西尔佛公司研究精灵球。
+maps/KurtsHouse.asm:KurtsGranddaughterDadText#1	2	kid	calm, explaining	所以我和爷爷、呆呆兽一起看家。
+maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	1	kid	cheerful, proud	现在我可以帮爷爷的忙了！
+maps/KurtsHouse.asm:KurtsGranddaughterHelpText#1	2	kid	cheerful, proud	我们会给你做出好球，请等一等哦！
+maps/KurtsHouse.asm:KurtsGranddaughterFunText#1	1	kid	happy, excited	做球真好玩！
+maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	1	kid	patient, plain	爷爷正在查看一颗球。
+maps/KurtsHouse.asm:KurtsGranddaughterGSBallText#1	2	kid	patient, plain	所以我在等他弄完。
 maps/LakeOfRage.asm:LakeOfRageLanceScript.Refused#1	1	lance	slightly disappointed	哦……好吧，如果你改变了主意，还请帮帮我。
 maps/LakeOfRage.asm:LakeOfRageLanceScript.OverheardText#1	1	lance	thinking aloud, grave	这座湖里，除了暴鲤龙，什么都没有……
 maps/LakeOfRage.asm:LakeOfRageLanceScript.OverheardText#1	2	lance	thinking aloud, grave	也就是说，鲤鱼王正在被迫进化……
@@ -6877,7 +6877,7 @@ maps/MystriStage.asm:MystriStageCynthiaFinalText#1	2	cynthia	serene, philosophic
 maps/MystriStage.asm:MystriStageCynthiaFinalText#1	3	cynthia	serene, philosophical	从蛋中诞生的生命，终有一天会走到尽头……
 maps/MystriStage.asm:MystriStageCynthiaFinalText#1	4	cynthia	serene, philosophical	然后，重新开始……
 maps/NationalPark.asm:GenericTrainerBugManiacLou#1	1	nerd	proud	我以前只是个捕虫少年，现在已经进化成昆虫狂了！
-maps/NationalPark.asm:GenericTrainerSchoolgirlEliza#1	1	girl	stubborn, loving	我不管！我还是最爱走路草。
+maps/NationalPark.asm:GenericTrainerSchoolgirlEliza#1	1	kid	stubborn, loving	我不管！我还是最爱走路草。
 maps/NationalPark.asm:GenericTrainerSchoolboyJohnny#1	1	m_bright	smug	哼，我还是更喜欢喇叭芽。
 maps/NationalPark.asm:GenericTrainerPokefanmWilliam#1	1	uncle_rough	proud, good humored	对战是输了，
 maps/NationalPark.asm:GenericTrainerPokefanmWilliam#1	2	uncle_rough	proud, good humored	可是要比谁最可爱，得奖的一定是我的宝可梦。
@@ -6894,9 +6894,9 @@ maps/NationalPark.asm:NationalParkTeacher1Text#1	3	f_calm	sheepish, friendly	你
 maps/NationalPark.asm:NationalParkTeacher1Text#1	4	f_calm	sheepish, friendly	看你这么努力，这个就送给你吧。
 maps/NationalPark.asm:NationalParkTeacher1Text_GotQuickClaw#1	1	f_calm	helpful, explaining	让宝可梦带上那个先制之爪吧。
 maps/NationalPark.asm:NationalParkTeacher1Text_GotQuickClaw#1	2	f_calm	helpful, explaining	对战的时候，有时能抢先出招。
-maps/NationalPark.asm:SchoolgirlElizaSeenText#1	1	girl	adoring	走路草是最可爱的！
-maps/NationalPark.asm:SchoolgirlElizaSeenText#1	2	girl	adoring	你不觉得吗？
-maps/NationalPark.asm:SchoolgirlElizaBeatenText#1	1	girl	sad	我可怜的走路草……
+maps/NationalPark.asm:SchoolgirlElizaSeenText#1	1	kid	adoring	走路草是最可爱的！
+maps/NationalPark.asm:SchoolgirlElizaSeenText#1	2	kid	adoring	你不觉得吗？
+maps/NationalPark.asm:SchoolgirlElizaBeatenText#1	1	kid	sad	我可怜的走路草……
 maps/NationalPark.asm:SchoolboyJohnnySeenText#1	1	m_bright	enthusiastic	喇叭芽是最帅的！
 maps/NationalPark.asm:SchoolboyJohnnySeenText#1	2	m_bright	enthusiastic	我说得没错吧？
 maps/NationalPark.asm:SchoolboyJohnnyBeatenText#1	1	m_bright	crushed	喇叭芽，不……
@@ -8286,12 +8286,12 @@ maps/Route15.asm:GenericTrainerSchoolboyKipp#1	1	boy	dutiful	妈妈总是很担�
 maps/Route15.asm:GenericTrainerSchoolboyTommy#1	1	m_cool	cheerful	撒哟娜拉！
 maps/Route15.asm:GenericTrainerSchoolboyTommy#1	2	m_cool	cheerful	这是我刚在日语课上学到的。
 maps/Route15.asm:GenericTrainerSchoolboyBilly#1	1	m_bright	boastful	学校里要是有宝可梦这门课，我肯定拿第一！
-maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	1	f_lively	tired	走得好累。我要歇一会儿。
+maps/Route15.asm:GenericTrainerSchoolgirlFaith#1	1	kid	tired	走得好累。我要歇一会儿。
 maps/Route15.asm:GenericTrainerPokefanfBoone#1	1	f_calm	delighted	对战的时候，能看到从来没见过的宝可梦。
 maps/Route15.asm:GenericTrainerPokefanfBoone#1	2	f_calm	delighted	真是太棒了！
 maps/Route15.asm:GenericTrainerPokefanfEleanor#1	1	aunt	defensive	不是我的宝可梦弱！
 maps/Route15.asm:GenericTrainerPokefanfEleanor#1	2	aunt	defensive	是你的宝可梦太强了！
-maps/Route15.asm:GenericTrainerTwinsKayandtia1#1	1	girl	playful, unsure	绝对是真的，我是小凯！大概吧……
+maps/Route15.asm:GenericTrainerTwinsKayandtia1#1	1	kid	playful, unsure	绝对是真的，我是小凯！大概吧……
 maps/Route15.asm:GenericTrainerTwinsKayandtia2#1	1	kid	playful, confident	大概是真的，我是蒂娅！绝对没错！
 maps/Route15.asm:TeacherColetteSeenText#1	1	f_calm	curious	你有没有忘记什么东西？
 maps/Route15.asm:TeacherColetteBeatenText#1	1	f_calm	shrieking	呀啊！
@@ -8302,8 +8302,8 @@ maps/Route15.asm:SchoolboyKippSeenText#1	1	boy	polite, hurried	等一下，我�
 maps/Route15.asm:SchoolboyKippBeatenText#1	1	boy	apologetic, upset	对不起，妈妈！我输了！
 maps/Route15.asm:SchoolboyTommySeenText#1	1	m_cool	confident	来对战吧。我不会输的！
 maps/Route15.asm:SchoolboyTommyBeatenText#1	1	m_cool	panicked	我忘记写作业了！
-maps/Route15.asm:SchoolgirlFaithSeenText#1	1	f_lively	cheerful	我们正在校外学习，要去参观紫苑广播塔。
-maps/Route15.asm:SchoolgirlFaithBeatenText#1	1	f_lively	astonished	你强得离谱！
+maps/Route15.asm:SchoolgirlFaithSeenText#1	1	kid	cheerful	我们正在校外学习，要去参观紫苑广播塔。
+maps/Route15.asm:SchoolgirlFaithBeatenText#1	1	kid	astonished	你强得离谱！
 maps/Route15.asm:SchoolboyBillySeenText#1	1	m_bright	enthusiastic	我最喜欢的课是体育！
 maps/Route15.asm:SchoolboyBillyBeatenText#1	1	m_bright	shocked	哎呀，不会吧！我怎么会输呢？
 maps/Route15.asm:PokefanfBooneSeenText#1	1	f_calm	nosy, insistent	嘿，你的宝可梦……
@@ -8311,9 +8311,9 @@ maps/Route15.asm:PokefanfBooneSeenText#1	2	f_calm	nosy, insistent	给我看看�
 maps/Route15.asm:PokefanfBooneBeatenText#1	1	f_calm	delighted	好耶！真精彩！
 maps/Route15.asm:PokefanfEleanorSeenText#1	1	aunt	cheerful	好了，宝可梦们，该对战啦！
 maps/Route15.asm:PokefanfEleanorBeatenText#1	1	aunt	resigned	唉，好吧……
-maps/Route15.asm:TwinsKayandtia1SeenText#1	1	girl	playful	我们是双胞胎小凯和蒂娅！
-maps/Route15.asm:TwinsKayandtia1SeenText#1	2	girl	playful	你知道我是哪一个吗？
-maps/Route15.asm:TwinsKayandtia1BeatenText#1	1	girl	dejected	蒂娅和小凯都输了……
+maps/Route15.asm:TwinsKayandtia1SeenText#1	1	kid	playful	我们是双胞胎小凯和蒂娅！
+maps/Route15.asm:TwinsKayandtia1SeenText#1	2	kid	playful	你知道我是哪一个吗？
+maps/Route15.asm:TwinsKayandtia1BeatenText#1	1	kid	dejected	蒂娅和小凯都输了……
 maps/Route15.asm:TwinsKayandtia2SeenText#1	1	kid	playful	我们是双胞胎小凯和蒂娅！
 maps/Route15.asm:TwinsKayandtia2SeenText#1	2	kid	playful	你知道我是哪一个吗？
 maps/Route15.asm:TwinsKayandtia2BeatenText#1	1	kid	dejected	蒂娅和小凯都输了……
@@ -9146,14 +9146,14 @@ maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGatePokefanMText#1	1	uncle_rou
 maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGatePokefanMText#1	2	uncle_rough	friendly, pleased	未来的科学家，就在我眼前啊。
 maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGateYoungsterText#1	1	boy	curious	石板上画着图案。
 maps/Route32RuinsOfAlphGate.asm:Route32RuinsOfAlphGateYoungsterText#1	2	boy	curious	我试着动了动。到底画的是什么呢？
-maps/Route33.asm:TrainerSchoolgirlImogen.Script#1	1	girl	determined	我在努力，要成为班上的明星。
+maps/Route33.asm:TrainerSchoolgirlImogen.Script#1	1	kid	determined	我在努力，要成为班上的明星。
 maps/Route33.asm:HikerAnthony1SeenText#1	1	uncle_rough	hearty	我刚穿过山洞出来，不过力气还多得很呢。
 maps/Route33.asm:HikerAnthony1BeatenText#1	1	uncle_rough	amazed, hearty	哇！你比我还有精神！
 maps/Route33.asm:HikerAnthony1AfterText#1	1	uncle_rough	proud	我们登山男，在山里最来劲了。
 maps/Route33.asm:HikerAnthonyDunsparceText#1	1	uncle_rough	chuckling, friendly	嘿，捉到土龙弟弟了吗？我也捉到了一只。
 maps/Route33.asm:HikerAnthonyDunsparceText#1	2	uncle_rough	chuckling, friendly	在亮的地方看看它吧，长得可好笑了！
-maps/Route33.asm:SchoolgirlImogenSeenText#1	1	girl	boastful	说到宝可梦，我可是班上第一名。
-maps/Route33.asm:SchoolgirlImogenBeatenText#1	1	girl	deflated	原来还有更厉害的训练家啊……
+maps/Route33.asm:SchoolgirlImogenSeenText#1	1	kid	boastful	说到宝可梦，我可是班上第一名。
+maps/Route33.asm:SchoolgirlImogenBeatenText#1	1	kid	deflated	原来还有更厉害的训练家啊……
 maps/Route34.asm:GenericTrainerBreederJulie#1	1	f_lively	thoughtful	我的宝可梦里，有一只性格固执，另一只性格乐天。
 maps/Route34.asm:GenericTrainerBreederJulie#1	2	f_lively	thoughtful	对战的时候，好像会有不同呢。
 maps/Route34.asm:Route34RichBoyIrvingScript.AfterText2#1	1	boy	reflective	有些东西，是用钱买不到的。
@@ -9425,7 +9425,7 @@ maps/Route36.asm:Route36CooltrainerfChiaraScript.AfterText1#1	1	f_calm	impressed
 maps/Route36.asm:Route36CooltrainerfChiaraScript.AfterText1#1	2	f_calm	impressed, gracious	不如你自己也来试试吧？
 maps/Route36.asm:Route36CooltrainerfChiaraScript.AfterText1#1	3	f_calm	impressed, gracious	来，这个给你！
 maps/Route36.asm:GenericTrainerPsychicMark#1	1	m_cool	musing	要是能知道对手在想什么，我就会变强了。
-maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	1	girl	earnest, modest	我还有好多东西要学。
+maps/Route36.asm:GenericTrainerSchoolgirlMolly#1	1	kid	earnest, modest	我还有好多东西要学。
 maps/Route36.asm:ArthurScript.MetArthur#1	1	boy	polite, explaining	会用岩石属性招式的宝可梦，应该带着它。
 maps/Route36.asm:ArthurScript.MetArthur#1	2	boy	polite, explaining	它能提升岩石属性招式的威力。
 maps/Route36.asm:ArthurNotThursdayScript#1	1	boy	polite, regretful	今天不是星期四。真可惜。
@@ -9447,8 +9447,8 @@ maps/Route36.asm:Route36LassText_ClearedSudowoodo#1	1	f_lively	surprised, curiou
 maps/Route36.asm:Route36LassText_ClearedSudowoodo#1	2	f_lively	surprised, curious	哦！原来那棵树是宝可梦呀？
 maps/Route36.asm:PsychicMarkSeenText#1	1	m_cool	mysterious, confident	我来读一读你的心思！
 maps/Route36.asm:PsychicMarkBeatenText#1	1	m_cool	indignant	我看错你了！
-maps/Route36.asm:SchoolgirlMollySeenText#1	1	girl	confident, proud	初始先生教过我怎样用宝可梦对战！
-maps/Route36.asm:SchoolgirlMollyBeatenText#1	1	girl	dejected	我的功课……
+maps/Route36.asm:SchoolgirlMollySeenText#1	1	kid	confident, proud	初始先生教过我怎样用宝可梦对战！
+maps/Route36.asm:SchoolgirlMollyBeatenText#1	1	kid	dejected	我的功课……
 maps/Route36.asm:SchoolboyAlan1SeenText#1	1	m_bright	studious, confident	多亏了平时的学习，
 maps/Route36.asm:SchoolboyAlan1SeenText#1	2	m_bright	studious, confident	不管来什么宝可梦，我都准备好了！
 maps/Route36.asm:SchoolboyAlan1BeatenText#1	1	m_bright	startled, puzzled	哎呀！计算错误？
@@ -9499,8 +9499,8 @@ maps/Route36VioletGate.asm:Route36VioletGateOfficerScript.ClearedSudowoodo#1	1	u
 maps/Route36VioletGate.asm:Route36VioletGateOfficerScript.ClearedSudowoodo#1	2	uncle_mild	cheerful	很多人从满金市和缘朱市过来！
 maps/Route36VioletGate.asm:Route36VioletGateYoungsterText#1	1	boy	earnest, lively	植物也是有生命的！
 maps/Route36VioletGate.asm:Route36VioletGateYoungsterText#1	2	boy	earnest, lively	有时候，它们也会想动一动吧！
-maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	1	girl	quiet, knowing	姐姐在想什么，
-maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	2	girl	quiet, knowing	宝可梦在想什么，我都知道。
+maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	1	kid	quiet, knowing	姐姐在想什么，
+maps/Route37.asm:GenericTrainerTwinsToriandtil1#1	2	kid	quiet, knowing	宝可梦在想什么，我都知道。
 maps/Route37.asm:GenericTrainerTwinsToriandtil2#1	1	kid	gentle, sweet	我们和宝可梦心意相通。
 maps/Route37.asm:GenericTrainerPsychicGreg#1	1	m_cool	advising	让宝可梦睡着，或者陷入麻痹，
 maps/Route37.asm:GenericTrainerPsychicGreg#1	2	m_cool	advising	都是很好的对战技巧。
@@ -9513,7 +9513,7 @@ maps/Route37.asm:SunnyScript.MetSunny#1	7	boy	hesitant, then pleased	星琪怡�
 maps/Route37.asm:SunnyNotSundayScript#1	1	boy	confused, forgetful	今天不是星期天吗？呃……我忘了！
 maps/Route37.asm:GenericTrainerBeautyCallie#1	1	f_calm	flirty, impressed	哇，你又可爱又厉害！
 maps/Route37.asm:TrainerBeautyCassandra.Script#1	1	f_lively	admiring	像你这样的人，年纪轻轻就这么厉害……
-maps/Route37.asm:TwinsToriandtil1SeenText#1	1	girl	chirpy, eager	朵莉和我，是一起上的哦！
+maps/Route37.asm:TwinsToriandtil1SeenText#1	1	kid	chirpy, eager	朵莉和我，是一起上的哦！
 maps/Route37.asm:TwinsToriandtil2BeatenText#1	1	kid	whimpering	呜呜……有一点点太强了。
 maps/Route37.asm:TwinsToriandtil2SeenText#1	1	kid	chirpy, eager	蒂儿和我，是一起上的哦！
 maps/Route37.asm:PsychicGregSeenText#1	1	m_cool	ominous, confident	睡着的宝可梦，什么也做不蓼。
@@ -9762,9 +9762,9 @@ maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript#1	1	m_cool	ca
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript#1	2	m_cool	casual	不过，现在好像还进不去。
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript.OpenText#1	1	m_cool	eager, sheepish	对战塔开放了。
 maps/Route40BattleTowerGate.asm:Route40BattleTowerGateRockerScript.OpenText#1	2	m_cool	eager, sheepish	我很想去，可是还没想好获胜时要说的帅气台词。
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript#1	1	girl	determined	我要好好锻炼我的宝可梦，为去对战塔做准备。
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	1	girl	busy, determined	我想用的宝可梦，等级全都不一样。
-maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	2	girl	busy, determined	我现在就要去锻炼它们！
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript#1	1	kid	determined	我要好好锻炼我的宝可梦，为去对战塔做准备。
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	1	kid	busy, determined	我想用的宝可梦，等级全都不一样。
+maps/Route40BattleTowerGate.asm:Route40BattleTowerGateTwinScript.OpenText#1	2	kid	busy, determined	我现在就要去锻炼它们！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	1	m_bright	loud, cheerful	哟哈！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	2	m_bright	loud, cheerful	嗨，就是你吧！
 maps/Route41.asm:Route41MarlonScript.IntroText#1	3	m_bright	loud, cheerful	我叫西子伊，是大海的男人！
@@ -10163,9 +10163,9 @@ maps/Route6.asm:GenericTrainerPokefanmAllan#1	1	uncle_rough	doting, proud	看看
 maps/Route6.asm:GenericTrainerPokefanmAllan#1	2	uncle_rough	doting, proud	可爱得让人心都化了吧？
 maps/Route6.asm:PokefanmAllanSeenText#1	1	uncle_rough	proud, doting	我的熊宝宝是世界上最可爱的。
 maps/Route6.asm:PokefanmAllanBeatenText#1	1	uncle_rough	dismayed	我的熊宝宝！
-maps/Route6.asm:GenericTrainerTwinsDayanddani1#1	1	girl	disappointed	你打败我们了……
-maps/Route6.asm:TwinsDayanddani1SeenText#1	1	girl	chirpy, asking	你要打败我们吗？
-maps/Route6.asm:TwinsDayanddani1BeatenText#1	1	girl	startled	哇啊！
+maps/Route6.asm:GenericTrainerTwinsDayanddani1#1	1	kid	disappointed	你打败我们了……
+maps/Route6.asm:TwinsDayanddani1SeenText#1	1	kid	chirpy, asking	你要打败我们吗？
+maps/Route6.asm:TwinsDayanddani1BeatenText#1	1	kid	startled	哇啊！
 maps/Route6.asm:GenericTrainerTwinsDayanddani2#1	1	kid	pouting	看来我们被弹飞了。
 maps/Route6.asm:TwinsDayanddani2SeenText#1	1	kid	feisty	我们要把你打趴下！
 maps/Route6.asm:TwinsDayanddani2BeatenText#1	1	kid	squealing	咿呀！
@@ -10749,8 +10749,8 @@ maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiToVermilionQuestionTex
 maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiDepartureText#1	1	uncle_rough	hearty, cheerful	好嘞！
 maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiDepartureText#1	2	uncle_rough	hearty, cheerful	海鸥号渡轮，请上船！
 maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiIslandRefusedText#1	1	uncle_rough	easygoing	我就在这里等你。
-maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	1	girl	cheerful, welcoming	我是来迎接游客的。
-maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	2	girl	cheerful, welcoming	祝你在这里玩得开心！
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	1	kid	cheerful, welcoming	我是来迎接游客的。
+maps/SeagallopFerryShamoutiGate.asm:SeagallopFerryShamoutiGateTwinText#1	2	kid	cheerful, welcoming	祝你在这里玩得开心！
 maps/SeagallopFerryVermilionGate.asm:SeagallopFerryVermilionGateSailorScript.got_orangeticket#1	1	uncle_rough	polite, apologetic	不好意思，你没有船票。
 maps/SeagallopFerryVermilionGate.asm:SeagallopFerryWelcomeText#1	1	uncle_rough	hearty, welcoming	欢迎乘坐海鸥号渡轮！
 maps/SeagallopFerryVermilionGate.asm:SeagallopFerryGiveOrangeTicketText#1	1	uncle_rough	friendly, generous	刚走的那位先生说，他不需要这张船票了。
@@ -11961,18 +11961,18 @@ maps/WiseTriosRoom.asm:SageKojiAfterBattleSpeechText#1	4	grandpa	solemn, respect
 maps/WiseTriosRoom.asm:SageKojiAfterBattleSpeechText#1	5	grandpa	solemn, respectful	水君会考验你的。
 maps/WiseTriosRoom.asm:SageKojiAfterBattleFinalText#1	1	grandpa	solemn, encouraging	请吧，往前走。
 maps/WiseTriosRoom.asm:SageKojiAfterBattleFinalText#1	2	grandpa	solemn, encouraging	水君会考验你的。
-maps/YellowForest.asm:GenericTrainerSchoolgirlSarah#1	1	f_lively	competitive, huffy	要是在我们学校里打，赢的就是我了！
-maps/YellowForest.asm:GenericTrainerSchoolgirlIsabel#1	1	girl	bright, earnest	我们正在学习，宝可梦在野外是怎样一起生活的。
+maps/YellowForest.asm:GenericTrainerSchoolgirlSarah#1	1	kid	competitive, huffy	要是在我们学校里打，赢的就是我了！
+maps/YellowForest.asm:GenericTrainerSchoolgirlIsabel#1	1	kid	bright, earnest	我们正在学习，宝可梦在野外是怎样一起生活的。
 maps/YellowForest.asm:GenericTrainerTeacherKathryn#1	1	aunt	weary, kindly	校外教学的时候，要看好每一个学生，真是不容易。
 maps/YellowForest.asm:GenericTrainerBreederSophie#1	1	f_calm	delighted	有时候，皮卡丘会用电击让昏倒的同伴醒过来。
 maps/YellowForest.asm:GenericTrainerBreederSophie#1	2	f_calm	delighted	真是可爱得不得蓼！
 maps/YellowForest.asm:YellowForestTutorSeedBombScript.TutorRefused#1	1	m_bright	friendly	改变主意了，就再来找我吧！
 maps/YellowForest.asm:YellowForestTutorSeedBombScript.NoSilverLeaf#1	1	m_bright	apologetic	哎呀，你没有银色叶子。
 maps/YellowForest.asm:YellowForestTutorSeedBombScript.TeachMove#1	1	m_bright	cheerful	这下你的宝可梦学会种子炸弹了！
-maps/YellowForest.asm:SchoolgirlSarahSeenText#1	1	f_lively	excited	哦，是训练家！我要跟你对战！
-maps/YellowForest.asm:SchoolgirlSarahBeatenText#1	1	f_lively	whining, tearful	呜呜……都是你害我输的！
-maps/YellowForest.asm:SchoolgirlIsabelSeenText#1	1	girl	curious, sweet	你也有像这里的宝可梦一样可爱的宝可梦吗？
-maps/YellowForest.asm:SchoolgirlIsabelBeatenText#1	1	girl	impressed	你的宝可梦真强啊！
+maps/YellowForest.asm:SchoolgirlSarahSeenText#1	1	kid	excited	哦，是训练家！我要跟你对战！
+maps/YellowForest.asm:SchoolgirlSarahBeatenText#1	1	kid	whining, tearful	呜呜……都是你害我输的！
+maps/YellowForest.asm:SchoolgirlIsabelSeenText#1	1	kid	curious, sweet	你也有像这里的宝可梦一样可爱的宝可梦吗？
+maps/YellowForest.asm:SchoolgirlIsabelBeatenText#1	1	kid	impressed	你的宝可梦真强啊！
 maps/YellowForest.asm:TeacherKathrynSeenText#1	1	aunt	protective, stern	那边的！你是训练家吧？
 maps/YellowForest.asm:TeacherKathrynSeenText#1	2	aunt	protective, stern	你可不许把我的学生弄哭！
 maps/YellowForest.asm:TeacherKathrynBeatenText#1	1	aunt	stubborn, holding back	这点小事，才不会让我哭呢……
