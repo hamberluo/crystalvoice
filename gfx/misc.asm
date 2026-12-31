@@ -94,7 +94,11 @@ SECTION "Stats Graphics", ROMX
 GFX_Summary::         INCBIN "gfx/stats/summary.2bpp.lzp"
 GFX_Summary_Sprites:: INCBIN "gfx/stats/summary_sprites.2bpp.lzp"
 GFX_Balls::           INCBIN "gfx/stats/balls.2bpp.lzp"
+if DEF(ZH)
+GFX_StatusIcons::     INCBIN "gfx/stats/status-party_zh.2bpp.lzp"
+else
 GFX_StatusIcons::     INCBIN "gfx/stats/status-party.2bpp.lzp"
+endc
 
 
 SECTION "Town Map Graphics", ROMX

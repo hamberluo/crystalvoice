@@ -100,17 +100,33 @@ ShinyIconGFX:
 INCBIN "gfx/stats/shiny.2bpp"
 
 SummaryStatusIconGFX:
+if DEF(ZH)
+INCBIN "gfx/stats/status-summary_zh.2bpp"
+else
 INCBIN "gfx/stats/status-summary.2bpp"
+endc
 
 StatusIconGFX:
+if DEF(ZH)
+INCBIN "gfx/battle/status_zh.2bpp"
+else
 INCBIN "gfx/battle/status.2bpp"
+endc
 
 EnemyStatusIconGFX:
+if DEF(ZH)
+INCBIN "gfx/battle/status-enemy_zh.2bpp"
+else
 INCBIN "gfx/battle/status-enemy.2bpp"
+endc
 
 TypeIconGFX:
 	table_width 4 * TILE_1BPP_SIZE
+if DEF(ZH)
+INCBIN "gfx/battle/types_zh.1bpp"
+else
 INCBIN "gfx/battle/types.1bpp"
+endc
 	assert_table_length NUM_TYPES + 1
 
 CategoryIconGFX:

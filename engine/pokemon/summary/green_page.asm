@@ -166,7 +166,7 @@ for n, NUM_MOVES
 	ld a, [wSummaryScreenTypes + 2 + n]
 	ld d, (2 + n) | 8
 if DEF(ZH)
-	lb bc, 136, 33 + n * 20
+	lb bc, 136, 32 + n * 20
 else
 	lb bc, 72, 41 + n * 20
 endc
