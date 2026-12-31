@@ -321,6 +321,36 @@ GetMapConnection::
 
 LoadMapAttributes_SkipObjects::
 	ld a, -1
+if DEF(ZH)
+; A save holds the address of each person's script, and another version has it elsewhere
+	call _LoadMapAttributes_ReadEvents
+	ld a, [hli]
+	and a
+	ret z
+	ld b, a
+	ld de, wMap1ObjectScript
+.loop
+	push bc
+	ld bc, MAPOBJECT_SCRIPT_POINTER - MAPOBJECT_SPRITE
+	add hl, bc
+	ld a, [hli]
+	ld [de], a
+	inc de
+	ld a, [hli]
+	ld [de], a
+	inc hl
+	inc hl
+	ld a, MAPOBJECT_LENGTH - 1
+	add e
+	ld e, a
+	adc d
+	sub e
+	ld d, a
+	pop bc
+	dec b
+	jr nz, .loop
+	ret
+endc
 _LoadMapAttributes_ReadEvents:
 	ld [wOldTileset], a
 	call CopyMapPartialAndAttributes

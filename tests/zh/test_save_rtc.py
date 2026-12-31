@@ -3,7 +3,9 @@ import time
 
 from conftest import BEDROOM, DATA, continue_game, save_in_game, to_bedroom
 from gbrun import Runner
+from talk import END, WARP, Talk
 
+YELLOW_FOREST = 27, 10
 NAME = bytes([0x80, 0xA0, 0x53])  # "Aa@", in the English save
 
 
@@ -48,3 +50,25 @@ def test_clock_runs(rom_zh):
         time.sleep(2)
         r.wait(120)
         assert r.read("hSeconds") != before
+
+
+def test_people_of_an_older_versions_save_still_talk(rom_zh, tmp_path):
+    """The save has their scripts' addresses, and every version may have them elsewhere."""
+    def scripts(r):
+        return [r.read(f"wMap{n}ObjectScript", 2) for n in range(1, r.read("wCurMapObjectEventCount")[0] + 1)]
+
+    talk = Talk(rom_zh)
+    with talk.r as r:
+        talk.script(WARP, *YELLOW_FOREST, 15, 19, END)
+        r.press("a")
+        r.wait(300)
+        right = scripts(r)
+        assert len(right) > 10
+        for n in range(1, len(right) + 1):
+            r.write(f"wMap{n}ObjectScript", b"\x34\x12")
+        save_in_game(r)
+        sav = tmp_path / "old.sav"
+        sav.write_bytes(r.save())
+    with Runner(rom_zh, sav) as r:
+        continue_game(r)
+        assert scripts(r) == right
