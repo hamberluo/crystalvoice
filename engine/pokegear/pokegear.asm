@@ -930,7 +930,11 @@ PokegearText_DeleteStoredNumber:
 	; Delete this stored phone number?
 	text_farend _PokegearAskDeleteText
 PokegearSpritesGFX:
+if DEF(ZH)
+INCBIN "gfx/pokegear/pokegear_sprites_zh.2bpp.lzp"
+else
 INCBIN "gfx/pokegear/pokegear_sprites.2bpp.lzp"
+endc
 
 RadioTilemapRLE:
 INCBIN "gfx/pokegear/radio.tilemap.rle"
@@ -2132,4 +2136,8 @@ OrangeMap:
 INCBIN "gfx/town_map/orange.bin"
 
 PokegearGFX:
+if DEF(ZH)
+INCBIN "gfx/pokegear/pokegear_zh.2bpp.lzp"
+else
 INCBIN "gfx/pokegear/pokegear.2bpp.lzp"
+endc

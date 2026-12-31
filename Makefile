@@ -1,7 +1,7 @@
 NAME := polishedcrystal
 MODIFIERS :=
 VERSION := 3.3.0
-ZH_VERSION := 1.0.16
+ZH_VERSION := 1.0.17
 AUTHOR := RANGI42
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
@@ -293,8 +293,8 @@ gfx/pokedex/pokedex.2bpp: gfx/pokedex/pokedex0.2bpp gfx/pokedex/pokedex1.2bpp gf
 gfx/pokedex/pokedex_zh.2bpp: gfx/pokedex/pokedex0_zh.2bpp gfx/pokedex/pokedex1_zh.2bpp gfx/pokedex/area_zh.2bpp ; $Qcat $^ > $@
 gfx/pokedex/question_mark.2bpp gfx/pokedex/question_mark_zh.2bpp: RGBGFXFLAGS += -Z
 
-gfx/pokegear/pokegear.2bpp: tools/gfx += --trim-whitespace
-gfx/pokegear/pokegear_sprites.2bpp: tools/gfx += --trim-whitespace
+gfx/pokegear/pokegear.2bpp gfx/pokegear/pokegear_zh.2bpp: tools/gfx += --trim-whitespace
+gfx/pokegear/pokegear_sprites.2bpp gfx/pokegear/pokegear_sprites_zh.2bpp: tools/gfx += --trim-whitespace
 
 gfx/pokemon/%/back.2bpp: RGBGFXFLAGS += -Z
 
@@ -321,7 +321,7 @@ gfx/title/suicune_unowns.tilemap: RGBGFXFLAGS += --unique-tiles --nb-tiles 127,1
 gfx/title/suicune_unowns.tilemap: gfx/title/suicune_unowns.png
 	$Q$(RGBGFX) -c dmg $(RGBGFXFLAGS) -t $@ $<
 
-gfx/town_map/town_map.2bpp: tools/gfx += --trim-whitespace
+gfx/town_map/town_map.2bpp gfx/town_map/town_map_zh.2bpp: tools/gfx += --trim-whitespace
 
 gfx/trade/game_boy.2bpp: tools/gfx += --remove-duplicates --remove-xflip --remove-yflip --remove-whitespace
 gfx/trade/link_cable.2bpp: tools/gfx += --remove-duplicates --remove-whitespace

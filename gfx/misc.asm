@@ -107,7 +107,12 @@ endc
 
 SECTION "Town Map Graphics", ROMX
 
-TownMapGFX:: INCBIN "gfx/town_map/town_map.2bpp.lzp"
+TownMapGFX::
+if DEF(ZH)
+INCBIN "gfx/town_map/town_map_zh.2bpp.lzp"
+else
+INCBIN "gfx/town_map/town_map.2bpp.lzp"
+endc
 
 
 SECTION "Pack Graphics", ROMX
