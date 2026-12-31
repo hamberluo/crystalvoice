@@ -1320,6 +1320,23 @@ def test_contest_choice(talk):
     assert_text(r, 1, 10, "这次", 3)
 
 
+def test_contest_winners(talk):
+    r = talk.r
+    chinese = {row[1]: row[2] for row in (line.split("\t") for line in (ROOT / "zh/text/names.tsv").read_text().split("\n"))
+               if row[0] in ("class", "person")}
+    source = (ROOT / "data/events/bug_contest_winners.asm").read_text()
+    contestants = re.findall(r"db (\w+), (\w+)\n", source)
+    classes = {"BUG_CATCHER": "Bug Catcher", "CAMPER": "Camper", "PICNICKER": "Picnicker", "SCHOOLBOY": "Schoolboy",
+               "COOLTRAINERM": "Ace Trainer", "POKEFANM": "#fan"}
+    names = {f"{chinese[classes[kind]]} {chinese[name.title()]}" for kind, name in contestants}
+    call(talk, "Special_SelectRandomBugContestContestants")
+    r.wait(100)
+    call(talk, "_BugContestJudging")
+    for _ in range(3):  # the player has caught nothing
+        until(r, lambda: any(same(r, 1, 16, name + "！") for name in names), "a", 100)
+        until(r, lambda: not any(same(r, 1, 16, name + "！") for name in names), "a", 100)
+
+
 def test_safari_menu(talk):
     r = talk.r
     r.write("wSafariBallsRemaining", [30])

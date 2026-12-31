@@ -195,7 +195,17 @@ LoadContestantName:
 	ld b, a
 	farcall GetTrainerName
 ; Append the name to wBugContestWinnerName.
+if DEF(ZH)
+	; behind the class it would not be looked up
+	ld de, wStringBuffer1
+	farcall ZhFindName
+	ld hl, wZhName
+	jr c, .got_name
+endc
 	ld hl, wStringBuffer1
+if DEF(ZH)
+.got_name
+endc
 	pop de
 	ld bc, NAME_LENGTH - 1
 	rst CopyBytes
