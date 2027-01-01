@@ -13,13 +13,8 @@ ZhSummary_Init:
 	ld a, 1
 	ld [wZhSummary], a
 	call SummaryScreen_LoadTextboxSpaceGFX
-	ld hl, wZhSummaryRow
-	ld bc, SCREEN_WIDTH
 	ld a, BG_BANK1
-	rst ByteFill
-	ld a, 1
-	ldh [rVBK], a
-	call ZhSummary_SendRowToBank
+	call ZhSummary_SendRowAttributes
 	; fallthrough
 
 ZhSummary_ClearBottom:
@@ -62,6 +57,24 @@ ZhSummary_SendRowToBank:
 	xor a
 	ldh [rVBK], a
 	ret
+
+ZhSummary_SendRowAttributes:
+; a for the whole row
+	ld hl, wZhSummaryRow
+	ld bc, SCREEN_WIDTH
+	rst ByteFill
+	ld a, 1
+	ldh [rVBK], a
+	jr ZhSummary_SendRowToBank
+
+ZhSummary_Exit:
+; Animations in battle show the row below the screen.
+	call ZhSummary_ClearBottom
+	call ZhSummary_SendRow
+	xor a
+	ld [wZhSummary], a
+	call ZhSummary_SendRowAttributes
+	farjp ZhBringPoolBack
 
 ZhSummary_HasDescription:
 ; c if the page has one. Preserves hl.

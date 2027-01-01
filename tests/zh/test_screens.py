@@ -8,7 +8,7 @@ import scan_latin
 import text
 from conftest import ROOT
 from gbrun import load_symbols
-from oracle import assert_line, assert_text, encode, line_at, render, same
+from oracle import assert_line, assert_text, codes, encode, line_at, render, same
 from talk import CLOSETEXT, END, OPENTEXT, WAITBUTTON, WARP, WRITETEXT, Talk, command
 from test_battle import CYNDAQUIL, EKANS, LINE_1, PIDGEY, RATTATA, TACKLE, almost_next_level, box, lead, menu
 from test_menus import constant, fill_bag, item, open_mart, until
@@ -664,9 +664,10 @@ def test_summary_of_an_egg(talk):
 
 
 def test_summary_in_battle(talk):
-    """The battle's own texts are whole again afterwards."""
+    """The battle's own texts are whole again afterwards, and nothing is left below the screen, where animations look."""
     r = talk.r
     lead(talk, 5, TACKLE)
+    r.write("wPartyMon1Personality", [r.read("wPartyMon1Personality")[0] | 0x60])  # its text has three lines
     talk.wild(EKANS, 5)
     menu(r)
     r.press("right")
@@ -680,6 +681,7 @@ def test_summary_in_battle(talk):
     r.press("a")
     r.wait(300)
     assert_line(r, 8, 28, "火球鼠", 12)
+    next_page(r)
     r.press("b")
     r.wait(200)
     assert_party(r, ["火球鼠", "小拉达"])
@@ -687,6 +689,9 @@ def test_summary_in_battle(talk):
     r.wait(200)
     assert_text(r, 1, 1, "阿柏蛇", 6)
     assert_text(r, 11, 8, "火球鼠", 5)
+    vram, below = r.vram(), 0x1800 + 18 * 32
+    assert vram[below:below + 20] == codes()[" "] * 20
+    assert vram[0x2000 + below:0x2000 + below + 20] == bytes(20)
 
 
 def moves(*names):

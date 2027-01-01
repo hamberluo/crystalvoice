@@ -112,9 +112,7 @@ endc
 	call ClearBGPalettes
 	call ClearTileMap
 if DEF(ZH)
-	xor a
-	ld [wZhSummary], a
-	farcall ZhBringPoolBack
+	call ZhSummary_Exit
 endc
 
 	; restore old values
