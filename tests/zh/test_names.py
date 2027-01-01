@@ -42,6 +42,7 @@ def test_every_name_the_game_gives_is_in_the_table():
         "trades": found("data/events/npc_trades.asm", r'rawchar "([^"]+)"'),
         "Shuckie": found("maps/ManiasHouse.asm", r'rawchar "([^"]+)"'),
         "Kenya": found("maps/Route35GoldenrodGate.asm", r'rawchar "([^"]+)"'),
+        "Oak's letter": found("maps/EcruteakPokeCenter1F.asm", r'rawchar "([^"]+)"'),
     }
     known = {r["en"] for r in names.read(ROOT) if r["kind"] in names.DRAWN}
     assert all(given.values())

@@ -688,6 +688,7 @@ data/credits_strings.asm	        End@	         完@
 maps/VermilionCity.asm	◀ S.S.Aqua<LINE>▼ Seagallop Ferry<DONE>	◀ 水流号<LINE>▼ 海鸥号渡轮<DONE>	
 engine/menus/menu_2.asm	potion	剂	长药名在商店列表里省掉的末字
 engine/pokemon/mail_2.asm	Dark Cave<NEXT>leads to a road@	黑暗穴通往<NEXT>另一条路@	兰迪的信
+engine/pokemon/mail_2.asm	Please keep this<NEXT>#mon safe!@	请好好照顾<NEXT>这只宝可梦！@	大木博士的信
 zh/voice.asm	Translation@	中文版@	
 zh/voice.asm	Voice Pack@	语音包@	
 engine/items/item_effects.asm	Don't use.         @	不使用。@	

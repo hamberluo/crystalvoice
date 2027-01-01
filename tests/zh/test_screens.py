@@ -1293,20 +1293,25 @@ def test_mail(talk):
     assert_line(r, 5, 13 * 8 + 4, "克里斯", 6)
 
 
-def test_the_gift_mail_is_shown_in_chinese(talk):
+@pytest.mark.parametrize("gift, author, shown, signed", [
+    ("GiftSpearowMail", "Randy", "黑暗穴通往\n另一条路", "兰迪"),
+    ("EcruteakPokeCenter1FBillScript.GiftEeveeMail", "Prof.Oak", "请好好照顾\n这只宝可梦！", "大木博士"),
+])
+def test_the_gift_mail_is_shown_in_chinese(talk, gift, author, shown, signed):
     """In the save it stays English: Route 31 compares it."""
     r = talk.r
     talk.give(CYNDAQUIL, 12)
     bank, routine = r.symbols["ReadPartyMonMail"]
     _, data = r.symbols["OaksPkmnTalk1"]
-    gift, end = r.symbols["GiftSpearowMail"], r.symbols["GiftSpearowName"][1]
-    message = r.read_at(*gift, end - gift[1])[1:]
-    r.write_at(bank, data, message.ljust(33, b"\x53") + b"\x91\xa0\xad\xa3\xb8\x53\x53\x53" + bytes([0, 0, 0, 0, 21, item("FLOWER_MAIL")]))
+    message = r.read_at(*r.symbols[gift], 34)[1:].split(b"\x53")[0]
+    signature = encode(author).ljust(8, b"\x53")
+    r.write_at(bank, data, message.ljust(33, b"\x53") + signature + bytes([0, 0, 0, 0, 21, item("FLOWER_MAIL")]))
     skip = r.symbols["ReadAnyMail"][1] - routine - 5
     r.write_at(bank, routine, bytes([0x11, data & 0xFF, data >> 8, 0x18, skip]))
     call(talk, "ReadPartyMonMail")
     r.wait(200)
-    assert_text(r, 2, 7, "黑暗穴通往\n另一条路", 14)
+    assert_text(r, 2, 7, shown, 14)
+    assert_line(r, 5, 13 * 8 + 4, signed, 7)
 
 
 def test_trainer_card(talk):

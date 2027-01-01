@@ -657,30 +657,47 @@ endc
 
 if DEF(ZH)
 .ZhFindGiftMail:
-; Randy's letter stays English in the save, where Route 31 looks for it; show it in Chinese.
-	ld hl, .GiftMail
+; The game's own letters stay English in the save, where Route 31 looks for Randy's; show them in Chinese.
+	ld hl, .GiftMails
+	ld b, 2
+.mail
 	push de
+	ld c, TRUE ; the same so far
 .compare
 	ld a, [de]
-	inc de
 	cp [hl]
-	inc hl
-	jr nz, .other
+	jr z, .same
+	ld c, FALSE
+.same
+	inc de
+	ld a, [hli]
 	cp '@'
 	jr nz, .compare
 	pop de
+	dec c
+	jr z, .found
+.skip
+	ld a, [hli]
+	cp '@'
+	jr nz, .skip
+	dec b
+	jr nz, .mail
+	ret
+
+.found
 	ld d, h
 	ld e, l
 	ret
-.other
-	pop de
-	ret
 
-.GiftMail:
+.GiftMails:
 	setcharmap no_ngrams
 	db "Dark Cave leads<NEXT>to another road@"
 	setcharmap default
 	db "Dark Cave<NEXT>leads to a road@"
+	setcharmap no_ngrams
+	db "Please keep this<NEXT>Pokémon safe!@"
+	setcharmap default
+	db "Please keep this<NEXT>#mon safe!@"
 endc
 
 MailGFX_GenerateMonochromeTilesColor2:
