@@ -12,6 +12,7 @@ ZhBeginHudName::
 	push bc
 	ld hl, wZhLowStart
 	xor a
+	ld [wZhHalfChar], a ; ZhEndHudName would draw the rest of another text
 	ld [hli], a
 	assert wZhLowStart + 1 == wZhLowEnd
 	ld [hli], a

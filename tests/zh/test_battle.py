@@ -441,6 +441,16 @@ def test_two_long_names_and_a_full_box(battle):
     assert_text(r, 0, 1, "三合一磁怪", 8)
 
 
+def test_no_half_character_beside_the_balls(battle):
+    """What a text before left half drawn is not for the first name in battle to finish."""
+    r = battle.r
+    lead(battle, 14, TACKLE)
+    assert r.read("wZhHalfChar")[0]
+    battle.trainer(YOUNGSTER, 1)
+    until(r, lambda: same(r, 1, LINE_1, "短裤小子 五郎", 17))
+    assert {tile(r, x, y) for x in range(9, 20) for y in range(8, 11)} == set(encode(" "))
+
+
 def test_a_trainers_nickname(battle):
     r = battle.r
     lead(battle, 14, TACKLE)

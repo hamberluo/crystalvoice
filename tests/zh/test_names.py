@@ -11,7 +11,6 @@ from oracle import DONE, assert_text, encode
 from talk import CLOSETEXT, END, OPENTEXT, TEXT, WAITBUTTON, WRITETEXT, Talk
 
 RAM = 0x01  # text_ram
-SPECIAL, NAME_RIVAL = 0x0F, 29
 
 
 @pytest.fixture(scope="module")
@@ -121,18 +120,6 @@ def test_names_in_ram_are_drawn_in_chinese(talk, name, shown):
     assert_text(talk.r, 1, 14, shown + "你好。")
     assert talk.r.read("wStringBuffer5", len(name) + 1) == encode(name) + b"\x53"
     talk.close()
-
-
-def test_rival_is_not_asked_for(rom_zh):
-    t = Talk(rom_zh)
-    with t.r as r:
-        r.write("wRivalName", encode("???") + b"\x53" * 8)
-        t.prepare("你好。", 3)
-        t.script(OPENTEXT, SPECIAL, NAME_RIVAL, WRITETEXT, "TEXT", WAITBUTTON, CLOSETEXT, END)
-        r.press("a")
-        r.wait(120)
-        assert r.read("wRivalName", 7) == encode("Silver") + b"\x53"
-        assert_text(r, 1, 14, "你好。")
 
 
 def test_names_of_older_saves_stay():

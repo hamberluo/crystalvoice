@@ -73,14 +73,9 @@ FoundNone:
 	ret
 
 SpecialNameRival:
-if DEF(ZH)
-	ld a, '@' ; always the default
-	ld [wRivalName], a
-else
 	ld b, $2 ; rival
 	ld de, wRivalName
 	farcall _NamingScreen
-endc
 	; default to "Silver"
 	ld hl, wRivalName
 	ld de, .DefaultRivalName

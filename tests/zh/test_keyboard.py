@@ -7,12 +7,13 @@ from conftest import ROOT, save_in_game, continue_game, to_naming
 from gbrun import Runner
 from oracle import assert_line, assert_text, encode
 from talk import Talk
-from test_battle import CYNDAQUIL, EKANS, LINE_1, RATTATA
+from test_battle import CYNDAQUIL, EKANS, LINE_1, RATTATA, TACKLE, lead
 from test_menus import until
 from test_screens import open_summary, same
 
 EMPTY = b"\x53"
 CHARACTERS, COMMANDS = 0, 4  # rows
+RIVAL1 = 29
 RELEASED = 4512, "14e0deb4c12afbb2f7c03a03e994eaa27e22618c"  # characters, and their hash, in the version that first had the keyboard
 
 
@@ -349,3 +350,25 @@ def test_a_later_versions_character(named):
     r.press("start")
     r.wait(60)
     assert_text(r, 12, 4, "欧阳？", 7)
+
+
+@pytest.mark.parametrize("name", ["李明萱", ""])
+def test_the_rivals_name(rom_zh, name):
+    """Asked for as in the original; nothing typed is the default."""
+    t = Talk(rom_zh)
+    with t.r as r:
+        r.write("wRivalName", encode("???") + EMPTY * 8)
+        t.special("SpecialNameRival")
+        until(r, lambda: same(r, 1, 16, "翻页", 4))
+        r.wait(60)
+        keys = Keyboard(r)
+        for pinyin, ch in zip(("li", "ming", "xuan"), name):
+            keys.choose(pinyin, ch)
+        finish(r)
+        until(r, lambda: not r.read("wScriptRunning")[0])
+        assert r.read("wRivalName", 8).split(EMPTY)[0] + EMPTY == (kept(name) if name else encode("Silver") + EMPTY)
+        lead(t, 50, TACKLE)
+        t.prepare("我认输了。", 3)
+        t.trainer(RIVAL1, 1)
+        until(r, lambda: same(r, 1, LINE_1, f"劲敌 {name or '小银'}", 17), "a")
+        assert r.read("hCrashCode")[0] == 0

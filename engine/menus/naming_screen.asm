@@ -30,9 +30,9 @@ NamingScreen:
 	ld a, $1
 	ldh [hInMenu], a
 if DEF(ZH)
-	assert NAME_MON < NAME_RIVAL && NAME_PLAYER < NAME_RIVAL
+	assert NAME_MON < NAME_TRENDY && NAME_PLAYER < NAME_TRENDY && NAME_RIVAL < NAME_TRENDY
 	ld a, [wNamingScreenType]
-	cp NAME_RIVAL
+	cp NAME_TRENDY
 	ld a, 0 ; no-optimize a = 0
 	rla
 .open
@@ -421,7 +421,7 @@ endc
 if DEF(ZH)
 	; with nothing left to delete, back to pinyin
 	ld a, [wNamingScreenType]
-	cp NAME_RIVAL
+	cp NAME_TRENDY
 	jr nc, .delete
 	ld a, [wNamingScreenCurNameLength]
 	and a
