@@ -39,6 +39,11 @@ DEF ZH_HUD_ENEMY EQU $b3
 DEF ZH_HUD_PLAYER EQU $c4
 DEF ZH_BATTLE_FRAMES EQU ZH_HUD_ENEMY - $80 ; the tiles from $80 on for the foe's animation
 
+; what a name begins with that was typed in pinyin, and how many such bytes there are. No other name does. See zh/keyboard.asm
+DEF ZH_SAVED EQU '<PHONE>'
+DEF ZH_SAVED_FIRSTS EQU 4
+DEF ZH_OTHER_KEYBOARD_F EQU 7 ; in wZhKeyboard
+
 ; the tiles of a place's sign that show its name. Below $e0 are the steps of people on the map. See zh/sign.asm
 DEF ZH_SIGN_TILES EQU $e0
 DEF ZH_FLY_MASK_TILE EQU $18 ; behind the icon on the fly map

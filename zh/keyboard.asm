@@ -3,11 +3,15 @@
 ; Such a name is kept as ZH_SAVED and then two bytes for each character: $80 + its number in zh/saved_chars.txt / 120,
 ; and $80 + the rest. The characters' own codes would not do: they change with every text, and a box keeps only 7 bits
 ; of a letter, which these survive (see EncodeTempMon).
+;
+; Five characters would be a byte too long for a nickname. There the first one's first half, which is less than 60, has no
+; byte of its own: its upper two bits are added to ZH_SAVED, and each of the others adds 60 to the first half of one of the
+; other characters. Only such a name has all ten bytes.
 
-DEF ZH_SAVED EQU '<PHONE>' ; no name that was typed in letters has it
 DEF ZH_SAVED_BASE EQU 120
-DEF ZH_NAME_CHARS EQU 3 ; what PLAYER_NAME_LENGTH has room for
-	assert 1 + ZH_NAME_CHARS * 2 + 1 == PLAYER_NAME_LENGTH
+DEF ZH_MAX_CHARS EQU 5
+	assert 1 + 3 * 2 + 1 == PLAYER_NAME_LENGTH
+	assert ZH_MAX_CHARS * 2 + 1 == MON_NAME_LENGTH
 
 DEF ZH_SYLLABLE EQU 6 ; its letters. The number of its first character follows
 DEF ZH_ROW_CHARS EQU 8 ; characters to choose from at a time
@@ -52,13 +56,16 @@ ZhOpenKeyboard::
 	lb bc, 2, SCREEN_WIDTH - 2
 	ld de, .Frame
 	call CreateBoxBorders
-	hlcoord 2, 16
+	hlcoord 1, 16
 	ld de, .More
 	rst PlaceString
-	hlcoord 8, 16
+	hlcoord 6, 16
+	ld de, .Letter
+	rst PlaceString
+	hlcoord 11, 16
 	ld de, .Delete
 	rst PlaceString
-	hlcoord 14, 16
+	hlcoord 16, 16
 	ld de, .Done
 	rst PlaceString
 
@@ -72,10 +79,6 @@ ZhOpenKeyboard::
 	ld de, ZhLetters.Last
 	call .Letters
 
-	ld hl, wPlayerName
-	ld bc, PLAYER_NAME_LENGTH
-	ld a, '@'
-	rst ByteFill
 	ld a, ZH_KEYS_FIRST
 	ld [wZhKeyRow], a
 	xor a
@@ -100,6 +103,8 @@ ZhOpenKeyboard::
 
 .More:
 	db "翻页@"
+.Letter:
+	db "字母@"
 .Delete:
 	db "删除@"
 .Done:
@@ -139,7 +144,7 @@ ZhKeyboardButtons::
 	jr ZhSetCursor
 
 .to_done
-	lb de, ZH_KEYS_COMMANDS, 6
+	lb de, ZH_KEYS_COMMANDS, 9
 	jr ZhSetCursor
 
 .a
@@ -157,6 +162,8 @@ ZhKeyboardButtons::
 	cp 3
 	jr c, .more
 	cp 6
+	jr c, ZhOtherKeyboard
+	cp 9
 	jr nc, .done
 .b
 	call ZhDeleteTyped
@@ -189,13 +196,30 @@ ZhKeyboardButtons::
 	ld a, [hli]
 	ld d, a
 	ld e, [hl]
-	ld a, [wNamingScreenCurNameLength]
-	cp ZH_NAME_CHARS
+	call ZhNameRoom
 	jr nz, .chosen
-	lb de, ZH_KEYS_COMMANDS, 6
+	lb de, ZH_KEYS_COMMANDS, 9
 .chosen
 	call ZhSetCursor
 	jmp ZhDrawTyped
+
+ZhOtherKeyboard::
+; The name starts over: it is either in letters or in characters.
+	ld hl, wZhKeyboard
+	ld a, [hl]
+	xor 1 | 1 << ZH_OTHER_KEYBOARD_F
+	ld [hl], a
+	ld hl, wJumptableIndex
+	set 7, [hl]
+	ret
+
+ZhNameRoom:
+; out: z if the name has as many characters as it can. Keeps bc, de
+	ld a, [wNamingScreenMaxNameLength]
+	srl a
+	ld hl, wNamingScreenCurNameLength
+	sub [hl]
+	ret
 
 ZhSetCursor:
 ; to row d, column e
@@ -210,9 +234,8 @@ ZhSetCursor:
 ZhTypeLetter:
 ; in: d, e = its row and column
 ; out: carry if some syllable goes on with it
-	ld a, [wNamingScreenCurNameLength]
-	cp ZH_NAME_CHARS
-	ret nc
+	call ZhNameRoom
+	ret z
 	ld a, [wZhTypedLength]
 	cp ZH_SYLLABLE
 	ret nc
@@ -285,45 +308,32 @@ ZhDeleteTyped:
 	and a
 	ret z
 	dec [hl]
-	call ZhNameEnd
-	ld a, '@'
-	ld [hli], a
-	ld [hl], a
-	ld a, [wNamingScreenCurNameLength]
-	and a
-	jr nz, .deleted
-	ld a, '@'
-	ld [wPlayerName], a
-.deleted
+	push bc
+	call ZhStoreName
+	pop bc
 	or 1
-	ret
-
-ZhNameEnd:
-; out: hl = where the name's next character goes
-	ld a, [wNamingScreenCurNameLength]
-	add a
-	add LOW(wPlayerName + 1)
-	ld l, a
-	adc HIGH(wPlayerName + 1)
-	sub l
-	ld h, a
 	ret
 
 ZhChoose:
 ; in: e = which of the characters shown
+	push bc
 	ld d, 0
 	call ZhCandidate
 	ld a, [hli]
-	ld d, a
-	ld e, [hl]
-	ld a, ZH_SAVED
-	ld [wPlayerName], a
-	call ZhNameEnd
-	ld a, d
-	ld [hli], a
-	ld [hl], e
+	ld d, [hl]
+	ld e, a
 	ld hl, wNamingScreenCurNameLength
+	ld c, [hl]
 	inc [hl]
+	ld b, 0
+	ld hl, wZhChosen
+	add hl, bc
+	add hl, bc
+	ld a, e
+	ld [hli], a
+	ld [hl], d
+	call ZhStoreName
+	pop bc
 	; fallthrough
 
 ZhForgetTyped:
@@ -410,6 +420,70 @@ ZhFindTyped:
 	ld d, [hl]
 	ld e, a
 	pop hl
+	ret
+
+ZhStoreName::
+; Write the name as a save has it.
+	ld hl, wNamingScreenDestinationPointer
+	ld a, [hli]
+	ld d, [hl]
+	ld e, a
+	push de
+	ld h, d
+	ld l, e
+	ld a, [wNamingScreenMaxNameLength]
+	inc a
+	ld c, a
+	ld b, 0
+	ld a, '@'
+	rst ByteFill
+	pop hl
+	ld a, [wNamingScreenCurNameLength]
+	and a
+	ret z
+	ld de, wZhChosen
+	cp ZH_MAX_CHARS
+	jr z, .full
+	add a
+	ld c, a
+	ld a, ZH_SAVED
+	ld [hli], a
+	ld d, h
+	ld e, l
+	ld hl, wZhChosen
+	ld b, 0
+	rst CopyBytes
+	ret
+
+.full
+	ld a, [de]
+	inc de
+	add a ; $80 is gone
+	add a
+	ld b, a
+	rlca
+	rlca
+	and ZH_SAVED_FIRSTS - 1
+	add ZH_SAVED
+	ld [hli], a
+	sla b
+	sla b ; the other four are on top
+	ld c, ZH_MAX_CHARS - 1
+.pack
+	ld a, [de] ; what is left of the character before
+	inc de
+	ld [hli], a
+	ld a, [de]
+	inc de
+	sla b
+	jr nc, .packed
+	add ZH_SAVED_BASE / 2
+.packed
+	ld [hli], a
+	dec c
+	jr nz, .pack
+	ld a, [de]
+	ld [hl], a
 	ret
 
 ZhCandidate:
@@ -506,13 +580,25 @@ ZhDrawTyped:
 	ld [wZhRedraw], a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
-	hlcoord 5, 3
-	lb bc, 2, 14
+	ld hl, wNamingScreenStringEntryCoord
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	push hl
+	push hl
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
+	lb bc, 2, 12
 	call ClearBox
-	hlcoord 5, 4
-	ld de, wPlayerName
+	ld hl, wNamingScreenDestinationPointer
+	ld a, [hli]
+	ld d, [hl]
+	ld e, a
+	pop hl
 	call .PlaceAlone
-	hlcoord 11, 4
+	pop hl
+	ld bc, 6 ; four characters end there, and after five there is no more to type
+	add hl, bc
 	ld de, wZhTyped
 	call .PlaceAlone
 
@@ -641,7 +727,7 @@ ZhKeyboardCursor::
 	ld a, e
 	sub 3
 	jr nc, .got_command
-	add 9
+	add 12
 .got_command
 	ld e, a
 	jr .moved
@@ -676,9 +762,9 @@ ZhKeyboardCursor::
 .command_right
 	ld a, e
 	add 3
-	cp 9
+	cp 12
 	jr c, .got_command
-	sub 9
+	sub 12
 	jr .got_command
 
 .moved
@@ -702,17 +788,18 @@ ZhKeyboardCursor::
 	cp ZH_KEYS_COMMANDS
 	ld a, e
 	jr nz, .got_x
-	; the left end of its third
-	ld l, 0
-.third
+	; the left end of its quarter, five cells each, from column 1
+	ld l, -8
+.quarter
 	sub 3
-	jr c, .got_third
-	inc l
-	inc l
-	inc l
-	jr .third
-.got_third
+	jr c, .got_start_of_row
+	ld h, a
 	ld a, l
+	add 5 * 8
+	ld l, a
+	ld a, h
+	jr .quarter
+
 .got_x
 	swap a
 	ld l, a
@@ -728,6 +815,9 @@ ZhKeyboardCursor::
 	xor a
 .got_start
 	add l
+	ld l, a
+.got_start_of_row
+	ld a, l
 	ld hl, SPRITEANIMSTRUCT_XOFFSET
 	add hl, bc
 	ld [hl], a
@@ -767,6 +857,9 @@ ZhKeyboardCursor::
 	ld l, 6
 	cp ZH_KEYS_LAST
 	ret z
+	ld l, 11
+	cp ZH_KEYS_COMMANDS
+	ret z
 	ld l, 8
 	ret
 
@@ -779,35 +872,95 @@ ZhKeyboardCursor::
 INCLUDE "zh/zh_keyboard.asm" ; ends in the section "Zh Saved"
 
 ZhReadSaved::
-; in: de = a name that begins with ZH_SAVED
-; out: carry and wZhName = its characters
+; in: de = a string that begins with one of the ZH_SAVED_FIRSTS
+; out: carry and wZhName = its characters, if it is such a name
 ; keeps bc, de, hl
+	assert ZH_SAVED_CHARS <= ZH_SAVED_BASE / 2 * ZH_SAVED_BASE
 	push hl
 	push de
 	push bc
-	ld hl, wZhName
-	ld b, ZH_NAME_CHARS
-.character
-	inc de
 	ld a, [de]
-	sub $80
-	cp ZH_SAVED_BASE
-	jr nc, .end
+	sub ZH_SAVED
 	ld c, a
+	push de
+	ld b, ZH_MAX_CHARS * 2 - 1
+.count
 	inc de
 	ld a, [de]
 	sub $80
 	cp ZH_SAVED_BASE
-	jr nc, .end
-	push de
-	push hl
+	jr nc, .counted
+	dec b
+	jr nz, .count
+.counted
+	pop de
+	inc de
+	ld hl, wZhName
+	ld a, b
+	and a
+	jr z, .full
+	ld a, c
+	and a
+	jr nz, .end ; no carry
+	ld a, ZH_MAX_CHARS * 2 - 1
+	sub b
+	srl a
+	ld b, a
+	jr z, .terminate
 	push bc
+	add a
+	ld c, a
+.copy
+	ld a, [de]
+	inc de
+	ld [hli], a
+	dec c
+	jr nz, .copy
+	pop bc
+	jr .unpacked
+
+.full
+	inc hl
+	ld a, [de]
+	inc de
+	ld [hli], a
+	ld b, ZH_MAX_CHARS - 1
+.unpack
+	ld a, [de]
+	inc de
+	cp $80 + ZH_SAVED_BASE / 2
+	ccf
+	rl c
+	bit 0, c
+	jr z, .got_half
+	sub ZH_SAVED_BASE / 2
+.got_half
+	ld [hli], a
+	ld a, [de]
+	inc de
+	ld [hli], a
+	dec b
+	jr nz, .unpack
+	ld a, c
+	add $80
+	ld [wZhName], a
+	ld b, ZH_MAX_CHARS
+.unpacked
+
+	ld hl, wZhName
+.character
+	push bc
+	ld a, [hli]
+	sub $80
+	ld d, a
+	ld a, [hld]
+	sub $80
+	push hl
 	ld l, a
 	ld h, 0
-	ld a, c
 	ld bc, ZH_SAVED_BASE
+	ld a, d
 	rst AddNTimes
-	pop bc
 	ld a, l
 	sub LOW(ZH_SAVED_CHARS)
 	ld a, h
@@ -816,26 +969,28 @@ ZhReadSaved::
 	add hl, hl
 	ld de, ZhSavedGlyphs
 	add hl, de
+	jr .got_character
+
+.unknown
+	ld hl, .Unknown
+.got_character
 	ld a, [hli]
 	ld d, [hl]
 	pop hl
 	ld [hli], a
 	ld a, d
-	jr .got_character
-
-.unknown
-; from a later version
-	pop hl
-	ld a, '?'
-.got_character
 	ld [hli], a
-	pop de
+	pop bc
 	dec b
 	jr nz, .character
-.end
+.terminate
 	ld [hl], '@'
+	scf
+.end
 	pop bc
 	pop de
 	pop hl
-	scf
 	ret
+
+.Unknown:
+	db "？" ; from a later version

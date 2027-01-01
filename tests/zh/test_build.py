@@ -29,9 +29,9 @@ def test_english_rom_is_built_from_the_sources(rom_en):
 
 
 def test_english_rom_unchanged(rom_en):
-    # The title screen carries the year of the last commit, so the baseline holds for YEAR=2026 only.
+    # The title screen carries the year of the last commit, so the baseline holds for YEAR=2027 only.
     assert hashlib.sha1(rom_en.read_bytes()).hexdigest() == BASELINE, \
-        "if the year is not 2026: rm gfx/title/version.2bpp*, make YEAR=2026"
+        "if the year is not 2027: rm gfx/title/version.2bpp*, touch main.asm, make YEAR=2027"
 
 
 def sram_symbols(rom):

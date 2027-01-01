@@ -52,7 +52,7 @@ class Tour:
         return r.read("wScriptRunning")[0] or r.read("wBattleMode")[0]
 
     def naming(self):
-        return any(word == "Shift" for word, _, _ in scan_latin.words(self.r.image(), ()))
+        return same(self.r, 1, 16, "翻页", 4)
 
     def still(self):
         """Waits for the text to end, or A would answer a question that opens just then, uncounted."""

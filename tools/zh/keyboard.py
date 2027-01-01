@@ -46,7 +46,7 @@ def problems(root):
     rows, chars = read(root), saved(root)
     if len(set(chars)) != len(chars):
         yield "saved_chars: a character is there twice"
-    if len(chars) > BASE * BASE:
+    if len(chars) > BASE // 2 * BASE:
         yield "saved_chars: too many"
     syllables = [p for p, _ in rows]
     if syllables != sorted(set(syllables)):

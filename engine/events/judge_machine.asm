@@ -164,6 +164,13 @@ endc
 	call SkipNames
 	ld d, h
 	ld e, l
+if DEF(ZH)
+	; no room for characters: the species, in letters as for one without a nickname
+	ld a, [de]
+	sub ZH_SAVED
+	cp ZH_SAVED_FIRSTS
+	call c, GetPartyPokemonName
+endc
 	hlcoord 1, 0
 if DEF(ZH)
 	farcall ZhPlaceLetters

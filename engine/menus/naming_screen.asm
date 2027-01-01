@@ -29,6 +29,15 @@ NamingScreen:
 	push af
 	ld a, $1
 	ldh [hInMenu], a
+if DEF(ZH)
+	assert NAME_MON < NAME_RIVAL && NAME_PLAYER < NAME_RIVAL
+	ld a, [wNamingScreenType]
+	cp NAME_RIVAL
+	ld a, 0 ; no-optimize a = 0
+	rla
+.open
+	ld [wZhKeyboard], a
+endc
 	call .SetUpNamingScreen
 	call DelayFrame
 .loop
@@ -36,6 +45,10 @@ NamingScreen:
 	jr nc, .loop
 if DEF(ZH)
 	call ClearBGPalettes ; leaves bank 1
+	ld a, [wZhKeyboard]
+	bit ZH_OTHER_KEYBOARD_F, a
+	res ZH_OTHER_KEYBOARD_F, a
+	jr nz, .open
 endc
 	pop af
 	ldh [hInMenu], a
@@ -70,9 +83,11 @@ endc
 	call WaitTop
 	call SetDefaultBGPAndOBP
 if DEF(ZH)
-	ld a, [wNamingScreenType]
-	cp NAME_PLAYER
-	ret z
+	ld a, [wZhKeyboard]
+	and a
+	jr z, .letters
+	farjp ZhStoreName ; nothing yet
+.letters
 endc
 	jmp NamingScreen_InitNameEntry
 
@@ -220,9 +235,9 @@ NamingScreen_InitText:
 	call WaitTop
 	call NamingScreen_DrawBorders
 if DEF(ZH)
-	ld a, [wNamingScreenType]
-	cp NAME_PLAYER
-	jr nz, .letters
+	ld a, [wZhKeyboard]
+	and a
+	jr z, .letters
 	farjp ZhOpenKeyboard
 .letters
 endc
@@ -267,9 +282,9 @@ NamingScreenJoypadLoop:
 	call .RunJumptable
 	farcall PlaySpriteAnimationsAndDelayFrame
 if DEF(ZH)
-	ld a, [wNamingScreenType]
-	cp NAME_PLAYER
-	call nz, .UpdateStringEntry
+	ld a, [wZhKeyboard]
+	and a
+	call z, .UpdateStringEntry
 else
 	call .UpdateStringEntry
 endc
@@ -349,9 +364,9 @@ endc
 
 .ReadButtons:
 if DEF(ZH)
-	ld a, [wNamingScreenType]
-	cp NAME_PLAYER
-	jr nz, .letters
+	ld a, [wZhKeyboard]
+	and a
+	jr z, .letters
 	farjp ZhKeyboardButtons
 .letters
 endc
@@ -403,6 +418,17 @@ endc
 	ret
 
 .b
+if DEF(ZH)
+	; with nothing left to delete, back to pinyin
+	ld a, [wNamingScreenType]
+	cp NAME_RIVAL
+	jr nc, .delete
+	ld a, [wNamingScreenCurNameLength]
+	and a
+	jr nz, .delete
+	farjp ZhOtherKeyboard
+.delete
+endc
 	call NamingScreen_DeleteCharacter
 	ld a, [wNamingScreenLetterCase]
 	and a ; already uppercase? (a == 0)
@@ -476,9 +502,9 @@ NamingScreen_GetCursorPosition:
 
 NamingScreen_AnimateCursor:
 if DEF(ZH)
-	ld a, [wNamingScreenType]
-	cp NAME_PLAYER
-	jr nz, .letters
+	ld a, [wZhKeyboard]
+	and a
+	jr z, .letters
 	farjp ZhKeyboardCursor
 .letters
 endc

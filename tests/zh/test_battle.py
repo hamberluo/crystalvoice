@@ -374,6 +374,7 @@ def test_trainer(battle):
 
 
 def test_catch(battle):
+    from test_keyboard import Keyboard, kept  # which imports this file
     r = battle.r
     lead(battle, 14, TACKLE)
     r.write("wNumBalls", bytes([1, item("MASTER_BALL"), 1, 0xFF]))
@@ -394,6 +395,15 @@ def test_catch(battle):
     assert_text(r, *FOE_NAME, "波波", 6)
     r.press("a")
     until(r, lambda: same(r, 5, 2, "波波", 6))
+    r.wait(60)
+    keys = Keyboard(r)
+    keys.choose("bo", "波")
+    r.press("start")
+    r.wait(20)
+    r.press("a")
+    until(r, lambda: not r.read("wBattleMode")[0])
+    bank, first = r.symbols["wPartyMonNicknames"]
+    assert r.read_at(bank, first + 22, 4) == kept("波")
 
 
 def test_catching_lesson(battle):

@@ -63,8 +63,10 @@ ZhFindName::
 ; out: carry and wZhName = its Chinese name, if it has one
 ; keeps de, hl
 	ld a, [de]
-	cp ZH_SAVED
-	jr z, .typed
+	sub ZH_SAVED
+	cp ZH_SAVED_FIRSTS
+	jr c, .typed
+	ld a, [de]
 	sub 'A'
 	cp 'Z' - 'A' + 1
 	jr c, .capital

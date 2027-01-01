@@ -34,6 +34,8 @@ wZhKeyRow:: db ; where the cursor was when the last letter was typed
 wZhKeyColumn:: db
 wZhRedraw:: db
 wZhShown:: ds 1 + 2 + 1 ; one of them as a name
+wZhKeyboard:: db ; 0: letters, 1: pinyin. ZH_OTHER_KEYBOARD_F: leave it for the other one
+wZhChosen:: ds 2 * 5 ; the characters chosen so far
 
 ; See ZhEnterBank1.
 wZhBank1:: db ; 0, or what to add to the high byte of wZhPool0-3

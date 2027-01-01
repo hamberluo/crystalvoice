@@ -17,9 +17,15 @@ RELEASED = 4512, "14e0deb4c12afbb2f7c03a03e994eaa27e22618c"  # characters, and t
 
 
 def kept(name):
-    """How a save has it."""
+    """How a save has it. See zh/keyboard.asm for a name of five characters."""
     chars = keyboard.saved(ROOT)
-    return b"\xf6" + b"".join(keyboard.number(chars, c) for c in name) + EMPTY
+    data = bytearray(b"\xf6" + b"".join(keyboard.number(chars, c) for c in name) + EMPTY)
+    if len(name) == 5:
+        first = data.pop(1) - 0x80
+        data[0] += first >> 4
+        for i in range(4):
+            data[2 + 2 * i] += 60 * (first >> 3 - i & 1)
+    return bytes(data)
 
 
 def test_table():
@@ -40,7 +46,6 @@ LETTERS = "qwertyuiop", "asdfghjkl", "zxcvbnm"
 class Keyboard:
     def __init__(self, r):
         self.r = r
-        to_naming(r)
         self.cursor = int.from_bytes(r.read("wNamingScreenCursorObjectPointer", 2), "little") + 12
         self.table = dict(keyboard.read(ROOT))
 
@@ -89,6 +94,7 @@ class Keyboard:
 @pytest.fixture
 def keys(rom_zh):
     with Runner(rom_zh) as r:
+        to_naming(r)
         yield Keyboard(r)
         assert r.read("hCrashCode")[0] == 0
         assert r.read("wZhPoolFail")[0] == 0
@@ -104,7 +110,7 @@ def test_type_a_name(keys, rom_zh, tmp_path):
     assert r.read("wPlayerName", 8) == kept("李").ljust(8, EMPTY)
     keys.choose("ming", "明")
     keys.choose("xuan", "萱")  # not on the first page
-    assert keys.place() == (COMMANDS, 6)
+    assert keys.place() == (COMMANDS, 9)
     assert_text(r, 5, 4, "李明萱", 12)
     keys.type("a")  # there is no room for more
     assert r.read("wZhTyped", 1) == EMPTY
@@ -170,9 +176,9 @@ def test_the_cursor_goes_around_whole_characters(keys):
     for i in range(8):
         keys.go(CHARACTERS, i)
         assert keys.box() == (16 * i + 14, 50, 16 * i + 30, 66)
-    for i in range(3):
+    for i in range(4):
         keys.go(COMMANDS, 3 * i)
-        assert keys.box() == (48 * i + 14, 122, 48 * i + 42, 138)
+        assert keys.box() == (40 * i + 6, 122, 40 * i + 34, 138)
 
 
 def test_back_does_not_leave(keys):
@@ -209,11 +215,13 @@ def test_first_owner_and_battle(named):
     until(r, lambda: same(r, 1, LINE_1, "欧阳睿眼前一黑！"), "a", 200)
 
 
-def test_first_owner_in_a_box(named):
+def test_names_in_a_box(named):
     """A box keeps 7 bits of each letter."""
     r = named.r
     named.give(CYNDAQUIL, 12)
     named.give(RATTATA, 9)
+    names, second = r.symbols["wPartyMonNicknames"]
+    r.write_at(names, second + 11, kept("睿智小火龙"))
     named.special("PokemonCenterPC")
     r.wait(200)
     for _ in range(4):
@@ -240,6 +248,97 @@ def test_first_owner_in_a_box(named):
     at(0x12, "a")  # withdraw
     assert r.read("wPartyCount")[0] == 2
     assert r.read_at(bank, first + 11, 8) == kept("欧阳睿")
+    assert r.read_at(names, second + 11, 11) == kept("睿智小火龙")
+
+
+@pytest.fixture
+def rater(rom_zh):
+    """The Name Rater asks for the name of the first Pokémon."""
+    t = Talk(rom_zh)
+    with t.r as r:
+        t.give(CYNDAQUIL, 12)
+        yield t
+        assert r.read("hCrashCode")[0] == 0
+        assert r.read("wZhPoolFail")[0] == 0
+
+
+def rename(t):
+    r = t.r
+    t.special("SpecialNameRater")
+    until(r, lambda: same(r, 1, 16, "翻页", 4), "a", 100)
+    r.wait(60)
+    return Keyboard(r)
+
+
+def finish(r):
+    r.press("start")
+    r.wait(20)
+    r.press("a")
+    r.wait(200)
+
+
+PINYIN = dict(zip("睿智战斗小火龙", "rui zhi zhan dou xiao huo long".split()))
+
+
+@pytest.mark.parametrize("name", ["睿智小火龙", "战斗小火龙", "小火龙"])  # the first two have every bit that is moved, set and clear
+def test_a_pokemons_name(rater, name):
+    r = rater.r
+    keys = rename(rater)
+    for i, ch in enumerate(name):
+        keys.type(PINYIN[ch][0])
+        r.press("b")
+        r.wait(20)
+        keys.choose(PINYIN[ch], ch)
+        assert_text(r, 7, 4, name[:i + 1], 12)
+    finish(r)
+    assert_text(r, 1, 14, f"好的。这只宝可梦现在叫\n{name}了。")
+    assert r.read("wPartyMonNicknames", 11) == kept(name).ljust(11, EMPTY)
+
+
+def test_letters(rater):
+    r = rater.r
+    keys = rename(rater)
+    keys.choose("huo", "火")
+    keys.go(COMMANDS, 3)
+    r.press("a")
+    r.wait(120)
+    r.press("a", 2)  # A, then a
+    r.wait(20)
+    assert r.read("wStringBuffer2", 3) == encode("Aa") + b"\xf5"
+    r.press("b", 3)  # once more than there are letters
+    r.wait(120)
+    assert_text(r, 1, 16, "翻页", 4)
+    keys = Keyboard(r)
+    keys.choose("huo", "火")
+    keys.go(COMMANDS, 3)
+    r.press("a")
+    r.wait(120)
+    r.press("a", 2)
+    finish(r)
+    assert r.read("wPartyMonNicknames", 3) == encode("Aa") + EMPTY
+
+
+def test_the_judge_has_one_row_for_a_name(rater):
+    """It shows the species there, with a nickname in characters as without any."""
+    r = rater.r
+    r.write("wStatusFlags3", [r.read("wStatusFlags3")[0] | 1])
+    shown = []
+    for name in (None, "睿智小火龙"):
+        if name:
+            r.write("wPartyMonNicknames", kept(name))
+        rater.special("JudgeMachine")
+        r.wait(60)
+        for _ in range(5):
+            r.press("a")
+            r.wait(150)
+        shown.append(r.image())
+        r.press("b", 6)
+        r.wait(200)
+        r.press("b", 2)
+        r.wait(100)
+    assert r.read("wScriptRunning")[0] == 0
+    assert len(set(shown[0].crop((8, 0, 96, 8)).convert("L").tobytes())) == 2
+    assert shown[0].tobytes() == shown[1].tobytes()
 
 
 def test_a_later_versions_character(named):
@@ -249,4 +348,4 @@ def test_a_later_versions_character(named):
     r.press("b")
     r.press("start")
     r.wait(60)
-    assert_text(r, 12, 4, "欧阳?", 7)
+    assert_text(r, 12, 4, "欧阳？", 7)
