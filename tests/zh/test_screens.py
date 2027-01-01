@@ -981,6 +981,31 @@ def test_sign_with_the_place(talk, place, x, y, name):
     assert_text(r, 12, 2, "包包\nAa\n记录\n设置\n关闭", 7)
 
 
+def test_names_of_the_boxes(talk):
+    """What the save calls "Box 1" is shown in Chinese, between the lines of its bar; a name of one's own stays as it is."""
+    r = talk.r
+    bar = lambda top, bottom: r.image().crop((72, top, 144, bottom)).convert("L").point(lambda v: 255 * (v < 100), "1")
+    bank, first = r.symbols["sNewBox1Name"]
+    second = r.symbols["sNewBox2Name"][1]
+    talk.give(CYNDAQUIL, 12)
+    talk.special("PokemonCenterPC")
+    r.wait(200)
+    for _ in range(4):
+        r.press("a")
+        r.wait(120)
+    r.write_at(bank, second, encode("Silver") + b"\x53")  # also the name of a person
+    r.write_at(bank, second + second - first, encode("HELLO") + b"\x53")
+    r.write("wBillsPC_CursorPos", [0x02])
+    for button, name in (("left", "盒子20"), ("right", "盒子1"), ("right", "小银"), ("right", "HELLO")):
+        r.press(button)
+        r.wait(60)
+        seen, expected = bar(37, 50), render(name, 9)
+        assert ImageChops.logical_xor(seen.crop(seen.getbbox()), expected.crop(expected.getbbox())).getbbox() is None, name
+        image = r.image()
+        for y in (*range(32, 37), *range(50, 56)):  # as left of the name; the cursor is in the middle
+            assert {image.getpixel((x, y)) for x in (*range(72, 98), *range(118, 144))} == {image.getpixel((70, y))}, (name, y)
+
+
 def test_sign_while_people_come_into_view(talk):
     """The steps of whoever comes into view were drawn over its borders."""
     r = talk.r

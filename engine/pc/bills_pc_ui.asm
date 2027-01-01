@@ -501,16 +501,22 @@ BillsPC_SafeGet2bpp:
 
 BillsPC_PrintBoxName:
 ; Writes name of current Box to box name area in storage system
+if !DEF(ZH)
 	hlcoord 9, 5
 	ld a, ' '
 	ld bc, 9
 	rst ByteFill
 
+endc
 	; Write new box name
 	ld a, [wCurBox]
 	ld b, a
 	inc b
 	call GetBoxName
+if DEF(ZH)
+	farcall ZhPlaceBoxName
+	ret c
+endc
 	ld hl, wStringBuffer1
 	ld d, h
 	ld e, l
@@ -2024,7 +2030,11 @@ BillsPC_GetXYFromStorageBox:
 	jr nz, .not_on_boxname
 	; fallthrough
 .boxname_pos
+if DEF(ZH)
+	lb de, $6c, $34 ; the name is higher
+else
 	lb de, $6c, $38
+endc
 	ret
 
 .not_on_boxname

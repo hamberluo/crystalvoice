@@ -4,7 +4,7 @@ import scan_latin
 
 from gallery import SCENES, ZH, walk
 
-MEANT = {"storage": {"Box", "HELLO", "LYRA", "Party"}, "mailbox": {"HELLO", "KRIS", "LYRA", "GOLD"},
+MEANT = {"storage": {"HELLO", "LYRA"}, "mailbox": {"HELLO", "KRIS", "LYRA", "GOLD"},
          "party mail": {"HELLO", "LYRA"}, "trend": {"Aaa"}, "options": {"ABCDEF", "QWERTY", "Start"}}
 STAFF = {"champion"}  # the names in the credits
 

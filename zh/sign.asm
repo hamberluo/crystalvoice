@@ -13,12 +13,73 @@ SECTION "Zh Sign", ROMX
 
 ZhLoadSign::
 ; in: wStringBuffer1 = the name
+	ldh a, [rWBK]
+	push af
 	ld hl, wStringBuffer1
+	ld b, ZH_SIGN_WIDTH * TILE_WIDTH
+	call ZhDrawName
+	ld a, ZH_SIGN_WIDTH * TILE_WIDTH - 1
+	srl b
+	sbc b ; an odd pixel is left over on the right
+	ld c, a ; the last pixel with text
+rept 3
+	srl b
+	srl c
+endr
+	ld a, b
+	ld [wZhSignLeft], a
+	ld a, c
+	sub b
+	inc a
+	ld [wZhSignColumns], a
+
+	ld hl, ZH_SIGN_STRIP
+	call .GetNameTiles
+	ld hl, vTiles0 tile ZH_SIGN_TILES
+	call Request2bppInWRA6
+	ld hl, ZH_SIGN_STRIP + ZH_SIGN_WIDTH tiles
+	call .GetNameTiles
+	; right behind the others
+	ld l, c
+	ld h, 0
+rept 4
+	add hl, hl
+endr
+	ld a, h
+	add HIGH(vTiles0 tile ZH_SIGN_TILES)
+	ld h, a
+	assert LOW(vTiles0 tile ZH_SIGN_TILES) == 0
+	call Request2bppInWRA6
+	pop af
+	ldh [rWBK], a
+	ret
+
+.GetNameTiles:
+; in: hl = a row of the strip
+; out: de = its first tile with text, c = how many there are
+	ld a, [wZhSignLeft]
+	swap a ; times the size of a tile
+	ld c, a
+	and $f
+	ld b, a
+	ld a, c
+	and $f0
+	ld c, a
+	add hl, bc
+	ld d, h
+	ld e, l
+	ld a, [wZhSignColumns]
+	ld c, a
+	ret
+
+ZhDrawName:
+; Draw a name on the strip, in the middle of its first b pixels.
+; in: hl = the name
+; out: b = how many of the pixels are left over, WRAM bank = the strip's
+	push bc
 	ld de, ZH_SIGN_NAME
 	ld bc, 24
 	rst CopyBytes
-	ldh a, [rWBK]
-	push af
 	ld a, BANK(wDecompressScratch)
 	ldh [rWBK], a
 	ld hl, ZH_SIGN_STRIP
@@ -33,9 +94,8 @@ ZhLoadSign::
 	or c
 	jr nz, .background_loop
 
-	; from half of what the text leaves
+	pop bc
 	ld hl, ZH_SIGN_NAME
-	ld b, ZH_SIGN_WIDTH * TILE_WIDTH
 .width_loop
 	ld a, [hli]
 	cp '@'
@@ -49,23 +109,12 @@ ZhLoadSign::
 	sub 8
 	ld b, a
 	jr .width_loop
+
 .got_width
-	ld a, ZH_SIGN_WIDTH * TILE_WIDTH - 1
-	srl b
-	sbc b ; an odd pixel is left over on the right
-	ld c, a ; the last pixel with text
+	push bc
 	ld a, b
+	srl a
 	ld [wZhKey], a
-rept 3
-	srl b
-	srl c
-endr
-	ld a, b
-	ld [wZhSignLeft], a
-	ld a, c
-	sub b
-	inc a
-	ld [wZhSignColumns], a
 
 	ld hl, ZH_SIGN_NAME
 .loop
@@ -110,43 +159,7 @@ endr
 	jr .loop
 
 .drawn
-	ld hl, ZH_SIGN_STRIP
-	call .GetNameTiles
-	ld hl, vTiles0 tile ZH_SIGN_TILES
-	call Request2bppInWRA6
-	ld hl, ZH_SIGN_STRIP + ZH_SIGN_WIDTH tiles
-	call .GetNameTiles
-	; right behind the others
-	ld l, c
-	ld h, 0
-rept 4
-	add hl, hl
-endr
-	ld a, h
-	add HIGH(vTiles0 tile ZH_SIGN_TILES)
-	ld h, a
-	assert LOW(vTiles0 tile ZH_SIGN_TILES) == 0
-	call Request2bppInWRA6
-	pop af
-	ldh [rWBK], a
-	ret
-
-.GetNameTiles:
-; in: hl = a row of the strip
-; out: de = its first tile with text, c = how many there are
-	ld a, [wZhSignLeft]
-	swap a ; times the size of a tile
-	ld c, a
-	and $f
-	ld b, a
-	ld a, c
-	and $f0
-	ld c, a
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld a, [wZhSignColumns]
-	ld c, a
+	pop bc
 	ret
 
 .ReadLetter:

@@ -31,6 +31,7 @@ INCLUDE "zh/names.asm"
 INCLUDE "zh/battle.asm"
 INCLUDE "zh/dex.asm"
 INCLUDE "zh/sign.asm"
+INCLUDE "zh/box.asm"
 INCLUDE "zh/zh_text.asm"
 
 SECTION "Zh Probe High", ROMX
