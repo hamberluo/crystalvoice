@@ -400,8 +400,11 @@ if DEF(ZH)
 	ld [wZhEvolvedInBank1], a
 	and a
 	jr z, .left_bank_1
-	farcall ZhLeaveBank1
+	; The attributes reach the screen before the tiles: the old text has to be gone by then.
 	call SpeechTextbox
+	call ApplyTilemapInVBlank
+	farcall ZhLeaveBank1
+	call SpeechTextbox ; with the attributes of the usual tiles
 	call ApplyAttrAndTilemapInVBlank
 .left_bank_1
 endc
@@ -417,6 +420,20 @@ endc
 	hlcoord 0, 0
 	lb bc, 12, 20
 	call ClearBox
+if DEF(ZH)
+	; The names above leave the bank too, or the light is drawn with its tiles.
+	ld a, [wZhEvolvedInBank1]
+	and a
+	jr z, .names_gone
+	call ClearSprites
+	call ApplyTilemapInVBlank
+	hlcoord 0, 0, wAttrmap
+	lb bc, 12, 20
+	xor a
+	call FillBoxWithByte
+	call ApplyAttrAndTilemapInVBlank
+.names_gone
+endc
 
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a

@@ -299,6 +299,12 @@ PokeAnim_DoAnimScript:
 
 .DoRepeat:
 	ld hl, wPokeAnimRepeatTimer
+if DEF(ZH)
+	; Without a setrepeat (Starmie, Cloyster, Krabby, Mew) it would repeat 255 times.
+	ld a, [hl]
+	and a
+	ret z
+endc
 	dec [hl]
 	ret z
 	ld a, [wPokeAnimParameter]

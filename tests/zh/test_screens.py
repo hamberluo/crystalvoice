@@ -409,10 +409,10 @@ def covered_text(r):
     return {tile: vram[tile * 16:tile * 16 + 16] for tile in used}
 
 
-GROWLITHE, ARCANINE, GEODUDE, GRAVELER = 0x3A, 0x3B, 0x4A, 0x4B
+GROWLITHE, ARCANINE, GEODUDE, GRAVELER, STARYU, STARMIE = 0x3A, 0x3B, 0x4A, 0x4B, 0x78, 0x79
 
 
-def use_on_first(r, name):
+def use_on_first(r, name, press=True):
     """Uses the bag's first item, made to be this one, on the first Pokémon."""
     r.write("wNumItems", bytes([2, item(name), 3, item("REPEL"), 2, 0xFF]))
     r.press("start")
@@ -422,7 +422,8 @@ def use_on_first(r, name):
     for _ in range(3):
         r.press("a")
         r.wait(120)
-    r.press("a")
+    if press:
+        r.press("a")
 
 
 def evolving(r, name, then, button=None, asked=False):
@@ -444,6 +445,7 @@ def evolving(r, name, then, button=None, asked=False):
 @pytest.mark.parametrize("species, form, into, tool, name, new", [
     (GROWLITHE, 1, ARCANINE, "FIRE_STONE", "卡蒂狗", "风速狗"),
     (GEODUDE, 2, GRAVELER, "RARE_CANDY", "小拳石", "隆隆石"),  # the longest animation
+    (STARYU, 1, STARMIE, "WATER_STONE", "海星星", "宝石海星"),  # a dorepeat without its setrepeat: stood for 34 seconds
 ])
 def test_evolving_from_the_bag(talk, species, form, into, tool, name, new):
     """The pictures went into the tiles that the bag and the party have their text in, and the words were pieces of them."""
@@ -451,7 +453,7 @@ def test_evolving_from_the_bag(talk, species, form, into, tool, name, new):
     talk.give(species, 24)
     r.write("wPartyMon1Form", [form])
     use_on_first(r, tool)
-    evolving(r, name, box(r, f"恭喜！你的{name}"), asked=tool == "FIRE_STONE")
+    evolving(r, name, box(r, f"恭喜！你的{name}"), asked=tool != "RARE_CANDY")
     until(r, box(r, f"进化成了{new}！"), "a")
     if species == GROWLITHE:  # has four moves
         until(r, box(r, "风速狗想学习", "神速！"))
@@ -463,6 +465,31 @@ def test_evolving_from_the_bag(talk, species, form, into, tool, name, new):
         r.wait(60)
         assert r.read("wZhPoolFail")[0] == 0
     assert r.read("wPartyMon1Species")[0] == into
+
+
+def test_evolving_starts_without_a_flash(talk):
+    """The party's words were shown for two frames as pieces of pictures, which have colors, and its names in the light."""
+    r = talk.r
+    talk.give(STARYU, 26)
+    use_on_first(r, "WATER_STONE", press=False)
+    r.hold("a")
+    for frame in range(40):
+        r.wait(1)
+        box_of_words = r.image().convert("RGB").crop((8, 104, 152, 136))
+        assert all(max(color) - min(color) < 16 for _, color in box_of_words.getcolors(9999)), frame
+    r.hold()
+    assert box(r, "什么？海星星要", "进化了！")()  # before the pictures come
+
+    def rows():
+        """The rows of the cells where the party has its second column."""
+        screen = r.image().convert("L")
+        return {(x, y): screen.crop((x, y, x + 8, y + 1)).tobytes() for x in range(128, 160, 8) for y in range(72)}
+
+    names = rows()
+    for frame in range(40):
+        assert all(len(set(row)) == 1 or row == names[at] for at, row in rows().items()), frame
+        r.wait(1)
+    assert rows() != names
 
 
 def test_level_up_from_the_bag(talk):

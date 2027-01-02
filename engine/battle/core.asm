@@ -2854,6 +2854,12 @@ endc
 	inc hl
 	dec c
 	jr nz, .back
+if DEF(ZH)
+	; The column after the picture has the status plate, which stays.
+	dec hl
+	dec hl
+	ld [hl], ' '
+endc
 	ret
 
 FinalPkmnMusicAndAnimation:

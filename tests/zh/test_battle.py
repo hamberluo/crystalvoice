@@ -9,7 +9,7 @@ from test_menus import fill_bag, item, tile, until
 from test_pool import CHARS
 
 CYNDAQUIL, RATTATA, PIDGEY, EKANS, HERACROSS, MAGNETON, POLITOED = 155, 19, 16, 23, 214, 82, 186
-TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH = 33, 43, 108, 52, 150
+TACKLE, LEER, SMOKESCREEN, EMBER, SPLASH, ROAR = 33, 43, 108, 52, 150, 46
 FALKNER, YOUNGSTER, TUTORIAL = 5, 33, 2
 SCHOOLGIRL, IMOGEN = 58, 6
 CAMPER, GRANT = 35, 17
@@ -167,6 +167,23 @@ def test_switch(battle):
     until(r, box(r, "上吧！小拉达！"))
     menu(r)
     names(r, "小拉达", "波波")
+
+
+def test_roar_leaves_no_status_plate(battle):
+    """The plate beside the picture was pulled along to the left edge, blank until the next Pokémon was poisoned."""
+    r = battle.r
+    lead(battle, 30, SPLASH)
+    battle.trainer(YOUNGSTER, 1)
+    menu(r)
+    r.write("wEnemyMonMoves", [ROAR, 0, 0, 0])
+    r.write("wEnemyMonPP", [30])
+    r.press("a")
+    r.wait(60)
+    r.press("a")
+    until(r, box(r, "小拉达被拖了", "出来！"), "a")
+    menu(r)
+    plate = tile(r, 9, 9)
+    assert [(x, y) for y in range(5, 12) for x in range(10) if tile(r, x, y) == plate] == [(9, 9)]
 
 
 def test_item(battle):
