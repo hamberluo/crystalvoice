@@ -670,8 +670,16 @@ DrawPitchTransposition:
 	and a
 	ret z
 .continue
+if DEF(ZH)
+	push af
+	ld a, 'P'
+	call MPLetterTile
+	ld [hli], a
+	pop af
+else
 	ld [hl], 'P' ; no-optimize *hl++|*hl-- = N
 	inc hl
+endc
 	lb bc, PRINTNUM_LEFTALIGN | 1, 2
 	ld de, wPitchTransposition
 	jr _PrintSignedNum
@@ -687,8 +695,16 @@ DrawTempoAdjustment:
 	and a
 	ret z
 .continue
+if DEF(ZH)
+	push af
+	ld a, 'T'
+	call MPLetterTile
+	ld [hli], a
+	pop af
+else
 	ld [hl], 'T' ; no-optimize *hl++|*hl-- = N
 	inc hl
+endc
 	lb bc, PRINTNUM_LEFTALIGN | 1, 3
 	ld de, wTempoAdjustment
 _PrintSignedNum:
@@ -702,11 +718,28 @@ _PrintSignedNum:
 	ld de, wTmpValue
 	ld [de], a
 	ld a, '-'
+if DEF(ZH)
+	call MPLetterTile
+endc
 .printnum
 	ld [hli], a
 	jmp PrintNum
 
 _EmptyPitchOrTempo: db "     @"
+
+if DEF(ZH)
+MPLetterTile:
+; in: a = character
+; out: a = its tile. Preserves bc, de and hl.
+	cp 'A'
+	ret c
+	cp '<ID>'
+	ret nc
+	push hl
+	farcall ZhLetterTile
+	pop hl
+	ret
+endc
 
 DrawChannelSelector:
 	call DrawPitchTransposition
@@ -746,7 +779,11 @@ ClearChannelSelector:
 	call _LocateChannelSelector
 	ld [hl], $1e
 	call DrawPitchTransposition
-	jr DrawTempoAdjustment
+if DEF(ZH)
+	jmp DrawTempoAdjustment
+else
+	jr DrawTempoAdjustment ; no-optimize stub jump
+endc
 
 .pitch:
 	hlcoord 14, 1
@@ -871,9 +908,15 @@ _DrawCh1_2_3:
 	ld d, h
 	pop hl
 	ld a, [de]
+if DEF(ZH)
+	call MPLetterTile
+endc
 	ld [hli], a
 	inc de
 	ld a, [de]
+if DEF(ZH)
+	call MPLetterTile
+endc
 	ld [hli], a
 	push hl
 	call GetOctaveAddr
@@ -942,6 +985,9 @@ _DrawCh1_2_3:
 	cp '9' + 1
 	jr c, .got_digit
 	sub '9' + 1 - 'A'
+if DEF(ZH)
+	call MPLetterTile
+endc
 .got_digit
 	hlcoord 14, MP_HUD_TOP + 1
 	ld [hl], a
@@ -1687,7 +1733,19 @@ MPLPlaceString:
 	pop hl
 	push de
 	ld de, wStringBuffer2
+if DEF(ZH)
+; PlaceString has left tiles there, not characters. None of them is taken for another letter: see GBCSounds
+.tile_loop
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .placed
+	ld [hli], a
+	jr .tile_loop
+.placed
+else
 	rst PlaceString
+endc
 	pop de
 	ret
 

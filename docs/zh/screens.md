@@ -10,6 +10,7 @@
 | 设置、开场规则 | `options_menu*.asm`、`initial_options_menu.asm` | 第二组 | 项目名与取值同一行 |
 | 时钟、是／否、开始菜单 | `timeset.asm`、`menu.asm`、`start_menu.asm` | 主池 | 是／否框高一行 |
 | 背包 | `pack.asm`、`tmhm2.asm` | 第二组 | 数量与名称同一行 |
+| GBC播放器 | `audio/music_player.asm` | 主池，进入时存到一边 | 曲名、作者仍是英文；直接写的字母要先用 `MPLetterTile` 换成图块 |
 | 商店 | `mart.asm` | 第二组 | 价格与名称同一行，“包包”框高一行 |
 | 金钱、代币、捕虫大赛框 | `menu_2.asm` | 主池 | 框高一行，换奖品的菜单因此下移一行；卖东西时金额没有框，写在列表和对话框之间 |
 | 电脑主菜单 | `pokecenter_pc.asm` | 主池 | 选定后先清空菜单和问句，返回时重画 |

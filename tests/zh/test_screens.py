@@ -1006,6 +1006,48 @@ def test_names_of_the_boxes(talk):
             assert {image.getpixel((x, y)) for x in (*range(72, 98), *range(118, 144))} == {image.getpixel((70, y))}, (name, y)
 
 
+def test_music_player_from_the_bag(talk):
+    """It writes letters without PlaceString, and its list goes through a buffer. The bag's text is in bank 1."""
+    r = talk.r
+
+    def shows(x, y, line):
+        cells = r.image().convert("L").crop((x * 8, y * 8, (x + len(line)) * 8, y * 8 + 8)).point(lambda v: 255 * (v > 200), "1")
+        return ImageChops.logical_xor(cells, render(line, len(line)).crop((0, 8, len(line) * 8, 16))).getbbox() is None
+
+    titles = re.findall(r'song_info "(.*?)"', (ROOT / "data/music_player/song_info.asm").read_text(encoding="utf-8"))
+    titles = [title.replace("#mon", "Pokémon").split("'")[0][:13] for title in titles]
+    talk.give(CYNDAQUIL, 12)
+    r.write("wKeyItems", bytes([item("GBC_SOUNDS"), 0]))
+    for button, pause in (("start", 60), ("down", 30), ("a", 120), ("left", 90), ("a", 90), ("a", 250)):
+        r.press(button)
+        r.wait(pause)
+    assert shows(0, 3, titles[r.read("wSongSelection")[0] - 1])
+    assert shows(0, 6, "Composer:")
+    for _ in range(20):
+        for x in (0, 5, 10):
+            assert any(shows(x, 16, note) for note in "ABCDEFG-"), x
+        r.wait(7)
+    r.press("select")
+    for _ in range(4):
+        r.wait(20)
+        r.press("right")
+    r.wait(20)
+    r.press("down")
+    r.wait(20)
+    assert shows(15, 1, "P-")
+    r.press("b")
+    r.wait(20)
+    r.press("start")
+    r.wait(60)
+    for _ in range(len(titles) // 10 + 1):
+        first = r.read("wSongSelection")[0] - 1
+        for row in range(16):
+            title = titles[(first + row) % len(titles)]
+            assert shows(5, 1 + row, title), title
+        r.press("right")
+        r.wait(30)
+
+
 def test_sign_while_people_come_into_view(talk):
     """The steps of whoever comes into view were drawn over its borders."""
     r = talk.r

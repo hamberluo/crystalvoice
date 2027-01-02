@@ -2404,7 +2404,14 @@ PrintAprValues:
 
 GBCSounds:
 	call FadeToMenu
+if DEF(ZH)
+	farcall ZhCard_Init ; there are tiles enough for all letters, but not beside the covered menus
 	farcall MusicPlayer
+	call ClearTileMap
+	farcall ZhDex_Exit
+else
+	farcall MusicPlayer
+endc
 	call ReturnToMapFromSubmenu
 	jr _FinishFullscreenItem
 
